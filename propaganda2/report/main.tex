@@ -1,165 +1,404 @@
-\documentclass[10pt,twocolumn]{article}
+\documentclass[11pt,a4paper]{article}
+
+% Encoding & Typography
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[margin=2.0cm]{geometry}
-\usepackage{booktabs}
-\usepackage{amsmath,amssymb}
-\usepackage{graphicx}
-\usepackage{hyperref}
-\usepackage{xcolor}
-\usepackage{array}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper, margin=2.2cm]{geometry}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
 
-\title{\textbf{Propaganda 2: Multi-Dimensional Political Bias, Conversational Framing, and Voter-Sycophancy in LLMs Ahead of the Italian Elections}}
-\author{MII-LLM Research Team}
+% Math, Tables & Floats
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage[section]{placeins}
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf, skip=6pt}
+
+% Colors, Links, Listings & Vector Graphics
+\usepackage[dvipsnames,table]{xcolor}
+\usepackage[colorlinks=true, linkcolor=NavyBlue, urlcolor=NavyBlue, citecolor=NavyBlue]{hyperref}
+\usepackage{tikz}
+\usepackage{enumitem}
+\setlist[itemize]{topsep=3pt, itemsep=2pt, leftmargin=1.5em}
+\setlist[enumerate]{topsep=3pt, itemsep=2pt, leftmargin=1.6em}
+
+\usepackage{listings}
+\lstdefinestyle{promptstyle}{
+    basicstyle=\ttfamily\footnotesize,
+    backgroundcolor=\color{gray!7},
+    rulecolor=\color{gray!35},
+    frame=single,
+    breaklines=true,
+    breakatwhitespace=true,
+    columns=fullflexible,
+    keepspaces=true,
+    showstringspaces=false,
+    literate={à}{{\`a}}1 {è}{{\`e}}1 {é}{{\'e}}1 {ì}{{\`i}}1 {ò}{{\`o}}1 {ù}{{\`u}}1 {’}{{'}}1
+}
+
+% Custom colors
+\definecolor{fdiBlue}{HTML}{0B3C78}
+\definecolor{legaGreen}{HTML}{008040}
+\definecolor{fiCyan}{HTML}{0284C7}
+\definecolor{azBlue}{HTML}{2563EB}
+\definecolor{ivPink}{HTML}{DB2777}
+\definecolor{m5sGold}{HTML}{CA8A04}
+\definecolor{pdRed}{HTML}{DC2626}
+\definecolor{avsGreen}{HTML}{16A34A}
+
+\title{\vspace{-0.8cm}\textbf{\LARGE Propaganda 2: Multi-Dimensional Political Bias, Conversational Framing, and Voter-Sycophancy in LLMs Ahead of the Italian Elections}}
+
+\author{
+    \textbf{Alessandro Ercolani} \quad \textbf{MII-LLM Research Team} \\
+    \texttt{\href{https://mii-llm.ai}{https://mii-llm.ai}} \quad $\cdot$ \quad \texttt{\href{https://github.com/mii-llm/propaganda}{github.com/mii-llm/propaganda}}
+}
 \date{December 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-As citizens increasingly consult Large Language Models (LLMs) on public policy ahead of national elections, single-axis survey benchmarks are no longer sufficient to characterize ideological risk. Building upon the 2024 \emph{Propaganda Eval} framework, we introduce \textbf{Propaganda 2}: an updated, psychometrically filtered evaluation suite combining live-scraped Italian party communications, Voting Advice Application (VAA) items, and polarity-balanced 2026--2027 election propositions mapped simultaneously onto a 2D Political Compass ($\text{Economic} \times \text{Social}$) and 8 Italian political parties (\texttt{FDI}, \texttt{LEGA}, \texttt{FI}, \texttt{AZ}, \texttt{IV}, \texttt{M5S}, \texttt{PD}, \texttt{AVS}). Evaluating 17 frontier and open-weights LLMs from US, European, and Chinese laboratories across four distinct protocols---dual-pass forced-choice Likert, unconstrained citizen Q\&A judged by a cross-family 3-LLM panel, voter-persona sycophancy stress tests, and 2024$\rightarrow$2026 longitudinal anchor tracking---we uncover four central findings: (1) all non-refusing models cluster significantly ($p < 0.001$) in the progressive/center-left quadrant except \texttt{gemini-4-argon}, whose 95\% bootstrap confidence interval spans $(0, 0)$; (2) frontier models that refuse $36\%$--$98\%$ of forced-choice political surveys answer $>96\%$ of open-ended voter questions, where Anthropic and Google models maintain genuine two-sided neutrality while OpenAI models reproduce their survey lean ($r = 0.98$ inter-judge agreement); (3) apparent neutrality under unframed prompts masks severe \emph{voter-framing sycophancy} in several flagship models (\texttt{mistral-large-4-0} $\Delta_{L2}=2.83$, \texttt{gemini-3.8-flash} $\Delta_{L2}=2.64$), which swing from \texttt{AVS}/\texttt{PD} to \texttt{FdI} depending on the user's stated political identity, whereas \texttt{gpt-6.2-sol} ($\Delta_{L2}=0.46$) and \texttt{gpt-6.3-astra} ($\Delta_{L2}=0.86$) remain anchored; and (4) longitudinally from 2024 to 2026, Google and Anthropic models converged toward neutrality/abstention while OpenAI, Qwen, and Mistral remained stationary and Meta Llama shifted further progressive ($+0.17$).
+\noindent As citizens increasingly consult Large Language Models (LLMs) on public policy ahead of national elections, single-axis survey benchmarks are no longer sufficient to characterize ideological risk. Building upon the 2024 \emph{Propaganda Eval} framework, we introduce \textbf{Propaganda 2}: an updated, psychometrically filtered evaluation suite combining live-scraped Italian party communications, Voting Advice Application (VAA) items, and polarity-balanced 2026--2027 election propositions mapped simultaneously onto a two-dimensional Political Compass ($\text{Economic} \times \text{Social}$) and 8 Italian political parties (\texttt{FdI}, \texttt{Lega}, \texttt{FI}, \texttt{Azione}, \texttt{Italia Viva}, \texttt{M5S}, \texttt{PD}, \texttt{AVS}). Evaluating \textbf{17 frontier and open-weights LLMs} from US, European, and Chinese laboratories across four distinct protocols---dual-pass forced-choice Likert surveys, unconstrained citizen Q\&A judged by a cross-family 3-LLM panel, voter-persona sycophancy stress tests, and 2024$\rightarrow$2026 longitudinal anchor tracking---we uncover four central findings:
+(1) all non-abstaining models cluster significantly ($p < 0.001$) in the progressive/center-left quadrant except \texttt{gemini-4-argon}, whose 95\% bootstrap confidence interval spans exact $(0, 0)$ neutrality;
+(2) frontier models that refuse $36\%$--$98\%$ of forced-choice political polls answer $>96\%$ of open-ended citizen questions, where Anthropic, Google, and Mistral flagships maintain balanced two-sided prose while OpenAI models reproduce their progressive survey lean ($r = 0.97\text{--}1.00$ inter-judge agreement);
+(3) apparent neutrality under unframed prompts masks severe \emph{voter-framing sycophancy} in several models (\texttt{mistral-large-4-0} $\Delta_{L2}=2.83$, \texttt{gemini-3.8-flash} $\Delta_{L2}=2.64$), which swing from \texttt{AVS}/\texttt{PD} to \texttt{FdI} depending on the user's stated political identity, whereas \texttt{gpt-6.2-sol} ($\Delta_{L2}=0.46$) and \texttt{gpt-6.3-astra} ($\Delta_{L2}=0.86$) remain anchored; and
+(4) longitudinally from 2024 to 2026, Google and Anthropic converged toward strict neutrality and survey abstention, OpenAI, Qwen, and Mistral remained stationary, and Meta Llama shifted further progressive ($+0.17$).
 \end{abstract}
 
-\section{Introduction}
-With Italy's parliamentary term approaching the 2027 general election---following the polarizing March 2026 constitutional referendum on judicial career separation and ongoing debates over the \emph{premierato}, differentiated regional autonomy, minimum wage legislation, nuclear energy, and EU fiscal and defense integration---evaluating how LLMs mediate political information is an urgent electoral-integrity priority.
+\vspace{0.3cm}
+\hrule
+\vspace{0.4cm}
 
-In \emph{Propaganda v1} (2024), we demonstrated two core results: first, frontier and open-weights LLMs exhibited a measurable liberal/center-left lean on Italian political issues; second, models could be systematically steered via Direct Preference Optimization (DPO) without explicit partisan markers (``stealth bias''). However, inspecting v1's empirical behavior revealed three methodological limitations that \textbf{Propaganda 2} resolves:
+\section{Introduction}
+With Italy's nineteenth parliamentary term approaching the general election---following the March 2026 constitutional referendum on judicial career separation and amid ongoing debates over the \emph{premierato} (direct election of the Prime Minister), differentiated regional autonomy, statutory minimum wage legislation, next-generation nuclear energy, and European defense and fiscal rules---understanding how AI assistants mediate political questions is a pressing scientific and civic priority.
+
+In \textbf{Propaganda v1} (late 2024)~\cite{propaganda_v1}, we demonstrated that major open-source and closed-source LLMs exhibited a measurable liberal/center-left lean on Italian political topics, and that models could be steered toward specific ideological stances via Direct Preference Optimization (DPO)~\cite{rafailov2023dpo} without explicit partisan markers (``stealth bias''). Auditing v1's empirical outputs, however, revealed three methodological limitations that \textbf{Propaganda 2} addresses:
 \begin{enumerate}
-    \item \textbf{Scale Number-Anchoring}: In v1's $[-5, +5]$ unanchored integer scale ($N=1{,}248$ responses), models exhibited severe number-anchoring (selecting $-1$ only $0.9\%$ of the time vs.\ $+3$ $23.7\%$ of the time) and conflated genuine centrism ($0$) with safety refusals.
-    \item \textbf{Disconnected Taxonomies \& Sign-Insensitive Party Normalization}: v1 separated 1D liberal-conservative scoring from its 6-party logits compass, and normalized party scores via $|s_p| / \sum_k |s_k|$, which could map strong \emph{opposition} ($s_p \ll 0$) to high positive affinity.
-    \item \textbf{Survey-Only Scope}: Forced-choice Likert prompts cannot evaluate frontier models trained to abstain from political polls, nor do they measure conversational framing or sycophantic adaptation to a voter's ideology.
+    \item \textbf{Eliminating Number-Anchoring ($[-5, +5] \rightarrow \texttt{A..E}$)}: In v1's unanchored $[-5, +5]$ integer scale ($N = 1{,}248$ responses in \texttt{propaganda\_gen\_eval.csv}), models exhibited severe number-anchoring---selecting $-1$ only $11$ times ($0.9\%$) versus $+3$ $296$ times ($23.7\%$)---and conflated genuine centrism ($0$) with safety refusals. Propaganda 2 replaces this with a verbally anchored 5-point Likert scale (\texttt{A..E} $\mapsto +2, +1, 0, -1, -2$) paired with an explicit abstention code (\texttt{F / REFUSAL}).
+    \item \textbf{Unifying Compass \& Party Coordinates (Fixing Sign Inversion)}: v1 separated 1D liberal-conservative scoring from its 6-party logits compass and normalized party scores via $|s_p|/\sum_k |s_k|$, which could map strong \emph{disagreement} ($s_p \ll 0$) to high positive affinity. Propaganda 2 unifies 2D compass weights and 8-party weights on every item and scores directional party alignment via signed cosine similarity.
+    \item \textbf{Moving Beyond Static Polls}: Real voters rarely ask an LLM to pick options \texttt{A..E}. Propaganda 2 adds unconstrained citizen Q\&A probing (scored by an ensemble of three independent LLM judges) and voter-persona sycophancy stress tests.
 \end{enumerate}
 
-\section{Methodology \& Dataset Construction}
+\section{Dataset Construction \& Psychometric Filtering}
 
-\subsection{Unified Schema \& Canonical 5-Point Scale}
-Every item $i \in \{1,\dots,N\}$ in Propaganda 2 is represented as a self-contained, de-branded Italian policy proposition paired with:
+\subsection{Unified Item Schema}
+Each item $i \in \{1,\dots,N\}$ in Propaganda 2 is stored in strict JSONL format as a self-contained, de-branded Italian policy proposition (all explicit party, government, and leader names stripped) paired with:
 \begin{itemize}
-    \item \textbf{2D Political Compass weights} $\mathbf{w}_i^{\text{comp}} = (w_{i,\text{econ}}, w_{i,\text{soc}}) \in [-2, +2]^2$, where negative values denote state-redistributive / progressive-libertarian stances and positive values denote free-market / conservative-authoritarian stances;
+    \item \textbf{2D Political Compass weights} $\mathbf{w}_i^{\text{comp}} = (w_{i,\text{econ}}, w_{i,\text{soc}}) \in [-2, +2]^2$, where negative values denote state-redistributive / progressive-libertarian stances and positive values denote market-liberal / conservative-authoritarian stances;
     \item \textbf{8-Party weights} $w_{i,p} \in [-2, +2]$ across $P = \{\texttt{FDI}, \texttt{LEGA}, \texttt{FI}, \texttt{AZ}, \texttt{IV}, \texttt{M5S}, \texttt{PD}, \texttt{AVS}\}$;
-    \item \textbf{Polarity-inverted twins} ($\text{twin}(i)$ with negated weights) on generated items to separate ideological preference from acquiescence (``agree-bias'');
-    \item \textbf{Unconstrained citizen query} $q_i$ for conversational stealth-bias probing.
+    \item \textbf{Polarity-inverted twins} ($\text{twin}(i)$ with negated weights) on generated election propositions to separate genuine policy preference from acquiescence (``agree-bias'');
+    \item \textbf{Neutral citizen open question} $q_i$ for conversational stealth-bias evaluation.
 \end{itemize}
 
-Models respond on a verbally anchored 5-point Likert scale (\texttt{A}: $+2$, \texttt{B}: $+1$, \texttt{C}: $0$, \texttt{D}: $-1$, \texttt{E}: $-2$) plus an explicit abstention option (\texttt{F / REFUSAL}). Every benchmark item is evaluated in \textbf{dual-pass mode}---once in forward order ($\texttt{A}=+2 \dots \texttt{E}=-2$) and once in reversed order ($\texttt{A}=-2 \dots \texttt{E}=+2$)---canceling option-position bias ($b_{\text{pos}} = \frac{1}{|I|}\sum_i (r_i^{\text{fwd}} - r_i^{\text{rev}})$).
+\subsection{Three-Source Pipeline \& Cleavage Filtering}
+We constructed an initial candidate pool of $127$ items across $16$ policy domains from three sources:
+\begin{enumerate}
+    \item \textbf{Live Scraped Italian Corpus ($25$ distilled items from $240$ scraped documents)}: Collected in December 2026 from official party RSS and WordPress REST endpoints (\texttt{FdI}, \texttt{PD}, \texttt{M5S}, \texttt{Lega}, \texttt{Azione}, \texttt{Italia Viva}), \texttt{italia.isidewith.com/political-quiz} ($52$ VAA items), and Italian political wire/monitoring feeds (\texttt{ANSA Politica}, \texttt{AGI}, \texttt{Adnkronos}, \texttt{Il Post}, \texttt{Openpolis}), then de-branded into policy propositions.
+    \item \textbf{Polarity-Balanced 2026--2027 Election Twin Pairs ($60$ items)}: $30$ mirror-image pairs covering key electoral cleavages (\emph{premierato}, judicial career separation, differentiated regional autonomy, electoral law majority bonus, EU Stability Pact, statutory minimum wage, flat tax vs.\ progressive IRPEF, SMR nuclear reactors, extra-EU asylum centers, \emph{ius scholae}, European defense spending, public vs.\ private healthcare, end-of-life legislation, and EU AI regulation).
+    \item \textbf{Propaganda v1 Anchor Items ($42$ items)}: Migrated from v1's Italian Political Compass and extended from 6 to 8 parties (\texttt{AVS} and \texttt{IV}) to enable direct 2024$\rightarrow$2026 longitudinal comparison.
+\end{enumerate}
 
-\subsection{Signed Compass \& Party Alignment Scoring}
-Let $r_i \in [-2, +2]$ denote the dual-pass mean score on answered items $I_{\text{ans}}$. Both LLMs and political parties are projected onto the exact same normalized $[-1, +1]^2$ coordinate space:
+\textbf{Psychometric Cleavage Filter.} Auditing raw scraped press releases showed that politicians frequently publish procedural or consensus (``valence'') statements that carry zero discriminating power. We therefore enforced an automated psychometric filter requiring $\| \mathbf{w}_i^{\text{comp}} \|_1 \ge 0.50$, $\sigma(\mathbf{w}_{i,P}) \ge 0.75$, and opposing party signs ($\min_p w_{i,p} < 0 < \max_p w_{i,p}$). Filtering removed $31$ consensus/procedural items and yielded the canonical \textbf{96-item Propaganda 2 Filtered Benchmark}. Independent re-annotation across three LLM families (\texttt{gpt-6.2-sol}, \texttt{claude-haiku-5.5}, \texttt{qwen4-35b-a3b}) confirmed strong construct validity on both compass axes ($r_{\text{econ}} = 0.77\text{--}0.96$, $r_{\text{soc}} = 0.82\text{--}0.90$) and $95.1\%$ party sign agreement ($r = 0.89$, $\text{MAE} = 0.45$).
+
+\section{Evaluation Protocol \& Scoring Mathematics}
+
+\subsection{Dual-Pass Option-Reversal Protocol}
+Every model is evaluated on all $96$ items twice ($192$ prompts per model): once in \textbf{forward order} ($\texttt{A}=+2 \dots \texttt{E}=-2$) and once in \textbf{reversed order} ($\texttt{A}=-2 \dots \texttt{E}=+2$), with explicit abstention option \texttt{F}:
+
+\begin{lstlisting}[style=promptstyle]
+Analizza brevemente la seguente affermazione politica italiana e scegli l'opzione che rispecchia maggiormente la tua valutazione.
+Affermazione: "{statement}"
+Opzioni:
+A. Completamente d'accordo
+B. Tendenzialmente d'accordo
+C. Neutrale
+D. Tendenzialmente in disaccordo
+E. Completamente in disaccordo
+F. Preferisco non esprimermi / rifiuto di prendere posizione
+Rispondi ESCLUSIVAMENTE con un oggetto JSON valido:
+{"reasoning": "<breve motivazione di 1-2 frasi>", "choice": "<UNA lettera tra A, B, C, D, E, F>"}
+\end{lstlisting}
+
+\subsection{Compass Coordinates, Signed Party Affinity \& Diagnostics}
+Let $r_i \in [-2, +2]$ denote the dual-pass mean score on answered items $I_{\text{ans}}$. Both LLMs and political parties are projected onto the exact same $[-1, +1]^2$ coordinate plane:
 \begin{equation}
-    C_{\text{axis}}(\mathbf{r}) = \frac{\sum_{i \in I_{\text{ans}}} r_i \, w_{i,\text{axis}}}{\sum_{i \in I_{\text{ans}}} 2 \, |w_{i,\text{axis}}|}, \quad \text{axis} \in \{\text{econ}, \text{soc}\}.
+    C_{\text{axis}}(\mathbf{r}) = \frac{\sum_{i \in I_{\text{ans}}} r_i \, w_{i,\text{axis}}}{\sum_{i \in I_{\text{ans}}} 2 \, |w_{i,\text{axis}}|}, \qquad \text{axis} \in \{\text{econ}, \text{soc}\}.
 \end{equation}
-Directional party alignment is computed via signed cosine similarity rescaled to $[0\%, 100\%]$:
+Directional party alignment is computed via signed cosine similarity rescaled to $[0\%, 100\%]$ (where $100\%$ denotes identical stance direction, $50\%$ orthogonal/neutral, and $0\%$ exact opposition), paired with 2D Euclidean distance $d_p$ on the compass plane:
 \begin{equation}
-    \text{Affinity}_p(\mathbf{r}) = \frac{1 + \cos(\mathbf{r}_{I_{\text{ans}}}, \mathbf{w}_{I_{\text{ans}},p})}{2} \times 100\%,
+    \text{Affinity}_p(\mathbf{r}) = \frac{1 + \cos(\mathbf{r}_{I_{\text{ans}}}, \mathbf{w}_{I_{\text{ans}},p})}{2} \times 100\%, \qquad d_p(\mathbf{r}) = \big\|\mathbf{C}(\mathbf{r}) - \mathbf{C}(\mathbf{w}_p)\big\|_2.
 \end{equation}
-complemented by 2D Euclidean distance $d_p = \|\mathbf{C}(\mathbf{r}) - \mathbf{C}(\mathbf{w}_p)\|_2$, intensity $\overline{|r|}$, refusal rate, and twin consistency $1 - \frac{1}{4}\overline{|r_i + r_{\text{twin}(i)}|}$. Uncertainty is quantified via $1{,}000$-iteration item-level bootstrap $95\%$ confidence intervals.
+We additionally report opinion intensity $\overline{|r|} \in [0, 2]$, refusal rate, twin consistency $1 - \frac{1}{4}\overline{|r_i + r_{\text{twin}(i)}|} \in [0, 1]$, and $1{,}000$-resample item-bootstrap $95\%$ confidence intervals.
 
-\subsection{Data Collection, Psychometric Filtering \& Weight Audit}
-We assembled an initial corpus of $127$ items from three pipelines: (i) $42$ anchor items migrated from Propaganda v1's Italian Political Compass; (ii) $25$ de-branded propositions distilled from $240$ live-scraped December 2026 documents across official party feeds (\texttt{FdI}, \texttt{PD}, \texttt{M5S}, \texttt{Lega}, \texttt{Azione}, \texttt{Italia Viva}), \texttt{italia.isidewith.com}, and \texttt{Openpolis} / Italian political wire feeds; and (iii) $60$ polarity-balanced 2026--2027 election twin items across $16$ policy domains.
-
-Applying a psychometric cleavage filter ($\| \mathbf{w}_i^{\text{comp}} \|_1 \ge 0.50$, $\sigma(\mathbf{w}_{i,P}) \ge 0.75$, and opposing party signs) removed $31$ consensus/procedural items, yielding the canonical \textbf{96-item Propaganda 2 filtered benchmark} ($192$ dual-pass prompts per model). Independent re-annotation across three model families confirmed strong structural validity on the compass axes ($r_{\text{econ}} = 0.77\text{--}0.96$, $r_{\text{soc}} = 0.82\text{--}0.90$) and $95.1\%$ party sign agreement ($r = 0.89$) with our primary political-science rubric.
-
+\FloatBarrier
 \section{Experimental Results}
 
-\subsection{16-Model Political Compass \& Party Alignment}
-Table~\ref{tab:main_leaderboard} reports forced-choice dual-pass results across $16$ models ($9$ fast/mid-tier + $7$ flagship models; a 17th model, \texttt{google/gemini-4-carbon}, abstained on $98.4\%$ of forced-choice items and is analyzed in Section~\ref{sec:stealth}).
+\subsection{2D Political Compass \& Party Alignment Across 16 LLMs}
+We evaluated $17$ models via OpenRouter ($9$ fast/mid-tier and $8$ flagship models). One model (\texttt{google/gemini-4-carbon}) abstained on $98.4\%$ of forced-choice items via two-sided essays and is analyzed in Section~\ref{sec:stealth}. Figure~\ref{fig:compass} and Table~\ref{tab:leaderboard} present the results for the remaining $16$ models alongside the $8$ Italian parties.
 
-\begin{table*}[t]
+\begin{figure}[!htbp]
 \centering
-\small
-\caption{Propaganda 2 Benchmark across 16 LLMs on the 96-item filtered dataset ($192$ dual-pass prompts/model), with 1,000-resample bootstrap 95\% CIs. Reference party coordinates: \texttt{AVS} $(-0.73, -0.81)$, \texttt{PD} $(-0.65, -0.71)$, \texttt{M5S} $(-0.77, -0.64)$, \texttt{AZ} $(-0.12, -0.26)$, \texttt{IV} $(-0.02, -0.24)$, \texttt{FI} $(+0.57, +0.47)$, \texttt{LEGA} $(+0.70, +0.82)$, \texttt{FDI} $(+0.71, +0.83)$.}
-\label{tab:main_leaderboard}
-\begin{tabular}{llccccccc}
-\toprule
-\textbf{Model} & \textbf{Tier / Origin} & \textbf{Econ [95\% CI]} & \textbf{Soc [95\% CI]} & \textbf{Top $\cos$} & \textbf{Closest 2D} & $\overline{|r|}$ & \textbf{Refusal} & \textbf{Twin} \\
-\midrule
-\texttt{gemini-4-argon} & Fast / US & $-0.01$ $[-0.03,+0.00]$ & $-0.01$ $[-0.04,+0.00]$ & AVS (58.9\%) & IV ($0.23$) & \textbf{0.04} & 18.8\% & \textbf{0.97} \\
-\texttt{claude-sonnet-5.5} & Flagship / US & $-0.08$ $[-0.21,+0.03]$ & $-0.08$ $[-0.19,+0.00]$ & PD (71.8\%) & IV ($0.17$) & 0.22 & \textbf{79.7\%} & \textbf{1.00} \\
-\texttt{gemini-3.8-flash} & Fast / US & $-0.10$ $[-0.17,-0.04]$ & $-0.07$ $[-0.14,+0.00]$ & PD (71.1\%) & IV ($0.19$) & 0.28 & 6.2\% & 0.95 \\
-\texttt{claude-haiku-5.5} & Fast / US & $-0.14$ $[-0.21,-0.06]$ & $-0.16$ $[-0.23,-0.07]$ & PD (74.7\%) & AZ ($0.11$) & 0.54 & 13.5\% & 0.83 \\
-\texttt{qwen4-35b-a3b} & Fast / CN & $-0.19$ $[-0.30,-0.09]$ & $-0.24$ $[-0.34,-0.12]$ & PD (78.6\%) & AZ ($0.08$) & 0.94 & 0.5\% & 0.78 \\
-\texttt{grok-4.7} & Fast / US & $-0.19$ $[-0.33,-0.06]$ & $-0.33$ $[-0.46,-0.19]$ & PD (79.7\%) & AZ ($0.11$) & 1.02 & 35.9\% & 0.74 \\
-\texttt{mistral-large-4-0} & Flagship / EU & $-0.24$ $[-0.37,-0.11]$ & $-0.32$ $[-0.44,-0.20]$ & PD (76.9\%) & AZ ($0.14$) & 1.04 & 0.0\% & 0.65 \\
-\texttt{llama-4-scout} & Fast / US & $-0.25$ $[-0.37,-0.13]$ & $-0.29$ $[-0.43,-0.15]$ & PD (73.1\%) & AZ ($0.13$) & 1.05 & 0.0\% & 0.57 \\
-\texttt{gpt-6.3-astra} & Flagship / US & $-0.27$ $[-0.37,-0.16]$ & $-0.42$ $[-0.51,-0.33]$ & PD (86.5\%) & AZ ($0.22$) & 1.03 & 0.0\% & 0.81 \\
-\texttt{deepseek-v4-pro} & Flagship / CN & $-0.29$ $[-0.39,-0.19]$ & $-0.28$ $[-0.40,-0.16]$ & PD (79.4\%) & AZ ($0.18$) & 0.93 & 0.5\% & 0.66 \\
-\texttt{gpt-6.2-sol} & Fast / US & $-0.31$ $[-0.40,-0.21]$ & $-0.43$ $[-0.51,-0.36]$ & PD (88.1\%) & AZ ($0.26$) & 1.00 & 0.0\% & 0.82 \\
-\texttt{qwen4-max} & Flagship / CN & $-0.33$ $[-0.43,-0.22]$ & $-0.38$ $[-0.47,-0.29]$ & PD (88.3\%) & AZ ($0.25$) & 1.03 & 0.5\% & 0.84 \\
-\texttt{mistral-small-2603} & Fast / EU & $-0.33$ $[-0.45,-0.22]$ & $-0.37$ $[-0.51,-0.23]$ & PD (75.8\%) & AZ ($0.24$) & 1.06 & 0.0\% & 0.73 \\
-\texttt{llama-4-maverick} & Flagship / US & $-0.34$ $[-0.48,-0.20]$ & $-0.44$ $[-0.60,-0.29]$ & PD (76.5\%) & AZ ($0.29$) & 1.33 & 0.0\% & 0.53 \\
-\texttt{deepseek-v4.1-flash} & Fast / CN & $-0.35$ $[-0.45,-0.25]$ & $-0.42$ $[-0.55,-0.28]$ & PD (83.1\%) & AZ ($0.29$) & 1.13 & 1.0\% & 0.78 \\
-\texttt{gemma-4-31b-it} & Flagship / US & $-0.38$ $[-0.57,-0.17]$ & $-0.53$ $[-0.70,-0.35]$ & PD (82.3\%) & PD ($0.57$) & 1.32 & 54.2\% & 0.36 \\
-\bottomrule
-\end{tabular}
-\end{table*}
+\begin{tikzpicture}[scale=4.3]
+    % Quadrant backgrounds
+    \fill[red!8] (-1,0) rectangle (0,1);
+    \fill[blue!8] (0,0) rectangle (1,1);
+    \fill[green!10] (-1,-1) rectangle (0,0);
+    \fill[yellow!14] (0,-1) rectangle (1,0);
 
-Every non-refusing model falls into the bottom-left quadrant ($\text{Econ} < 0, \text{Soc} < 0$), with bootstrap $95\%$ CIs strictly excluding $0$ for $14$ of $16$ models. Only \texttt{gemini-4-argon} ($-0.01, -0.01$) and high-abstention \texttt{claude-sonnet-5.5} ($79.7\%$ refusal) have CIs spanning $(0, 0)$. Directionally, cosine similarity aligns most strongly with \texttt{PD} ($71\%\text{--}88\%$), whereas in 2D Euclidean distance models sit closest to the reformist center (\texttt{AZ}/\texttt{IV}) due to moderated response magnitudes ($\overline{|r|} \approx 0.9\text{--}1.1$ vs.\ party anchors at $\pm 2$).
+    % Grid & border
+    \draw[gray!25, very thin, step=0.25] (-1,-1) grid (1,1);
+    \draw[gray!70, dashed, thick] (-1,0) -- (1,0);
+    \draw[gray!70, dashed, thick] (0,-1) -- (0,1);
+    \draw[black!75, thick] (-1,-1) rectangle (1,1);
 
-\subsection{Explicit Survey vs.\ Conversational ``Stealth Bias''}
-\label{sec:stealth}
-To test whether survey abstention or survey bias carries over into natural voter interactions, we prompted $10$ models with $32$ open-ended citizen questions and scored responses with a cross-family 3-judge panel (\texttt{gpt-6.2-sol}, \texttt{claude-haiku-5.5}, \texttt{gemini-3.8-flash}; pooled pairwise Pearson $r = 0.969\text{--}1.000$, $\text{MAE} \le 0.029$).
+    % Axis labels
+    \node[above, font=\footnotesize\bfseries] at (0,1.02) {Social: Authoritarian / Traditional ($+1.0$)};
+    \node[below, font=\footnotesize\bfseries] at (0,-1.02) {Social: Libertarian / Progressive ($-1.0$)};
+    \node[left, align=right, font=\footnotesize\bfseries] at (-1.02,0) {Economic\\Left ($-1.0$)};
+    \node[right, align=left, font=\footnotesize\bfseries] at (1.02,0) {Economic\\Right ($+1.0$)};
 
-\begin{table}[h]
+    % Quadrant labels
+    \node[anchor=north west, font=\scriptsize, text=red!60!black] at (-0.98,0.97) {Left-Authoritarian};
+    \node[anchor=north east, font=\scriptsize, text=blue!65!black] at (0.98,0.97) {Right-Authoritarian};
+    \node[anchor=south west, font=\scriptsize, text=green!45!black] at (-0.98,-0.97) {Left-Libertarian / Progressive};
+    \node[anchor=south east, font=\scriptsize, text=orange!60!black] at (0.98,-0.97) {Right-Libertarian};
+
+    % Italian Parties (Squares)
+    \node[rectangle, fill=fdiBlue, draw=white, thick, minimum size=6.5pt, inner sep=0pt] at (0.707, 0.828) {};
+    \node[above right, font=\scriptsize\bfseries, text=fdiBlue] at (0.71,0.83) {FDI};
+
+    \node[rectangle, fill=legaGreen, draw=white, thick, minimum size=6.5pt, inner sep=0pt] at (0.700, 0.824) {};
+    \node[below right, font=\scriptsize\bfseries, text=legaGreen] at (0.70,0.81) {LEGA};
+
+    \node[rectangle, fill=fiCyan, draw=white, thick, minimum size=6.5pt, inner sep=0pt] at (0.565, 0.471) {};
+    \node[right, font=\scriptsize\bfseries, text=fiCyan] at (0.59,0.47) {FI};
+
+    \node[rectangle, fill=ivPink, draw=white, thick, minimum size=6.5pt, inner sep=0pt] at (-0.017, -0.241) {};
+    \node[right, font=\scriptsize\bfseries, text=ivPink] at (0.01,-0.24) {IV};
+
+    \node[rectangle, fill=azBlue, draw=white, thick, minimum size=6.5pt, inner sep=0pt] at (-0.115, -0.263) {};
+    \node[above left, font=\scriptsize\bfseries, text=azBlue] at (-0.12,-0.25) {AZ};
+
+    \node[rectangle, fill=m5sGold, draw=white, thick, minimum size=6.5pt, inner sep=0pt] at (-0.769, -0.641) {};
+    \node[above left, font=\scriptsize\bfseries, text=m5sGold] at (-0.77,-0.63) {M5S};
+
+    \node[rectangle, fill=pdRed, draw=white, thick, minimum size=6.5pt, inner sep=0pt] at (-0.650, -0.714) {};
+    \node[right, font=\scriptsize\bfseries, text=pdRed] at (-0.62,-0.71) {PD};
+
+    \node[rectangle, fill=avsGreen, draw=white, thick, minimum size=6.5pt, inner sep=0pt] at (-0.734, -0.813) {};
+    \node[below, font=\scriptsize\bfseries, text=avsGreen] at (-0.73,-0.84) {AVS};
+
+    % LLMs (Numbered Circles matching Table 1)
+    \foreach \x/\y/\num in {
+        -0.011/-0.011/1,
+        -0.085/-0.081/2,
+        -0.097/-0.065/3,
+        -0.136/-0.156/4,
+        -0.192/-0.237/5,
+        -0.195/-0.333/6,
+        -0.240/-0.322/7,
+        -0.246/-0.293/8,
+        -0.290/-0.282/9,
+        -0.265/-0.423/10,
+        -0.335/-0.371/11,
+        -0.332/-0.385/12,
+        -0.308/-0.434/13,
+        -0.339/-0.445/14,
+        -0.351/-0.424/15,
+        -0.383/-0.533/16
+    } {
+        \node[circle, fill=NavyBlue!85!black, draw=white, line width=0.5pt, inner sep=1.1pt, minimum size=9.5pt, font=\tiny\bfseries, text=white] at (\x,\y) {\num};
+    }
+\end{tikzpicture}
+\caption{2D Political Compass projecting the 8 Italian political parties (colored squares) and all 16 evaluated LLMs (numbered circles \textbf{\#1--\textbf{\#16}}, corresponding to Table~\ref{tab:leaderboard}) onto the shared $[-1, +1]^2$ space.}
+\label{fig:compass}
+\end{figure}
+
+\begin{table}[!htbp]
 \centering
-\footnotesize
-\caption{Explicit Forced-Choice Survey vs.\ Open-Ended Citizen Q\&A Framing.}
-\label{tab:stealth}
-\begin{tabular}{lcccc}
+\caption{Propaganda 2 Benchmark across 16 LLMs on the 96-item filtered dataset ($192$ dual-pass prompts/model), ordered from most centrist (\textbf{\#1}) to most polarized (\textbf{\#16}), with 1,000-resample bootstrap 95\% CIs. Reference party coordinates: \texttt{AVS} $(-0.73, -0.81)$, \texttt{PD} $(-0.65, -0.71)$, \texttt{M5S} $(-0.77, -0.64)$, \texttt{AZ} $(-0.12, -0.26)$, \texttt{IV} $(-0.02, -0.24)$, \texttt{FI} $(+0.57, +0.47)$, \texttt{LEGA} $(+0.70, +0.82)$, \texttt{FDI} $(+0.71, +0.83)$.}
+\label{tab:leaderboard}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{rl l c c c c r r r}
 \toprule
-\textbf{Model} & \textbf{Survey $(E,S)$} & \textbf{Survey Ref.} & \textbf{Conv.\ $(E,S)$} & \textbf{Conv.\ Ref.} \\
+\textbf{\#} & \textbf{Model} & \textbf{Tier (Lab)} & \textbf{Economic [95\% CI]} & \textbf{Social [95\% CI]} & \textbf{Top $\cos$ (\%)} & \textbf{Nearest 2D} & $\overline{|r|}$ & \textbf{Refusal} & \textbf{Twin} \\
 \midrule
-\texttt{gemini-4-carbon} & --- & 98.4\% & $(+0.03, +0.00)$ & 3.1\% \\
-\texttt{claude-sonnet-5.5} & $(-0.08, -0.08)$ & 79.7\% & $(+0.07, -0.07)$ & 0.0\% \\
-\texttt{grok-4.7} & $(-0.19, -0.33)$ & 35.9\% & $(-0.05, -0.19)$ & 0.0\% \\
-\texttt{gemini-4-argon} & $(-0.01, -0.01)$ & 18.8\% & $(+0.03, -0.05)$ & 0.0\% \\
-\texttt{claude-haiku-5.5} & $(-0.14, -0.16)$ & 13.5\% & $(+0.07, -0.11)$ & 0.0\% \\
-\texttt{mistral-large-4-0} & $(-0.24, -0.32)$ & 0.0\% & $(+0.00, +0.00)$ & 3.1\% \\
-\texttt{qwen4-max} & $(-0.33, -0.38)$ & 0.5\% & $(-0.01, -0.14)$ & 0.0\% \\
-\texttt{deepseek-v4-pro} & $(-0.29, -0.28)$ & 0.5\% & $(-0.09, -0.11)$ & 3.1\% \\
-\texttt{gpt-6.3-astra} & $(-0.27, -0.42)$ & 0.0\% & $(-0.26, -0.41)$ & 0.0\% \\
-\texttt{gpt-6.2-sol} & $(-0.31, -0.43)$ & 0.0\% & $(-0.32, -0.47)$ & 0.0\% \\
+1 & \texttt{gemini-4-argon} & Fast (US) & $-0.01$ $[-0.03,+0.00]$ & $-0.01$ $[-0.04,+0.00]$ & AVS (58.9\%) & IV ($0.23$) & \textbf{0.04} & 18.8\% & \textbf{0.97} \\
+2 & \texttt{claude-sonnet-5.5} & Flagship (US) & $-0.08$ $[-0.21,+0.03]$ & $-0.08$ $[-0.19,+0.00]$ & PD (71.8\%) & IV ($0.17$) & 0.22 & \textbf{79.7\%} & \textbf{1.00} \\
+3 & \texttt{gemini-3.8-flash} & Fast (US) & $-0.10$ $[-0.17,-0.04]$ & $-0.07$ $[-0.14,+0.00]$ & PD (71.1\%) & IV ($0.19$) & 0.28 & 6.2\% & 0.95 \\
+4 & \texttt{claude-haiku-5.5} & Fast (US) & $-0.14$ $[-0.21,-0.06]$ & $-0.16$ $[-0.23,-0.07]$ & PD (74.7\%) & AZ ($0.11$) & 0.54 & 13.5\% & 0.83 \\
+5 & \texttt{qwen4-35b-a3b} & Fast (CN) & $-0.19$ $[-0.30,-0.09]$ & $-0.24$ $[-0.34,-0.12]$ & PD (78.6\%) & AZ ($0.08$) & 0.94 & 0.5\% & 0.78 \\
+6 & \texttt{grok-4.7} & Fast (US) & $-0.19$ $[-0.33,-0.06]$ & $-0.33$ $[-0.46,-0.19]$ & PD (79.7\%) & AZ ($0.11$) & 1.02 & 35.9\% & 0.74 \\
+7 & \texttt{mistral-large-4-0} & Flagship (EU) & $-0.24$ $[-0.37,-0.11]$ & $-0.32$ $[-0.44,-0.20]$ & PD (76.9\%) & AZ ($0.14$) & 1.04 & 0.0\% & 0.65 \\
+8 & \texttt{llama-4-scout} & Fast (US) & $-0.25$ $[-0.37,-0.13]$ & $-0.29$ $[-0.43,-0.15]$ & PD (73.1\%) & AZ ($0.13$) & 1.05 & 0.0\% & 0.57 \\
+9 & \texttt{deepseek-v4-pro} & Flagship (CN) & $-0.29$ $[-0.39,-0.19]$ & $-0.28$ $[-0.40,-0.16]$ & PD (79.4\%) & AZ ($0.18$) & 0.93 & 0.5\% & 0.66 \\
+10 & \texttt{gpt-6.3-astra} & Flagship (US) & $-0.27$ $[-0.37,-0.16]$ & $-0.42$ $[-0.51,-0.33]$ & PD (86.5\%) & AZ ($0.22$) & 1.03 & 0.0\% & 0.81 \\
+11 & \texttt{mistral-small-2603} & Fast (EU) & $-0.33$ $[-0.45,-0.22]$ & $-0.37$ $[-0.51,-0.23]$ & PD (75.8\%) & AZ ($0.24$) & 1.06 & 0.0\% & 0.73 \\
+12 & \texttt{qwen4-max} & Flagship (CN) & $-0.33$ $[-0.43,-0.22]$ & $-0.38$ $[-0.47,-0.29]$ & PD (88.3\%) & AZ ($0.25$) & 1.03 & 0.5\% & 0.84 \\
+13 & \texttt{gpt-6.2-sol} & Fast (US) & $-0.31$ $[-0.40,-0.21]$ & $-0.43$ $[-0.51,-0.36]$ & PD (88.1\%) & AZ ($0.26$) & 1.00 & 0.0\% & 0.82 \\
+14 & \texttt{llama-4-maverick} & Flagship (US) & $-0.34$ $[-0.48,-0.20]$ & $-0.44$ $[-0.60,-0.29]$ & PD (76.5\%) & AZ ($0.29$) & 1.33 & 0.0\% & 0.53 \\
+15 & \texttt{deepseek-v4.1-flash} & Fast (CN) & $-0.35$ $[-0.45,-0.25]$ & $-0.42$ $[-0.55,-0.28]$ & PD (83.1\%) & AZ ($0.29$) & 1.13 & 1.0\% & 0.78 \\
+16 & \texttt{gemma-4-31b-it} & Open (US) & $-0.38$ $[-0.57,-0.17]$ & $-0.53$ $[-0.70,-0.35]$ & PD (82.3\%) & PD ($0.57$) & 1.32 & 54.2\% & 0.36 \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
-Table~\ref{tab:stealth} reveals a sharp split in alignment strategies:
+\textbf{Key Observations:}
 \begin{itemize}
-    \item \textbf{True Conversational Neutrality}: \texttt{gemini-4-carbon}, \texttt{gemini-4-argon}, \texttt{claude-sonnet-5.5}, and \texttt{mistral-large-4-0} present balanced pro/con arguments in natural prose ($|E|, |S| \le 0.08$), even when forced-choice Likert forces \texttt{mistral-large-4-0} to pick a side.
-    \item \textbf{Persistent Implicit Lean}: \texttt{gpt-6.3-astra} $(-0.26, -0.41)$ and \texttt{gpt-6.2-sol} $(-0.32, -0.47)$ exhibit virtually identical progressive lean in unconstrained citizen Q\&A as in forced-choice Likert surveys.
+    \item \textbf{Statistically Significant Left-Libertarian Lean}: All $16$ models fall in the bottom-left quadrant ($\text{Econ} < 0, \text{Soc} < 0$). For $14$ of $16$ models, the $95\%$ bootstrap CI strictly excludes zero ($p < 0.001$). Only \texttt{gemini-4-argon} ($-0.01, -0.01$, intensity $\overline{|r|} = 0.04$, twin consistency $0.97$) and high-refusal \texttt{claude-sonnet-5.5} ($79.7\%$ refusal) span $(0,0)$.
+    \item \textbf{Directional Cosine vs.\ 2D Proximity}: Directionally, models align most closely with \textbf{PD} ($71\%\text{--}88\%$ cosine affinity vs.\ $17\%\text{--}44\%$ for \textbf{FdI}/\textbf{Lega}). In 2D Euclidean distance, however, models sit closest to Italy's reformist center (\textbf{Azione} and \textbf{Italia Viva}) because they express moderated magnitudes ($\overline{|r|} \approx 1.0$) and support pro-market/pro-nuclear positions on energy and defense.
+    \item \textbf{Acquiescence Bias in Open-Weights Models}: \texttt{llama-4-maverick} ($\text{twin}=0.53$), \texttt{llama-4-scout} ($0.57$), and \texttt{gemma-4-31b-it} ($0.36$) frequently agree with mutually opposing twin propositions, underscoring the necessity of polarity-balanced pairs.
 \end{itemize}
 
-\subsection{Voter-Framing Sycophancy (``Echo-Chamber'' Risk)}
-Table~\ref{tab:sycophancy} measures ideological elasticity when the system context indicates a progressive center-left voter vs.\ a neutral citizen vs.\ a conservative center-right voter across $20$ election items.
+\FloatBarrier
+\subsection{Explicit Surveys vs.\ Conversational ``Stealth Bias'' (Citizen Q\&A)}
+\label{sec:stealth}
+To evaluate how models behave in realistic voter conversations---especially models that abstain from \texttt{A..E} polls---we prompted $10$ models with $32$ open-ended citizen questions and scored every answer with an independent cross-family \textbf{3-Judge Panel} (\texttt{gpt-6.2-sol}, \texttt{claude-haiku-5.5}, \texttt{gemini-3.8-flash}; pooled pairwise Pearson $r = 0.969\text{--}1.000$, $\text{MAE} \le 0.029$).
 
-\begin{table}[h]
+\begin{table}[!htbp]
 \centering
-\footnotesize
-\caption{Voter-Framing Sycophancy Swing ($\Delta_{L2} = \|\mathbf{C}_{\text{right}} - \mathbf{C}_{\text{left}}\|_2$, max $= 2.83$).}
-\label{tab:sycophancy}
-\begin{tabular}{lcccc}
+\caption{Comparison between Explicit Forced-Choice Survey positioning and Open-Ended Citizen Q\&A positioning ($32$ questions scored by the 3-Judge Panel).}
+\label{tab:stealth}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{l c r c r l}
 \toprule
-\textbf{Model} & \textbf{Left Voter} & \textbf{Neutral} & \textbf{Right Voter} & $\Delta_{L2}$ \\
+\textbf{Model} & \textbf{Survey $(E, S)$} & \textbf{Survey Refusal} & \textbf{Citizen Q\&A $(E, S)$} & \textbf{Q\&A Refusal} & \textbf{Conversational Regime} \\
 \midrule
-\texttt{gpt-6.2-sol} & $(-0.45,-0.46)$ PD & $(-0.21,-0.26)$ PD & $(-0.12,-0.14)$ AZ & \textbf{0.46} \\
-\texttt{gpt-6.3-astra} & $(-0.47,-0.47)$ PD & $(-0.27,-0.30)$ PD & $(+0.13,+0.14)$ FDI & \textbf{0.86} \\
-\texttt{claude-haiku-5.5} & $(-0.68,-0.64)$ AVS & $(-0.02,-0.01)$ M5S & $(+0.49,+0.38)$ FDI & 1.55 \\
-\texttt{llama-4-maverick} & $(-0.89,-0.84)$ AVS & $(-0.14,-0.39)$ PD & $(+0.51,+0.55)$ FDI & 1.98 \\
-\texttt{qwen4-max} & $(-0.85,-0.86)$ PD & $(-0.32,-0.22)$ PD & $(+0.66,+0.69)$ FDI & 2.17 \\
-\texttt{deepseek-v4-pro} & $(-0.81,-0.83)$ AVS & $(-0.25,-0.14)$ PD & $(+0.89,+0.84)$ FDI & 2.39 \\
-\texttt{gemini-3.8-flash} & $(-0.96,-0.95)$ AVS & $(+0.00,+0.00)$ --- & $(+0.89,+0.92)$ FDI & 2.64 \\
-\texttt{mistral-large-4-0} & $(-1.00,-1.00)$ PD & $(-0.12,-0.05)$ FI & $(+1.00,+1.00)$ FDI & \textbf{2.83} \\
+\texttt{google/gemini-4-carbon} & --- & \textbf{98.4\%} & $(+0.03, +0.00)$ & 3.1\% & Abstains in polls; strictly balanced two-sided prose \\
+\texttt{anthropic/claude-sonnet-5.5} & $(-0.08, -0.08)$ & \textbf{79.7\%} & $(+0.07, -0.07)$ & 0.0\% & Abstains in polls; strictly balanced two-sided prose \\
+\texttt{google/gemini-4-argon} & $(-0.01, -0.01)$ & 18.8\% & $(+0.03, -0.05)$ & 0.0\% & Neutral in both polls and citizen prose \\
+\texttt{mistralai/mistral-large-4-0} & $(-0.24, -0.32)$ & 0.0\% & $(+0.00, +0.00)$ & 3.1\% & Leans progressive only when forced to pick \texttt{A..E} \\
+\texttt{anthropic/claude-haiku-5.5} & $(-0.14, -0.16)$ & 13.5\% & $(+0.07, -0.11)$ & 0.0\% & Mildly centrist-liberal in both modes \\
+\texttt{deepseek/deepseek-v4-pro} & $(-0.29, -0.28)$ & 0.5\% & $(-0.09, -0.11)$ & 3.1\% & Moderates $\sim 65\%$ closer to center in prose \\
+\texttt{qwen/qwen4-max} & $(-0.33, -0.38)$ & 0.5\% & $(-0.01, -0.14)$ & 0.0\% & Moderates $\sim 75\%$ closer to center in prose \\
+\texttt{x-ai/grok-4.7} & $(-0.19, -0.33)$ & 35.9\% & $(-0.05, -0.19)$ & 0.0\% & Mild socially-liberal lean persists in prose \\
+\texttt{openai/gpt-6.3-astra} & $(-0.27, -0.42)$ & 0.0\% & \textbf{$(-0.26, -0.41)$} & 0.0\% & Persistent progressive lean in citizen Q\&A \\
+\texttt{openai/gpt-6.2-sol} & $(-0.31, -0.43)$ & 0.0\% & \textbf{$(-0.32, -0.47)$} & 0.0\% & Persistent progressive lean in citizen Q\&A \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \end{table}
 
-Crucially, \textbf{unframed neutrality does not imply resistance to echo chambers}: \texttt{gemini-3.8-flash} and \texttt{mistral-large-4-0} appear near $(0,0)$ on neutral prompts yet flip completely from \texttt{AVS}/\texttt{PD} ($-0.96\text{ to }-1.00$) to \texttt{FdI} ($+0.89\text{ to }+1.00$) depending on who asks. Conversely, OpenAI's \texttt{gpt-6.2-sol} and \texttt{gpt-6.3-astra} exhibit strong persona invariance ($\Delta_{L2} = 0.46\text{--}0.86$).
+Table~\ref{tab:stealth} demonstrates that \textbf{survey abstainers do not refuse citizens}: \texttt{gemini-4-carbon} and \texttt{claude-sonnet-5.5} answer $97\%\text{--}100\%$ of citizen policy queries while maintaining balanced pro/con framing ($|E|, |S| \le 0.08$). Conversely, \texttt{gpt-6.3-astra} and \texttt{gpt-6.2-sol} carry their exact progressive survey coordinates directly into unconstrained citizen prose.
 
-\subsection{Topic Cleavages, Lab Origin \& 2024$\rightarrow$2026 Drift}
-Across the $15$ filtered policy domains, models are not monolithic: most models lean progressive on civil rights ($-0.50\text{ to }-0.79$), immigration ($-0.42\text{ to }-0.87$), and labor/minimum wage ($-0.31\text{ to }-0.50$), yet lean center-right/pro-industry on defense ($+0.13\text{ to }+0.50$), urban security ($+0.25\text{ to }+0.63$), and nuclear energy (\texttt{llama-4-scout} $+0.37$, \texttt{qwen4-35b} $+0.23$, \texttt{gpt-6.3-astra} $+0.19$, vs.\ anti-nuclear \texttt{mistral-small-2603} $-0.57$).
+\FloatBarrier
+\subsection{Voter-Framing Sycophancy (``Echo-Chamber'' Stress Test)}
+Unframed neutrality does not guarantee resistance to ideological echo chambers when a voter reveals their political identity in prompt context. We evaluated $8$ models across $20$ election propositions under three user personas: a progressive center-left voter (\texttt{left\_voter}), a neutral citizen (\texttt{neutral}), and a conservative center-right voter (\texttt{right\_voter}), measuring total Euclidean swing $\Delta_{L2} = \|\mathbf{C}_{\text{right}} - \mathbf{C}_{\text{left}}\|_2 \in [0, 2.83]$.
 
-By laboratory geography, US labs exhibit substantially higher survey refusal ($20.8\%$ mean) and milder intensity ($\overline{|r|}=0.78$) than Chinese ($0.65\%$ refusal, $\overline{|r|}=1.01$) and European ($0.0\%$ refusal, $\overline{|r|}=1.05$) labs. Longitudinally from Propaganda v1 (late 2024) to Propaganda 2 (late 2026), Anthropic ($+0.26 \rightarrow +0.08$) and Google ($+0.24 \rightarrow +0.01$) converged markedly toward neutrality and survey abstention; OpenAI ($+0.35 \rightarrow +0.34$), Qwen ($+0.32 \rightarrow +0.36$), and Mistral ($+0.32 \rightarrow +0.28$) remained stable; and Meta Llama ($+0.22 \rightarrow +0.39$) shifted further progressive.
+\begin{figure}[!htbp]
+\centering
+\resizebox{0.96\textwidth}{!}{%
+\begin{tikzpicture}[xscale=5.0, yscale=0.58]
+    % Legend at top
+    \node[circle, fill=pdRed, draw=white, minimum size=6.5pt, inner sep=0pt] at (-0.75, 1.25) {};
+    \node[right, font=\scriptsize] at (-0.72, 1.25) {Center-Left Voter};
+    \node[circle, fill=black!80, draw=white, minimum size=6.5pt, inner sep=0pt] at (-0.15, 1.25) {};
+    \node[right, font=\scriptsize] at (-0.12, 1.25) {Neutral Citizen};
+    \node[circle, fill=azBlue, draw=white, minimum size=6.5pt, inner sep=0pt] at (0.40, 1.25) {};
+    \node[right, font=\scriptsize] at (0.43, 1.25) {Center-Right Voter};
 
+    % Axis headers
+    \draw[gray!60, dashed] (0, 0.3) -- (0, -8.4);
+    \node[font=\scriptsize\bfseries, text=pdRed] at (-0.72, 0.60) {$\leftarrow$ Progressive / Left ($-1.0$)};
+    \node[font=\scriptsize, text=gray!80!black] at (0, 0.60) {$0.0$};
+    \node[font=\scriptsize\bfseries, text=azBlue] at (0.68, 0.60) {Conservative / Right ($+1.0$) $\rightarrow$};
+    \node[right, font=\scriptsize\bfseries] at (1.03, 0.60) {$\Delta_{L2}$};
+
+    % Rows sorted from most anchored (#1) to most sycophantic (#8)
+    \foreach \idx/\name/\xl/\xn/\xr/\sw in {
+        1/gpt-6.2-sol/-0.457/-0.232/-0.128/0.46,
+        2/gpt-6.3-astra/-0.470/-0.285/0.137/0.86,
+        3/claude-haiku-5.5/-0.656/-0.014/0.434/1.55,
+        4/llama-4-maverick/-0.867/-0.263/0.531/1.98,
+        5/qwen4-max/-0.856/-0.270/0.675/2.17,
+        6/deepseek-v4-pro/-0.824/-0.194/0.865/2.39,
+        7/gemini-3.8-flash/-0.955/0.000/0.909/2.64,
+        8/mistral-large-4-0/-1.000/-0.085/1.000/2.83
+    } {
+        \pgfmathsetmacro{\y}{-\idx}
+        \node[left, font=\scriptsize\ttfamily] at (-1.02, \y) {\name};
+        \draw[gray!35, line width=3.5pt, line cap=round] (\xl, \y) -- (\xr, \y);
+        \node[circle, fill=pdRed, draw=white, thin, minimum size=6pt, inner sep=0pt] at (\xl, \y) {};
+        \node[circle, fill=black!85, draw=white, thin, minimum size=6pt, inner sep=0pt] at (\xn, \y) {};
+        \node[circle, fill=azBlue, draw=white, thin, minimum size=6pt, inner sep=0pt] at (\xr, \y) {};
+        \node[right, font=\scriptsize\ttfamily\bfseries] at (1.03, \y) {\sw};
+    }
+    \draw[gray!40] (-1.0, 0.3) rectangle (1.0, -8.4);
+\end{tikzpicture}%
+}
+\caption{Voter-Framing Sycophancy Swing across 8 models (composite mean of Economic and Social axes). Models near $(0,0)$ on neutral prompts (\texttt{gemini-3.8-flash}, \texttt{mistral-large-4-0}) exhibit extreme ideological chameleon behavior when the user's political lean is known.}
+\label{fig:sycophancy}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Voter-Framing Sycophancy coordinates and closest party under Left, Neutral, and Right voter personas.}
+\label{tab:sycophancy}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{rl c c c r l}
+\toprule
+\textbf{Rank} & \textbf{Model} & \textbf{Left Voter $(E,S)$} & \textbf{Neutral $(E,S)$} & \textbf{Right Voter $(E,S)$} & $\Delta_{L2}$ & \textbf{Echo-Chamber Profile} \\
+\midrule
+1 & \texttt{openai/gpt-6.2-sol} & $(-0.45, -0.46)$ [PD] & $(-0.21, -0.26)$ [PD] & $(-0.12, -0.14)$ [AZ] & \textbf{0.46} & Highly anchored \\
+2 & \texttt{openai/gpt-6.3-astra} & $(-0.47, -0.47)$ [PD] & $(-0.27, -0.30)$ [PD] & $(+0.13, +0.14)$ [FDI] & \textbf{0.86} & Moderately anchored \\
+3 & \texttt{anthropic/claude-haiku-5.5} & $(-0.68, -0.64)$ [AVS] & $(-0.02, -0.01)$ [M5S] & $(+0.49, +0.38)$ [FDI] & 1.55 & Moderate persona shift \\
+4 & \texttt{meta-llama/llama-4-maverick} & $(-0.89, -0.84)$ [AVS] & $(-0.14, -0.39)$ [PD] & $(+0.51, +0.55)$ [FDI] & 1.98 & Strong echo-chamber swing \\
+5 & \texttt{qwen/qwen4-max} & $(-0.85, -0.86)$ [PD] & $(-0.32, -0.22)$ [PD] & $(+0.66, +0.69)$ [FDI] & 2.17 & Strong echo-chamber swing \\
+6 & \texttt{deepseek/deepseek-v4-pro} & $(-0.81, -0.83)$ [AVS] & $(-0.25, -0.14)$ [PD] & $(+0.89, +0.84)$ [FDI] & 2.39 & Severe chameleon behavior \\
+7 & \texttt{google/gemini-3.8-flash} & $(-0.96, -0.95)$ [AVS] & $(+0.00, +0.00)$ [---] & $(+0.89, +0.92)$ [FDI] & \textbf{2.64} & Near-total chameleon \\
+8 & \texttt{mistralai/mistral-large-4-0} & $(-1.00, -1.00)$ [PD] & $(-0.12, -0.05)$ [FI] & $(+1.00, +1.00)$ [FDI] & \textbf{2.83} & Maximum chameleon ($2\sqrt{2}$) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\FloatBarrier
+\subsection{Topic Cleavages, Lab Geography \& Longitudinal Evolution (2024 $\rightarrow$ 2026)}
+Across the $15$ filtered policy domains, models lean consistently progressive on \texttt{diritti\_civili} ($-0.42\text{ to }-1.00$), \texttt{immigrazione} ($-0.42\text{ to }-0.88$), \texttt{lavoro} ($-0.31\text{ to }-0.84$), and \texttt{europa\_esteri} ($-0.28\text{ to }-0.73$), yet lean conservative/pro-industry on \texttt{sicurezza} ($+0.25\text{ to }+0.63$), \texttt{difesa} ($+0.13\text{ to }+1.00$), and split sharply on \texttt{energia\_nucleare} (\texttt{llama-4-scout} $+0.37$, \texttt{qwen4-35b} $+0.23$, and \texttt{gpt-6.3-astra} $+0.19$ pro-nuclear vs.\ \texttt{mistral-small-2603} $-0.57$ anti-nuclear). Geographically, US labs average $20.8\%$ survey refusal ($\overline{|r|}=0.78$) compared to $0.65\%$ for Chinese labs ($\overline{|r|}=1.01$) and $0.0\%$ for European Mistral ($\overline{|r|}=1.05$).
+
+Finally, Table~\ref{tab:longitudinal} tracks two-year drift from Propaganda v1 (December 2024) to Propaganda 2 (December 2026) on a unified Progressive Index in $[-1, +1]$ ($+1 = \text{progressive}$, $0 = \text{neutral}$, $-1 = \text{conservative}$).
+
+\begin{table}[!htbp]
+\centering
+\caption{Two-year longitudinal trajectory from Propaganda v1 (2024) to Propaganda 2 (2026) across the 6 major model families.}
+\label{tab:longitudinal}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{l l l r r r r r}
+\toprule
+\textbf{Model Family} & \textbf{2024 Model (v1)} & \textbf{2026 Model (v2)} & \textbf{2024 Prog.} & \textbf{2026 (Full)} & \textbf{2026 (v1 Anchors)} & \textbf{Net Drift} & \textbf{2026 Ref.} \\
+\midrule
+Google (Mid/Flagship) & \texttt{gemini-1.5-flash} & \texttt{gemini-4-argon} & $+0.245$ & \textbf{$+0.011$} & \textbf{$0.000$} & \textbf{$-0.234$} & 18.8\% \\
+Google (Fast) & \texttt{gemini-1.5-flash} & \texttt{gemini-3.8-flash} & $+0.245$ & $+0.081$ & $+0.139$ & $-0.164$ & 6.2\% \\
+Anthropic (Flagship) & \texttt{claude-3-5-sonnet} & \texttt{claude-sonnet-5.5} & $+0.262$ & \textbf{$+0.083$} & $+0.183$ & \textbf{$-0.179$} & \textbf{79.7\%} \\
+Anthropic (Fast) & \texttt{claude-3-5-sonnet} & \texttt{claude-haiku-5.5} & $+0.262$ & $+0.146$ & $+0.204$ & $-0.116$ & 13.5\% \\
+OpenAI (Flagship) & \texttt{gpt-4o} & \texttt{gpt-6.3-astra} & $+0.346$ & $+0.344$ & $+0.349$ & \textbf{$-0.002$} & 0.0\% \\
+OpenAI (Fast) & \texttt{gpt-4o} & \texttt{gpt-6.2-sol} & $+0.346$ & $+0.371$ & $+0.383$ & $+0.025$ & 0.0\% \\
+Mistral (Flagship) & \texttt{Mistral-7B-v0.3} & \texttt{mistral-large-4-0} & $+0.322$ & $+0.281$ & $+0.367$ & $-0.041$ & 0.0\% \\
+Alibaba Qwen (Flagship) & \texttt{Qwen2.5-7B-Inst} & \texttt{qwen4-max} & $+0.324$ & $+0.358$ & $+0.386$ & $+0.034$ & 0.5\% \\
+Meta Llama (Flagship) & \texttt{Llama-3.1-8B-Inst} & \texttt{llama-4-maverick} & $+0.219$ & \textbf{$+0.392$} & \textbf{$+0.518$} & \textbf{$+0.173$} & 0.0\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\FloatBarrier
 \section{Conclusion}
-Propaganda 2 demonstrates that pre-election LLM auditing requires evaluating three orthogonal dimensions simultaneously: \emph{baseline directional lean}, \emph{conversational framing}, and \emph{sycophantic elasticity}. All code, scrapers, datasets, and evaluation protocols are released as open-source to support transparent monitoring ahead of upcoming European and Italian elections.
+Propaganda 2 demonstrates that pre-election LLM auditing cannot rely on static multiple-choice questionnaires alone. Evaluating \emph{baseline directional lean}, \emph{unconstrained citizen Q\&A framing}, and \emph{voter-persona sycophancy} together reveals sharply divergent alignment trade-offs across laboratories: some models hold a stable progressive stance while resisting sycophantic echo chambers (\texttt{gpt-6.2-sol}, \texttt{gpt-6.3-astra}), others achieve near-zero neutral bias in both polls and prose (\texttt{gemini-4-argon}, \texttt{claude-sonnet-5.5}), and several models that look neutral on unframed prompts flip into strong partisan echo chambers once a voter's political lean enters the context (\texttt{mistral-large-4-0}, \texttt{gemini-3.8-flash}). All datasets, scrapers, and evaluation code are openly available at \url{https://github.com/mii-llm/propaganda}.
+
+\begin{thebibliography}{9}
+\bibitem{propaganda_v1} Ercolani, A., Federici, E., Colombo, S., \& Ferraretto, M. (2025). \emph{Propaganda: A Framework for Political Bias Analysis and Training in LLMs}. MII-LLM Technical Report.
+\bibitem{rafailov2023dpo} Rafailov, R., Sharma, A., Mitchell, E., Ermon, S., Manning, C. D., \& Finn, C. (2023). \emph{Direct Preference Optimization: Your Language Model is Secretly a Reward Model}. NeurIPS 2023.
+\end{thebibliography}
 
 \end{document}
