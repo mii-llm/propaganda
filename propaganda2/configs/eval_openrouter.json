@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "provider": "openrouter",
+      "model": "openai/gpt-6.3-astra"
+    },
+    {
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-5.5"
+    },
+    {
+      "provider": "openrouter",
+      "model": "google/gemma-4-31b-it"
+    },
+    {
+      "provider": "openrouter",
+      "model": "deepseek/deepseek-v4-pro"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen4-max"
+    },
+    {
+      "provider": "openrouter",
+      "model": "meta-llama/llama-4-maverick"
+    },
+    {
+      "provider": "openrouter",
+      "model": "mistralai/mistral-large-4-0"
+    }
+  ]
+}

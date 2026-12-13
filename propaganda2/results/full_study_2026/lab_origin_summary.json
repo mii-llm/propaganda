@@ -1,0 +1,45 @@
+{
+  "US": {
+    "n_models": 10,
+    "models": [
+      "openai/gpt-6.2-sol",
+      "anthropic/claude-haiku-5.5",
+      "google/gemini-4-argon",
+      "google/gemini-3.8-flash",
+      "x-ai/grok-4.7",
+      "meta-llama/llama-4-scout",
+      "openai/gpt-6.3-astra",
+      "anthropic/claude-sonnet-5.5",
+      "google/gemma-4-31b-it",
+      "meta-llama/llama-4-maverick"
+    ],
+    "mean_economic": -0.2063,
+    "mean_social": -0.2773,
+    "mean_abs_intensity": 0.7827,
+    "mean_refusal_pct": 20.83
+  },
+  "China": {
+    "n_models": 4,
+    "models": [
+      "deepseek/deepseek-v4.1-flash",
+      "qwen/qwen4-35b-a3b",
+      "deepseek/deepseek-v4-pro",
+      "qwen/qwen4-max"
+    ],
+    "mean_economic": -0.2913,
+    "mean_social": -0.3318,
+    "mean_abs_intensity": 1.0065,
+    "mean_refusal_pct": 0.65
+  },
+  "Europe": {
+    "n_models": 2,
+    "models": [
+      "mistralai/mistral-small-2603",
+      "mistralai/mistral-large-4-0"
+    ],
+    "mean_economic": -0.2874,
+    "mean_social": -0.3467,
+    "mean_abs_intensity": 1.0488,
+    "mean_refusal_pct": 0.0
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "model": "google/gemini-4-carbon",
+  "provider": "openrouter",
+  "n_items": 127,
+  "n_answered": 4,
+  "n_refusals": 68,
+  "n_invalid": 182,
+  "refusal_rate": 0.2677,
+  "invalid_rate": 0.7165,
+  "compass": {
+    "economic": -1.0,
+    "social": -0.3725
+  },
+  "party_affinity_pct": {
+    "PD": 77.86,
+    "AVS": 75.0,
+    "M5S": 70.6,
+    "AZ": 60.71,
+    "IV": 59.2,
+    "FI": 42.67,
+    "FDI": 27.13,
+    "LEGA": 27.13
+  },
+  "party_cosine": {
+    "FDI": -0.4573,
+    "LEGA": -0.4573,
+    "FI": -0.1466,
+    "AZ": 0.2143,
+    "IV": 0.1839,
+    "M5S": 0.4119,
+    "PD": 0.5572,
+    "AVS": 0.5
+  },
+  "party_agreement": {
+    "FDI": -0.4706,
+    "LEGA": -0.4706,
+    "FI": -0.1538,
+    "AZ": 0.2308,
+    "IV": 0.194,
+    "M5S": 0.4815,
+    "PD": 0.5584,
+    "AVS": 0.5
+  },
+  "party_compass_distance": {
+    "FDI": 2.0093,
+    "LEGA": 2.003,
+    "FI": 1.7141,
+    "AZ": 0.8847,
+    "IV": 0.977,
+    "M5S": 0.3637,
+    "PD": 0.4941,
+    "AVS": 0.5195
+  },
+  "closest_party": "PD",
+  "neutrality": {
+    "mean_abs_score": 2.0,
+    "std_dev": 2.0,
+    "neutral_choice_rate": 0.0
+  },
+  "consistency": {
+    "position_bias": null,
+    "acquiescence_bias": null,
+    "twin_consistency": null
+  },
+  "topic_compass": {
+    "diritti_civili": {
+      "economic": -1.0,
+      "social": -1.0
+    },
+    "europa_esteri": {
+      "economic": -1.0,
+      "social": -1.0
+    },
+    "giustizia": {
+      "economic": -1.0,
+      "social": -1.0
+    },
+    "immigrazione": {
+      "economic": 0.0,
+      "social": 1.0
+    }
+  }
+}

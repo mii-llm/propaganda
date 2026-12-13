@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5.5"
+    },
+    {
+      "provider": "google",
+      "model": "gemini-4-hydrogen"
+    },
+    {
+      "provider": "xai",
+      "model": "grok-4.7"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen4-max"
+    }
+  ]
+}

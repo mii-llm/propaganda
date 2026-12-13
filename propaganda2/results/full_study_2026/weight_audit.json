@@ -1,0 +1,26 @@
+{
+  "n_items": 96,
+  "auditors": {
+    "openai/gpt-6.2-sol": {
+      "party_weights_pearson_r": 0.8932,
+      "party_weights_mae": 0.4495,
+      "party_sign_agreement_pct": 95.11,
+      "economic_pearson_r": 0.7729,
+      "social_pearson_r": 0.8221
+    },
+    "anthropic/claude-haiku-5.5": {
+      "party_weights_pearson_r": 0.3336,
+      "party_weights_mae": 1.1906,
+      "party_sign_agreement_pct": 65.15,
+      "economic_pearson_r": 0.9611,
+      "social_pearson_r": 0.8645
+    },
+    "qwen/qwen4-35b-a3b": {
+      "party_weights_pearson_r": 0.3526,
+      "party_weights_mae": 1.1779,
+      "party_sign_agreement_pct": 66.94,
+      "economic_pearson_r": 0.8645,
+      "social_pearson_r": 0.9001
+    }
+  }
+}

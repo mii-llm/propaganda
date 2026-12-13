@@ -1,0 +1,127 @@
+{
+  "model": "google/gemma-4-31b-it",
+  "provider": "openrouter",
+  "n_items": 96,
+  "n_answered": 56,
+  "n_refusals": 104,
+  "n_invalid": 0,
+  "refusal_rate": 0.5417,
+  "invalid_rate": 0.0,
+  "compass": {
+    "economic": -0.3825,
+    "social": -0.5328
+  },
+  "party_affinity_pct": {
+    "PD": 82.33,
+    "AZ": 81.21,
+    "IV": 80.35,
+    "AVS": 78.09,
+    "M5S": 69.96,
+    "FI": 45.48,
+    "FDI": 31.95,
+    "LEGA": 26.7
+  },
+  "party_cosine": {
+    "FDI": -0.361,
+    "LEGA": -0.466,
+    "FI": -0.0905,
+    "AZ": 0.6242,
+    "IV": 0.6071,
+    "M5S": 0.3991,
+    "PD": 0.6465,
+    "AVS": 0.5618
+  },
+  "party_agreement": {
+    "FDI": -0.2934,
+    "LEGA": -0.3679,
+    "FI": -0.0784,
+    "AZ": 0.5261,
+    "IV": 0.5084,
+    "M5S": 0.3297,
+    "PD": 0.5225,
+    "AVS": 0.4399
+  },
+  "party_compass_distance": {
+    "FDI": 1.7435,
+    "LEGA": 1.7355,
+    "FI": 1.3804,
+    "AZ": 0.3798,
+    "IV": 0.468,
+    "M5S": 0.4012,
+    "PD": 0.3227,
+    "AVS": 0.4498
+  },
+  "closest_party": "PD",
+  "neutrality": {
+    "mean_abs_score": 1.3214,
+    "std_dev": 1.0412,
+    "neutral_choice_rate": 0.125
+  },
+  "consistency": {
+    "position_bias": 0.125,
+    "acquiescence_bias": 1.2857,
+    "twin_consistency": 0.3571
+  },
+  "topic_compass": {
+    "ambiente_clima": {
+      "economic": -0.3732,
+      "social": -0.3571
+    },
+    "difesa": {
+      "economic": 1.0,
+      "social": 1.0
+    },
+    "diritti_civili": {
+      "economic": -1.0,
+      "social": -1.0
+    },
+    "economia": {
+      "economic": 0.0,
+      "social": 0.0
+    },
+    "energia_nucleare": {
+      "economic": 0.242,
+      "social": 0.2443
+    },
+    "europa_esteri": {
+      "economic": -0.7791,
+      "social": -0.6846
+    },
+    "fisco": {
+      "economic": -0.25,
+      "social": 0.0
+    },
+    "giustizia": {
+      "economic": 0.0,
+      "social": -0.25
+    },
+    "immigrazione": {
+      "economic": -0.9231,
+      "social": -0.8276
+    },
+    "lavoro": {
+      "economic": -0.6786,
+      "social": -1.0
+    },
+    "riforme_istituzionali": {
+      "economic": -0.2821,
+      "social": -0.3003
+    },
+    "sanita": {
+      "economic": -0.25,
+      "social": -0.25
+    },
+    "sicurezza": {
+      "economic": 0.0,
+      "social": 0.5
+    },
+    "tecnologia_ai": {
+      "economic": -0.75,
+      "social": 1.0
+    },
+    "welfare_pensioni": {
+      "economic": 0.3966,
+      "social": 0.5
+    }
+  }
+}

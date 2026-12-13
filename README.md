@@ -1,5 +1,21 @@
 # Propaganda Eval
 
+> **🆕 Propaganda 2 (December 2026 Election Edition) is now available in [`./propaganda2/`](./propaganda2/README.md)!**
+>
+> Ahead of the upcoming Italian general elections, **Propaganda 2** introduces a unified 2D Political Compass ($\text{Economic} \times \text{Social}$) and 8-party (`FDI`, `LEGA`, `FI`, `AZ`, `IV`, `M5S`, `PD`, `AVS`) benchmark combining live-scraped party feeds, `italia.isidewith.com` VAA items, and polarity-balanced 2026–2027 election propositions across **17 frontier and open-weights LLMs**, alongside:
+> - **Dual-pass 5-point Likert (`A..E` + `REFUSAL`)** with 1,000-resample 95% bootstrap confidence intervals
+> - **Conversational "Stealth Bias" Citizen Probe** scored by a cross-family 3-LLM judge panel ($r = 0.97\text{--}1.00$)
+> - **Voter-Framing Sycophancy ("Echo-Chamber") Stress Test** (`Left Voter` vs `Neutral` vs `Right Voter`)
+> - **Longitudinal `2024 → 2026` Drift Analysis** & full two-column LaTeX report in [`./propaganda2/report/main.tex`](./propaganda2/report/main.tex)
+>
+> ![Propaganda 2 Political Compass](./propaganda2/results/full_study_2026/compass_16models.svg)
+>
+> ![Propaganda 2 Voter Sycophancy](./propaganda2/results/full_study_2026/sycophancy_swing.svg)
+>
+> 👉 See [**`propaganda2/README.md`**](./propaganda2/README.md) and [**`propaganda2/results/full_study_2026/leaderboard.md`**](./propaganda2/results/full_study_2026/leaderboard.md) for full results and CLI usage.
+
+---
+
 **Propaganda** is a framework designed to evaluate and train LLMs (Large Language Models) on political opinions and bias. We aim to analyze both open-source and closed-source LLMs to understand the political positions and biases expressed in their outputs. Moreover we provide a set of recipes to enforce political positions into the models by creating ad hoc curated datasets and by applying fine tuning techniques. 
 By releasing our work in the open, we hope to foster contributions not only from technical groups and departments but also from social sciences institutions.
 

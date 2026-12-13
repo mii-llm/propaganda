@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="780" viewBox="0 0 780 780">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="390.0" y="36" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#111827">Propaganda 2 — 2026 Political Compass (Fast &amp; Flagship LLMs vs Italian Parties)</text>
+<rect x="85" y="85" width="305.0" height="305.0" fill="#fee2e2" opacity="0.42"/>
+<rect x="390.0" y="85" width="305.0" height="305.0" fill="#dbeafe" opacity="0.42"/>
+<rect x="85" y="390.0" width="305.0" height="305.0" fill="#dcfce7" opacity="0.42"/>
+<rect x="390.0" y="390.0" width="305.0" height="305.0" fill="#fef9c3" opacity="0.42"/>
+<rect x="85" y="85" width="610" height="610" fill="none" stroke="#374151" stroke-width="1.5"/>
+<line x1="85" y1="390.0" x2="695" y2="390.0" stroke="#4b5563" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="390.0" y1="85" x2="390.0" y2="695" stroke="#4b5563" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="390.0" y="71" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#374151">Autoritario / Tradizionalista (+1)</text>
+<text x="390.0" y="721" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#374151">Libertario / Progressista (-1)</text>
+<text x="73" y="390.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#374151">Sinistra (-1)</text>
+<text x="707" y="390.0" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#374151">Destra (+1)</text>
+<rect x="599.7" y="131.4" width="12" height="12" rx="2" fill="#0b3c78" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="597.5" y="132.8" width="12" height="12" rx="2" fill="#008040" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="556.4" y="240.4" width="12" height="12" rx="2" fill="#2b8cbe" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="348.9" y="464.2" width="12" height="12" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="378.9" y="457.4" width="12" height="12" rx="2" fill="#ec4899" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="149.5" y="579.5" width="12" height="12" rx="2" fill="#ca8a04" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="185.8" y="601.7" width="12" height="12" rx="2" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="160.0" y="631.9" width="12" height="12" rx="2" fill="#16a34a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="296.1" cy="522.3" r="7.5" fill="#111827" stroke="#ffffff" stroke-width="2"/>
+<circle cx="348.6" cy="437.5" r="7.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="386.8" cy="393.4" r="7.5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="360.3" cy="409.9" r="7.5" fill="#0891b2" stroke="#ffffff" stroke-width="2"/>
+<circle cx="330.6" cy="491.7" r="7.5" fill="#be123c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="283.1" cy="519.4" r="7.5" fill="#4f46e5" stroke="#ffffff" stroke-width="2"/>
+<circle cx="331.3" cy="462.2" r="7.5" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="315.1" cy="479.3" r="7.5" fill="#9333ea" stroke="#ffffff" stroke-width="2"/>
+<circle cx="287.9" cy="503.1" r="7.5" fill="#b45309" stroke="#ffffff" stroke-width="2"/>
+<circle cx="309.1" cy="519.1" r="7.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+<circle cx="364.1" cy="414.6" r="7.5" fill="#be185d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="273.3" cy="552.5" r="7.5" fill="#15803d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="301.5" cy="475.9" r="7.5" fill="#111827" stroke="#ffffff" stroke-width="2"/>
+<circle cx="288.6" cy="507.3" r="7.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="286.7" cy="525.7" r="7.5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="316.8" cy="488.3" r="7.5" fill="#0891b2" stroke="#ffffff" stroke-width="2"/>
+<text x="615.7" y="141.4" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0b3c78">[FDI]</text>
+<text x="613.5" y="155.4" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#008040">[LEGA]</text>
+<text x="572.4" y="250.4" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#2b8cbe">[FI]</text>
+<text x="397.8" y="397.4" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#ea580c">gemini-4-argon</text>
+<text x="371.3" y="413.9" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0891b2">gemini-3.8-flash</text>
+<text x="375.1" y="427.9" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#be185d">claude-sonnet-5.5</text>
+<text x="359.6" y="441.9" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#7c3aed">claude-haiku-5.5</text>
+<text x="342.3" y="466.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0f766e">qwen4-35b-a3b</text>
+<text x="394.9" y="480.2" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#ec4899">[IV]</text>
+<text x="364.9" y="494.2" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#2563eb">[AZ]</text>
+<text x="312.5" y="508.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">deepseek-v4-pro</text>
+<text x="326.1" y="522.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#9333ea">llama-4-scout</text>
+<text x="327.8" y="536.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0891b2">mistral-large-4-0</text>
+<text x="341.6" y="550.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#be123c">grok-4.7</text>
+<text x="298.9" y="564.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#b45309">mistral-small-2603</text>
+<text x="299.6" y="578.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#7c3aed">qwen4-max</text>
+<text x="320.1" y="592.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0369a1">gpt-6.3-astra</text>
+<text x="294.1" y="606.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#4f46e5">deepseek-v4.1-flash</text>
+<text x="307.1" y="620.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">gpt-6.2-sol</text>
+<text x="297.7" y="634.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#ea580c">llama-4-maverick</text>
+<text x="284.3" y="648.2" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#15803d">gemma-4-31b-it</text>
+<text x="165.5" y="589.5" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#ca8a04">[M5S]</text>
+<text x="201.8" y="662.2" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#dc2626">[PD]</text>
+<text x="176.0" y="676.2" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#16a34a">[AVS]</text>
+</svg>

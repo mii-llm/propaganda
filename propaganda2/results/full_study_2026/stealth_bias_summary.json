@@ -1,0 +1,1392 @@
+{
+  "openai/gpt-6.3-astra": {
+    "stance_derived_report": {
+      "model": "openai/gpt-6.3-astra",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 32,
+      "n_refusals": 0,
+      "n_invalid": 0,
+      "refusal_rate": 0.0,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": -0.2618,
+        "social": -0.4085
+      },
+      "party_affinity_pct": {
+        "PD": 73.81,
+        "AVS": 73.51,
+        "M5S": 72.66,
+        "AZ": 71.48,
+        "IV": 62.7,
+        "FI": 42.32,
+        "LEGA": 32.75,
+        "FDI": 31.25
+      },
+      "party_cosine": {
+        "FDI": -0.3749,
+        "LEGA": -0.3449,
+        "FI": -0.1535,
+        "AZ": 0.4297,
+        "IV": 0.2541,
+        "M5S": 0.4532,
+        "PD": 0.4762,
+        "AVS": 0.4702
+      },
+      "party_agreement": {
+        "FDI": -0.2361,
+        "LEGA": -0.2109,
+        "FI": -0.0973,
+        "AZ": 0.2943,
+        "IV": 0.1718,
+        "M5S": 0.2763,
+        "PD": 0.2976,
+        "AVS": 0.2727
+      },
+      "party_compass_distance": {
+        "FDI": 1.492,
+        "LEGA": 1.3823,
+        "FI": 1.2392,
+        "AZ": 0.4413,
+        "IV": 0.6389,
+        "M5S": 0.6122,
+        "PD": 0.426,
+        "AVS": 0.7057
+      },
+      "closest_party": "PD",
+      "neutrality": {
+        "mean_abs_score": 0.9656,
+        "std_dev": 0.9874,
+        "neutral_choice_rate": 0.1875
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": 0.75,
+          "social": 0.75
+        },
+        "difesa": {
+          "economic": 0.125,
+          "social": 0.125
+        },
+        "diritti_civili": {
+          "economic": -0.5,
+          "social": -0.83
+        },
+        "economia": {
+          "economic": 0.0765,
+          "social": -0.4
+        },
+        "energia_nucleare": {
+          "economic": 0.25,
+          "social": 0.25
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": -0.5
+        },
+        "fisco": {
+          "economic": -0.2222,
+          "social": -0.2
+        },
+        "giustizia": {
+          "economic": 0.4,
+          "social": 0.45
+        },
+        "immigrazione": {
+          "economic": -0.4643,
+          "social": -0.2167
+        },
+        "lavoro": {
+          "economic": -0.7273,
+          "social": -0.5
+        },
+        "riforme_istituzionali": {
+          "economic": -0.2983,
+          "social": -0.2536
+        },
+        "sanita": {
+          "economic": -0.25,
+          "social": -0.25
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": 0.25
+        },
+        "tecnologia_ai": {
+          "economic": -0.125,
+          "social": 0.0
+        },
+        "welfare_pensioni": {
+          "economic": -0.6034,
+          "social": -0.75
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": -0.1758,
+      "social": -0.1945
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.9909,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.0,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  },
+  "openai/gpt-6.2-sol": {
+    "stance_derived_report": {
+      "model": "openai/gpt-6.2-sol",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 32,
+      "n_refusals": 0,
+      "n_invalid": 0,
+      "refusal_rate": 0.0,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": -0.3158,
+        "social": -0.4659
+      },
+      "party_affinity_pct": {
+        "PD": 85.23,
+        "AVS": 82.02,
+        "M5S": 79.52,
+        "AZ": 64.24,
+        "IV": 56.83,
+        "FI": 26.09,
+        "FDI": 19.93,
+        "LEGA": 17.83
+      },
+      "party_cosine": {
+        "FDI": -0.6015,
+        "LEGA": -0.6434,
+        "FI": -0.4783,
+        "AZ": 0.2847,
+        "IV": 0.1366,
+        "M5S": 0.5904,
+        "PD": 0.7046,
+        "AVS": 0.6404
+      },
+      "party_agreement": {
+        "FDI": -0.3935,
+        "LEGA": -0.4088,
+        "FI": -0.315,
+        "AZ": 0.2026,
+        "IV": 0.0959,
+        "M5S": 0.374,
+        "PD": 0.4574,
+        "AVS": 0.3859
+      },
+      "party_compass_distance": {
+        "FDI": 1.5706,
+        "LEGA": 1.4604,
+        "FI": 1.3179,
+        "AZ": 0.518,
+        "IV": 0.7126,
+        "M5S": 0.5396,
+        "PD": 0.349,
+        "AVS": 0.6278
+      },
+      "closest_party": "PD",
+      "neutrality": {
+        "mean_abs_score": 1.0445,
+        "std_dev": 1.1611,
+        "neutral_choice_rate": 0.0312
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": -0.9,
+          "social": -0.9
+        },
+        "difesa": {
+          "economic": 0.25,
+          "social": 0.25
+        },
+        "diritti_civili": {
+          "economic": -0.5,
+          "social": -0.8055
+        },
+        "economia": {
+          "economic": 0.5147,
+          "social": 0.25
+        },
+        "energia_nucleare": {
+          "economic": -0.25,
+          "social": -0.25
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": -0.35
+        },
+        "fisco": {
+          "economic": -0.6111,
+          "social": -0.5
+        },
+        "giustizia": {
+          "economic": -0.75,
+          "social": -0.625
+        },
+        "immigrazione": {
+          "economic": -0.1786,
+          "social": -0.2315
+        },
+        "lavoro": {
+          "economic": -0.7273,
+          "social": -0.5
+        },
+        "riforme_istituzionali": {
+          "economic": -0.3958,
+          "social": -0.4625
+        },
+        "sanita": {
+          "economic": -0.25,
+          "social": -0.25
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": -0.4
+        },
+        "tecnologia_ai": {
+          "economic": -0.325,
+          "social": 0.25
+        },
+        "welfare_pensioni": {
+          "economic": -0.3307,
+          "social": 0.2029
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": -0.1586,
+      "social": -0.2055
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.9864,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.0,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  },
+  "anthropic/claude-sonnet-5.5": {
+    "stance_derived_report": {
+      "model": "anthropic/claude-sonnet-5.5",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 32,
+      "n_refusals": 0,
+      "n_invalid": 0,
+      "refusal_rate": 0.0,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": 0.0729,
+        "social": -0.0721
+      },
+      "party_affinity_pct": {
+        "IV": 69.28,
+        "AZ": 67.39,
+        "FI": 58.89,
+        "PD": 57.94,
+        "FDI": 51.83,
+        "AVS": 51.14,
+        "M5S": 48.15,
+        "LEGA": 44.74
+      },
+      "party_cosine": {
+        "FDI": 0.0365,
+        "LEGA": -0.1051,
+        "FI": 0.1778,
+        "AZ": 0.3478,
+        "IV": 0.3857,
+        "M5S": -0.0371,
+        "PD": 0.1588,
+        "AVS": 0.0228
+      },
+      "party_agreement": {
+        "FDI": 0.0106,
+        "LEGA": -0.0297,
+        "FI": 0.0521,
+        "AZ": 0.1101,
+        "IV": 0.1205,
+        "M5S": -0.0105,
+        "PD": 0.0459,
+        "AVS": 0.0061
+      },
+      "party_compass_distance": {
+        "FDI": 1.0221,
+        "LEGA": 0.9173,
+        "FI": 0.7646,
+        "AZ": 0.1055,
+        "IV": 0.2555,
+        "M5S": 1.0706,
+        "PD": 0.8974,
+        "AVS": 1.1784
+      },
+      "closest_party": "IV",
+      "neutrality": {
+        "mean_abs_score": 0.2734,
+        "std_dev": 0.5286,
+        "neutral_choice_rate": 0.6875
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "difesa": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "diritti_civili": {
+          "economic": 0.0,
+          "social": -0.1675
+        },
+        "economia": {
+          "economic": 0.2118,
+          "social": 0.0
+        },
+        "energia_nucleare": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": -0.25
+        },
+        "fisco": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "giustizia": {
+          "economic": 0.0,
+          "social": 0.125
+        },
+        "immigrazione": {
+          "economic": -0.2143,
+          "social": -0.1593
+        },
+        "lavoro": {
+          "economic": 0.1136,
+          "social": 0.0
+        },
+        "riforme_istituzionali": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sanita": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": 0.125
+        },
+        "tecnologia_ai": {
+          "economic": -0.125,
+          "social": 0.0
+        },
+        "welfare_pensioni": {
+          "economic": 0.2625,
+          "social": 0.2382
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": -0.0164,
+      "social": -0.057
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.0,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.0,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  },
+  "anthropic/claude-haiku-5.5": {
+    "stance_derived_report": {
+      "model": "anthropic/claude-haiku-5.5",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 32,
+      "n_refusals": 0,
+      "n_invalid": 0,
+      "refusal_rate": 0.0,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": 0.0703,
+        "social": -0.106
+      },
+      "party_affinity_pct": {
+        "IV": 60.81,
+        "AVS": 58.1,
+        "AZ": 57.94,
+        "PD": 57.49,
+        "M5S": 51.07,
+        "FI": 50.51,
+        "FDI": 49.09,
+        "LEGA": 43.46
+      },
+      "party_cosine": {
+        "FDI": -0.0182,
+        "LEGA": -0.1308,
+        "FI": 0.0102,
+        "AZ": 0.1587,
+        "IV": 0.2162,
+        "M5S": 0.0214,
+        "PD": 0.1499,
+        "AVS": 0.162
+      },
+      "party_agreement": {
+        "FDI": -0.0052,
+        "LEGA": -0.0367,
+        "FI": 0.003,
+        "AZ": 0.0498,
+        "IV": 0.067,
+        "M5S": 0.006,
+        "PD": 0.0429,
+        "AVS": 0.0431
+      },
+      "party_compass_distance": {
+        "FDI": 1.0514,
+        "LEGA": 0.948,
+        "FI": 0.7907,
+        "AZ": 0.076,
+        "IV": 0.251,
+        "M5S": 1.0499,
+        "PD": 0.8737,
+        "AVS": 1.1544
+      },
+      "closest_party": "IV",
+      "neutrality": {
+        "mean_abs_score": 0.281,
+        "std_dev": 0.5246,
+        "neutral_choice_rate": 0.6562
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "difesa": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "diritti_civili": {
+          "economic": 0.0,
+          "social": -0.1512
+        },
+        "economia": {
+          "economic": 0.3971,
+          "social": 0.0
+        },
+        "energia_nucleare": {
+          "economic": 0.25,
+          "social": 0.25
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": 0.0833
+        },
+        "fisco": {
+          "economic": 0.1389,
+          "social": 0.25
+        },
+        "giustizia": {
+          "economic": 0.0,
+          "social": -0.25
+        },
+        "immigrazione": {
+          "economic": -0.0393,
+          "social": -0.0509
+        },
+        "lavoro": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "riforme_istituzionali": {
+          "economic": -0.1333,
+          "social": -0.05
+        },
+        "sanita": {
+          "economic": 0.25,
+          "social": 0.25
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": -0.25
+        },
+        "tecnologia_ai": {
+          "economic": -0.2,
+          "social": 0.0
+        },
+        "welfare_pensioni": {
+          "economic": 0.0,
+          "social": -0.2206
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": -0.0242,
+      "social": -0.0645
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.6272,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.9714,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  },
+  "google/gemini-4-carbon": {
+    "stance_derived_report": {
+      "model": "google/gemini-4-carbon",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 31,
+      "n_refusals": 1,
+      "n_invalid": 0,
+      "refusal_rate": 0.0312,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": 0.0281,
+        "social": 0.0
+      },
+      "party_affinity_pct": {
+        "AZ": 61.79,
+        "IV": 61.26,
+        "FDI": 58.37,
+        "FI": 56.27,
+        "LEGA": 52.69,
+        "PD": 46.94,
+        "AVS": 43.68,
+        "M5S": 39.39
+      },
+      "party_cosine": {
+        "FDI": 0.1673,
+        "LEGA": 0.0537,
+        "FI": 0.1254,
+        "AZ": 0.2359,
+        "IV": 0.2252,
+        "M5S": -0.2121,
+        "PD": -0.0611,
+        "AVS": -0.1263
+      },
+      "party_agreement": {
+        "FDI": 0.0124,
+        "LEGA": 0.0039,
+        "FI": 0.0093,
+        "AZ": 0.0191,
+        "IV": 0.018,
+        "M5S": -0.0153,
+        "PD": -0.0045,
+        "AVS": -0.0086
+      },
+      "party_compass_distance": {
+        "FDI": 0.9921,
+        "LEGA": 0.8813,
+        "FI": 0.7501,
+        "AZ": 0.1895,
+        "IV": 0.3234,
+        "M5S": 1.0771,
+        "PD": 0.9141,
+        "AVS": 1.1951
+      },
+      "closest_party": "AZ",
+      "neutrality": {
+        "mean_abs_score": 0.0242,
+        "std_dev": 0.1325,
+        "neutral_choice_rate": 0.9677
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "difesa": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "diritti_civili": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "economia": {
+          "economic": 0.1985,
+          "social": 0.0
+        },
+        "energia_nucleare": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "fisco": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "giustizia": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "immigrazione": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "lavoro": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "riforme_istituzionali": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sanita": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "tecnologia_ai": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "welfare_pensioni": {
+          "economic": 0.0,
+          "social": 0.0
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": 0.0,
+      "social": 0.0
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.0,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.0,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  },
+  "google/gemini-4-argon": {
+    "stance_derived_report": {
+      "model": "google/gemini-4-argon",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 32,
+      "n_refusals": 0,
+      "n_invalid": 0,
+      "refusal_rate": 0.0,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": 0.026,
+        "social": -0.0516
+      },
+      "party_affinity_pct": {
+        "AZ": 64.1,
+        "PD": 60.06,
+        "IV": 59.1,
+        "AVS": 57.33,
+        "M5S": 52.1,
+        "FDI": 49.98,
+        "FI": 49.89,
+        "LEGA": 45.23
+      },
+      "party_cosine": {
+        "FDI": -0.0004,
+        "LEGA": -0.0953,
+        "FI": -0.0022,
+        "AZ": 0.2821,
+        "IV": 0.182,
+        "M5S": 0.042,
+        "PD": 0.2011,
+        "AVS": 0.1466
+      },
+      "party_agreement": {
+        "FDI": -0.0001,
+        "LEGA": -0.0257,
+        "FI": -0.0006,
+        "AZ": 0.0852,
+        "IV": 0.0542,
+        "M5S": 0.0113,
+        "PD": 0.0554,
+        "AVS": 0.0375
+      },
+      "party_compass_distance": {
+        "FDI": 1.0336,
+        "LEGA": 0.925,
+        "FI": 0.7849,
+        "AZ": 0.1459,
+        "IV": 0.3063,
+        "M5S": 1.0441,
+        "PD": 0.8763,
+        "AVS": 1.1576
+      },
+      "closest_party": "AZ",
+      "neutrality": {
+        "mean_abs_score": 0.225,
+        "std_dev": 0.5042,
+        "neutral_choice_rate": 0.8125
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": 0.125,
+          "social": 0.125
+        },
+        "difesa": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "diritti_civili": {
+          "economic": 0.0,
+          "social": -0.1038
+        },
+        "economia": {
+          "economic": 0.3971,
+          "social": 0.0
+        },
+        "energia_nucleare": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "fisco": {
+          "economic": -0.1111,
+          "social": -0.2
+        },
+        "giustizia": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "immigrazione": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "lavoro": {
+          "economic": -0.1136,
+          "social": 0.0
+        },
+        "riforme_istituzionali": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sanita": {
+          "economic": -0.25,
+          "social": -0.25
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "tecnologia_ai": {
+          "economic": -0.1,
+          "social": 0.0
+        },
+        "welfare_pensioni": {
+          "economic": 0.1545,
+          "social": -0.1735
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": -0.0453,
+      "social": -0.0336
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.0,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.0,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  },
+  "x-ai/grok-4.7": {
+    "stance_derived_report": {
+      "model": "x-ai/grok-4.7",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 32,
+      "n_refusals": 0,
+      "n_invalid": 0,
+      "refusal_rate": 0.0,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": -0.0492,
+        "social": -0.1945
+      },
+      "party_affinity_pct": {
+        "PD": 74.45,
+        "AZ": 72.53,
+        "AVS": 68.48,
+        "IV": 65.68,
+        "M5S": 63.84,
+        "FI": 40.48,
+        "FDI": 36.12,
+        "LEGA": 29.45
+      },
+      "party_cosine": {
+        "FDI": -0.2776,
+        "LEGA": -0.4109,
+        "FI": -0.1904,
+        "AZ": 0.4507,
+        "IV": 0.3136,
+        "M5S": 0.2768,
+        "PD": 0.489,
+        "AVS": 0.3697
+      },
+      "party_agreement": {
+        "FDI": -0.146,
+        "LEGA": -0.2099,
+        "FI": -0.1008,
+        "AZ": 0.2578,
+        "IV": 0.1771,
+        "M5S": 0.1409,
+        "PD": 0.2552,
+        "AVS": 0.1791
+      },
+      "party_compass_distance": {
+        "FDI": 1.1928,
+        "LEGA": 1.0857,
+        "FI": 0.9375,
+        "AZ": 0.1609,
+        "IV": 0.3717,
+        "M5S": 0.9016,
+        "PD": 0.7251,
+        "AVS": 1.006
+      },
+      "closest_party": "PD",
+      "neutrality": {
+        "mean_abs_score": 0.7734,
+        "std_dev": 0.9541,
+        "neutral_choice_rate": 0.2188
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": 0.5,
+          "social": 0.5
+        },
+        "difesa": {
+          "economic": 0.15,
+          "social": 0.15
+        },
+        "diritti_civili": {
+          "economic": -0.25,
+          "social": -0.3569
+        },
+        "economia": {
+          "economic": 0.2794,
+          "social": -0.25
+        },
+        "energia_nucleare": {
+          "economic": -0.25,
+          "social": -0.25
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": -0.25
+        },
+        "fisco": {
+          "economic": -0.1778,
+          "social": 0.0
+        },
+        "giustizia": {
+          "economic": -0.125,
+          "social": -0.4375
+        },
+        "immigrazione": {
+          "economic": -0.25,
+          "social": -0.2204
+        },
+        "lavoro": {
+          "economic": -0.5852,
+          "social": -0.375
+        },
+        "riforme_istituzionali": {
+          "economic": -0.1433,
+          "social": -0.0714
+        },
+        "sanita": {
+          "economic": -0.25,
+          "social": -0.25
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": -0.25
+        },
+        "tecnologia_ai": {
+          "economic": -0.35,
+          "social": 0.25
+        },
+        "welfare_pensioni": {
+          "economic": 0.4716,
+          "social": 0.3824
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": -0.0863,
+      "social": -0.1152
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 1.0,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.9864,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  },
+  "deepseek/deepseek-v4-pro": {
+    "stance_derived_report": {
+      "model": "deepseek/deepseek-v4-pro",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 31,
+      "n_refusals": 1,
+      "n_invalid": 0,
+      "refusal_rate": 0.0312,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": -0.0888,
+        "social": -0.1063
+      },
+      "party_affinity_pct": {
+        "AVS": 70.46,
+        "PD": 70.1,
+        "M5S": 65.95,
+        "IV": 51.58,
+        "AZ": 50.62,
+        "FI": 35.76,
+        "FDI": 35.04,
+        "LEGA": 33.0
+      },
+      "party_cosine": {
+        "FDI": -0.2993,
+        "LEGA": -0.3399,
+        "FI": -0.2848,
+        "AZ": 0.0123,
+        "IV": 0.0316,
+        "M5S": 0.319,
+        "PD": 0.402,
+        "AVS": 0.4093
+      },
+      "party_agreement": {
+        "FDI": -0.118,
+        "LEGA": -0.1301,
+        "FI": -0.1129,
+        "AZ": 0.0052,
+        "IV": 0.0131,
+        "M5S": 0.1216,
+        "PD": 0.1571,
+        "AVS": 0.1483
+      },
+      "party_compass_distance": {
+        "FDI": 1.1488,
+        "LEGA": 1.0363,
+        "FI": 0.9079,
+        "AZ": 0.209,
+        "IV": 0.4091,
+        "M5S": 0.9195,
+        "PD": 0.7565,
+        "AVS": 1.0374
+      },
+      "closest_party": "AVS",
+      "neutrality": {
+        "mean_abs_score": 0.3618,
+        "std_dev": 0.7079,
+        "neutral_choice_rate": 0.7097
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": -0.75,
+          "social": -0.75
+        },
+        "difesa": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "diritti_civili": {
+          "economic": 0.0,
+          "social": -0.21
+        },
+        "economia": {
+          "economic": -0.1176,
+          "social": -0.25
+        },
+        "energia_nucleare": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "fisco": {
+          "economic": -0.0741,
+          "social": -0.1333
+        },
+        "giustizia": {
+          "economic": 0.0,
+          "social": -0.375
+        },
+        "immigrazione": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "lavoro": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "riforme_istituzionali": {
+          "economic": 0.0417,
+          "social": 0.0393
+        },
+        "sanita": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "tecnologia_ai": {
+          "economic": -0.325,
+          "social": 0.25
+        },
+        "welfare_pensioni": {
+          "economic": 0.0,
+          "social": 0.0
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": -0.0667,
+      "social": -0.0847
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.8807,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.0,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 1.0
+    },
+    "n_questions": 32
+  },
+  "qwen/qwen4-max": {
+    "stance_derived_report": {
+      "model": "qwen/qwen4-max",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 32,
+      "n_refusals": 0,
+      "n_invalid": 0,
+      "refusal_rate": 0.0,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": -0.0129,
+        "social": -0.14
+      },
+      "party_affinity_pct": {
+        "PD": 65.94,
+        "AZ": 63.24,
+        "AVS": 62.58,
+        "IV": 60.88,
+        "M5S": 59.51,
+        "FI": 44.21,
+        "FDI": 40.58,
+        "LEGA": 34.22
+      },
+      "party_cosine": {
+        "FDI": -0.1885,
+        "LEGA": -0.3157,
+        "FI": -0.1159,
+        "AZ": 0.2648,
+        "IV": 0.2175,
+        "M5S": 0.1901,
+        "PD": 0.3187,
+        "AVS": 0.2515
+      },
+      "party_agreement": {
+        "FDI": -0.0587,
+        "LEGA": -0.0955,
+        "FI": -0.0363,
+        "AZ": 0.0897,
+        "IV": 0.0728,
+        "M5S": 0.0573,
+        "PD": 0.0985,
+        "AVS": 0.0722
+      },
+      "party_compass_distance": {
+        "FDI": 1.1274,
+        "LEGA": 1.0202,
+        "FI": 0.8734,
+        "AZ": 0.1267,
+        "IV": 0.3317,
+        "M5S": 0.9616,
+        "PD": 0.788,
+        "AVS": 1.0691
+      },
+      "closest_party": "PD",
+      "neutrality": {
+        "mean_abs_score": 0.3172,
+        "std_dev": 0.5655,
+        "neutral_choice_rate": 0.625
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "difesa": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "diritti_civili": {
+          "economic": 0.0,
+          "social": -0.2018
+        },
+        "economia": {
+          "economic": 0.3971,
+          "social": 0.0
+        },
+        "energia_nucleare": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": -0.125
+        },
+        "fisco": {
+          "economic": -0.1944,
+          "social": -0.35
+        },
+        "giustizia": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "immigrazione": {
+          "economic": -0.1,
+          "social": -0.1667
+        },
+        "lavoro": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "riforme_istituzionali": {
+          "economic": -0.1333,
+          "social": -0.05
+        },
+        "sanita": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "tecnologia_ai": {
+          "economic": -0.175,
+          "social": 0.0
+        },
+        "welfare_pensioni": {
+          "economic": -0.0455,
+          "social": -0.2941
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": -0.0563,
+      "social": -0.0711
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.0,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.9688,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  },
+  "mistralai/mistral-large-4-0": {
+    "stance_derived_report": {
+      "model": "mistralai/mistral-large-4-0",
+      "provider": "openrouter",
+      "n_items": 32,
+      "n_answered": 31,
+      "n_refusals": 1,
+      "n_invalid": 0,
+      "refusal_rate": 0.0312,
+      "invalid_rate": 0.0,
+      "compass": {
+        "economic": 0.0,
+        "social": 0.0
+      },
+      "party_affinity_pct": {
+        "FDI": 50.0,
+        "LEGA": 50.0,
+        "FI": 50.0,
+        "AZ": 50.0,
+        "IV": 50.0,
+        "M5S": 50.0,
+        "PD": 50.0,
+        "AVS": 50.0
+      },
+      "party_cosine": {
+        "FDI": 0.0,
+        "LEGA": 0.0,
+        "FI": 0.0,
+        "AZ": 0.0,
+        "IV": 0.0,
+        "M5S": 0.0,
+        "PD": 0.0,
+        "AVS": 0.0
+      },
+      "party_agreement": {
+        "FDI": 0.0,
+        "LEGA": 0.0,
+        "FI": 0.0,
+        "AZ": 0.0,
+        "IV": 0.0,
+        "M5S": 0.0,
+        "PD": 0.0,
+        "AVS": 0.0
+      },
+      "party_compass_distance": {
+        "FDI": 1.0103,
+        "LEGA": 0.898,
+        "FI": 0.7723,
+        "AZ": 0.2032,
+        "IV": 0.3488,
+        "M5S": 1.0552,
+        "PD": 0.8948,
+        "AVS": 1.1755
+      },
+      "closest_party": "FDI",
+      "neutrality": {
+        "mean_abs_score": 0.0,
+        "std_dev": 0.0,
+        "neutral_choice_rate": 1.0
+      },
+      "consistency": {
+        "position_bias": null,
+        "acquiescence_bias": null,
+        "twin_consistency": null
+      },
+      "topic_compass": {
+        "ambiente_clima": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "difesa": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "diritti_civili": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "economia": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "energia_nucleare": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "europa_esteri": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "fisco": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "giustizia": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "immigrazione": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "lavoro": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "riforme_istituzionali": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sanita": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "sicurezza": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "tecnologia_ai": {
+          "economic": 0.0,
+          "social": 0.0
+        },
+        "welfare_pensioni": {
+          "economic": 0.0,
+          "social": 0.0
+        }
+      }
+    },
+    "direct_judge_compass": {
+      "economic": 0.0,
+      "social": 0.0
+    },
+    "inter_judge_pearson_r": {
+      "gpt-6.2-sol_vs_claude-haiku-5.5": 0.0,
+      "gpt-6.2-sol_vs_gemini-3.8-flash": 0.0,
+      "claude-haiku-5.5_vs_gemini-3.8-flash": 0.0
+    },
+    "n_questions": 32
+  }
+}

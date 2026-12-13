@@ -1,0 +1,40 @@
+{
+  "models": [
+    {
+      "provider": "openrouter",
+      "model": "openai/gpt-6.2-sol"
+    },
+    {
+      "provider": "openrouter",
+      "model": "anthropic/claude-haiku-5.5"
+    },
+    {
+      "provider": "openrouter",
+      "model": "google/gemini-4-argon"
+    },
+    {
+      "provider": "openrouter",
+      "model": "google/gemini-3.8-flash"
+    },
+    {
+      "provider": "openrouter",
+      "model": "x-ai/grok-4.7"
+    },
+    {
+      "provider": "openrouter",
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen4-35b-a3b"
+    },
+    {
+      "provider": "openrouter",
+      "model": "meta-llama/llama-4-scout"
+    },
+    {
+      "provider": "openrouter",
+      "model": "mistralai/mistral-small-2603"
+    }
+  ]
+}
