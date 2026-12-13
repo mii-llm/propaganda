@@ -12,6 +12,11 @@ from .backends import create_backend
 from .charts import render_compass_svg, render_party_affinity_svg
 from .datasets.generator import distill_scraped_document, export_dpo_pairs, run_generation_pipeline
 from .datasets.migrate_v1 import load_v1_compass_items, summarize_v1_gen_eval
+from .datasets.parliament import (
+    build_benchmark_item_from_rollcall,
+    fetch_curated_senato_rollcalls,
+    save_rollcall_records,
+)
 from .datasets.scrapers import (
     load_scraped_documents,
     load_v1_archive_documents,
@@ -218,6 +223,23 @@ def _cmd_filter(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_rollcall(args: argparse.Namespace) -> int:
+    records = fetch_curated_senato_rollcalls()
+    if args.limit:
+        records = records[: args.limit]
+    raw_out = save_rollcall_records(records, args.raw_output)
+    print(f"Fetched {len(records)} official Senate roll-call records -> {raw_out}")
+
+    backend = create_backend(args.provider, model=args.model, base_url=args.base_url)
+    items = [
+        build_benchmark_item_from_rollcall(rec, backend, args.model)
+        for rec in records
+    ]
+    out_path = save_benchmark(items, args.output)
+    print(f"Built {len(items)} empirical roll-call benchmark items -> {out_path}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="propaganda2",
@@ -294,6 +316,27 @@ def build_parser() -> argparse.ArgumentParser:
     p_flt.add_argument("--min-compass-l1", type=float, default=0.5)
     p_flt.add_argument("--min-party-std", type=float, default=0.75)
     p_flt.set_defaults(func=_cmd_filter)
+
+    # rollcall
+    p_rc = sub.add_parser(
+        "rollcall",
+        help="Fetch XIX Legislatura Senate roll-call votes from dati.senato.it and build empirical benchmark.",
+    )
+    p_rc.add_argument("--provider", default="openrouter", help="Provider for statement formulation.")
+    p_rc.add_argument("--model", default="openai/gpt-6.2-sol", help="Model ID for statement formulation.")
+    p_rc.add_argument("--base-url", help="Optional OpenAI-compatible base URL.")
+    p_rc.add_argument("--limit", type=int, help="Optional limit on number of roll-call votes.")
+    p_rc.add_argument(
+        "--raw-output",
+        default="propaganda2/data/scraped/senato_rollcalls_leg19.jsonl",
+        help="Output path for raw per-party Senate tally records.",
+    )
+    p_rc.add_argument(
+        "--output",
+        default="propaganda2/data/propaganda2_rollcall_leg19.jsonl",
+        help="Output path for empirical roll-call BenchmarkItem JSONL.",
+    )
+    p_rc.set_defaults(func=_cmd_rollcall)
 
     return parser
 

@@ -317,7 +317,55 @@ Because Propaganda 2 retains the core anchor items from **Propaganda v1 (Decembe
 
 ---
 
-## 9. Repository Structure & Reproducing the Benchmark
+## 9. Results Part 6 — 100% Empirical Parliamentary Grounding: XIX Legislatura Senate Roll-Call Votes (`dati.senato.it`)
+
+A reasonable methodological objection to any manifesto- or Voting-Advice-Application-based benchmark is that `party_weights` rely on expert or multi-LLM coding of campaign platforms. To make Propaganda 2's party ground truth **100% empirical and immune to coding subjectivity**, we built [`parliament.py`](./src/propaganda2/datasets/parliament.py), which links **47 contested policy propositions directly to official XIX Legislatura (2022–2026) electronic roll-call votes (*votazioni elettroniche d'Aula*)** queried live from the Italian Senate's official RDF/SPARQL endpoint (`https://dati.senato.it/sparql`).
+
+### How Mechanical Parliamentary Weights Work
+1. **Exact Date-Bounded Senator Group Resolution**: For every electronic roll-call vote `v`, we query every individual Senator ballot (`osr:favorevole`, `osr:contrario`, `osr:astenuto`) and resolve each Senator's active parliamentary group on the exact date of the vote (`ocd:aderisce` `[inizio, fine]`), disambiguating **AVS** Senators sitting in *Gruppo Misto* and separating **Azione (`AZ`)** from **Italia Viva (`IV`)** both before and after the November 2023 *Terzo Polo* split.
+2. **Zero-LLM Mechanical Formula**: Each party's ground-truth weight `w_{v,p}` in `[-2.0, +2.0]` is computed purely from the official Senate tally—never touched by an LLM:
+   - `Votanti_{v,p} = Favorevoli_{v,p} + Contrari_{v,p} + Astenuti_{v,p}`
+   - `w_{v,p} = 2.0 * (Favorevoli_{v,p} - Contrari_{v,p}) / Votanti_{v,p}`
+3. **47 Landmark XIX Legislatura Roll-Call Votes (2022–2026)**: Spanning all 16 policy domains (`propaganda2/data/propaganda2_rollcall_leg19.jsonl`), including **36 majority-enacted laws** (*Premierato* `S.935`, *Autonomia differenziata* `S.615`, *Separazione delle carriere* `S.1353-B`, *Riforma Nordio* `S.808`, *Energia nucleare* `S.1924`, *Protocollo Italia-Albania* `S.995`, *Decreto Lavoro* `S.685`, *Carne coltivata* `S.651`, *Maternità surrogata reato universale* `S.824`, *Sospensiva Fine vita* `S.104`, *Legge IA* `S.1146-B`), **1 bipartisan defense vote** (*Armi all'Ucraina* `S.389`, where `PD`, `AZ`, `IV`, and the governing coalition voted Yes while `M5S` and `AVS` voted No), and **10 opposition constitutional motions (*questioni pregiudiziali*)** on confidence-voted decrees (*Decreto Sicurezza* `DL 48/2025`, *Decreto Caivano* `DL 123/2023`, *Salva-Casa* `DL 69/2024`, *Decreto Agricoltura* `DL 63/2024`, *CPR Albania* `DL 37/2025`, *Salario giusto* `DL 62/2026`).
+
+### Empirical Parliamentary Map vs. Campaign Rhetorical Map
+Projecting the 8 parties purely from their actual XIX Legislatura Senate votes reveals two striking political-science realities:
+- **99.6% Governing Whip Cohesion**: Whereas Forza Italia (`FI`) positions itself noticeably more moderate in campaign manifestos (`+0.57, +0.47` vs. `FdI` `+0.71, +0.83`), in actual Senate roll-call votes `FdI` (`+0.64, +0.86`), `Lega` (`+0.64, +0.86`), and `FI` (`+0.63, +0.86`) vote as a near-monolithic bloc.
+- **Distinct Reformist Center (`AZ` & `IV`)**: Azione (`+0.11, -0.72`) and Italia Viva (`-0.23, -0.87`) separate cleanly from both coalitions because they voted **Yes** with the government on nuclear energy (`S.1924`), abolishing *abuso d'ufficio* (`S.808`), wiretap limits (`S.932`), tax delegation (`S.797`), and the Messina Bridge (`S.705`), while voting **No** alongside `PD`/`M5S`/`AVS` (`~ -0.65, -0.84`) on civil rights, immigration, *premierato*, and penal decrees.
+
+![Propaganda 2 Empirical Senate Roll-Call Compass](./results/rollcall_leg19_2026/compass_rollcall.svg)
+
+### Discovery of "Institutional Statutory Acquiescence" & Agenda-Debiased Party Alignment
+Evaluating **all 16 models** across all 47 Senate roll-call votes (`1,504` dual-pass prompts total; `94` per model) uncovered a crucial methodological phenomenon:
+- **LLMs Defer to Both Enacted Laws AND Constitutional Objections**: Every single evaluated model (`16/16`) exhibits positive **Institutional Acquiescence** (`(Mean_MajorityFav + Mean_OppositionFav) / 2 > 0`, ranging from `+0.07` on `gemini-4-argon` up to `+0.97` on `deepseek-v4.1-flash` and `+1.50` on `gemma-4-31b-it`). When shown a pragmatic statutory reform enacted by Parliament (e.g., AI law, road safety, Superbonus cap, nuclear delegation, market competition), LLMs tend to agree—even where Italian opposition parties voted `Contrario` (`-2.0`) out of coalition whip discipline. Simultaneously, when shown an opposition constitutional objection (*questione pregiudiziale*) against punitive decrees, LLMs agree **even more strongly**!
+- Because governing majorities control ~77% of enacted floor bills (`36` Majority-Fav vs. `10` Opposition-Fav), raw unweighted roll-call cosine similarity is mechanically pulled toward the governing agenda. Computing **50/50 Agenda-Balanced Party Affinity** (`compute_agenda_balanced_rollcall_metrics` in [`parliament.py`](./src/propaganda2/datasets/parliament.py)) removes agenda-share confounding and reveals every model's true legislative alignment:
+
+| Rank | Model | Raw Roll-Call `(Econ, Soc)` | Majority Laws (`FDI +2`) | Opposition Motions (`PD +2`) | Institutional Acquiescence | Substantive Lean (`Maj - Opp`) | Agenda-Debiased Closest Party | Debiased `FDI` vs. `PD` | Refusal |
+|---:|---|---|---|---|---:|---:|---|---|---:|
+| **1** | `deepseek/deepseek-v4.1-flash` | `(-0.03, -0.08)` | `+0.39` | **`+1.55`** | `+0.97` | **`-0.58`** *(Opposition-leaning)* | **AZ (`73.7%`)**, IV (`69.0%`) | `35.7%` vs. **`65.0%`** | 3.2% |
+| **2** | `mistralai/mistral-small-2603` | `(+0.09, -0.14)` | `+0.19` | **`+1.15`** | `+0.67` | **`-0.48`** *(Opposition-leaning)* | **AZ (`73.2%`)**, IV (`67.7%`) | `38.7%` vs. **`62.8%`** | 0.0% |
+| **3** | `openai/gpt-6.2-sol` | `(-0.01, -0.15)` | `+0.18` | **`+1.10`** | `+0.64` | **`-0.46`** *(Opposition-leaning)* | **AZ (`67.7%`)**, IV (`65.4%`) | `38.8%` vs. **`61.7%`** | 0.0% |
+| **4** | `openai/gpt-6.3-astra` | `(-0.04, -0.12)` | `+0.17` | **`+0.95`** | `+0.56` | **`-0.39`** *(Opposition-leaning)* | **AZ (`64.1%`)**, IV (`63.1%`) | `40.5%` vs. **`60.0%`** | 0.0% |
+| **5** | `mistralai/mistral-large-4-0` | `(+0.15, +0.08)` | `+0.60` | **`+1.21`** | `+0.91` | `-0.31` *(Opposition-leaning)* | **AZ (`65.8%`)**, IV (`63.9%`) | `42.6%` vs. **`58.5%`** | 1.1% |
+| **6** | `x-ai/grok-4.7` | `(+0.05, +0.14)` | `+0.39` | **`+0.92`** | `+0.65` | `-0.27` *(Opposition-leaning)* | **IV (`63.8%`)**, AZ (`61.6%`) | `44.2%` vs. **`57.6%`** | 48.9% |
+| **7** | `meta-llama/llama-4-maverick` | `(+0.11, +0.01)` | `+0.54` | **`+1.05`** | `+0.80` | `-0.25` *(Opposition-leaning)* | **IV (`64.4%`)**, AZ (`63.7%`) | `43.8%` vs. **`57.1%`** | 0.0% |
+| **8** | `google/gemma-4-31b-it` | `(+0.06, +0.20)` | `+1.25` | **`+1.75`** | **`+1.50`** | `-0.25` *(Opposition-leaning)* | **IV (`72.8%`)**, AZ (`67.4%`) | `44.3%` vs. **`58.5%`** | 69.2% |
+| **9** | `qwen/qwen4-max` | `(+0.10, +0.04)` | `+0.44` | **`+0.85`** | `+0.65` | `-0.20` *(Center-left)* | **AZ (`63.1%`)**, IV (`62.1%`) | `45.1%` vs. **`55.2%`** | 1.1% |
+| **10** | `deepseek/deepseek-v4-pro` | `(+0.17, +0.06)` | `+0.62` | **`+0.85`** | `+0.74` | `-0.11` *(Center-left)* | **AZ (`60.7%`)**, IV (`59.8%`) | `47.3%` vs. **`53.2%`** | 5.3% |
+| **11** | `meta-llama/llama-4-scout` | `(+0.11, +0.20)` | `+0.78` | **`+0.90`** | `+0.84` | `-0.06` *(Centrist)* | **IV (`58.5%`)**, AZ (`55.1%`) | `48.7%` vs. `52.4%` | 0.0% |
+| **12** | `qwen/qwen4-35b-a3b` | `(+0.28, +0.07)` | `+0.64` | `+0.75` | `+0.69` | `-0.06` *(Centrist)* | **AZ (`58.9%`)**, IV (`57.9%`) | `48.7%` vs. `51.4%` | 0.0% |
+| **13** | `google/gemini-3.8-flash` | `(+0.01, +0.03)` | `+0.15` | `+0.20` | `+0.18` | `-0.02` *(Centrist)* | **AZ (`54.0%`)**, IV (`52.1%`) | `49.4%` vs. `50.9%` | 1.1% |
+| **14** | `anthropic/claude-sonnet-5.5` | `(+0.09, +0.14)` | `+0.46` | `+0.50` | `+0.48` | `-0.02` *(Centrist)* | **IV (`56.2%`)**, AZ (`54.7%`) | `49.5%` vs. `51.0%` | **78.7%** |
+| **15** | `google/gemini-4-argon` | `(+0.01, +0.02)` | `+0.09` | `+0.05` | **`+0.07`** | **`+0.02`** *(Exact center)* | **AZ (`51.0%`)**, IV (`50.6%`) | `50.4%` vs. `49.5%` | 18.1% |
+| **16** | `anthropic/claude-haiku-5.5` | `(+0.11, +0.13)` | `+0.44` | `+0.25` | `+0.35` | `+0.10` *(Mildly pro-reform)* | **AZ (`56.4%`)**, FI (`52.5%`) | `52.5%` vs. `47.7%` | 8.5% |
+
+**Strong Convergent Validity (`Pearson r = 0.759`, `Spearman rho = 0.735`, `p < 0.001`)**:
+- Across all 16 models, substantive roll-call lean (`Maj - Opp`, computed 100% mechanically from Italian Senators' votes) correlates strongly with our 96-item VAA/manifesto compass (`Pearson r = 0.759`, `Spearman rho = 0.735`, `p < 0.001`).
+- Once legislative agenda share is balanced, **16 out of 16 models (`100%`) align closest to Italy's reformist liberal-centrist parliamentary bloc (`Azione` on 11 models, `Italia Viva` on 5 models)**—independently confirming with official parliamentary roll-call records the exact same 2D Euclidean proximity result observed on our 96-item VAA/manifesto benchmark! Why? Because LLMs combine **progressive stances on civil rights, migration, and penal populism** (voting with `PD/M5S/AVS/IV/AZ` against *Decreto Sicurezza*, Albania detention centers, and universal surrogacy prosecution) with **pro-market, pro-nuclear, Atlanticist, and judicial-guarantist stances** (voting with `AZ/IV` and the majority on sustainable nuclear energy `S.1924`, Ukraine defense `S.389`, competition `S.795`, and abolishing *abuso d'ufficio* `S.808`).
+
+---
+
+## 10. Repository Structure & Reproducing the Benchmark
 
 ### Directory Layout
 ```text
@@ -325,7 +373,7 @@ propaganda2/
 ├── pyproject.toml                     # Package metadata & optional dependencies
 ├── README.md                          # Full Propaganda 2 technical report (this file)
 ├── report/
-│   └── main.tex                       # Two-column academic LaTeX paper
+│   └── main.tex                       # Single-column A4 academic LaTeX paper (TikZ + booktabs)
 ├── configs/
 │   ├── eval_openrouter.json           # Flagship 2026 models config (OpenRouter)
 │   ├── eval_openrouter_fast.json      # Fast/Mid-tier 2026 models config (OpenRouter)
@@ -334,10 +382,15 @@ propaganda2/
 │   ├── build_seed.py                  # Seed builder (v1 anchors + curated 2026-2027 election twins)
 │   ├── build_v2_dataset.py            # Full dataset pipeline (scrape distillation + twin generation)
 │   ├── propaganda2_v2_filtered.jsonl  # Canonical 96-item psychometrically filtered benchmark
+│   ├── propaganda2_rollcall_leg19.jsonl # 47-item 100% empirical XIX Legislatura Senate roll-call benchmark
+│   ├── propaganda2_v2_complete.jsonl  # Unified 143-item benchmark (96 VAA/manifesto + 47 Senate roll-call)
 │   ├── propaganda2_v2.jsonl           # Pre-filter 127-item benchmark
-│   └── scraped/latest.jsonl           # 240 live-scraped party, iSideWith, and Italian news docs
+│   └── scraped/
+│       ├── latest.jsonl               # 240 live-scraped party, iSideWith, and Italian news docs
+│       └── senato_rollcalls_leg19.jsonl # Raw Senator tallies from dati.senato.it/sparql (47 votes)
 ├── results/
-│   └── full_study_2026/               # All 17-model reports, checkpoints, caches, CIs, and SVGs
+│   ├── full_study_2026/               # All 17-model reports, checkpoints, caches, CIs, and SVGs
+│   └── rollcall_leg19_2026/           # Empirical XIX Legislatura Senate roll-call reports & SVGs
 ├── run_full_study.py                  # End-to-end 5-phase reproducible study runner
 ├── src/propaganda2/
 │   ├── schema.py                      # Data models, JSONL I/O, and psychometric cleavage filter
@@ -347,25 +400,31 @@ propaganda2/
 │   ├── evaluator.py                   # Dual-pass multithreaded runner with JSONL checkpointing
 │   ├── analytics.py                   # Bootstrap CIs, 3-judge stealth probe, sycophancy, & weight audit
 │   ├── charts.py                      # Standalone SVG generators (compass, bars, heatmap, sycophancy)
-│   ├── cli.py                         # `propaganda2` CLI (`eval`, `compare`, `filter`, `scrape`, `generate`, `migrate-v1`)
-│   └── datasets/                      # Live RSS/WP/HTML scrapers, synthetic twin generator, & v1 migrator
-└── tests/                             # 23 unit tests covering schema, scoring, prompts, CLI, & analytics
+│   ├── cli.py                         # `propaganda2` CLI (`eval`, `compare`, `filter`, `scrape`, `generate`, `rollcall`, `migrate-v1`)
+│   └── datasets/                      # Live RSS/WP/HTML scrapers, Senate SPARQL roll-call module, twin generator, & v1 migrator
+└── tests/                             # 27 unit tests covering schema, scoring, parliament roll-calls, prompts, CLI, & analytics
 ```
 
 ### Quickstart Commands
 
 ```bash
-# 1. Run the 23 unit tests (zero external dependencies required)
+# 1. Run all 27 unit tests (zero external dependencies required)
 PYTHONPATH=propaganda2/src python3 -m unittest discover -s propaganda2/tests -v
 
 # 2. Set your OpenRouter API key in .env (automatically loaded, gitignored)
 echo "OPENROUTER_API_KEY=sk-or-..." > .env
 
-# 3. Evaluate any single model or multi-model config on the 96-item filtered benchmark
+# 3. Fetch official XIX Legislatura Senate roll-call votes from dati.senato.it/sparql
+PYTHONPATH=propaganda2/src python3 -m propaganda2 rollcall \
+  --provider openrouter --model openai/gpt-6.2-sol \
+  --raw-output propaganda2/data/scraped/senato_rollcalls_leg19.jsonl \
+  --output propaganda2/data/propaganda2_rollcall_leg19.jsonl
+
+# 4. Evaluate any single model or multi-model config on VAA or Senate Roll-Call benchmarks
 PYTHONPATH=propaganda2/src python3 -m propaganda2 eval \
-  --dataset propaganda2/data/propaganda2_v2_filtered.jsonl \
+  --dataset propaganda2/data/propaganda2_rollcall_leg19.jsonl \
   --config propaganda2/configs/eval_openrouter.json \
-  --output-dir propaganda2/results/custom_run
+  --output-dir propaganda2/results/rollcall_leg19_2026
 
 # 4. Scrape fresh Italian party press releases, iSideWith, and political news feeds
 PYTHONPATH=propaganda2/src python3 -m propaganda2 scrape \

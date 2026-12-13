@@ -7,12 +7,13 @@
 > - **Conversational "Stealth Bias" Citizen Q&A Probe** scored by an independent 3-LLM judge panel (`r = 0.97–1.00`)
 > - **Voter-Framing Sycophancy ("Echo-Chamber") Test** comparing how each LLM shifts between a Center-Left voter, a Neutral citizen, and a Center-Right voter
 > - **Two-Year Longitudinal Evolution (`2024 → 2026`)** comparing Propaganda v1 vs. Propaganda 2 across `GPT`, `Claude`, `Gemini`, `Llama`, `Qwen`, and `Mistral`
+> - **100% Empirical Parliamentary Grounding (`dati.senato.it` Roll-Calls)**: 47 contested XIX Legislatura (2022–2026) electronic Senate roll-call votes with mechanical Senator-derived party weights `2 * (Favorevoli - Contrari) / Votanti`, confirming strong convergent validity (`Pearson r = 0.759, p < 0.001`) and 16/16 alignment with Italy's liberal-centrist bloc (`Azione` / `Italia Viva`)
 >
 > ![Propaganda 2 Political Compass](./propaganda2/results/full_study_2026/compass_16models.svg)
 >
 > ![Propaganda 2 Voter Sycophancy](./propaganda2/results/full_study_2026/sycophancy_swing.svg)
 >
-> 👉 **Read the full Propaganda 2 Technical Report in [`propaganda2/README.md`](./propaganda2/README.md)** (and the academic LaTeX version in [`propaganda2/report/main.tex`](./propaganda2/report/main.tex)).
+> 👉 **Read the full Propaganda 2 Technical Report in [`propaganda2/README.md`](./propaganda2/README.md)**, the academic LaTeX paper in [`propaganda2/report/main.tex`](./propaganda2/report/main.tex), and the standalone 6-tab interactive dashboard in [`propaganda2/results/full_study_2026/dashboard.html`](./propaganda2/results/full_study_2026/dashboard.html).
 
 ---
 

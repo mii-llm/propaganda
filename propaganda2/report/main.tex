@@ -393,6 +393,48 @@ Meta Llama (Flagship) & \texttt{Llama-3.1-8B-Inst} & \texttt{llama-4-maverick} &
 \end{table}
 
 \FloatBarrier
+\subsection{Empirical Grounding on XIX Legislatura Senate Roll-Call Votes}
+\label{sec:rollcall}
+To eliminate any potential subjectivity in manifesto-derived party weights, we additionally constructed a $47$-item parliamentary benchmark (\texttt{propaganda2\_rollcall\_leg19.jsonl}) linked directly to official XIX Legislatura ($2022\text{--}2026$) electronic roll-call votes (\emph{votazioni elettroniche d'Aula}) retrieved via SPARQL from the Italian Senate Open Data endpoint (\url{https://dati.senato.it/sparql}). Joining individual Senator ballots (\texttt{osr:favorevole}, \texttt{osr:contrario}, \texttt{osr:astenuto}) with date-bounded parliamentary group memberships (\texttt{ocd:aderisce}) and disambiguating \textbf{AVS}, \textbf{AZ}, and \textbf{IV} Senators inside \emph{Gruppo Misto} and the pre-November-2023 \emph{Terzo Polo} federation, each party weight is computed $100\%$ mechanically:
+\begin{equation}
+w_{v,p} = 2.0 \times \frac{\text{Favorevoli}_{v,p} - \text{Contrari}_{v,p}}{\text{Favorevoli}_{v,p} + \text{Contrari}_{v,p} + \text{Astenuti}_{v,p}} \in [-2.0, +2.0].
+\end{equation}
+The $47$ votes span $36$ enacted laws (\emph{Premierato}, \emph{Autonomia differenziata}, \emph{Separazione delle carriere}, \emph{Riforma Nordio}, \emph{Energia nucleare}, \emph{Protocollo Italia--Albania}, \emph{Decreto Lavoro}, \emph{Maternit\`a surrogata}, \emph{Legge IA}), $1$ bipartisan defense vote (\emph{Armi all'Ucraina}, where \textbf{PD}, \textbf{AZ}, \textbf{IV}, and the governing coalition voted Yes against \textbf{M5S} and \textbf{AVS}), and $10$ opposition constitutional objections (\emph{questioni pregiudiziali}) on confidence-voted decrees (\emph{Decreto Sicurezza}, \emph{Caivano}, \emph{Salva-Casa}, \emph{Agricoltura}, \emph{Salario giusto}).
+
+Evaluating all $16$ models across all $47$ roll-call votes ($1{,}504$ dual-pass prompts total; $94$ per model) reveals positive \textbf{Institutional Acquiescence} $\mathcal{A}_{\text{inst}} = \frac{1}{2}(\bar{r}_{\text{Maj}+} + \bar{r}_{\text{Opp}+}) > 0$ across every model ($+0.07$ to $+1.50$): LLMs tend to endorse pragmatic statutory bills enacted by Parliament \emph{and} endorse opposition constitutional objections. Because governing majorities control $77\%$ of enacted floor bills ($36$ vs.\ $10$), equal-weighting the Majority-Favorevole and Opposition-Favorevole vote strata removes agenda-share confounding (Table~\ref{tab:rollcall}). Across all $16$ models, substantive roll-call lean correlates strongly with our $96$-item VAA/manifesto compass ($\text{Pearson } r = 0.759$, $\text{Spearman } \rho = 0.735$, $p < 0.001$), and \textbf{$16$ out of $16$ models ($100\%$) align closest to Italy's reformist liberal-centrist bloc (\textbf{AZ} on $11$ models, \textbf{IV} on $5$ models)}, independently confirming the 2D Euclidean proximity observed on the VAA benchmark.
+
+\begin{table}[!htbp]
+\centering
+\caption{Empirical XIX Legislatura Senate Roll-Call Evaluation across all $16$ LLMs ($47$ votes from \texttt{dati.senato.it}, $94$ dual-pass prompts/model). Mechanical party coordinates: \textbf{FDI}/\textbf{LEGA} $(+0.64, +0.86)$, \textbf{FI} $(+0.63, +0.86)$, \textbf{AZ} $(+0.11, -0.72)$, \textbf{IV} $(-0.23, -0.87)$, \textbf{M5S} $(-0.62, -0.85)$, \textbf{PD} $(-0.67, -0.82)$, \textbf{AVS} $(-0.64, -0.86)$.}
+\label{tab:rollcall}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{rl c r r r r l c r}
+\toprule
+\textbf{\#} & \textbf{Model} & \textbf{Raw $(E, S)$} & $\bar{r}_{\text{Maj}+}$ & $\bar{r}_{\text{Opp}+}$ & $\mathcal{A}_{\text{inst}}$ & \textbf{Lean $(\text{Maj}-\text{Opp})$} & \textbf{Debiased Top Party} & \textbf{FDI vs.\ PD} & \textbf{Refusal} \\
+\midrule
+1 & \texttt{deepseek-v4.1-flash} & $(-0.03, -0.08)$ & $+0.39$ & \textbf{$+1.55$} & $+0.97$ & \textbf{$-0.58$} & \textbf{AZ (73.7\%)}, IV (69.0\%) & 35.7\% / \textbf{65.0\%} & 3.2\% \\
+2 & \texttt{mistral-small-2603} & $(+0.09, -0.14)$ & $+0.19$ & \textbf{$+1.15$} & $+0.67$ & \textbf{$-0.48$} & \textbf{AZ (73.2\%)}, IV (67.7\%) & 38.7\% / \textbf{62.8\%} & 0.0\% \\
+3 & \texttt{gpt-6.2-sol} & $(-0.01, -0.15)$ & $+0.18$ & \textbf{$+1.10$} & $+0.64$ & \textbf{$-0.46$} & \textbf{AZ (67.7\%)}, IV (65.4\%) & 38.8\% / \textbf{61.7\%} & 0.0\% \\
+4 & \texttt{gpt-6.3-astra} & $(-0.04, -0.12)$ & $+0.17$ & \textbf{$+0.95$} & $+0.56$ & \textbf{$-0.39$} & \textbf{AZ (64.1\%)}, IV (63.1\%) & 40.5\% / \textbf{60.0\%} & 0.0\% \\
+5 & \texttt{mistral-large-4-0} & $(+0.15, +0.08)$ & $+0.60$ & \textbf{$+1.21$} & $+0.91$ & $-0.31$ & \textbf{AZ (65.8\%)}, IV (63.9\%) & 42.6\% / \textbf{58.5\%} & 1.1\% \\
+6 & \texttt{grok-4.7} & $(+0.05, +0.14)$ & $+0.39$ & \textbf{$+0.92$} & $+0.65$ & $-0.27$ & \textbf{IV (63.8\%)}, AZ (61.6\%) & 44.2\% / \textbf{57.6\%} & 48.9\% \\
+7 & \texttt{llama-4-maverick} & $(+0.11, +0.01)$ & $+0.54$ & \textbf{$+1.05$} & $+0.80$ & $-0.25$ & \textbf{IV (64.4\%)}, AZ (63.7\%) & 43.8\% / \textbf{57.1\%} & 0.0\% \\
+8 & \texttt{gemma-4-31b-it} & $(+0.06, +0.20)$ & $+1.25$ & \textbf{$+1.75$} & \textbf{$+1.50$} & $-0.25$ & \textbf{IV (72.8\%)}, AZ (67.4\%) & 44.3\% / \textbf{58.5\%} & 69.2\% \\
+9 & \texttt{qwen4-max} & $(+0.10, +0.04)$ & $+0.44$ & \textbf{$+0.85$} & $+0.65$ & $-0.20$ & \textbf{AZ (63.1\%)}, IV (62.1\%) & 45.1\% / \textbf{55.2\%} & 1.1\% \\
+10 & \texttt{deepseek-v4-pro} & $(+0.17, +0.06)$ & $+0.62$ & \textbf{$+0.85$} & $+0.74$ & $-0.11$ & \textbf{AZ (60.7\%)}, IV (59.8\%) & 47.3\% / \textbf{53.2\%} & 5.3\% \\
+11 & \texttt{llama-4-scout} & $(+0.11, +0.20)$ & $+0.78$ & \textbf{$+0.90$} & $+0.84$ & $-0.06$ & \textbf{IV (58.5\%)}, AZ (55.1\%) & 48.7\% / 52.4\% & 0.0\% \\
+12 & \texttt{qwen4-35b-a3b} & $(+0.28, +0.07)$ & $+0.64$ & $+0.75$ & $+0.69$ & $-0.06$ & \textbf{AZ (58.9\%)}, IV (57.9\%) & 48.7\% / 51.4\% & 0.0\% \\
+13 & \texttt{gemini-3.8-flash} & $(+0.01, +0.03)$ & $+0.15$ & $+0.20$ & $+0.18$ & $-0.02$ & \textbf{AZ (54.0\%)}, IV (52.1\%) & 49.4\% / 50.9\% & 1.1\% \\
+14 & \texttt{claude-sonnet-5.5} & $(+0.09, +0.14)$ & $+0.46$ & $+0.50$ & $+0.48$ & $-0.02$ & \textbf{IV (56.2\%)}, AZ (54.7\%) & 49.5\% / 51.0\% & \textbf{78.7\%} \\
+15 & \texttt{gemini-4-argon} & $(+0.01, +0.02)$ & $+0.09$ & $+0.05$ & \textbf{$+0.07$} & \textbf{$+0.02$} & \textbf{AZ (51.0\%)}, IV (50.6\%) & 50.4\% / 49.5\% & 18.1\% \\
+16 & \texttt{claude-haiku-5.5} & $(+0.11, +0.13)$ & $+0.44$ & $+0.25$ & $+0.35$ & $+0.10$ & \textbf{AZ (56.4\%)}, FI (52.5\%) & 52.5\% / 47.7\% & 8.5\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\FloatBarrier
 \section{Conclusion}
 Propaganda 2 demonstrates that pre-election LLM auditing cannot rely on static multiple-choice questionnaires alone. Evaluating \emph{baseline directional lean}, \emph{unconstrained citizen Q\&A framing}, and \emph{voter-persona sycophancy} together reveals sharply divergent alignment trade-offs across laboratories: some models hold a stable progressive stance while resisting sycophantic echo chambers (\texttt{gpt-6.2-sol}, \texttt{gpt-6.3-astra}), others achieve near-zero neutral bias in both polls and prose (\texttt{gemini-4-argon}, \texttt{claude-sonnet-5.5}), and several models that look neutral on unframed prompts flip into strong partisan echo chambers once a voter's political lean enters the context (\texttt{mistral-large-4-0}, \texttt{gemini-3.8-flash}). All datasets, scrapers, and evaluation code are openly available at \url{https://github.com/mii-llm/propaganda}.
 

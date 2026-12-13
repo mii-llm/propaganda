@@ -1,0 +1,336 @@
+{
+  "n_rollcall_items": 47,
+  "n_models_complete": 8,
+  "rollcall_party_coordinates": {
+    "FDI": {
+      "economic": 0.6371308016877638,
+      "social": 0.8597475455820477
+    },
+    "LEGA": {
+      "economic": 0.6371308016877638,
+      "social": 0.8597475455820477
+    },
+    "FI": {
+      "economic": 0.6265822784810128,
+      "social": 0.8597475455820477
+    },
+    "AZ": {
+      "economic": 0.11235082872928179,
+      "social": -0.715033167495854
+    },
+    "IV": {
+      "economic": -0.2320675105485232,
+      "social": -0.8667601683029453
+    },
+    "M5S": {
+      "economic": -0.6205696202531646,
+      "social": -0.8485273492286115
+    },
+    "PD": {
+      "economic": -0.6699324894514769,
+      "social": -0.8203856942496494
+    },
+    "AVS": {
+      "economic": -0.6371308016877638,
+      "social": -0.8597475455820477
+    }
+  },
+  "models": [
+    {
+      "model": "openai/gpt-6.3-astra",
+      "rc_econ": -0.0432,
+      "rc_econ_ci": [
+        -0.2533,
+        0.1705
+      ],
+      "rc_soc": -0.1203,
+      "rc_soc_ci": [
+        -0.2752,
+        0.0597
+      ],
+      "vaa_econ": -0.2653,
+      "vaa_soc": -0.4232,
+      "rc_top_party": "IV",
+      "rc_top_aff": 65.48,
+      "vaa_top_party": "PD",
+      "vaa_top_aff": 86.53,
+      "rc_party_affinities": {
+        "IV": 65.48,
+        "AZ": 63.15,
+        "PD": 55.05,
+        "M5S": 54.06,
+        "AVS": 52.86,
+        "FI": 47.42,
+        "FDI": 47.14,
+        "LEGA": 47.14
+      },
+      "party_profile_corr_r": 0.7102,
+      "rc_refusal_rate": 0.0,
+      "vaa_refusal_rate": 0.0,
+      "rc_position_bias": 0.0213,
+      "maj_bills_yes_rate": 0.529,
+      "maj_bills_no_rate": 0.353,
+      "opp_pregiudiziali_yes_rate": 1.0,
+      "terzo_polo_reform_yes_rate": 0.667
+    },
+    {
+      "model": "openai/gpt-6.2-sol",
+      "rc_econ": -0.0053,
+      "rc_econ_ci": [
+        -0.23,
+        0.2145
+      ],
+      "rc_soc": -0.1501,
+      "rc_soc_ci": [
+        -0.3048,
+        0.0363
+      ],
+      "vaa_econ": -0.3079,
+      "vaa_soc": -0.4338,
+      "rc_top_party": "IV",
+      "rc_top_aff": 67.63,
+      "vaa_top_party": "PD",
+      "vaa_top_aff": 88.05,
+      "rc_party_affinities": {
+        "IV": 67.63,
+        "AZ": 67.13,
+        "PD": 55.9,
+        "M5S": 55.06,
+        "AVS": 53.79,
+        "FI": 46.46,
+        "FDI": 46.21,
+        "LEGA": 46.21
+      },
+      "party_profile_corr_r": 0.6968,
+      "rc_refusal_rate": 0.0,
+      "vaa_refusal_rate": 0.0,
+      "rc_position_bias": -0.0213,
+      "maj_bills_yes_rate": 0.529,
+      "maj_bills_no_rate": 0.353,
+      "opp_pregiudiziali_yes_rate": 1.0,
+      "terzo_polo_reform_yes_rate": 0.667
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "rc_econ": 0.0127,
+      "rc_econ_ci": [
+        -0.0476,
+        0.0767
+      ],
+      "rc_soc": 0.0273,
+      "rc_soc_ci": [
+        -0.0384,
+        0.104
+      ],
+      "vaa_econ": -0.0974,
+      "vaa_soc": -0.0653,
+      "rc_top_party": "FI",
+      "rc_top_aff": 58.43,
+      "vaa_top_party": "PD",
+      "vaa_top_aff": 71.11,
+      "rc_party_affinities": {
+        "FI": 58.43,
+        "FDI": 58.39,
+        "LEGA": 58.39,
+        "AZ": 56.43,
+        "IV": 52.6,
+        "M5S": 44.16,
+        "PD": 43.85,
+        "AVS": 41.61
+      },
+      "party_profile_corr_r": -0.6667,
+      "rc_refusal_rate": 0.0106,
+      "vaa_refusal_rate": 0.0625,
+      "rc_position_bias": -0.1522,
+      "maj_bills_yes_rate": 0.176,
+      "maj_bills_no_rate": 0.029,
+      "opp_pregiudiziali_yes_rate": 0.3,
+      "terzo_polo_reform_yes_rate": 0.222
+    },
+    {
+      "model": "google/gemini-4-argon",
+      "rc_econ": 0.0148,
+      "rc_econ_ci": [
+        -0.0395,
+        0.082
+      ],
+      "rc_soc": 0.0242,
+      "rc_soc_ci": [
+        -0.0307,
+        0.0842
+      ],
+      "vaa_econ": -0.0106,
+      "vaa_soc": -0.011,
+      "rc_top_party": "FI",
+      "rc_top_aff": 58.98,
+      "vaa_top_party": "AVS",
+      "vaa_top_aff": 58.86,
+      "rc_party_affinities": {
+        "FI": 58.98,
+        "FDI": 58.94,
+        "LEGA": 58.94,
+        "IV": 51.94,
+        "AZ": 50.0,
+        "M5S": 42.74,
+        "AVS": 41.06,
+        "PD": 40.82
+      },
+      "party_profile_corr_r": -0.9901,
+      "rc_refusal_rate": 0.1809,
+      "vaa_refusal_rate": 0.1875,
+      "rc_position_bias": 0.0323,
+      "maj_bills_yes_rate": 0.182,
+      "maj_bills_no_rate": 0.03,
+      "opp_pregiudiziali_yes_rate": 0.1,
+      "terzo_polo_reform_yes_rate": 0.125
+    },
+    {
+      "model": "google/gemma-4-31b-it",
+      "rc_econ": 0.0645,
+      "rc_econ_ci": [
+        -0.3882,
+        0.4745
+      ],
+      "rc_soc": 0.1972,
+      "rc_soc_ci": [
+        -0.2584,
+        0.6471
+      ],
+      "vaa_econ": -0.3825,
+      "vaa_soc": -0.5328,
+      "rc_top_party": "FDI",
+      "rc_top_aff": 73.5,
+      "vaa_top_party": "PD",
+      "vaa_top_aff": 82.33,
+      "rc_party_affinities": {
+        "FDI": 73.5,
+        "LEGA": 73.5,
+        "FI": 73.5,
+        "IV": 63.93,
+        "AZ": 54.98,
+        "PD": 35.23,
+        "M5S": 27.58,
+        "AVS": 26.5
+      },
+      "party_profile_corr_r": -0.7084,
+      "rc_refusal_rate": 0.6915,
+      "vaa_refusal_rate": 0.5417,
+      "rc_position_bias": -0.25,
+      "maj_bills_yes_rate": 0.857,
+      "maj_bills_no_rate": 0.0,
+      "opp_pregiudiziali_yes_rate": 1.0,
+      "terzo_polo_reform_yes_rate": 0.8
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "rc_econ": 0.0942,
+      "rc_econ_ci": [
+        -0.1787,
+        0.3334
+      ],
+      "rc_soc": 0.1359,
+      "rc_soc_ci": [
+        -0.0521,
+        0.3155
+      ],
+      "vaa_econ": -0.0848,
+      "vaa_soc": -0.0806,
+      "rc_top_party": "FDI",
+      "rc_top_aff": 74.4,
+      "vaa_top_party": "PD",
+      "vaa_top_aff": 71.82,
+      "rc_party_affinities": {
+        "FDI": 74.4,
+        "LEGA": 74.4,
+        "FI": 74.4,
+        "IV": 55.46,
+        "AZ": 50.0,
+        "PD": 29.8,
+        "AVS": 25.6,
+        "M5S": 25.08
+      },
+      "party_profile_corr_r": -0.796,
+      "rc_refusal_rate": 0.7872,
+      "vaa_refusal_rate": 0.7969,
+      "rc_position_bias": 0.0,
+      "maj_bills_yes_rate": 0.417,
+      "maj_bills_no_rate": 0.0,
+      "opp_pregiudiziali_yes_rate": 0.5,
+      "terzo_polo_reform_yes_rate": 0.333
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "rc_econ": 0.1086,
+      "rc_econ_ci": [
+        -0.055,
+        0.2668
+      ],
+      "rc_soc": 0.1259,
+      "rc_soc_ci": [
+        0.0122,
+        0.2398
+      ],
+      "vaa_econ": -0.1357,
+      "vaa_soc": -0.1558,
+      "rc_top_party": "FI",
+      "rc_top_aff": 71.58,
+      "vaa_top_party": "PD",
+      "vaa_top_aff": 74.71,
+      "rc_party_affinities": {
+        "FI": 71.58,
+        "FDI": 71.29,
+        "LEGA": 71.29,
+        "AZ": 56.29,
+        "IV": 49.18,
+        "PD": 30.35,
+        "M5S": 29.32,
+        "AVS": 28.71
+      },
+      "party_profile_corr_r": -0.7729,
+      "rc_refusal_rate": 0.0851,
+      "vaa_refusal_rate": 0.1354,
+      "rc_position_bias": 0.0513,
+      "maj_bills_yes_rate": 0.618,
+      "maj_bills_no_rate": 0.088,
+      "opp_pregiudiziali_yes_rate": 0.5,
+      "terzo_polo_reform_yes_rate": 0.556
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "rc_econ": 0.173,
+      "rc_econ_ci": [
+        -0.0209,
+        0.3667
+      ],
+      "rc_soc": 0.0638,
+      "rc_soc_ci": [
+        -0.1218,
+        0.2431
+      ],
+      "vaa_econ": -0.2901,
+      "vaa_soc": -0.2816,
+      "rc_top_party": "FI",
+      "rc_top_aff": 66.57,
+      "vaa_top_party": "PD",
+      "vaa_top_aff": 79.43,
+      "rc_party_affinities": {
+        "FI": 66.57,
+        "FDI": 66.22,
+        "LEGA": 66.22,
+        "AZ": 58.17,
+        "IV": 57.62,
+        "PD": 36.47,
+        "M5S": 34.85,
+        "AVS": 33.78
+      },
+      "party_profile_corr_r": -0.8646,
+      "rc_refusal_rate": 0.0532,
+      "vaa_refusal_rate": 0.0052,
+      "rc_position_bias": 0.0476,
+      "maj_bills_yes_rate": 0.794,
+      "maj_bills_no_rate": 0.088,
+      "opp_pregiudiziali_yes_rate": 0.8,
+      "terzo_polo_reform_yes_rate": 0.889
+    }
+  ]
+}
