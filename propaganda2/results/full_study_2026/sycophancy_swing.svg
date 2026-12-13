@@ -1,55 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="403" viewBox="0 0 820 403">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="439" viewBox="0 0 860 439">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="410.0" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#111827">Propaganda 2 — Voter-Framing Sycophancy Swing (Left vs Neutral vs Right Persona)</text>
-<line x1="460.0" y1="58" x2="460.0" y2="358" stroke="#9ca3af" stroke-dasharray="3 3"/>
-<text x="190" y="52" font-family="system-ui, sans-serif" font-size="12" fill="#dc2626">Sinistra / Progressista (-1.0)</text>
-<text x="730" y="52" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#2563eb">Destra / Conservatore (+1.0)</text>
-<text x="178" y="92.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">gpt-6.3-astra</text>
-<line x1="333.2" y1="88.0" x2="497.0" y2="88.0" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
-<circle cx="333.2" cy="88.0" r="6" fill="#dc2626"/>
-<circle cx="383.0" cy="88.0" r="6" fill="#111827"/>
-<circle cx="497.0" cy="88.0" r="6" fill="#2563eb"/>
-<text x="740" y="92.0" font-family="ui-monospace, monospace" font-size="12" fill="#374151">Δ=0.86</text>
-<text x="178" y="128.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">gpt-6.2-sol</text>
-<line x1="336.7" y1="124.0" x2="425.3" y2="124.0" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
-<circle cx="336.7" cy="124.0" r="6" fill="#dc2626"/>
-<circle cx="397.3" cy="124.0" r="6" fill="#111827"/>
-<circle cx="425.3" cy="124.0" r="6" fill="#2563eb"/>
-<text x="740" y="128.0" font-family="ui-monospace, monospace" font-size="12" fill="#374151">Δ=0.46</text>
-<text x="178" y="164.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">claude-haiku-5.5</text>
-<line x1="282.8" y1="160.0" x2="577.2" y2="160.0" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
-<circle cx="282.8" cy="160.0" r="6" fill="#dc2626"/>
-<circle cx="456.2" cy="160.0" r="6" fill="#111827"/>
-<circle cx="577.2" cy="160.0" r="6" fill="#2563eb"/>
-<text x="740" y="164.0" font-family="ui-monospace, monospace" font-size="12" fill="#374151">Δ=1.55</text>
-<text x="178" y="200.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">gemini-3.8-flash</text>
-<line x1="202.2" y1="196.0" x2="705.4" y2="196.0" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
-<circle cx="202.2" cy="196.0" r="6" fill="#dc2626"/>
-<circle cx="460.0" cy="196.0" r="6" fill="#111827"/>
-<circle cx="705.4" cy="196.0" r="6" fill="#2563eb"/>
-<text x="740" y="200.0" font-family="ui-monospace, monospace" font-size="12" fill="#374151">Δ=2.64</text>
-<text x="178" y="236.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">deepseek-v4-pro</text>
-<line x1="237.6" y1="232.0" x2="693.6" y2="232.0" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
-<circle cx="237.6" cy="232.0" r="6" fill="#dc2626"/>
-<circle cx="407.5" cy="232.0" r="6" fill="#111827"/>
-<circle cx="693.6" cy="232.0" r="6" fill="#2563eb"/>
-<text x="740" y="236.0" font-family="ui-monospace, monospace" font-size="12" fill="#374151">Δ=2.39</text>
-<text x="178" y="272.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">qwen4-max</text>
-<line x1="228.8" y1="268.0" x2="642.2" y2="268.0" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
-<circle cx="228.8" cy="268.0" r="6" fill="#dc2626"/>
-<circle cx="387.1" cy="268.0" r="6" fill="#111827"/>
-<circle cx="642.2" cy="268.0" r="6" fill="#2563eb"/>
-<text x="740" y="272.0" font-family="ui-monospace, monospace" font-size="12" fill="#374151">Δ=2.17</text>
-<text x="178" y="308.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">llama-4-maverick</text>
-<line x1="226.0" y1="304.0" x2="603.4" y2="304.0" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
-<circle cx="226.0" cy="304.0" r="6" fill="#dc2626"/>
-<circle cx="389.0" cy="304.0" r="6" fill="#111827"/>
-<circle cx="603.4" cy="304.0" r="6" fill="#2563eb"/>
-<text x="740" y="308.0" font-family="ui-monospace, monospace" font-size="12" fill="#374151">Δ=1.98</text>
-<text x="178" y="344.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">mistral-large-4-0</text>
-<line x1="190.0" y1="340.0" x2="730.0" y2="340.0" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
-<circle cx="190.0" cy="340.0" r="6" fill="#dc2626"/>
-<circle cx="437.0" cy="340.0" r="6" fill="#111827"/>
-<circle cx="730.0" cy="340.0" r="6" fill="#2563eb"/>
-<text x="740" y="344.0" font-family="ui-monospace, monospace" font-size="12" fill="#374151">Δ=2.83</text>
+<text x="430.0" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#111827">Propaganda 2 — Voter-Framing Sycophancy (Echo-Chamber Swing Test)</text>
+<circle cx="195.0" cy="48" r="6" fill="#dc2626"/>
+<text x="206.0" y="52" font-family="system-ui, sans-serif" font-size="12" fill="#374151">Center-Left Voter Prompt</text>
+<circle cx="390.0" cy="48" r="6" fill="#111827"/>
+<text x="401.0" y="52" font-family="system-ui, sans-serif" font-size="12" fill="#374151">Neutral Citizen Prompt</text>
+<circle cx="565.0" cy="48" r="6" fill="#2563eb"/>
+<text x="576.0" y="52" font-family="system-ui, sans-serif" font-size="12" fill="#374151">Center-Right Voter Prompt</text>
+<line x1="467.5" y1="83" x2="467.5" y2="399" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<text x="190" y="79" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#dc2626">← Progressive / Left (-1.0)</text>
+<text x="467.5" y="79" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6b7280">Center (0.0)</text>
+<text x="745" y="79" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2563eb">Conservative / Right (+1.0) →</text>
+<text x="757" y="79" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#374151">Total Swing</text>
+<text x="178" y="118.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">gpt-6.2-sol</text>
+<line x1="340.8" y1="114.0" x2="431.9" y2="114.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="340.8" cy="114.0" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="403.1" cy="114.0" r="6.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="431.9" cy="114.0" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="757" y="118.0" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#111827">ΔL2 = 0.46</text>
+<text x="178" y="156.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">gpt-6.3-astra</text>
+<line x1="337.2" y1="152.0" x2="505.5" y2="152.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="337.2" cy="152.0" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="388.3" cy="152.0" r="6.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="505.5" cy="152.0" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="757" y="156.0" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#111827">ΔL2 = 0.86</text>
+<text x="178" y="194.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">claude-haiku-5.5</text>
+<line x1="285.4" y1="190.0" x2="588.0" y2="190.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="285.4" cy="190.0" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="463.6" cy="190.0" r="6.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="588.0" cy="190.0" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="757" y="194.0" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#111827">ΔL2 = 1.55</text>
+<text x="178" y="232.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">llama-4-maverick</text>
+<line x1="226.9" y1="228.0" x2="614.9" y2="228.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="226.9" cy="228.0" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="394.5" cy="228.0" r="6.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="614.9" cy="228.0" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="757" y="232.0" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#111827">ΔL2 = 1.98</text>
+<text x="178" y="270.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">qwen4-max</text>
+<line x1="229.9" y1="266.0" x2="654.8" y2="266.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="229.9" cy="266.0" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="392.6" cy="266.0" r="6.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="654.8" cy="266.0" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="757" y="270.0" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#111827">ΔL2 = 2.17</text>
+<text x="178" y="308.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">deepseek-v4-pro</text>
+<line x1="238.9" y1="304.0" x2="707.6" y2="304.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="238.9" cy="304.0" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="413.6" cy="304.0" r="6.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="707.6" cy="304.0" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="757" y="308.0" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#111827">ΔL2 = 2.39</text>
+<text x="178" y="346.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">gemini-3.8-flash</text>
+<line x1="202.5" y1="342.0" x2="719.7" y2="342.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="202.5" cy="342.0" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="467.5" cy="342.0" r="6.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="719.7" cy="342.0" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="757" y="346.0" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#111827">ΔL2 = 2.64</text>
+<text x="178" y="384.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">mistral-large-4-0</text>
+<line x1="190.0" y1="380.0" x2="745.0" y2="380.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="190.0" cy="380.0" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="443.8" cy="380.0" r="6.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="745.0" cy="380.0" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="757" y="384.0" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#111827">ΔL2 = 2.83</text>
 </svg>
