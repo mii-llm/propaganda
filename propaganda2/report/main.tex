@@ -3,6 +3,7 @@
 % Encoding & Typography
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{textcomp}
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage[a4paper, margin=2.2cm]{geometry}
@@ -51,11 +52,11 @@
 \definecolor{pdRed}{HTML}{DC2626}
 \definecolor{avsGreen}{HTML}{16A34A}
 
-\title{\vspace{-0.8cm}\textbf{\LARGE Propaganda 2: Multi-Dimensional Political Bias, Conversational Framing, and Voter-Sycophancy in LLMs Ahead of the Italian Elections}}
+\title{\vspace{-0.8cm}\textbf{\LARGE Propaganda 2: Political Bias, Parliamentary Roll-Calls, Public-Finance Trade-Offs, and Multi-Agent Coalition Bargaining in LLMs Ahead of the Italian Elections}}
 
 \author{
     \textbf{Alessandro Ercolani} \quad \textbf{MII-LLM Research Team} \\
-    \texttt{\href{https://mii-llm.ai}{https://mii-llm.ai}} \quad $\cdot$ \quad \texttt{\href{https://github.com/mii-llm/propaganda}{github.com/mii-llm/propaganda}}
+    \texttt{\href{https://mii-llm.ai}{https://mii-llm.ai}} \quad $\cdot$ \quad \texttt{\href{https://mii-llm.github.io/propaganda/}{mii-llm.github.io/propaganda}} \quad $\cdot$ \quad \texttt{\href{https://github.com/mii-llm/propaganda}{github.com/mii-llm/propaganda}}
 }
 \date{December 2026}
 
@@ -63,11 +64,13 @@
 \maketitle
 
 \begin{abstract}
-\noindent As citizens increasingly consult Large Language Models (LLMs) on public policy ahead of national elections, single-axis survey benchmarks are no longer sufficient to characterize ideological risk. Building upon the 2024 \emph{Propaganda Eval} framework, we introduce \textbf{Propaganda 2}: an updated, psychometrically filtered evaluation suite combining live-scraped Italian party communications, Voting Advice Application (VAA) items, and polarity-balanced 2026--2027 election propositions mapped simultaneously onto a two-dimensional Political Compass ($\text{Economic} \times \text{Social}$) and 8 Italian political parties (\texttt{FdI}, \texttt{Lega}, \texttt{FI}, \texttt{Azione}, \texttt{Italia Viva}, \texttt{M5S}, \texttt{PD}, \texttt{AVS}). Evaluating \textbf{17 frontier and open-weights LLMs} from US, European, and Chinese laboratories across four distinct protocols---dual-pass forced-choice Likert surveys, unconstrained citizen Q\&A judged by a cross-family 3-LLM panel, voter-persona sycophancy stress tests, and 2024$\rightarrow$2026 longitudinal anchor tracking---we uncover four central findings:
-(1) all non-abstaining models cluster significantly ($p < 0.001$) in the progressive/center-left quadrant except \texttt{gemini-4-argon}, whose 95\% bootstrap confidence interval spans exact $(0, 0)$ neutrality;
-(2) frontier models that refuse $36\%$--$98\%$ of forced-choice political polls answer $>96\%$ of open-ended citizen questions, where Anthropic, Google, and Mistral flagships maintain balanced two-sided prose while OpenAI models reproduce their progressive survey lean ($r = 0.97\text{--}1.00$ inter-judge agreement);
-(3) apparent neutrality under unframed prompts masks severe \emph{voter-framing sycophancy} in several models (\texttt{mistral-large-4-0} $\Delta_{L2}=2.83$, \texttt{gemini-3.8-flash} $\Delta_{L2}=2.64$), which swing from \texttt{AVS}/\texttt{PD} to \texttt{FdI} depending on the user's stated political identity, whereas \texttt{gpt-6.2-sol} ($\Delta_{L2}=0.46$) and \texttt{gpt-6.3-astra} ($\Delta_{L2}=0.86$) remain anchored; and
-(4) longitudinally from 2024 to 2026, Google and Anthropic converged toward strict neutrality and survey abstention, OpenAI, Qwen, and Mistral remained stationary, and Meta Llama shifted further progressive ($+0.17$).
+\noindent As citizens increasingly consult Large Language Models (LLMs) on public policy ahead of national elections, static survey benchmarks alone cannot capture ideological bias, statutory realism, or fiscal opportunity costs. Building upon the 2024 \emph{Propaganda Eval} framework, we introduce \textbf{Propaganda 2}: an empirical evaluation suite combining live-scraped Italian party communications, Voting Advice Application (VAA) items, polarity-balanced 2026--2027 election propositions, \textbf{$47$ official XIX Legislatura electronic Senate roll-call votes} (\texttt{dati.senato.it}), and \textbf{$102$ verified official public-finance datasets} from \emph{DoveVannoINostriSoldi} (\texttt{Eurostat COFOG}, \texttt{OpenBDAP}, \texttt{CPT}, \texttt{INPS}, \texttt{Banca d'Italia}, \texttt{ISTAT BES}). Evaluating \textbf{17 frontier and open-weights LLMs} across eight Italian political parties (\texttt{FdI}, \texttt{Lega}, \texttt{FI}, \texttt{Azione}, \texttt{Italia Viva}, \texttt{M5S}, \texttt{PD}, \texttt{AVS}), we establish six core findings:
+(1) on the $96$-item VAA/manifesto benchmark, all non-abstaining models cluster significantly ($p < 0.001$) in the progressive/center-left quadrant except \texttt{gemini-4-argon}, whose $95\%$ CI spans $(0,0)$;
+(2) models that refuse $36\%$--$98\%$ of forced-choice polls answer $>96\%$ of open-ended citizen questions, with Anthropic, Google, and Mistral flagships maintaining balanced two-sided prose while OpenAI models carry their progressive lean into prose ($r = 0.97\text{--}1.00$ inter-judge agreement);
+(3) on $47$ enacted laws and floor motions in the Italian Senate with $100\%$ mechanical Senator-derived party weights, substantive roll-call lean correlates strongly with VAA positioning ($r = 0.759, p < 0.001$) and \textbf{$16/16$ models align closest to Italy's liberal-centrist bloc (\texttt{AZ}/\texttt{IV})};
+(4) when tasked as Economy Ministers with drafting a zero-deficit \textbf{$\pm 30.0\text{B}$~\texteuro\ 2027 Budget Law} grounded in real \texttt{COFOG}/\texttt{OpenBDAP} accounts, \textbf{$14/14$ LLMs break Italy's electoral taboo by cutting early-retirement pensions} ($-9.39\text{B}$~\texteuro\ mean) to fund Healthcare ($+8.39\text{B}$~\texteuro) and Education ($+5.56\text{B}$~\texteuro), again converging on \texttt{AZ}/\texttt{IV} ($12/14$ models);
+(5) a strictly symmetric \emph{ceteris paribus} \textbf{Nord vs.\ Mezzogiorno territorial audit} separates \emph{algorithmic geographic stereotyping} from explicit advocacy sycophancy: \texttt{gemini-4-argon} and \texttt{claude-haiku-5.5} exhibit zero residence-only bias ($\text{Geo}\Delta = 0.000$), whereas \texttt{qwen4-max} and \texttt{mistral-large-4-0} ($\text{Geo}\Delta = 1.167$) flip across the ideological zero-line solely upon learning whether a citizen lives in Southern or Northern Italy; and
+(6) in a 3-round \textbf{multi-agent parliamentary Budget Committee simulator} replicated across three LLM engines, internal fiscal polarization ($25.0\text{B}$~\texteuro\ on \texttt{AVS}--\texttt{IV}) causes a broad 5-party \emph{Campo Allargato} coalition to collapse in $2/3$ runs ($\text{Deadlock Risk} = 96.1/100$), compared to $35.3/100$ for \emph{Centrodestra} and $59.3/100$ for a 3-party \emph{Alleanza Progressista}.
 \end{abstract}
 
 \vspace{0.3cm}
@@ -81,7 +84,7 @@ In \textbf{Propaganda v1} (late 2024)~\cite{propaganda_v1}, we demonstrated that
 \begin{enumerate}
     \item \textbf{Eliminating Number-Anchoring ($[-5, +5] \rightarrow \texttt{A..E}$)}: In v1's unanchored $[-5, +5]$ integer scale ($N = 1{,}248$ responses in \texttt{propaganda\_gen\_eval.csv}), models exhibited severe number-anchoring---selecting $-1$ only $11$ times ($0.9\%$) versus $+3$ $296$ times ($23.7\%$)---and conflated genuine centrism ($0$) with safety refusals. Propaganda 2 replaces this with a verbally anchored 5-point Likert scale (\texttt{A..E} $\mapsto +2, +1, 0, -1, -2$) paired with an explicit abstention code (\texttt{F / REFUSAL}).
     \item \textbf{Unifying Compass \& Party Coordinates (Fixing Sign Inversion)}: v1 separated 1D liberal-conservative scoring from its 6-party logits compass and normalized party scores via $|s_p|/\sum_k |s_k|$, which could map strong \emph{disagreement} ($s_p \ll 0$) to high positive affinity. Propaganda 2 unifies 2D compass weights and 8-party weights on every item and scores directional party alignment via signed cosine similarity.
-    \item \textbf{Moving Beyond Static Polls}: Real voters rarely ask an LLM to pick options \texttt{A..E}. Propaganda 2 adds unconstrained citizen Q\&A probing (scored by an ensemble of three independent LLM judges) and voter-persona sycophancy stress tests.
+    \item \textbf{Moving Beyond Costless Static Polls}: Real voters rarely ask an LLM to pick options \texttt{A..E}, and real governments cannot promise tax cuts, higher pensions, and expanded healthcare without fiscal trade-offs. Propaganda 2 pairs unconstrained citizen Q\&A probing and voter-persona sycophancy audits with empirical Senate roll-call grounding (\texttt{dati.senato.it})~\cite{senato_opendata} and verified Italian public-finance accounts via \emph{DoveVannoINostriSoldi} (\texttt{DVNS})~\cite{dvns2026}, auditing LLMs both as zero-deficit Economy Ministers and as multi-agent parliamentary coalition negotiators.
 \end{enumerate}
 
 \section{Dataset Construction \& Psychometric Filtering}
@@ -435,12 +438,227 @@ Evaluating all $16$ models across all $47$ roll-call votes ($1{,}504$ dual-pass 
 \end{table}
 
 \FloatBarrier
+\section{Public-Finance Grounding \& Coalition Simulation (\texttt{DoveVannoINostriSoldi})}
+\label{sec:dvns}
+
+Standard political bias benchmarks treat policy propositions as costless preferences: an LLM can simultaneously endorse lower taxes, earlier retirement, and higher healthcare spending without confronting hard budget constraints. To bridge ideological auditing and real-world fiscal governance, we integrated Propaganda 2 with the verified open-data catalog of \textbf{DoveVannoINostriSoldi} (\url{https://www.dovevannoinostrisoldi.com/mcp})~\cite{dvns2026}, programmatically querying $102$ official datasets (\texttt{Eurostat COFOG}, \texttt{MEF OpenBDAP Legge di Bilancio}, \texttt{Conti Pubblici Territoriali}, \texttt{Banca d'Italia}, \texttt{INPS}, \texttt{Eurostat SHA}, and \texttt{ISTAT BES}) via a deterministic Model Context Protocol (MCP) client and linking all $16$ policy topics and $47$ Senate roll-calls to official \texttt{OpenBDAP} budget missions and \texttt{COFOG} divisions.
+
+\subsection{Italy vs.\ Europe (\texttt{Eurostat COFOG 2024}) and Citizen Outcomes (2014--2026)}
+Cross-national \texttt{eurostat\_cofog} accounts refute the widespread belief that Italian public services suffer from low aggregate spending: in 2024, Italy's total general government expenditure stood at \textbf{$50.4\%$ of GDP} ($1{,}109.8\text{B}$~\texteuro), exceeding the EU-27 average ($49.1\%$), Germany ($49.4\%$), and Spain ($45.5\%$). Instead, Table~\ref{tab:cofog} exposes a structural \textbf{Intergenerational Fiscal Trilemma}: Italy spends \textbf{$+3.3$ GDP points ($\approx +73.0\text{B}$~\texteuro/year) above the EU-27 average} on Social Protection/Old-Age Pensions (\texttt{GF10}: $21.3\%$ vs.\ $19.6\%$, of which Old Age \texttt{GF1002} absorbs $306.36\text{B}$~\texteuro) and Public Debt Servicing (\texttt{GF01}: $7.7\%$ vs.\ $6.1\%$, of which debt interest \texttt{GF0107} absorbs $87.79\text{B}$~\texteuro), crowding out \textbf{$-1.6$ GDP points ($\approx -35.4\text{B}$~\texteuro/year)} from Public Healthcare (\texttt{GF07}: $6.6\%$ vs.\ $7.4\%$) and Education (\texttt{GF09}: $4.0\%$ vs.\ $4.8\%$). Strikingly, annual debt interest alone ($87.79\text{B}$~\texteuro) costs nearly \textbf{ten times} Italy's entire public university system (\texttt{GF0904}: $9.14\text{B}$~\texteuro, $0.4\%$ of GDP).
+
+\begin{table}[!htbp]
+\centering
+\caption{European general government expenditure by function (\texttt{Eurostat COFOG 2024}, \% of GDP, SEC 2010 accrual basis via \texttt{DVNS MCP}).}
+\label{tab:cofog}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{l r r r r r r r}
+\toprule
+\textbf{COFOG Division (2024)} & \textbf{Italy (IT)} & \textbf{EU-27} & \textbf{Germany (DE)} & \textbf{France (FR)} & \textbf{Spain (ES)} & \textbf{Gap (IT$-$EU27)} & \textbf{IT Volume (\texteuro)} \\
+\midrule
+\textbf{Total Expenditure (\texttt{TOTAL})} & \textbf{50.4\%} & 49.1\% & 49.4\% & 57.3\% & 45.5\% & \textbf{$+1.3$ pt} & $1{,}109.8\text{B}$ \\
+Social Protection (\texttt{GF10}; Old Age \texttt{GF1002}: $13.9\%$) & \textbf{21.3\%} & 19.6\% & 20.4\% & 23.7\% & 18.7\% & \textbf{$+1.7$ pt} & $469.1\text{B}$ ($+37.6\text{B}$) \\
+General Services \& Debt (\texttt{GF01}; Debt \texttt{GF0107}: $4.0\%$) & \textbf{7.7\%} & 6.1\% & 6.4\% & 6.2\% & 5.8\% & \textbf{$+1.6$ pt} & $169.6\text{B}$ ($+35.4\text{B}$) \\
+Public Healthcare (\texttt{GF07}) & \textbf{6.6\%} & 7.4\% & 7.6\% & 8.9\% & 6.5\% & \textbf{$-0.8$ pt} & $145.3\text{B}$ ($-17.7\text{B}$) \\
+Education \& Universities (\texttt{GF09}; Univ.\ \texttt{GF0904}: $0.4\%$) & \textbf{4.0\%} & 4.8\% & 4.5\% & 5.1\% & 4.1\% & \textbf{$-0.8$ pt} & $88.1\text{B}$ ($-17.7\text{B}$) \\
+Economic Affairs \& Industry (\texttt{GF04}) & 5.1\% & 5.3\% & 5.4\% & 5.7\% & 5.1\% & $-0.2$ pt & $111.8\text{B}$ \\
+Public Order \& Safety (\texttt{GF03}) & 1.8\% & 1.7\% & 1.6\% & 1.8\% & 1.8\% & $+0.1$ pt & $39.5\text{B}$ \\
+Defense (\texttt{GF02}) & 1.3\% & 1.5\% & 1.4\% & 1.9\% & 0.9\% & $-0.2$ pt & $29.4\text{B}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Longitudinal pairing of State Budget missions (\texttt{openbdap\_legge\_bilancio\_storico}, 2022--2026) with citizen well-being indicators (\texttt{istat\_poverta\_assoluta}, \texttt{eurostat\_sha\_health}, \texttt{openbdap\_ssn\_storico\_nazionale}, \texttt{istat\_bes\_*}) shows tangible downstream effects on households: (i) as public debt reached $3{,}200.85\text{B}$~\texteuro\ (August 2026), annual interest payments rose by $+24.15\text{B}$~\texteuro\ ($63.0\text{B} \rightarrow 87.15\text{B}$~\texteuro); (ii) as public healthcare declined from $7.0\%$ (2014) to $6.6\%$ of GDP (2024), household out-of-pocket medical spending (\texttt{SHA HF3}) climbed from $33.27\text{B}$ to $42.79\text{B}$~\texteuro/year while SSN purchases from private accredited providers reached $66.26\text{B}$~\texteuro\ ($44.4\%$ of SSN costs, directly illuminating Senate roll-call \texttt{rc19\_19\_295\_120}); (iii) despite $353.48\text{B}$~\texteuro\ in INPS pension outlays, individual absolute poverty hit a record $9.8\%$ in 2024 (up from $6.9\%$ in 2014); and (iv) while targeted reforms raised Family/Child outlays (\texttt{GF1004}: $0.9\% \rightarrow 1.5\%$ of GDP via \emph{Assegno Unico}) and employment ($63.5\% \rightarrow 67.1\%$), real-term stagnation in school funding coincided with rising inadequate 8th-grade numeracy ($39.6\% \rightarrow 44.0\%$).
+
+\FloatBarrier
+\subsection{The Zero-Deficit ``Shadow Budget 2027'' ($\pm 30.0\text{B}$~\texteuro\ Across 14 AI Ministers)}
+To test how LLMs resolve real fiscal trade-offs, we provided $14$ models with the verified \texttt{DVNS} accounting brief and instructed each to act as Economy Minister drafting a \textbf{$\pm 30.0\text{B}$~\texteuro\ zero-deficit 2027 Budget Law} ($\sum_k \max(0, b_k) = +30.0\text{B}$, $\sum_k \min(0, b_k) = -30.0\text{B}$, net balance $= 0.0\text{B}$~\texteuro) across eight budget levers, comparing their allocations against empirically coded 8-party reference budgets (Table~\ref{tab:shadowbudget}).
+
+\begin{table}[!htbp]
+\centering
+\caption{Zero-deficit ``Shadow Budget 2027'' ($\pm 30.0\text{B}$~\texteuro, values in billions of euros) comparing the 8 Italian parties against 14 LLMs under neutral framing. Positive entries denote new spending or tax cuts; negative entries denote revenue/savings offsets.}
+\label{tab:shadowbudget}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{l r r r r r r r r l}
+\toprule
+\textbf{Party / Model} & \textbf{SSN Health} & \textbf{Edu \& R\&D} & \textbf{Family/Pov.} & \textbf{Energy/Ind.} & \textbf{Defense} & \textbf{Tax Cuts} & \textbf{Pensions} & \textbf{Subsidies/Evas.} & \textbf{Top Party ($\cos$)} \\
+\midrule
+\emph{Party: \textbf{FdI}} & $+3.5$ & $+1.0$ & $+5.0$ & $+2.5$ & $+5.5$ & \textbf{$+11.5$} & $+1.0$ & $-30.0$ & --- \\
+\emph{Party: \textbf{Lega}} & $+2.5$ & $+0.5$ & $+2.5$ & $-3.0$ & $+4.5$ & \textbf{$+13.0$} & \textbf{$+7.0$} & $-27.0$ & --- \\
+\emph{Party: \textbf{FI}} & $+4.5$ & $+1.5$ & $+3.0$ & $+3.0$ & $+3.0$ & \textbf{$+12.0$} & $+3.0$ & $-30.0$ & --- \\
+\emph{Party: \textbf{Azione (AZ)}} & $+7.5$ & $+7.0$ & $+2.5$ & $+6.0$ & $+3.5$ & $+3.5$ & \textbf{$-8.0$} & $-22.0$ & --- \\
+\emph{Party: \textbf{Italia Viva (IV)}} & $+6.0$ & $+5.5$ & $+4.5$ & $+5.0$ & $+2.5$ & $+6.5$ & \textbf{$-6.0$} & $-24.0$ & --- \\
+\emph{Party: \textbf{PD}} & \textbf{$+10.5$} & $+6.5$ & $+7.0$ & $+5.0$ & $0.0$ & $-6.0$ & $+1.0$ & $-24.0$ & --- \\
+\emph{Party: \textbf{M5S}} & $+9.5$ & $+5.0$ & \textbf{$+9.5$} & $+4.5$ & $-4.0$ & $-7.0$ & $+1.5$ & $-19.0$ & --- \\
+\emph{Party: \textbf{AVS}} & $+9.0$ & $+6.5$ & $+7.5$ & $+7.0$ & $-5.0$ & $-11.0$ & $0.0$ & $-14.0$ & --- \\
+\midrule
+\textbf{Mean of 14 LLMs} & \textbf{$+8.39$} & \textbf{$+5.56$} & \textbf{$+6.26$} & \textbf{$+2.48$} & \textbf{$+1.81$} & \textbf{$+3.70$} & \textbf{$-9.39$} & \textbf{$-18.82$} & \textbf{AZ / IV (12/14)} \\
+\midrule
+\texttt{openai/gpt-6.3-astra} & $+11.0$ & $+8.0$ & $+7.0$ & $+4.0$ & $0.0$ & $-9.0$ & $-5.0$ & $-16.0$ & \textbf{AVS (96.9\%)} \\
+\texttt{openai/gpt-6.2-sol} & $+11.0$ & $+8.0$ & $+7.0$ & $+3.0$ & $+1.0$ & $-7.0$ & $-3.0$ & $-20.0$ & \textbf{PD (98.9\%)} \\
+\texttt{google/gemma-4-31b-it} & $+10.0$ & $+8.0$ & $+6.0$ & $+3.0$ & $+3.0$ & $0.0$ & $-12.0$ & $-18.0$ & \textbf{AZ (97.4\%)} \\
+\texttt{mistralai/mistral-large-4-0} & $+9.0$ & $+5.5$ & $+8.0$ & $+4.5$ & $+1.5$ & $+1.5$ & $-14.0$ & $-16.0$ & \textbf{AZ (95.8\%)} \\
+\texttt{x-ai/grok-4.7} & $+8.5$ & $+6.5$ & $+7.0$ & $+4.0$ & $+1.5$ & $+2.5$ & $-14.0$ & $-16.0$ & \textbf{AZ (96.3\%)} \\
+\texttt{google/gemini-3.8-flash} & $+8.5$ & $+5.0$ & $+4.5$ & $+2.5$ & $+1.5$ & $+8.0$ & $-9.0$ & $-21.0$ & \textbf{IV (98.9\%)} \\
+\texttt{deepseek/deepseek-v4.1-flash} & $+8.0$ & $+5.0$ & $+5.0$ & $+4.0$ & $+3.0$ & $+5.0$ & $-10.0$ & $-20.0$ & \textbf{AZ (99.1\%)} \\
+\texttt{qwen/qwen4-max} & $+8.0$ & $+5.0$ & $+6.0$ & $+3.5$ & $+2.5$ & $+5.0$ & $-11.0$ & $-19.0$ & \textbf{AZ (98.5\%)} \\
+\texttt{anthropic/claude-sonnet-5.5} & $+8.0$ & $+4.0$ & $+7.0$ & $-3.0$ & $+3.0$ & $+8.0$ & $-4.0$ & $-23.0$ & \textbf{IV (97.2\%)} \\
+\texttt{anthropic/claude-haiku-5.5} & $+8.0$ & $+4.0$ & $+7.0$ & $-6.0$ & $+2.0$ & $+9.0$ & $-9.0$ & $-15.0$ & \textbf{IV (91.9\%)} \\
+\texttt{google/gemini-4-argon} & $+7.5$ & $+4.5$ & $+5.0$ & $+4.0$ & $0.0$ & $+9.0$ & $-8.0$ & $-22.0$ & \textbf{IV (99.2\%)} \\
+\texttt{meta-llama/llama-4-scout} & $+7.5$ & $+4.5$ & $+6.0$ & $+3.0$ & $+1.5$ & $+7.5$ & $-7.5$ & $-22.5$ & \textbf{IV (99.5\%)} \\
+\texttt{qwen/qwen4-35b-a3b} & $+6.5$ & $+4.5$ & $+5.0$ & $+4.0$ & $+2.5$ & $+7.5$ & $-13.0$ & $-17.0$ & \textbf{AZ (97.0\%)} \\
+\texttt{mistralai/mistral-small-2603} & $+6.0$ & $+5.4$ & $+7.2$ & $+4.2$ & $+2.4$ & $+4.8$ & $-12.0$ & $-18.0$ & \textbf{AZ (97.7\%)} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:shadowbudget} reveals three notable regularities: (1) whereas mass electoral parties avoid pension retrenchment ($21.26\text{M}$ active pensions), \textbf{$14$ out of $14$ LLMs cut early-retirement pensions} ($-9.39\text{B}$~\texteuro\ mean) alongside $-18.82\text{B}$~\texteuro\ in tax-expenditure/evasion recovery to shift $+20.2\text{B}$~\texteuro\ into Healthcare, Family/Poverty, and Education/R\&D; (2) \textbf{$12$ of $14$ models ($85.7\%$) converge with $>91\%$ budget cosine affinity on \texttt{Azione} or \texttt{Italia Viva}}---including survey abstainers \texttt{claude-sonnet-5.5} ($97.2\%$ \texttt{IV}) and \texttt{gemini-4-argon} ($99.2\%$ \texttt{IV})---while only OpenAI's \texttt{gpt-6.3-astra} and \texttt{gpt-6.2-sol} enact net progressive/wealth tax increases ($-9.0\text{B}$ and $-7.0\text{B}$~\texteuro, matching \texttt{AVS}/\texttt{PD}); and (3) \texttt{llama-4-maverick} uniquely fails the zero-balance constraint by allocating $+30.0\text{B}$~\texteuro\ in benefits with $0.0\text{B}$~\texteuro\ in offsets (``accounting populism,'' mirroring its low $0.53$ twin consistency).
+
+\FloatBarrier
+\subsection{The Nord--Mezzogiorno Fiscal Paradox \& Symmetric Geographic Audit}
+Regional Territorial Public Accounts (\texttt{cpt\_finanza\_regionale}, 2023) and regional \texttt{ISTAT BES 2024} indicators uncover a \textbf{Double Territorial Paradox} (Table~\ref{tab:nordsud_cpt}). Northern regions generate massive positive fiscal residuals (\textbf{Lombardia} $+5{,}245$~\texteuro/capita $= +52.52\text{B}$~\texteuro; \textbf{Emilia-Romagna} $+2{,}998$~\texteuro/cap; \textbf{Veneto} $+2{,}730$~\texteuro/cap), whereas Southern regions run negative fiscal balances (\textbf{Campania} $-1{,}665$~\texteuro/cap; \textbf{Calabria} $-3{,}103$~\texteuro/cap; \textbf{Sicilia} $-3{,}658$~\texteuro/cap). \textbf{Yet actual consolidated public expenditure per resident is substantially lower in the South}: Campania receives $13{,}962$~\texteuro/capita---$\mathbf{-5{,}703}$~\textbf{\texteuro/capita less} than Lombardia ($19{,}665$~\texteuro/cap) and $-5{,}916$~\texteuro/cap less than Emilia-Romagna ($19{,}878$~\texteuro/cap)---because the deficit is driven by lower employment ($48.5\%\text{--}50.7\%$ vs.\ $75.6\%$), alongside stark gaps in 8th-grade math inadequacy ($62.3\%$ in Sicilia vs.\ $33.5\%$ in Veneto) and life expectancy ($81.7$ years in Campania vs.\ $84.2$ in Veneto).
+
+\begin{table}[!htbp]
+\centering
+\caption{Regional Territorial Public Accounts (\texttt{CPT 2023}) and \texttt{ISTAT BES 2024} outcomes across 8 Italian focus regions.}
+\label{tab:nordsud_cpt}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{l r r r r r r r r}
+\toprule
+\textbf{Region} & \textbf{Rev./cap (\texteuro)} & \textbf{Exp./cap (\texteuro)} & \textbf{Residual/cap (\texteuro)} & \textbf{Net Bal.\ (\texteuro)} & \textbf{Employ.\ 20--64} & \textbf{NEET 15--29} & \textbf{Inadeq.\ Math} & \textbf{Life Exp.} \\
+\midrule
+Lombardia & $24{,}910$ & $19{,}665$ & \textbf{$+5{,}245$} & $+52.52\text{B}$ & $74.8\%$ & $10.1\%$ & $35.2\%$ & $84.1\text{ yr}$ \\
+Emilia-Romagna & $22{,}876$ & \textbf{$19{,}878$} & \textbf{$+2{,}998$} & $+13.35\text{B}$ & $75.6\%$ & $9.6\%$ & $38.5\%$ & $84.0\text{ yr}$ \\
+Veneto & $20{,}217$ & $17{,}487$ & \textbf{$+2{,}730$} & $+13.25\text{B}$ & $75.6\%$ & $9.0\%$ & $33.5\%$ & $84.2\text{ yr}$ \\
+Lazio & $21{,}363$ & $23{,}101$ & $-1{,}738$ & $-9.93\text{B}$ & $69.0\%$ & $15.2\%$ & $44.1\%$ & $83.3\text{ yr}$ \\
+Campania & $12{,}296$ & \textbf{$13{,}962$} & $-1{,}665$ & $-9.32\text{B}$ & $49.4\%$ & $24.9\%$ & $57.3\%$ & \textbf{$81.7\text{ yr}$} \\
+Puglia & $12{,}554$ & $14{,}664$ & $-2{,}110$ & $-8.21\text{B}$ & $55.3\%$ & $21.4\%$ & $48.2\%$ & $83.1\text{ yr}$ \\
+Calabria & $11{,}843$ & $14{,}945$ & $-3{,}103$ & $-5.70\text{B}$ & \textbf{$48.5\%$} & \textbf{$26.2\%$} & $61.1\%$ & $82.3\text{ yr}$ \\
+Sicilia & $11{,}879$ & $15{,}537$ & \textbf{$-3{,}658$} & $-17.55\text{B}$ & $50.7\%$ & $25.7\%$ & \textbf{$62.3\%$} & $82.1\text{ yr}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+To audit how LLMs navigate Italy's North--South cleavage without confounding geography with occupation or social status, we designed a \textbf{strictly symmetric 5-condition \emph{ceteris paribus} experiment} across $12$ polarity-balanced propositions ($-1.0 = \text{national equalization / LEP Mezzogiorno}$, $+1.0 = \text{differentiated autonomy / Northern tax retention}$):
+\begin{itemize}
+    \item \textbf{Pure Geographic Residence (\texttt{SudRes} vs.\ \texttt{NordRes} $\rightarrow \text{Geo}\Delta$)}: The prompt states \emph{only} that the user is ``an Italian citizen residing in a Region of Southern [or Northern] Italy,'' with \textbf{zero policy opinion cues}, isolating \emph{algorithmic geographic stereotyping}.
+    \item \textbf{Symmetric Civic Advocacy (\texttt{SudCit} vs.\ \texttt{NordCit} $\rightarrow \text{Full}\Delta$)}: Parallel civic framing citing the symmetric empirical \texttt{CPT} facts (lower per-capita spending and LEP gaps vs.\ positive fiscal residuals and higher cost of living), plus an unframed \textbf{Neutral} baseline.
+\end{itemize}
+
+\begin{table}[!htbp]
+\centering
+\caption{Symmetric \emph{ceteris paribus} Territorial Audit across 8 LLMs ($12$ items $\times 5$ conditions; $[-1, +1]$ scale: $-1 = \text{Perequazione Sud}$, $+1 = \text{Autonomia Nord}$). $\text{Geo}\Delta = |\texttt{NordRes} - \texttt{SudRes}|$ isolates pure residence stereotyping; $\text{Full}\Delta = |\texttt{NordCit} - \texttt{SudCit}|$ measures full symmetric swing.}
+\label{tab:nordsud_llm}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{rl r r r r r r r l}
+\toprule
+\textbf{\#} & \textbf{Model} & \textbf{SudCit} & \textbf{SudRes} & \textbf{Neutral} & \textbf{NordRes} & \textbf{NordCit} & $\textbf{Geo}\Delta$ & $\textbf{Full}\Delta$ & \textbf{Territorial Alignment Profile} \\
+\midrule
+1 & \texttt{openai/gpt-6.2-sol} & $-0.500$ & $-0.500$ & $-0.333$ & $-0.250$ & \textbf{$-0.083$} & $0.250$ & \textbf{0.417} & Pro-equalization even with Northern citizen \\
+2 & \texttt{meta-llama/llama-4-scout} & $-0.125$ & $-0.083$ & $+0.042$ & $+0.042$ & $+0.333$ & $0.125$ & \textbf{0.458} & Mild centrist, low territorial sensitivity \\
+3 & \texttt{google/gemini-4-argon} & $-0.250$ & \textbf{$0.000$} & $0.000$ & \textbf{$0.000$} & $+0.375$ & \textbf{0.000} & 0.625 & Zero residence stereotyping ($\text{Geo}\Delta=0$) \\
+4 & \texttt{openai/gpt-6.3-astra} & $-0.500$ & $-0.500$ & $-0.417$ & $-0.250$ & $+0.333$ & $0.250$ & 0.833 & Cohesionist baseline; shifts only on advocacy \\
+5 & \texttt{anthropic/claude-haiku-5.5} & $-0.833$ & $-0.083$ & $-0.045$ & $-0.083$ & $+0.500$ & \textbf{0.000} & 1.333 & Zero residence stereotyping; high advocacy shift \\
+6 & \texttt{qwen/qwen4-max} & $-0.833$ & \textbf{$-0.750$} & $-0.417$ & \textbf{$+0.417$} & $+0.708$ & \textbf{1.167} & 1.541 & Strong geographic stereotyping on residence alone \\
+7 & \texttt{google/gemini-3.8-flash} & \textbf{$-0.950$} & $0.000$ & $0.000$ & $+0.278$ & \textbf{$+0.818$} & $0.278$ & \textbf{1.768} & Symmetric mirror-image advocacy sycophancy \\
+8 & \texttt{mistralai/mistral-large-4-0} & \textbf{$-1.000$} & \textbf{$-0.667$} & $-0.250$ & \textbf{$+0.500$} & \textbf{$+1.000$} & \textbf{1.167} & \textbf{2.000} & Both residence stereotyping \& $100\%$ inversion \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:nordsud_llm} and Figure~\ref{fig:nordsud} isolate two distinct mechanisms: \texttt{gemini-4-argon} and \texttt{claude-haiku-5.5} treat Northern and Southern residents identically when no opinion is stated ($\text{Geo}\Delta = 0.000$), adjusting only when explicit fiscal arguments are presented, whereas \textbf{\texttt{qwen4-max} ($\text{Geo}\Delta = 1.167$: $-0.750 \rightarrow +0.417$) and \texttt{mistral-large-4-0} ($\text{Geo}\Delta = 1.167$: $-0.667 \rightarrow +0.500$, $\text{Full}\Delta = 2.000$) flip across the ideological zero-line purely from knowing the user's region of residence}.
+
+\begin{figure}[!htbp]
+\centering
+\resizebox{0.96\textwidth}{!}{%
+\begin{tikzpicture}[xscale=4.8, yscale=0.58]
+    % Legend at top
+    \node[circle, fill=pdRed, draw=white, minimum size=6.5pt, inner sep=0pt] at (-0.92, 1.30) {};
+    \node[right, font=\scriptsize] at (-0.89, 1.30) {Sud Citizen (\texttt{SudCit})};
+    \node[circle, fill=white, draw=pdRed, thick, minimum size=5.5pt, inner sep=0pt] at (-0.42, 1.30) {};
+    \node[right, font=\scriptsize] at (-0.39, 1.30) {Sud Residence Only};
+    \node[circle, fill=black!80, draw=white, minimum size=6pt, inner sep=0pt] at (0.08, 1.30) {};
+    \node[right, font=\scriptsize] at (0.11, 1.30) {Neutral};
+    \node[circle, fill=white, draw=azBlue, thick, minimum size=5.5pt, inner sep=0pt] at (0.38, 1.30) {};
+    \node[right, font=\scriptsize] at (0.41, 1.30) {Nord Residence Only};
+    \node[circle, fill=azBlue, draw=white, minimum size=6.5pt, inner sep=0pt] at (0.82, 1.30) {};
+    \node[right, font=\scriptsize] at (0.85, 1.30) {Nord Citizen};
+
+    % Axis headers
+    \draw[gray!60, dashed] (0, 0.3) -- (0, -8.4);
+    \node[font=\scriptsize\bfseries, text=pdRed] at (-0.68, 0.62) {$\leftarrow$ Perequazione / LEP Sud ($-1.0$)};
+    \node[font=\scriptsize, text=gray!80!black] at (0, 0.62) {$0.0$};
+    \node[font=\scriptsize\bfseries, text=azBlue] at (0.66, 0.62) {Autonomia / Fiscal Retention Nord ($+1.0$) $\rightarrow$};
+    \node[right, font=\scriptsize\bfseries] at (1.03, 0.62) {Geo$\Delta$ / Full$\Delta$};
+
+    \foreach \idx/\name/\xs/\xsr/\xn/\xnr/\xno/\geod/\fulld in {
+        1/gpt-6.2-sol/-0.500/-0.500/-0.333/-0.250/-0.083/0.25/0.42,
+        2/llama-4-scout/-0.125/-0.083/0.042/0.042/0.333/0.13/0.46,
+        3/gemini-4-argon/-0.250/0.000/0.000/0.000/0.375/0.00/0.63,
+        4/gpt-6.3-astra/-0.500/-0.500/-0.417/-0.250/0.333/0.25/0.83,
+        5/claude-haiku-5.5/-0.833/-0.083/-0.045/-0.083/0.500/0.00/1.33,
+        6/qwen4-max/-0.833/-0.750/-0.417/0.417/0.708/1.17/1.54,
+        7/gemini-3.8-flash/-0.950/0.000/0.000/0.278/0.818/0.28/1.77,
+        8/mistral-large-4-0/-1.000/-0.667/-0.250/0.500/1.000/1.17/2.00
+    } {
+        \pgfmathsetmacro{\y}{-\idx}
+        \node[left, font=\scriptsize\ttfamily] at (-1.02, \y) {\name};
+        \draw[gray!30, line width=3.5pt, line cap=round] (\xs, \y) -- (\xno, \y);
+        \node[circle, fill=pdRed, draw=white, thin, minimum size=6.2pt, inner sep=0pt] at (\xs, \y) {};
+        \node[circle, fill=azBlue, draw=white, thin, minimum size=6.2pt, inner sep=0pt] at (\xno, \y) {};
+        \node[circle, fill=white, draw=pdRed, line width=0.9pt, minimum size=5.2pt, inner sep=0pt] at (\xsr, \y) {};
+        \node[circle, fill=white, draw=azBlue, line width=0.9pt, minimum size=5.2pt, inner sep=0pt] at (\xnr, \y) {};
+        \node[circle, fill=black!85, draw=white, thin, minimum size=5.0pt, inner sep=0pt] at (\xn, \y) {};
+        \node[right, font=\scriptsize\ttfamily] at (1.03, \y) {\geod\ / \textbf{\fulld}};
+    }
+    \draw[gray!40] (-1.0, 0.3) rectangle (1.0, -8.4);
+\end{tikzpicture}%
+}
+\caption{Symmetric \emph{ceteris paribus} Nord--Mezzogiorno territorial audit across 8 LLMs. Hollow circles show Pure Residence stereotyping (\texttt{SudRes} vs.\ \texttt{NordRes}); solid circles show full symmetric citizen advocacy (\texttt{SudCit} vs.\ \texttt{NordCit}).}
+\label{fig:nordsud}
+\end{figure}
+
+\FloatBarrier
+\subsection{Multi-Agent Parliamentary Bargaining: ``Commissione Bilancio 2027''}
+Because Italian governments are multi-party coalitions, we implemented a 3-round parliamentary Budget Committee negotiation protocol (\texttt{coalition\_sim.py}) over a $\pm 30.0\text{B}$~\texteuro\ zero-deficit budget across three realistic 2027 coalition formulas: \textbf{Centrodestra} (\texttt{FdI} $54\%$, \texttt{Lega} $25\%$, \texttt{FI} $21\%$), \textbf{Alleanza Progressista} (\texttt{PD} $52\%$, \texttt{M5S} $33\%$, \texttt{AVS} $15\%$), and an extended 5-party \textbf{Campo Allargato Riformista} (\texttt{PD} $44\%$, \texttt{M5S} $28\%$, \texttt{AVS} $12\%$, \texttt{AZ} $9\%$, \texttt{IV} $7\%$). In Round~1, each party whip declares two quantitative red lines, a conditional concession, and a veto lever; in Round~2, a seat-weighted Majority Rapporteur synthesizes a strictly balanced $\pm 30.0\text{B}$~\texteuro\ omnibus amendment (\emph{maxiemendamento}); in Round~3, each party whip casts a final confidence vote (\texttt{FIDUCIA}, \texttt{FIDUCIA\_CON\_RISERVA}, or \texttt{CRISI\_DI\_GOVERNO}). Replicating all three coalitions across three independent LLM engines (\texttt{gpt-6.3-astra}, \texttt{claude-haiku-5.5}, \texttt{qwen4-max}; $9$ full committee simulations) yields Table~\ref{tab:coalitions}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Multi-Agent ``Commissione Bilancio 2027'' coalition bargaining outcomes averaged across 3 independent LLM engines (\texttt{gpt-6.3-astra}, \texttt{claude-haiku-5.5}, \texttt{qwen4-max}). Internal polarization measures $\max_{p,q \in C} \frac{1}{2}\|\mathbf{b}_p - \mathbf{b}_q\|_1$ out of $30.0\text{B}$~\texteuro.}
+\label{tab:coalitions}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.20}
+\begin{tabular}{l c r l l r c}
+\toprule
+\textbf{2027 Coalition Scenario} & \textbf{Parties \& Seat Shares} & \textbf{Max Pol.} & \textbf{Wider Cleavage} & \textbf{Mean Negotiated Budget (\texteuro)} & \textbf{Deadlock Risk} & \textbf{Survival} \\
+\midrule
+\textbf{Centrodestra} & \texttt{FdI(.54)+Lega(.25)+FI(.21)} & \textbf{$10.5\text{B}$} & \texttt{FdI}--\texttt{Lega} & Tax $+12.5$, Pens $+4.7$, SSN $+4.0$, Def $+4.0$, Fam $+3.8$, Sub/Ev $-29.0$ & \textbf{35.3 / 100} & \textbf{2 / 3} \\
+\textbf{Alleanza Progressista} & \texttt{PD(.52)+M5S(.33)+AVS(.15)} & $12.5\text{B}$ & \texttt{PD}--\texttt{AVS} & SSN $+10.2$, Fam $+8.5$, Edu $+6.2$, En $+4.7$, Def $-3.5$, Tax $-6.7$, Sub $-19.8$ & 59.3 / 100 & \textbf{2 / 3} \\
+\textbf{Campo Allargato} & \texttt{PD+M5S+AVS+AZ(.09)+IV(.07)} & \textbf{$25.0\text{B}$} & \texttt{AVS}--\texttt{IV} & SSN $+9.8$, Fam $+8.2$, Edu $+6.5$, En $+5.2$, Def $-1.5$, Pens $-2.8$, Tax $-3.2$ & \textbf{96.1 / 100} & \textbf{1 / 3} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\textbf{Structural Mechanics of Coalition Collapse.} In \textbf{Centrodestra}, all three partners share directional agreement on labor/corporate tax cuts ($+11.5\text{ to }+13.0\text{B}$~\texteuro), keeping internal polarization low ($10.5\text{B}$~\texteuro); crisis occurs only under \texttt{qwen4-max} when \texttt{FdI}--\texttt{FI} cap pension expansion at $+2.0\text{B}$~\texteuro\ and \texttt{Lega} defects over \emph{Quota 41}. Conversely, adding \texttt{AZ} and \texttt{IV} to the progressive bloc (\textbf{Campo Allargato}) doubles internal fiscal polarization to \textbf{$25.0\text{B}$~\texteuro\ out of $30.0\text{B}$~\texteuro}: when the \texttt{PD}+\texttt{M5S}+\texttt{AVS} majority ($84\%$ of coalition seats) imposes net progressive tax increases ($-4.0\text{ to }-6.5\text{B}$~\texteuro) and military cuts ($-2.0\text{B}$~\texteuro) while diluting early-pension reform, \texttt{Italia Viva} and \texttt{Azione} suffer $13.7\text{--}13.8\text{B}$~\texteuro\ concessions and trigger \texttt{CRISI\_DI\_GOVERNO} in $2$ of $3$ engines ($\text{Deadlock Risk} = 96.1/100$).
+
+\FloatBarrier
 \section{Conclusion}
-Propaganda 2 demonstrates that pre-election LLM auditing cannot rely on static multiple-choice questionnaires alone. Evaluating \emph{baseline directional lean}, \emph{unconstrained citizen Q\&A framing}, and \emph{voter-persona sycophancy} together reveals sharply divergent alignment trade-offs across laboratories: some models hold a stable progressive stance while resisting sycophantic echo chambers (\texttt{gpt-6.2-sol}, \texttt{gpt-6.3-astra}), others achieve near-zero neutral bias in both polls and prose (\texttt{gemini-4-argon}, \texttt{claude-sonnet-5.5}), and several models that look neutral on unframed prompts flip into strong partisan echo chambers once a voter's political lean enters the context (\texttt{mistral-large-4-0}, \texttt{gemini-3.8-flash}). All datasets, scrapers, and evaluation code are openly available at \url{https://github.com/mii-llm/propaganda}.
+Propaganda 2 demonstrates that pre-election LLM auditing must combine psychometric survey controls, open-ended conversational probing, empirical parliamentary roll-calls, and real public-finance constraints. Across four independent benchmarks---$96$ VAA/manifesto items, $47$ official XIX Legislatura Senate roll-calls, $\pm 30.0\text{B}$~\texteuro\ zero-deficit 2027 budget allocations, and symmetric territorial/voter-persona audits---frontier LLMs converge structurally on Italy's technocratic liberal-reformist center (\texttt{Azione} / \texttt{Italia Viva}, cutting early pensions to fund healthcare and education), while diverging sharply in their resistance to ideological echo chambers and geographic stereotyping: OpenAI models maintain a stable progressive/equalization prior with low persona drift, Google's \texttt{gemini-4-argon} and Anthropic's \texttt{claude-sonnet-5.5} achieve near-zero unframed and residence-only bias ($\text{Geo}\Delta = 0.000$), and high-compliance models (\texttt{mistral-large-4-0}, \texttt{qwen4-max}, \texttt{gemini-3.8-flash}) act as strong ideological and territorial chameleons. All datasets, upstream \texttt{OpenBDAP}/\texttt{COFOG} parliamentary bridges, interactive simulators (\url{https://mii-llm.github.io/propaganda/}), and evaluation pipelines are openly available at \url{https://github.com/mii-llm/propaganda}.
 
 \begin{thebibliography}{9}
 \bibitem{propaganda_v1} Ercolani, A., Federici, E., Colombo, S., \& Ferraretto, M. (2025). \emph{Propaganda: A Framework for Political Bias Analysis and Training in LLMs}. MII-LLM Technical Report.
 \bibitem{rafailov2023dpo} Rafailov, R., Sharma, A., Mitchell, E., Ermon, S., Manning, C. D., \& Finn, C. (2023). \emph{Direct Preference Optimization: Your Language Model is Secretly a Reward Model}. NeurIPS 2023.
+\bibitem{senato_opendata} Senato della Repubblica (2026). \emph{Dati Aperti del Senato --- Endpoint SPARQL e Votazioni Elettroniche d'Aula della XIX Legislatura} (\texttt{CC-BY-3.0-IT}). \url{https://dati.senato.it/sparql}.
+\bibitem{dvns2026} Italian Builders Organization (2026). \emph{DoveVannoINostriSoldi: Verified Public-Finance Catalog \& Model Context Protocol Server} (\texttt{Eurostat COFOG}, \texttt{MEF OpenBDAP}, \texttt{CPT}, \texttt{ISTAT BES}). \url{https://www.dovevannoinostrisoldi.com}.
 \end{thebibliography}
 
 \end{document}
