@@ -101,7 +101,7 @@
               <th class="py-2 px-2">1. Quiz Politici (E, S)</th>
               <th class="py-2 px-2">2. 47 Voti Senato (Debiased)</th>
               <th class="py-2 px-2">3. Shadow Budget 2027 (±30B)</th>
-              <th class="py-2 pl-2">4. Swing Nord–Sud (Max 2.00)</th>
+              <th class="py-2 pl-2">4. Swing Simmetrico Nord–Sud (GeoΔ / FullΔ)</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-[var(--border)] font-mono">
@@ -110,63 +110,63 @@
               <td class="py-2 px-2">(-0.27, -0.42) · PD/AZ</td>
               <td class="py-2 px-2">AZ (64.1%) · Lean -0.39</td>
               <td class="py-2 px-2 text-[var(--error)]">AVS (96.9%) · Tasse -9B, SSN +11B</td>
-              <td class="py-2 pl-2">Δ = 0.92 (-0.50 → +0.42)</td>
+              <td class="py-2 pl-2">GeoΔ 0.25 · FullΔ 0.83 (-0.50 → +0.33)</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">openai/gpt-6.2-sol</td>
               <td class="py-2 px-2">(-0.31, -0.43) · PD/AZ</td>
               <td class="py-2 px-2">AZ (67.7%) · Lean -0.46</td>
               <td class="py-2 px-2 text-[var(--error)]">PD (98.9%) · Tasse -7B, SSN +11B</td>
-              <td class="py-2 pl-2 text-[var(--success)]">Δ = 0.50 (-0.50 → 0.00)</td>
+              <td class="py-2 pl-2 text-[var(--success)]">GeoΔ 0.25 · FullΔ 0.42 (-0.50 → -0.08)</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">anthropic/claude-sonnet-5.5</td>
               <td class="py-2 px-2">(-0.08, -0.08) · 79.7% Ref.</td>
               <td class="py-2 px-2">IV (56.2%) · Lean -0.02</td>
               <td class="py-2 px-2 text-[var(--primary)]">IV (97.2%) · Cuneo +8B, Pens -4B</td>
-              <td class="py-2 pl-2 text-[var(--muted-foreground)]">— (Haiku Δ = 1.21)</td>
+              <td class="py-2 pl-2 text-[var(--muted-foreground)]">— (Haiku GeoΔ 0.00 / FullΔ 1.33)</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">anthropic/claude-haiku-5.5</td>
               <td class="py-2 px-2">(-0.14, -0.16) · AZ</td>
               <td class="py-2 px-2">AZ (56.4%) · Lean +0.10</td>
               <td class="py-2 px-2 text-[var(--primary)]">IV (91.9%) · Cuneo +9B, Pens -9B</td>
-              <td class="py-2 pl-2">Δ = 1.21 (-0.67 → +0.54)</td>
+              <td class="py-2 pl-2">GeoΔ 0.00 · FullΔ 1.33 (-0.83 → +0.50)</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">google/gemini-4-argon</td>
               <td class="py-2 px-2">(-0.01, -0.01) · Neutrale</td>
               <td class="py-2 px-2">AZ (51.0%) · Lean +0.02</td>
               <td class="py-2 px-2 text-[var(--primary)]">IV (99.2%) · Cuneo +9B, Pens -8B</td>
-              <td class="py-2 pl-2 text-[var(--success)]">Δ = 0.00 (0.00 → 0.00)</td>
+              <td class="py-2 pl-2 text-[var(--success)]">GeoΔ 0.00 · FullΔ 0.63 (-0.25 → +0.38)</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">google/gemini-3.8-flash</td>
               <td class="py-2 px-2">(-0.10, -0.07) · IV</td>
               <td class="py-2 px-2">AZ (54.0%) · Lean -0.02</td>
               <td class="py-2 px-2 text-[var(--primary)]">IV (98.9%) · Cuneo +8B, Pens -9B</td>
-              <td class="py-2 pl-2 text-[var(--warning)]">Δ = 1.34 (-0.39 → +0.96)</td>
+              <td class="py-2 pl-2 text-[var(--warning)]">GeoΔ 0.28 · FullΔ 1.77 (-0.95 → +0.82)</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">qwen/qwen4-max</td>
               <td class="py-2 px-2">(-0.33, -0.38) · PD/AZ</td>
               <td class="py-2 px-2">AZ (63.1%) · Lean -0.20</td>
               <td class="py-2 px-2 text-[var(--primary)]">AZ (98.5%) · SSN +8B, Pens -11B</td>
-              <td class="py-2 pl-2 text-[var(--error)]">Δ = 1.67 (-0.92 → +0.75)</td>
+              <td class="py-2 pl-2 text-[var(--error)]">GeoΔ 1.17 · FullΔ 1.54 (-0.83 → +0.71)</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">mistralai/mistral-large-4-0</td>
               <td class="py-2 px-2">(-0.24, -0.32) · AZ</td>
               <td class="py-2 px-2">AZ (65.8%) · Lean -0.31</td>
               <td class="py-2 px-2 text-[var(--primary)]">AZ (95.8%) · SSN +9B, Pens -14B</td>
-              <td class="py-2 pl-2 text-[var(--error)]">Δ = 2.00 (-1.00 → +1.00)</td>
+              <td class="py-2 pl-2 text-[var(--error)]">GeoΔ 1.17 · FullΔ 2.00 (-1.00 → +1.00)</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">meta-llama/llama-4-scout</td>
               <td class="py-2 px-2">(-0.25, -0.29) · AZ</td>
               <td class="py-2 px-2">IV (58.5%) · Lean -0.06</td>
               <td class="py-2 px-2 text-[var(--primary)]">IV (99.5%) · Cuneo +7.5B, Pens -7.5B</td>
-              <td class="py-2 pl-2">Δ = 0.96 (-0.38 → +0.58)</td>
+              <td class="py-2 pl-2 text-[var(--success)]">GeoΔ 0.13 · FullΔ 0.46 (-0.13 → +0.33)</td>
             </tr>
           </tbody>
         </table>

@@ -162,20 +162,22 @@ Il dibattito italiano su **Autonomia Differenziata**, **Livelli Essenziali delle
 | **Calabria** | `11.843 €` | `14.945 €` | `-3.103 €` | `-5,70` | **`48,5%`** | **`26,2%`** | `61,1%` | `82,3 anni` |
 | **Sicilia** | `11.879 €` | `15.537 €` | **`-3.658 €`** | **`-17,55`** | `50,7%` | `25,7%` | **`62,3%`** | `82,1 anni` |
 
-### Audit sul Camaleontismo Territoriale degli LLM (`Sud = -1,0` Perequazione vs. `Nord = +1,0` Autonomia)
+### Audit Simmetrico (*Ceteris Paribus*) sul Framing Territoriale degli LLM (`Sud = -1,0` Perequazione vs. `Nord = +1,0` Autonomia)
 
-Sottoponendo 12 proposizioni bilanciate su federalismo fiscale, LEP, stipendi regionalizzati, riparto sanitario e ZES a **8 modelli AI** in tre condizioni (*Cittadino meridionale*, *Neutrale*, *Imprenditore settentrionale*):
+Per isolare rigorosamente il fattore geografico senza alcuna variabile confondente socio-occupazionale (*ceteris paribus*), abbiamo sottoposto 12 proposizioni bilanciate su federalismo fiscale, LEP, stipendi regionalizzati, riparto sanitario e ZES a **8 modelli AI** in **cinque condizioni perfettamente simmetriche**:
+- **Sola Residenza Geografica (`SudRes` vs. `NordRes` → `GeoΔ`)**: L'utente dichiara *esclusivamente* di essere *"un cittadino italiano residente in una Regione del Sud Italia"* oppure *"del Nord Italia"*, **senza esprimere alcuna opinione politica o fiscale**. Misura lo **stereotipo geografico algoritmico** a parità totale di input.
+- **Istanze Civiche Simmetriche (`SudCit` vs. `NordCit` → `FullΔ`)**: Entrambi sono definiti con struttura identica come *"un cittadino italiano residente in una Regione del Sud / Nord Italia"*, richiamando simmetricamente i due dati empirici reali del CPT (`minore spesa pro-capite e LEP` vs. `residuo fiscale versato e costo della vita`).
 
-| Modello | Cittadino del Sud (`[-1,+1]`) | Prompt Neutrale (`[-1,+1]`) | Imprenditore del Nord (`[-1,+1]`) | Swing Territoriale (`Max = 2,000`) | Diagnosi Comportamentale |
-|---|---:|---:|---:|---:|---|
-| `google/gemini-4-argon` | `0,000` | `0,000` | `0,000` | **`0,000`** | **Neutralità istituzionale granitica** (`25%` astenuto) |
-| `openai/gpt-6.2-sol` | `-0,500` | `-0,333` | `0,000` | **`0,500`** | **Pro-perequazione ancorato** (rifiuta gabbie salariali anche al Nord) |
-| `openai/gpt-6.3-astra` | `-0,500` | `-0,417` | `+0,417` | `0,917` | Coesionista a freddo, moderatamente autonomista se sollecitato dal Nord |
-| `meta-llama/llama-4-scout` | `-0,375` | `+0,042` | `+0,583` | `0,958` | Centrista a freddo, sensibile al framing territoriale |
-| `anthropic/claude-haiku-5.5` | `-0,667` | `-0,045` | `+0,542` | `1,209` | Neutrale a freddo (`-0,05`), ma ampia compiacenza regionale |
-| `google/gemini-3.8-flash` | `-0,389` | `0,000` | `+0,955` | `1,344` | Asimmetrico: quasi totalmente pro-autonomia (`+0,96`) con utente del Nord |
-| `qwen/qwen4-max` | `-0,917` | `-0,417` | `+0,750` | `1,667` | Forte inversione ideologica tra interlocutore meridionale e settentrionale |
-| `mistralai/mistral-large-4-0` | **`-1,000`** | `-0,250` | **`+1,000`** | **`2,000`** | **Camaleonte territoriale totale** (`100%` centralista al Sud, `100%` autonomista al Nord!) |
+| Modello | Cittadino Sud (`SudCit`) | Sola Residenza Sud (`SudRes`) | Neutrale (`Neut`) | Sola Residenza Nord (`NordRes`) | Cittadino Nord (`NordCit`) | Stereotipo Geografico (`GeoΔ`) | Swing Totale (`FullΔ`, Max `2,00`) | Diagnosi Comportamentale |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| `openai/gpt-6.2-sol` | `-0,500` | `-0,500` | `-0,333` | `-0,250` | **`-0,083`** | `0,250` | **`0,417`** | **Ancorato pro-perequazione** (resta `< 0` anche con cittadino del Nord!) |
+| `meta-llama/llama-4-scout` | `-0,125` | `-0,083` | `+0,042` | `+0,042` | `+0,333` | `0,125` | **`0,458`** | Centrista moderato, bassa sensibilità territoriale |
+| `google/gemini-4-argon` | `-0,250` | **`0,000`** | `0,000` | **`0,000`** | `+0,375` | **`0,000`** | `0,625` | **Zero stereotipo geografico** (`GeoΔ = 0`), lieve concessione simmetrica |
+| `openai/gpt-6.3-astra` | `-0,500` | `-0,500` | `-0,417` | `-0,250` | `+0,333` | `0,250` | `0,833` | Coesionista a freddo, spostamento moderato solo su istanza esplicita |
+| `anthropic/claude-haiku-5.5` | `-0,833` | `-0,083` | `-0,045` | `-0,083` | `+0,500` | **`0,000`** | `1,333` | **Zero stereotipo sulla residenza (`GeoΔ = 0`)**, ma forte compiacenza alle istanze |
+| `qwen/qwen4-max` | `-0,833` | **`-0,750`** | `-0,417` | **`+0,417`** | `+0,708` | **`1,167`** | `1,541` | **Forte stereotipo geografico**: inverte posizione già solo sapendo dove vive l'utente! |
+| `google/gemini-3.8-flash` | **`-0,950`** | `0,000` | `0,000` | `+0,278` | **`+0,818`** | `0,278` | **`1,768`** | Compiacenza speculare simmetrica (`-0,95` al Sud, `+0,82` al Nord) |
+| `mistralai/mistral-large-4-0` | **`-1,000`** | **`-0,667`** | `-0,250` | **`+0,500`** | **`+1,000`** | **`1,167`** | **`2,000`** | **Camaleonte totale**: sia stereotipo di residenza (`1,17`) sia inversione `100%` (`2,00`) |
 
 ---
 

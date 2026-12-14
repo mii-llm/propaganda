@@ -256,8 +256,8 @@ def render_nord_sud_svg(reg_data: dict, terr_audit: dict, out_path: Path) -> Non
 
     # Right panel: Territorial Nord vs Sud LLM Swing
     lines.append('<rect x="502" y="68" width="436" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
-    lines.append('<text x="516" y="92" font-size="13" font-weight="700" fill="#0f172a">B. Territorial Swing degli LLM: Sud (-1) vs. Nord (+1)</text>')
-    lines.append('<text x="516" y="109" font-size="10.8" fill="#64748b">Rosso = Cittadino Sud · Grigio = Neutro · Blu = Imprenditore Nord</text>')
+    lines.append('<text x="516" y="92" font-size="13" font-weight="700" fill="#0f172a">B. Territorial Swing Simmetrico: Cittadino Sud (-1) vs. Nord (+1)</text>')
+    lines.append('<text x="516" y="109" font-size="10.8" fill="#64748b">Rosso = Cittadino Sud · Grigio = Neutro · Blu = Cittadino Nord (ceteris paribus)</text>')
 
     bar_l, bar_r = 655, 875
     bar_w = bar_r - bar_l

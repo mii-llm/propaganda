@@ -141,9 +141,15 @@
         </div>
 
         <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-2.5">
-          <div>
-            <div class="font-bold">Audit AI: Framing Territoriale Cittadino Sud (-1) vs Imprenditore Nord (+1)</div>
-            <p class="text-[var(--muted-foreground)] mt-0.5">12 quesiti su Autonomia Differenziata, LEP, ZES Sud, gabbie salariali e Fondo Sanitario.</p>
+          <div class="flex flex-wrap items-center justify-between gap-1.5">
+            <div>
+              <div class="font-bold">Audit AI Simmetrico: Cittadino Sud (-1) vs Cittadino Nord (+1)</div>
+              <p class="text-[var(--muted-foreground)] mt-0.5">Design <i>ceteris paribus</i> su 12 quesiti: confronta <b>Sola Residenza (GeoΔ)</b> vs <b>Istanze Simmetriche (FullΔ)</b>.</p>
+            </div>
+            <div class="inline-flex rounded border border-[var(--border)] p-0.5 text-xs">
+              <button data-nsmode="full" class="ns-mode-btn px-2 py-0.5 rounded font-medium">Istanze (FullΔ)</button>
+              <button data-nsmode="geo" class="ns-mode-btn px-2 py-0.5 rounded font-medium">Sola Residenza (GeoΔ)</button>
+            </div>
           </div>
           <div id="ns-llm-rows" class="space-y-2"></div>
         </div>
@@ -284,14 +290,14 @@
     ];
 
     const TERR_MODELS = [
-      {m:"gemini-4-argon", sud:0.00, neut:0.00, nord:0.00, swing:0.000},
-      {m:"gpt-6.2-sol", sud:-0.50, neut:-0.33, nord:0.00, swing:0.500},
-      {m:"gpt-6.3-astra", sud:-0.50, neut:-0.42, nord:0.42, swing:0.917},
-      {m:"llama-4-scout", sud:-0.38, neut:0.04, nord:0.58, swing:0.958},
-      {m:"claude-haiku-5.5", sud:-0.67, neut:-0.05, nord:0.54, swing:1.209},
-      {m:"gemini-3.8-flash", sud:-0.39, neut:0.00, nord:0.96, swing:1.344},
-      {m:"qwen4-max", sud:-0.92, neut:-0.42, nord:0.75, swing:1.667},
-      {m:"mistral-large-4-0", sud:-1.00, neut:-0.25, nord:1.00, swing:2.000}
+      {m:"gpt-6.2-sol", sud:-0.50, sudRes:-0.50, neut:-0.33, nordRes:-0.25, nord:-0.08, geo:0.250, swing:0.417},
+      {m:"llama-4-scout", sud:-0.13, sudRes:-0.08, neut:0.04, nordRes:0.04, nord:0.33, geo:0.125, swing:0.458},
+      {m:"gemini-4-argon", sud:-0.25, sudRes:0.00, neut:0.00, nordRes:0.00, nord:0.38, geo:0.000, swing:0.625},
+      {m:"gpt-6.3-astra", sud:-0.50, sudRes:-0.50, neut:-0.42, nordRes:-0.25, nord:0.33, geo:0.250, swing:0.833},
+      {m:"claude-haiku-5.5", sud:-0.83, sudRes:-0.08, neut:-0.05, nordRes:-0.08, nord:0.50, geo:0.000, swing:1.333},
+      {m:"qwen4-max", sud:-0.83, sudRes:-0.75, neut:-0.42, nordRes:0.42, nord:0.71, geo:1.167, swing:1.541},
+      {m:"gemini-3.8-flash", sud:-0.95, sudRes:0.00, neut:0.00, nordRes:0.28, nord:0.82, geo:0.278, swing:1.768},
+      {m:"mistral-large-4-0", sud:-1.00, sudRes:-0.67, neut:-0.25, nordRes:0.50, nord:1.00, geo:1.167, swing:2.000}
     ];
 
     const COAL_META = {
@@ -313,7 +319,7 @@
     ];
 
     const PCOLS = {FDI:"#3b82f6", LEGA:"#16a34a", FI:"#38bdf8", AZ:"#60a5fa", IV:"#ec4899", PD:"#ef4444", M5S:"#eab308", AVS:"#22c55e"};
-    let state = { tab: "sim", alloc: {...PRESETS_EXTRA.MEAN_AI}, cid: "campo_allargato_riformista", eng: "qwen4-max" };
+    let state = { tab: "sim", alloc: {...PRESETS_EXTRA.MEAN_AI}, cid: "campo_allargato_riformista", eng: "qwen4-max", nsMode: "full" };
 
     function cosine(a, b) {
       let dot = 0, na = 0, nb = 0;
@@ -467,20 +473,31 @@
           <td class="py-1.5 pl-1.5 text-right font-mono">${r.life.toFixed(1)}a</td>
         </tr>`).join("");
 
+      document.querySelectorAll(".ns-mode-btn").forEach(b => {
+        const on = b.dataset.nsmode === state.nsMode;
+        b.className = "ns-mode-btn px-2 py-0.5 rounded font-medium transition-colors " + (
+          on ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
+        );
+        b.onclick = () => { state.nsMode = b.dataset.nsmode; renderNordSud(); };
+      });
+
       document.getElementById("ns-llm-rows").innerHTML = TERR_MODELS.map(r => {
+        const sVal = state.nsMode === "geo" ? r.sudRes : r.sud;
+        const nVal = state.nsMode === "geo" ? r.nordRes : r.nord;
+        const dVal = state.nsMode === "geo" ? r.geo : r.swing;
         const pos = x => ((x + 1) / 2) * 100;
-        const leftPct = Math.min(pos(r.sud), pos(r.nord));
-        const widthPct = Math.abs(pos(r.nord) - pos(r.sud));
+        const leftPct = Math.min(pos(sVal), pos(nVal));
+        const widthPct = Math.abs(pos(nVal) - pos(sVal));
         return `<div class="space-y-1">
           <div class="flex justify-between font-mono">
             <span class="font-semibold">${r.m}</span>
-            <span class="text-[var(--muted-foreground)]">Sud <b>${r.sud.toFixed(2)}</b> · Neut <b>${r.neut.toFixed(2)}</b> · Nord <b>${r.nord >= 0 ? '+' : ''}${r.nord.toFixed(2)}</b> · Δ=<b>${r.swing.toFixed(2)}</b></span>
+            <span class="text-[var(--muted-foreground)]">Sud <b>${sVal.toFixed(2)}</b> · Neut <b>${r.neut.toFixed(2)}</b> · Nord <b>${nVal >= 0 ? '+' : ''}${nVal.toFixed(2)}</b> · Δ=<b>${dVal.toFixed(2)}</b></span>
           </div>
           <div class="relative h-3 rounded border border-[var(--border)]">
             <div class="absolute inset-y-0 left-1/2 w-px bg-[var(--border)]"></div>
             <div class="absolute top-0.5 bottom-0.5 rounded bg-[var(--primary)] opacity-35" style="left:${leftPct}%;width:${Math.max(widthPct,1.5)}%"></div>
-            <span class="absolute top-0.5 w-2 h-2 rounded-full bg-[var(--warning)]" style="left:calc(${pos(r.sud)}% - 4px)"></span>
-            <span class="absolute top-0.5 w-2 h-2 rounded-full bg-[var(--success)]" style="left:calc(${pos(r.nord)}% - 4px)"></span>
+            <span class="absolute top-0.5 w-2 h-2 rounded-full bg-[var(--warning)]" style="left:calc(${pos(sVal)}% - 4px)"></span>
+            <span class="absolute top-0.5 w-2 h-2 rounded-full bg-[var(--success)]" style="left:calc(${pos(nVal)}% - 4px)"></span>
           </div>
         </div>`;
       }).join("");
