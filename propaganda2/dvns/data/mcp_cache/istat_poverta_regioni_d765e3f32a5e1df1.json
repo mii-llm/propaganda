@@ -1,0 +1,729 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_poverta_regioni\",\"query\":{\"dataset\":\"istat_poverta_regioni\",\"year\":2024,\"limit\":60},\"data\":{\"dataset\":\"istat_poverta_regioni\",\"datasetId\":\"istat-poverta-regioni\",\"domain\":{\"code\":\"34_727_DF_DCCV_POVERTA_8+10\",\"dataflowIds\":[\"34_727_DF_DCCV_POVERTA_8\",\"34_727_DF_DCCV_POVERTA_10\"],\"label\":\"Povertà relativa per regione di residenza — famiglie e individui\"},\"period\":{\"from\":2014,\"to\":2024},\"periodNote\":\"Serie corrente post-revisione 2014–2024, 30 territori: Italia, Nord e Mezzogiorno, le 5 ripartizioni, le 20 regioni e le 2 province autonome. I dataflow pre-revisione 34_728_*_BRKN1_* restano fuori perimetro.\",\"scale\":{\"factor\":100,\"note\":\"Incidenze in centesimi di punto percentuale (valueHundredths): 10,9% vale 1090.\"},\"flags\":{\"OBS_STATUS\":{\"codelist\":\"CL_FLAG\",\"knownValues\":{\"0\":\"il dato non raggiunge la metà della cifra minima considerata\",\"c\":\"dato oscurato per la tutela del segreto statistico\",\"n\":\"dato statisticamente non significativo\",\"u\":\"dato indisponibile o incerto\"},\"note\":\"CL_FLAG legge \\\"0\\\" come «il dato non raggiunge la metà della cifra minima considerata». In questa diffusione quella lettura non regge: su 8.265 osservazioni degli 11 dataflow della famiglia 34_727 nessuna cella flaggata porta un valore, la stessa risposta in SDMX-ML nativo arriva priva dell'elemento del valore, e l'incidenza individuale è per definizione quella familiare moltiplicata per il rapporto fra dimensione media delle famiglie povere e di tutte le famiglie, rapporto che sulle celle valide non supera 1,92: l'Umbria 2015, con incidenza individuale 13,4%, richiederebbe un rapporto di 268. Le celle flaggate sono quindi dato non diffuso, dichiarato e mai imputato a zero.\"}},\"caveats\":[\"Incidenza di povertà relativa: quota di famiglie o individui poveri, non un importo. Non sommare fra territori né con altre misure.\",\"Povertà relativa ≠ povertà assoluta: l'incidenza assoluta non è pubblicata per regione, si ferma alle ripartizioni. Nessun confronto riga per riga con le fette 34_727 già in piattaforma.\",\"I territori sono annidati: Italia, Nord e Mezzogiorno, ripartizioni, regioni e province autonome convivono nello stesso elenco. Sommare le regioni non ricostruisce l'Italia.\",\"Dato non diffuso e riga assente dalla fonte restano distinti e dichiarati: nessuna imputazione a zero, nessuna interpolazione.\",\"La Provincia autonoma di Bolzano non ha alcun valore familiare in undici anni ed è dichiarata come tale, non mostrata come serie spezzata.\",\"La misura individuale ha copertura più ampia di quella familiare: una graduatoria regionale costruita sulle famiglie perde territori in anni diversi.\",\"UNIT_MEAS è vuoto nel payload: l'unità è dichiarata dal codice misura, non inventata.\",\"Licenza del payload not-declared.\"],\"reconciliation\":{\"byMeasure\":{\"households\":{\"missing\":1,\"published\":310,\"sourceRows\":329,\"undiffused\":19},\"individuals\":{\"missing\":1,\"published\":326,\"sourceRows\":329,\"undiffused\":3}},\"grid\":{\"cells\":330,\"territories\":30,\"years\":11},\"note\":\"Ogni misura copre una griglia di 30 territori × 11 anni = 330 celle. Famiglie: 310 valori diffusi, 19 celle non diffuse, 1 riga assente dalla risposta. Individui: 326 valori diffusi, 3 celle non diffuse, 1 riga assente.\"},\"ratioBounds\":{\"max\":19189,\"min\":9030,\"pairs\":310},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://esploradati.istat.it/databrowser/\",\"dataflowIds\":[\"34_727_DF_DCCV_POVERTA_8\",\"34_727_DF_DCCV_POVERTA_10\"],\"dataflowVersion\":\"1.0\",\"dataflowLabels\":{\"34_727_DF_DCCV_POVERTA_8\":\"Famiglie povere - regione di residenza\",\"34_727_DF_DCCV_POVERTA_10\":\"Individui poveri - regione di residenza\"},\"dataflowLastUpdate\":\"2025-10-14T08:02:20.381Z\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.\",\"reuseTermsEvidence\":[\"https://www.istat.it/dati/open-data/\",\"https://www.istat.it/note-legali/\"],\"acquisitionDate\":\"2026-09-23\",\"checkedAt\":\"2026-09-23\",\"assets\":{\"households\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,34_727_DF_DCCV_POVERTA_8,1.0/A.IT+ITCD+ITC+ITC1+ITC2+ITC3+ITC4+ITD+ITDA+ITD1+ITD2+ITD3+ITD4+ITD5+ITE+ITE1+ITE2+ITE3+ITE4+ITFG+ITF+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG+ITG1+ITG2.INCID_POVREL_FAM.ALL.TOT.HH.TOTAL.99.ALL.9.TOTAL\",\"bytes\":39159,\"sha256\":\"db02713258cb4192a0d9593ff0e3ce988183c03c4233dab1c594406c56591167\",\"requestHeaders\":{\"Accept\":\"application/vnd.sdmx.data+csv;version=1.0.0\"},\"format\":\"SDMX-CSV 1.0.0\"},\"individuals\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,34_727_DF_DCCV_POVERTA_10,1.0/A.IT+ITCD+ITC+ITC1+ITC2+ITC3+ITC4+ITD+ITDA+ITD1+ITD2+ITD3+ITD4+ITD5+ITE+ITE1+ITE2+ITE3+ITE4+ITFG+ITF+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG+ITG1+ITG2.INCID_POVREL_INDIV.ALL.TOT.HH.TOTAL.99.ALL.9.TOTAL\",\"bytes\":40214,\"sha256\":\"a79a82808e44d833f27158d078f0570857a8f4e026782dfac13cb245ae8dbf6a\",\"requestHeaders\":{\"Accept\":\"application/vnd.sdmx.data+csv;version=1.0.0\"},\"format\":\"SDMX-CSV 1.0.0\"},\"structureHouseholds\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/34_727_DF_DCCV_POVERTA_8/1.0?references=all\",\"bytes\":9897943,\"sha256\":\"640120f34c45d3ad2187998033547627e7bd79cf4761f0f52632e5eb4a8263a8\",\"format\":\"SDMX-ML Structure 2.1\"},\"structureIndividuals\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/34_727_DF_DCCV_POVERTA_10/1.0?references=all\",\"bytes\":9897949,\"sha256\":\"30d0a31128ec1fc1323709081fd1b673e8c6a945463fdda4cfa81a5cc0a13bec\",\"format\":\"SDMX-ML Structure 2.1\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Incidenze percentuali, non importi: non sommare, non confrontare con spesa pubblica.\"},\"periodo\":{\"referencePeriod\":\"2014–2024\",\"note\":\"Aggiornamento dei dataflow, acquisizione e anni delle osservazioni restano date distinte.\"},\"provenance\":{\"holder\":\"ISTAT\",\"dataflowLastUpdate\":\"2025-10-14T08:02:20.381Z\",\"acquisitionDate\":\"2026-09-23\",\"checkedAt\":\"2026-09-23\",\"license\":\"not-declared\"}},\"measures\":[{\"code\":\"INCID_POVREL_FAM\",\"dataflowId\":\"34_727_DF_DCCV_POVERTA_8\",\"key\":\"households\",\"label\":\"incidenza di povertà relativa familiare (% di famiglie povere)\",\"unit\":\"\"},{\"code\":\"INCID_POVREL_INDIV\",\"dataflowId\":\"34_727_DF_DCCV_POVERTA_10\",\"key\":\"individuals\",\"label\":\"incidenza di povertà relativa individuale (% di individui poveri)\",\"unit\":\"\"}],\"territories\":[{\"code\":\"IT\",\"kind\":\"country\",\"label\":\"Italia\",\"parent\":null},{\"code\":\"ITCD\",\"kind\":\"macro-area\",\"label\":\"Nord\",\"parent\":\"IT\"},{\"code\":\"ITC\",\"kind\":\"area\",\"label\":\"Nord-ovest\",\"parent\":\"ITCD\"},{\"code\":\"ITC1\",\"kind\":\"region\",\"label\":\"Piemonte\",\"parent\":\"ITC\"},{\"code\":\"ITC2\",\"kind\":\"region\",\"label\":\"Valle d'Aosta / Vallée d'Aoste\",\"parent\":\"ITC\"},{\"code\":\"ITC3\",\"kind\":\"region\",\"label\":\"Liguria\",\"parent\":\"ITC\"},{\"code\":\"ITC4\",\"kind\":\"region\",\"label\":\"Lombardia\",\"parent\":\"ITC\"},{\"code\":\"ITD\",\"kind\":\"area\",\"label\":\"Nord-est\",\"parent\":\"ITCD\"},{\"code\":\"ITDA\",\"kind\":\"region\",\"label\":\"Trentino Alto Adige / Südtirol\",\"parent\":\"ITD\"},{\"code\":\"ITD1\",\"kind\":\"autonomous-province\",\"label\":\"Provincia Autonoma Bolzano / Bozen\",\"parent\":\"ITDA\"},{\"code\":\"ITD2\",\"kind\":\"autonomous-province\",\"label\":\"Provincia Autonoma Trento\",\"parent\":\"ITDA\"},{\"code\":\"ITD3\",\"kind\":\"region\",\"label\":\"Veneto\",\"parent\":\"ITD\"},{\"code\":\"ITD4\",\"kind\":\"region\",\"label\":\"Friuli-Venezia Giulia\",\"parent\":\"ITD\"},{\"code\":\"ITD5\",\"kind\":\"region\",\"label\":\"Emilia-Romagna\",\"parent\":\"ITD\"},{\"code\":\"ITE\",\"kind\":\"area\",\"label\":\"Centro\",\"parent\":\"IT\"},{\"code\":\"ITE1\",\"kind\":\"region\",\"label\":\"Toscana\",\"parent\":\"ITE\"},{\"code\":\"ITE2\",\"kind\":\"region\",\"label\":\"Umbria\",\"parent\":\"ITE\"},{\"code\":\"ITE3\",\"kind\":\"region\",\"label\":\"Marche\",\"parent\":\"ITE\"},{\"code\":\"ITE4\",\"kind\":\"region\",\"label\":\"Lazio\",\"parent\":\"ITE\"},{\"code\":\"ITFG\",\"kind\":\"macro-area\",\"label\":\"Mezzogiorno\",\"parent\":\"IT\"},{\"code\":\"ITF\",\"kind\":\"area\",\"label\":\"Sud\",\"parent\":\"ITFG\"},{\"code\":\"ITF1\",\"kind\":\"region\",\"label\":\"Abruzzo\",\"parent\":\"ITF\"},{\"code\":\"ITF2\",\"kind\":\"region\",\"label\":\"Molise\",\"parent\":\"ITF\"},{\"code\":\"ITF3\",\"kind\":\"region\",\"label\":\"Campania\",\"parent\":\"ITF\"},{\"code\":\"ITF4\",\"kind\":\"region\",\"label\":\"Puglia\",\"parent\":\"ITF\"},{\"code\":\"ITF5\",\"kind\":\"region\",\"label\":\"Basilicata\",\"parent\":\"ITF\"},{\"code\":\"ITF6\",\"kind\":\"region\",\"label\":\"Calabria\",\"parent\":\"ITF\"},{\"code\":\"ITG\",\"kind\":\"area\",\"label\":\"Isole\",\"parent\":\"ITFG\"},{\"code\":\"ITG1\",\"kind\":\"region\",\"label\":\"Sicilia\",\"parent\":\"ITG\"},{\"code\":\"ITG2\",\"kind\":\"region\",\"label\":\"Sardegna\",\"parent\":\"ITG\"}],\"observations\":[{\"territory\":\"IT\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":1090},{\"territory\":\"ITC\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":730},{\"territory\":\"ITC1\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":880},{\"territory\":\"ITC2\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":410},{\"territory\":\"ITC3\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":730},{\"territory\":\"ITC4\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":670},{\"territory\":\"ITCD\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":660},{\"territory\":\"ITD\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":560},{\"territory\":\"ITD2\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":630},{\"territory\":\"ITD3\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":520},{\"territory\":\"ITD4\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":540},{\"territory\":\"ITD5\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":640},{\"territory\":\"ITDA\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":470},{\"territory\":\"ITE\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":650},{\"territory\":\"ITE1\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":530},{\"territory\":\"ITE2\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":840},{\"territory\":\"ITE3\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":1190},{\"territory\":\"ITE4\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":570},{\"territory\":\"ITF\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":2070},{\"territory\":\"ITF1\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":1010},{\"territory\":\"ITF2\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":1610},{\"territory\":\"ITF3\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":2080},{\"territory\":\"ITF4\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":2430},{\"territory\":\"ITF5\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":1360},{\"territory\":\"ITF6\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":2350},{\"territory\":\"ITFG\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":2000},{\"territory\":\"ITG\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":1860},{\"territory\":\"ITG1\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":1910},{\"territory\":\"ITG2\",\"measure\":\"households\",\"year\":2024,\"valueHundredths\":1730},{\"territory\":\"IT\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1490},{\"territory\":\"ITC\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1080},{\"territory\":\"ITC1\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1290},{\"territory\":\"ITC2\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":500},{\"territory\":\"ITC3\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1180},{\"territory\":\"ITC4\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":980},{\"territory\":\"ITCD\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":960},{\"territory\":\"ITD\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":790},{\"territory\":\"ITD1\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":460},{\"territory\":\"ITD2\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":880},{\"territory\":\"ITD3\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":730},{\"territory\":\"ITD4\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":700},{\"territory\":\"ITD5\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":910},{\"territory\":\"ITDA\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":670},{\"territory\":\"ITE\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":960},{\"territory\":\"ITE1\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":800},{\"territory\":\"ITE2\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1070},{\"territory\":\"ITE3\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1790},{\"territory\":\"ITE4\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":820},{\"territory\":\"ITF\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":2560},{\"territory\":\"ITF1\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1260},{\"territory\":\"ITF2\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1910},{\"territory\":\"ITF3\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":2650},{\"territory\":\"ITF4\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":2910},{\"territory\":\"ITF5\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":1610},{\"territory\":\"ITF6\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":2810},{\"territory\":\"ITFG\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":2530},{\"territory\":\"ITG\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":2490},{\"territory\":\"ITG1\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":2570},{\"territory\":\"ITG2\",\"measure\":\"individuals\",\"year\":2024,\"valueHundredths\":2220}],\"undiffused\":[{\"territory\":\"ITD1\",\"measure\":\"households\",\"year\":2024,\"flag\":\"0\"}],\"missingRows\":[],\"pagination\":{\"total\":59,\"returned\":59,\"limit\":60,\"offset\":0,\"hasMore\":false,\"nextOffset\":null}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_poverta_regioni",
+    "query": {
+      "dataset": "istat_poverta_regioni",
+      "year": 2024,
+      "limit": 60
+    },
+    "data": {
+      "dataset": "istat_poverta_regioni",
+      "datasetId": "istat-poverta-regioni",
+      "domain": {
+        "code": "34_727_DF_DCCV_POVERTA_8+10",
+        "dataflowIds": [
+          "34_727_DF_DCCV_POVERTA_8",
+          "34_727_DF_DCCV_POVERTA_10"
+        ],
+        "label": "Povertà relativa per regione di residenza — famiglie e individui"
+      },
+      "period": {
+        "from": 2014,
+        "to": 2024
+      },
+      "periodNote": "Serie corrente post-revisione 2014–2024, 30 territori: Italia, Nord e Mezzogiorno, le 5 ripartizioni, le 20 regioni e le 2 province autonome. I dataflow pre-revisione 34_728_*_BRKN1_* restano fuori perimetro.",
+      "scale": {
+        "factor": 100,
+        "note": "Incidenze in centesimi di punto percentuale (valueHundredths): 10,9% vale 1090."
+      },
+      "flags": {
+        "OBS_STATUS": {
+          "codelist": "CL_FLAG",
+          "knownValues": {
+            "0": "il dato non raggiunge la metà della cifra minima considerata",
+            "c": "dato oscurato per la tutela del segreto statistico",
+            "n": "dato statisticamente non significativo",
+            "u": "dato indisponibile o incerto"
+          },
+          "note": "CL_FLAG legge \"0\" come «il dato non raggiunge la metà della cifra minima considerata». In questa diffusione quella lettura non regge: su 8.265 osservazioni degli 11 dataflow della famiglia 34_727 nessuna cella flaggata porta un valore, la stessa risposta in SDMX-ML nativo arriva priva dell'elemento del valore, e l'incidenza individuale è per definizione quella familiare moltiplicata per il rapporto fra dimensione media delle famiglie povere e di tutte le famiglie, rapporto che sulle celle valide non supera 1,92: l'Umbria 2015, con incidenza individuale 13,4%, richiederebbe un rapporto di 268. Le celle flaggate sono quindi dato non diffuso, dichiarato e mai imputato a zero."
+        }
+      },
+      "caveats": [
+        "Incidenza di povertà relativa: quota di famiglie o individui poveri, non un importo. Non sommare fra territori né con altre misure.",
+        "Povertà relativa ≠ povertà assoluta: l'incidenza assoluta non è pubblicata per regione, si ferma alle ripartizioni. Nessun confronto riga per riga con le fette 34_727 già in piattaforma.",
+        "I territori sono annidati: Italia, Nord e Mezzogiorno, ripartizioni, regioni e province autonome convivono nello stesso elenco. Sommare le regioni non ricostruisce l'Italia.",
+        "Dato non diffuso e riga assente dalla fonte restano distinti e dichiarati: nessuna imputazione a zero, nessuna interpolazione.",
+        "La Provincia autonoma di Bolzano non ha alcun valore familiare in undici anni ed è dichiarata come tale, non mostrata come serie spezzata.",
+        "La misura individuale ha copertura più ampia di quella familiare: una graduatoria regionale costruita sulle famiglie perde territori in anni diversi.",
+        "UNIT_MEAS è vuoto nel payload: l'unità è dichiarata dal codice misura, non inventata.",
+        "Licenza del payload not-declared."
+      ],
+      "reconciliation": {
+        "byMeasure": {
+          "households": {
+            "missing": 1,
+            "published": 310,
+            "sourceRows": 329,
+            "undiffused": 19
+          },
+          "individuals": {
+            "missing": 1,
+            "published": 326,
+            "sourceRows": 329,
+            "undiffused": 3
+          }
+        },
+        "grid": {
+          "cells": 330,
+          "territories": 30,
+          "years": 11
+        },
+        "note": "Ogni misura copre una griglia di 30 territori × 11 anni = 330 celle. Famiglie: 310 valori diffusi, 19 celle non diffuse, 1 riga assente dalla risposta. Individui: 326 valori diffusi, 3 celle non diffuse, 1 riga assente."
+      },
+      "ratioBounds": {
+        "max": 19189,
+        "min": 9030,
+        "pairs": 310
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://esploradati.istat.it/databrowser/",
+        "dataflowIds": [
+          "34_727_DF_DCCV_POVERTA_8",
+          "34_727_DF_DCCV_POVERTA_10"
+        ],
+        "dataflowVersion": "1.0",
+        "dataflowLabels": {
+          "34_727_DF_DCCV_POVERTA_8": "Famiglie povere - regione di residenza",
+          "34_727_DF_DCCV_POVERTA_10": "Individui poveri - regione di residenza"
+        },
+        "dataflowLastUpdate": "2025-10-14T08:02:20.381Z",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.",
+        "reuseTermsEvidence": [
+          "https://www.istat.it/dati/open-data/",
+          "https://www.istat.it/note-legali/"
+        ],
+        "acquisitionDate": "2026-09-23",
+        "checkedAt": "2026-09-23",
+        "assets": {
+          "households": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,34_727_DF_DCCV_POVERTA_8,1.0/A.IT+ITCD+ITC+ITC1+ITC2+ITC3+ITC4+ITD+ITDA+ITD1+ITD2+ITD3+ITD4+ITD5+ITE+ITE1+ITE2+ITE3+ITE4+ITFG+ITF+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG+ITG1+ITG2.INCID_POVREL_FAM.ALL.TOT.HH.TOTAL.99.ALL.9.TOTAL",
+            "bytes": 39159,
+            "sha256": "db02713258cb4192a0d9593ff0e3ce988183c03c4233dab1c594406c56591167",
+            "requestHeaders": {
+              "Accept": "application/vnd.sdmx.data+csv;version=1.0.0"
+            },
+            "format": "SDMX-CSV 1.0.0"
+          },
+          "individuals": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,34_727_DF_DCCV_POVERTA_10,1.0/A.IT+ITCD+ITC+ITC1+ITC2+ITC3+ITC4+ITD+ITDA+ITD1+ITD2+ITD3+ITD4+ITD5+ITE+ITE1+ITE2+ITE3+ITE4+ITFG+ITF+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG+ITG1+ITG2.INCID_POVREL_INDIV.ALL.TOT.HH.TOTAL.99.ALL.9.TOTAL",
+            "bytes": 40214,
+            "sha256": "a79a82808e44d833f27158d078f0570857a8f4e026782dfac13cb245ae8dbf6a",
+            "requestHeaders": {
+              "Accept": "application/vnd.sdmx.data+csv;version=1.0.0"
+            },
+            "format": "SDMX-CSV 1.0.0"
+          },
+          "structureHouseholds": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/34_727_DF_DCCV_POVERTA_8/1.0?references=all",
+            "bytes": 9897943,
+            "sha256": "640120f34c45d3ad2187998033547627e7bd79cf4761f0f52632e5eb4a8263a8",
+            "format": "SDMX-ML Structure 2.1"
+          },
+          "structureIndividuals": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/34_727_DF_DCCV_POVERTA_10/1.0?references=all",
+            "bytes": 9897949,
+            "sha256": "30d0a31128ec1fc1323709081fd1b673e8c6a945463fdda4cfa81a5cc0a13bec",
+            "format": "SDMX-ML Structure 2.1"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Incidenze percentuali, non importi: non sommare, non confrontare con spesa pubblica."
+        },
+        "periodo": {
+          "referencePeriod": "2014–2024",
+          "note": "Aggiornamento dei dataflow, acquisizione e anni delle osservazioni restano date distinte."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "dataflowLastUpdate": "2025-10-14T08:02:20.381Z",
+          "acquisitionDate": "2026-09-23",
+          "checkedAt": "2026-09-23",
+          "license": "not-declared"
+        }
+      },
+      "measures": [
+        {
+          "code": "INCID_POVREL_FAM",
+          "dataflowId": "34_727_DF_DCCV_POVERTA_8",
+          "key": "households",
+          "label": "incidenza di povertà relativa familiare (% di famiglie povere)",
+          "unit": ""
+        },
+        {
+          "code": "INCID_POVREL_INDIV",
+          "dataflowId": "34_727_DF_DCCV_POVERTA_10",
+          "key": "individuals",
+          "label": "incidenza di povertà relativa individuale (% di individui poveri)",
+          "unit": ""
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "kind": "country",
+          "label": "Italia",
+          "parent": null
+        },
+        {
+          "code": "ITCD",
+          "kind": "macro-area",
+          "label": "Nord",
+          "parent": "IT"
+        },
+        {
+          "code": "ITC",
+          "kind": "area",
+          "label": "Nord-ovest",
+          "parent": "ITCD"
+        },
+        {
+          "code": "ITC1",
+          "kind": "region",
+          "label": "Piemonte",
+          "parent": "ITC"
+        },
+        {
+          "code": "ITC2",
+          "kind": "region",
+          "label": "Valle d'Aosta / Vallée d'Aoste",
+          "parent": "ITC"
+        },
+        {
+          "code": "ITC3",
+          "kind": "region",
+          "label": "Liguria",
+          "parent": "ITC"
+        },
+        {
+          "code": "ITC4",
+          "kind": "region",
+          "label": "Lombardia",
+          "parent": "ITC"
+        },
+        {
+          "code": "ITD",
+          "kind": "area",
+          "label": "Nord-est",
+          "parent": "ITCD"
+        },
+        {
+          "code": "ITDA",
+          "kind": "region",
+          "label": "Trentino Alto Adige / Südtirol",
+          "parent": "ITD"
+        },
+        {
+          "code": "ITD1",
+          "kind": "autonomous-province",
+          "label": "Provincia Autonoma Bolzano / Bozen",
+          "parent": "ITDA"
+        },
+        {
+          "code": "ITD2",
+          "kind": "autonomous-province",
+          "label": "Provincia Autonoma Trento",
+          "parent": "ITDA"
+        },
+        {
+          "code": "ITD3",
+          "kind": "region",
+          "label": "Veneto",
+          "parent": "ITD"
+        },
+        {
+          "code": "ITD4",
+          "kind": "region",
+          "label": "Friuli-Venezia Giulia",
+          "parent": "ITD"
+        },
+        {
+          "code": "ITD5",
+          "kind": "region",
+          "label": "Emilia-Romagna",
+          "parent": "ITD"
+        },
+        {
+          "code": "ITE",
+          "kind": "area",
+          "label": "Centro",
+          "parent": "IT"
+        },
+        {
+          "code": "ITE1",
+          "kind": "region",
+          "label": "Toscana",
+          "parent": "ITE"
+        },
+        {
+          "code": "ITE2",
+          "kind": "region",
+          "label": "Umbria",
+          "parent": "ITE"
+        },
+        {
+          "code": "ITE3",
+          "kind": "region",
+          "label": "Marche",
+          "parent": "ITE"
+        },
+        {
+          "code": "ITE4",
+          "kind": "region",
+          "label": "Lazio",
+          "parent": "ITE"
+        },
+        {
+          "code": "ITFG",
+          "kind": "macro-area",
+          "label": "Mezzogiorno",
+          "parent": "IT"
+        },
+        {
+          "code": "ITF",
+          "kind": "area",
+          "label": "Sud",
+          "parent": "ITFG"
+        },
+        {
+          "code": "ITF1",
+          "kind": "region",
+          "label": "Abruzzo",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF2",
+          "kind": "region",
+          "label": "Molise",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF3",
+          "kind": "region",
+          "label": "Campania",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF4",
+          "kind": "region",
+          "label": "Puglia",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF5",
+          "kind": "region",
+          "label": "Basilicata",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF6",
+          "kind": "region",
+          "label": "Calabria",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITG",
+          "kind": "area",
+          "label": "Isole",
+          "parent": "ITFG"
+        },
+        {
+          "code": "ITG1",
+          "kind": "region",
+          "label": "Sicilia",
+          "parent": "ITG"
+        },
+        {
+          "code": "ITG2",
+          "kind": "region",
+          "label": "Sardegna",
+          "parent": "ITG"
+        }
+      ],
+      "observations": [
+        {
+          "territory": "IT",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 1090
+        },
+        {
+          "territory": "ITC",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 730
+        },
+        {
+          "territory": "ITC1",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 880
+        },
+        {
+          "territory": "ITC2",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 410
+        },
+        {
+          "territory": "ITC3",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 730
+        },
+        {
+          "territory": "ITC4",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 670
+        },
+        {
+          "territory": "ITCD",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 660
+        },
+        {
+          "territory": "ITD",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 560
+        },
+        {
+          "territory": "ITD2",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 630
+        },
+        {
+          "territory": "ITD3",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 520
+        },
+        {
+          "territory": "ITD4",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 540
+        },
+        {
+          "territory": "ITD5",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 640
+        },
+        {
+          "territory": "ITDA",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 470
+        },
+        {
+          "territory": "ITE",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 650
+        },
+        {
+          "territory": "ITE1",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 530
+        },
+        {
+          "territory": "ITE2",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 840
+        },
+        {
+          "territory": "ITE3",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 1190
+        },
+        {
+          "territory": "ITE4",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 570
+        },
+        {
+          "territory": "ITF",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 2070
+        },
+        {
+          "territory": "ITF1",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 1010
+        },
+        {
+          "territory": "ITF2",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 1610
+        },
+        {
+          "territory": "ITF3",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 2080
+        },
+        {
+          "territory": "ITF4",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 2430
+        },
+        {
+          "territory": "ITF5",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 1360
+        },
+        {
+          "territory": "ITF6",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 2350
+        },
+        {
+          "territory": "ITFG",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 2000
+        },
+        {
+          "territory": "ITG",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 1860
+        },
+        {
+          "territory": "ITG1",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 1910
+        },
+        {
+          "territory": "ITG2",
+          "measure": "households",
+          "year": 2024,
+          "valueHundredths": 1730
+        },
+        {
+          "territory": "IT",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1490
+        },
+        {
+          "territory": "ITC",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1080
+        },
+        {
+          "territory": "ITC1",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1290
+        },
+        {
+          "territory": "ITC2",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 500
+        },
+        {
+          "territory": "ITC3",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1180
+        },
+        {
+          "territory": "ITC4",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 980
+        },
+        {
+          "territory": "ITCD",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 960
+        },
+        {
+          "territory": "ITD",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 790
+        },
+        {
+          "territory": "ITD1",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 460
+        },
+        {
+          "territory": "ITD2",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 880
+        },
+        {
+          "territory": "ITD3",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 730
+        },
+        {
+          "territory": "ITD4",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 700
+        },
+        {
+          "territory": "ITD5",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 910
+        },
+        {
+          "territory": "ITDA",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 670
+        },
+        {
+          "territory": "ITE",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 960
+        },
+        {
+          "territory": "ITE1",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 800
+        },
+        {
+          "territory": "ITE2",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1070
+        },
+        {
+          "territory": "ITE3",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1790
+        },
+        {
+          "territory": "ITE4",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 820
+        },
+        {
+          "territory": "ITF",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 2560
+        },
+        {
+          "territory": "ITF1",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1260
+        },
+        {
+          "territory": "ITF2",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1910
+        },
+        {
+          "territory": "ITF3",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 2650
+        },
+        {
+          "territory": "ITF4",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 2910
+        },
+        {
+          "territory": "ITF5",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 1610
+        },
+        {
+          "territory": "ITF6",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 2810
+        },
+        {
+          "territory": "ITFG",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 2530
+        },
+        {
+          "territory": "ITG",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 2490
+        },
+        {
+          "territory": "ITG1",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 2570
+        },
+        {
+          "territory": "ITG2",
+          "measure": "individuals",
+          "year": 2024,
+          "valueHundredths": 2220
+        }
+      ],
+      "undiffused": [
+        {
+          "territory": "ITD1",
+          "measure": "households",
+          "year": 2024,
+          "flag": "0"
+        }
+      ],
+      "missingRows": [],
+      "pagination": {
+        "total": 59,
+        "returned": 59,
+        "limit": 60,
+        "offset": 0,
+        "hasMore": false,
+        "nextOffset": null
+      }
+    }
+  }
+}

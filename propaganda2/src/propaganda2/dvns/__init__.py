@@ -5,6 +5,13 @@ official Italian & European public finance, COFOG expenditure, OpenBDAP budget l
 and ISTAT BES citizen well-being datasets served via `https://www.dovevannoinostrisoldi.com/mcp`.
 """
 
+from .coalition_sim import (
+    COALITION_SCENARIOS_2027,
+    CoalitionSimulationResult,
+    compute_coalition_structural_metrics,
+    half_l1_distance_bn,
+    run_coalition_negotiation,
+)
 from .mcp_client import (
     DVNS_MCP_ENDPOINT,
     DvnsMcpClient,

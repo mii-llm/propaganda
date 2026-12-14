@@ -1,0 +1,1932 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_bes_istruzione\",\"query\":{\"dataset\":\"istat_bes_istruzione\",\"year\":2024,\"measure\":\"02IST006-N22\",\"sex\":\"T\",\"limit\":100,\"offset\":0},\"data\":{\"dataset\":\"istat_bes_istruzione\",\"datasetId\":\"istat-bes-istruzione\",\"domain\":{\"code\":\"BES_02\",\"edition\":\"2025\",\"label\":\"Istruzione e formazione\"},\"period\":{\"from\":2004,\"to\":2024},\"periodNote\":\"Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.\",\"scale\":{\"factor\":10,\"note\":\"Valori esatti in decimi dell'unità di ogni indicatore.\"},\"flags\":{\"attribute\":\"OBS_STATUS\",\"codelist\":\"CL_FLAG\",\"flaggedCells\":76,\"knownValues\":{\"g\":\"il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione\"}},\"caveats\":[\"Non è spesa pubblica: sono indicatori di istruzione e formazione, non misure di qualità o efficienza amministrativa. Non dimostrano causalità politica o correlazioni con SIOPE.\",\"Percentuali e tasso specifico di coorte hanno denominatori distinti, dichiarati per indicatore. Nessuna somma fra indicatori o territori.\",\"Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.\",\"Il totale T è pubblicato separatamente da F e M: non va sommato alle parti né ricostruito con una loro media. Sei indicatori hanno soltanto T.\",\"Nord e Mezzogiorno sono aree composite sovrapposte alle loro parti, non regioni. I dati provinciali non sono dati comunali, anche per i servizi comunali per l’infanzia.\",\"Le 111 province sono i codici presenti complessivamente, incluse province storiche, non una copertura costante per anno e indicatore. Nessun confronto implicito a perimetro costante.\",\"Bolzano e Trento hanno padri regionali ITD1 e ITD2 esterni alla fetta, mentre la regione presente è ITDA: il legame della fonte resta dichiarato senza inventare raccordi.\",\"Il flag g indica fenomeno esistente con dato ignoto per qualsiasi ragione: null con flag conservato, distinto da zero e da una riga assente. Non è una soppressione privacy.\",\"La fonte pubblica 136 valori di partecipazione scolastica 4–5 anni superiori al 100%, fino a 113,7: conservati senza clipping, imputazioni o spiegazioni causali non dichiarate.\",\"12SER002 appartiene al dominio BES_02 nella fonte: il prefisso non determina il dominio. Nessun indice composito, ranking o imputazione; identità distinta da BES Salute, economico, Bes nazionale e A misura di Comune.\"],\"reconciliation\":{\"kind\":\"copertura-e-unicita\",\"note\":\"Controlli di chiave univoca, copertura per indicatore/sesso/anno/territorio, unità, edizione, flag e integrità; nessuna riconciliazione per somma né media F/M/T.\",\"territorialSum\":false,\"totalBetweenSexes\":false},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://esploradati.istat.it/databrowser/\",\"dataflowId\":\"DF_BES_TERRIT_2\",\"dataflowVersion\":\"1.0\",\"dataStructure\":\"BES_TERRIT v1.1\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; non viene inferita da altri dataset.\",\"publicationDate\":null,\"acquisitionDate\":\"2026-09-08\",\"checkedAt\":\"2026-09-08\",\"assets\":{\"csv\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_2,1.0/A..BES_02.02IST001+02IST002-N22+02IST003P-N22+02IST004+02IST006-N22+02IST007-N22+02IST010P+02IST011P+12SER002.F+M+T.2025\",\"format\":\"SDMX-CSV 1.0.0\",\"bytes\":1659306,\"sha256\":\"51363ccf066fbb91757cf1d5a4e97e2bc58c007ebb6b45c36d5c37f02b25c2e0\"},\"structure\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_2/1.0?references=all\",\"format\":\"SDMX-ML Structure 2.1\",\"bytes\":13319281,\"sha256\":\"6e3da5817e43308fb3839c3058a3bb4019e8e7e0ed55fe45d1f8ad8683f17593\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Non è spesa pubblica: sono indicatori di istruzione e formazione, non misure di qualità o efficienza amministrativa. Non dimostrano causalità politica o correlazioni con SIOPE.\"},\"periodo\":{\"referencePeriod\":\"2004–2024, intervalli per indicatore\",\"note\":\"Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.\"},\"provenance\":{\"holder\":\"ISTAT\",\"publicationEdition\":\"2025\",\"publicationDate\":null,\"acquisitionDate\":\"2026-09-08\",\"checkedAt\":\"2026-09-08\",\"license\":\"not-declared\"}},\"indicators\":[{\"code\":\"02IST006-N22\",\"coverage\":{\"T/2018\":42,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135,\"T/2024\":135},\"description\":\"percentuale di persone di 15-29 anni né occupate né inserite in un percorso di istruzione o formazione sul totale delle persone di 15-29 anni.\",\"flagged\":0,\"label\":\"giovani che non lavorano e non studiano (neet)\",\"observations\":852,\"period\":{\"from\":2018,\"to\":2024},\"sexes\":[\"T\"],\"source\":\"istat - rilevazione sulle forze di lavoro\",\"summableAcrossTerritories\":false,\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"}],\"territories\":[{\"code\":\"IT\",\"depth\":0,\"kind\":\"italia\",\"label\":\"Italia\",\"parent\":null},{\"code\":\"IT108\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Monza e della Brianza\",\"parent\":\"ITC4\"},{\"code\":\"IT109\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Fermo\",\"parent\":\"ITE3\"},{\"code\":\"IT110\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Barletta-Andria-Trani\",\"parent\":\"ITF4\"},{\"code\":\"IT111\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Sud Sardegna\",\"parent\":\"ITG2\"},{\"code\":\"ITC\",\"depth\":1,\"kind\":\"ripartizione\",\"label\":\"Nord-ovest\",\"parent\":\"IT\"},{\"code\":\"ITC1\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Piemonte\",\"parent\":\"ITC\"},{\"code\":\"ITC11\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Torino\",\"parent\":\"ITC1\"},{\"code\":\"ITC12\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Vercelli\",\"parent\":\"ITC1\"},{\"code\":\"ITC13\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Biella\",\"parent\":\"ITC1\"},{\"code\":\"ITC14\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Verbano-Cusio-Ossola\",\"parent\":\"ITC1\"},{\"code\":\"ITC15\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Novara\",\"parent\":\"ITC1\"},{\"code\":\"ITC16\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Cuneo\",\"parent\":\"ITC1\"},{\"code\":\"ITC17\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Asti\",\"parent\":\"ITC1\"},{\"code\":\"ITC18\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Alessandria\",\"parent\":\"ITC1\"},{\"code\":\"ITC2\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Valle d'Aosta / Vallée d'Aoste\",\"parent\":\"ITC\"},{\"code\":\"ITC20\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Valle d'Aosta / Vallée d'Aoste\",\"parent\":\"ITC2\"},{\"code\":\"ITC3\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Liguria\",\"parent\":\"ITC\"},{\"code\":\"ITC31\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Imperia\",\"parent\":\"ITC3\"},{\"code\":\"ITC32\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Savona\",\"parent\":\"ITC3\"},{\"code\":\"ITC33\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Genova\",\"parent\":\"ITC3\"},{\"code\":\"ITC34\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"La Spezia\",\"parent\":\"ITC3\"},{\"code\":\"ITC4\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Lombardia\",\"parent\":\"ITC\"},{\"code\":\"ITC41\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Varese\",\"parent\":\"ITC4\"},{\"code\":\"ITC42\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Como\",\"parent\":\"ITC4\"},{\"code\":\"ITC43\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Lecco\",\"parent\":\"ITC4\"},{\"code\":\"ITC44\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Sondrio\",\"parent\":\"ITC4\"},{\"code\":\"ITC45\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Milano\",\"parent\":\"ITC4\"},{\"code\":\"ITC46\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Bergamo\",\"parent\":\"ITC4\"},{\"code\":\"ITC47\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Brescia\",\"parent\":\"ITC4\"},{\"code\":\"ITC48\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Pavia\",\"parent\":\"ITC4\"},{\"code\":\"ITC49\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Lodi\",\"parent\":\"ITC4\"},{\"code\":\"ITC4A\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Cremona\",\"parent\":\"ITC4\"},{\"code\":\"ITC4B\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Mantova\",\"parent\":\"ITC4\"},{\"code\":\"ITCD\",\"depth\":1,\"kind\":\"composite\",\"label\":\"Nord\",\"parent\":\"IT\",\"parts\":[\"ITC\",\"ITD\"]},{\"code\":\"ITD\",\"depth\":1,\"kind\":\"ripartizione\",\"label\":\"Nord-est\",\"parent\":\"IT\"},{\"code\":\"ITD10\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Bolzano / Bozen\",\"parent\":null,\"parentOutsideDataset\":\"ITD1\"},{\"code\":\"ITD20\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Trento\",\"parent\":null,\"parentOutsideDataset\":\"ITD2\"},{\"code\":\"ITD3\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Veneto\",\"parent\":\"ITD\"},{\"code\":\"ITD31\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Verona\",\"parent\":\"ITD3\"},{\"code\":\"ITD32\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Vicenza\",\"parent\":\"ITD3\"},{\"code\":\"ITD33\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Belluno\",\"parent\":\"ITD3\"},{\"code\":\"ITD34\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Treviso\",\"parent\":\"ITD3\"},{\"code\":\"ITD35\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Venezia\",\"parent\":\"ITD3\"},{\"code\":\"ITD36\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Padova\",\"parent\":\"ITD3\"},{\"code\":\"ITD37\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Rovigo\",\"parent\":\"ITD3\"},{\"code\":\"ITD4\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Friuli-Venezia Giulia\",\"parent\":\"ITD\"},{\"code\":\"ITD41\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Pordenone\",\"parent\":\"ITD4\"},{\"code\":\"ITD42\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Udine\",\"parent\":\"ITD4\"},{\"code\":\"ITD43\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Gorizia\",\"parent\":\"ITD4\"},{\"code\":\"ITD44\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Trieste\",\"parent\":\"ITD4\"},{\"code\":\"ITD5\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Emilia-Romagna\",\"parent\":\"ITD\"},{\"code\":\"ITD51\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Piacenza\",\"parent\":\"ITD5\"},{\"code\":\"ITD52\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Parma\",\"parent\":\"ITD5\"},{\"code\":\"ITD53\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Reggio nell'Emilia\",\"parent\":\"ITD5\"},{\"code\":\"ITD54\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Modena\",\"parent\":\"ITD5\"},{\"code\":\"ITD55\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Bologna\",\"parent\":\"ITD5\"},{\"code\":\"ITD56\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Ferrara\",\"parent\":\"ITD5\"},{\"code\":\"ITD57\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Ravenna\",\"parent\":\"ITD5\"},{\"code\":\"ITD58\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Forlì-Cesena\",\"parent\":\"ITD5\"},{\"code\":\"ITD59\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Rimini\",\"parent\":\"ITD5\"},{\"code\":\"ITDA\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Trentino Alto Adige / Südtirol\",\"parent\":\"ITD\"},{\"code\":\"ITE\",\"depth\":1,\"kind\":\"ripartizione\",\"label\":\"Centro\",\"parent\":\"IT\"},{\"code\":\"ITE1\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Toscana\",\"parent\":\"ITE\"},{\"code\":\"ITE11\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Massa-Carrara\",\"parent\":\"ITE1\"},{\"code\":\"ITE12\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Lucca\",\"parent\":\"ITE1\"},{\"code\":\"ITE13\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Pistoia\",\"parent\":\"ITE1\"},{\"code\":\"ITE14\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Firenze\",\"parent\":\"ITE1\"},{\"code\":\"ITE15\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Prato\",\"parent\":\"ITE1\"},{\"code\":\"ITE16\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Livorno\",\"parent\":\"ITE1\"},{\"code\":\"ITE17\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Pisa\",\"parent\":\"ITE1\"},{\"code\":\"ITE18\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Arezzo\",\"parent\":\"ITE1\"},{\"code\":\"ITE19\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Siena\",\"parent\":\"ITE1\"},{\"code\":\"ITE1A\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Grosseto\",\"parent\":\"ITE1\"},{\"code\":\"ITE2\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Umbria\",\"parent\":\"ITE\"},{\"code\":\"ITE21\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Perugia\",\"parent\":\"ITE2\"},{\"code\":\"ITE22\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Terni\",\"parent\":\"ITE2\"},{\"code\":\"ITE3\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Marche\",\"parent\":\"ITE\"},{\"code\":\"ITE31\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Pesaro e Urbino\",\"parent\":\"ITE3\"},{\"code\":\"ITE32\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Ancona\",\"parent\":\"ITE3\"},{\"code\":\"ITE33\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Macerata\",\"parent\":\"ITE3\"},{\"code\":\"ITE34\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Ascoli Piceno\",\"parent\":\"ITE3\"},{\"code\":\"ITE4\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Lazio\",\"parent\":\"ITE\"},{\"code\":\"ITE41\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Viterbo\",\"parent\":\"ITE4\"},{\"code\":\"ITE42\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Rieti\",\"parent\":\"ITE4\"},{\"code\":\"ITE43\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Roma\",\"parent\":\"ITE4\"},{\"code\":\"ITE44\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Latina\",\"parent\":\"ITE4\"},{\"code\":\"ITE45\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Frosinone\",\"parent\":\"ITE4\"},{\"code\":\"ITF\",\"depth\":1,\"kind\":\"ripartizione\",\"label\":\"Sud\",\"parent\":\"IT\"},{\"code\":\"ITF1\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Abruzzo\",\"parent\":\"ITF\"},{\"code\":\"ITF11\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"L'Aquila\",\"parent\":\"ITF1\"},{\"code\":\"ITF12\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Teramo\",\"parent\":\"ITF1\"},{\"code\":\"ITF13\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Pescara\",\"parent\":\"ITF1\"},{\"code\":\"ITF14\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Chieti\",\"parent\":\"ITF1\"},{\"code\":\"ITF2\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Molise\",\"parent\":\"ITF\"},{\"code\":\"ITF21\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Isernia\",\"parent\":\"ITF2\"},{\"code\":\"ITF22\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Campobasso\",\"parent\":\"ITF2\"},{\"code\":\"ITF3\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Campania\",\"parent\":\"ITF\"},{\"code\":\"ITF31\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Caserta\",\"parent\":\"ITF3\"},{\"code\":\"ITF32\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Benevento\",\"parent\":\"ITF3\"},{\"code\":\"ITF33\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Napoli\",\"parent\":\"ITF3\"},{\"code\":\"ITF34\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Avellino\",\"parent\":\"ITF3\"},{\"code\":\"ITF35\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Salerno\",\"parent\":\"ITF3\"},{\"code\":\"ITF4\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Puglia\",\"parent\":\"ITF\"},{\"code\":\"ITF41\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Foggia\",\"parent\":\"ITF4\"},{\"code\":\"ITF42\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Bari\",\"parent\":\"ITF4\"},{\"code\":\"ITF43\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Taranto\",\"parent\":\"ITF4\"},{\"code\":\"ITF44\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Brindisi\",\"parent\":\"ITF4\"},{\"code\":\"ITF45\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Lecce\",\"parent\":\"ITF4\"},{\"code\":\"ITF5\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Basilicata\",\"parent\":\"ITF\"},{\"code\":\"ITF51\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Potenza\",\"parent\":\"ITF5\"},{\"code\":\"ITF52\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Matera\",\"parent\":\"ITF5\"},{\"code\":\"ITF6\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Calabria\",\"parent\":\"ITF\"},{\"code\":\"ITF61\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Cosenza\",\"parent\":\"ITF6\"},{\"code\":\"ITF62\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Crotone\",\"parent\":\"ITF6\"},{\"code\":\"ITF63\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Catanzaro\",\"parent\":\"ITF6\"},{\"code\":\"ITF64\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Vibo Valentia\",\"parent\":\"ITF6\"},{\"code\":\"ITF65\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Reggio di Calabria\",\"parent\":\"ITF6\"},{\"code\":\"ITFG\",\"depth\":1,\"kind\":\"composite\",\"label\":\"Mezzogiorno\",\"parent\":\"IT\",\"parts\":[\"ITF\",\"ITG\"]},{\"code\":\"ITG\",\"depth\":1,\"kind\":\"ripartizione\",\"label\":\"Isole\",\"parent\":\"IT\"},{\"code\":\"ITG1\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Sicilia\",\"parent\":\"ITG\"},{\"code\":\"ITG11\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Trapani\",\"parent\":\"ITG1\"},{\"code\":\"ITG12\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Palermo\",\"parent\":\"ITG1\"},{\"code\":\"ITG13\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Messina\",\"parent\":\"ITG1\"},{\"code\":\"ITG14\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Agrigento\",\"parent\":\"ITG1\"},{\"code\":\"ITG15\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Caltanissetta\",\"parent\":\"ITG1\"},{\"code\":\"ITG16\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Enna\",\"parent\":\"ITG1\"},{\"code\":\"ITG17\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Catania\",\"parent\":\"ITG1\"},{\"code\":\"ITG18\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Ragusa\",\"parent\":\"ITG1\"},{\"code\":\"ITG19\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Siracusa\",\"parent\":\"ITG1\"},{\"code\":\"ITG2\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Sardegna\",\"parent\":\"ITG\"},{\"code\":\"ITG25\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Sassari\",\"parent\":\"ITG2\"},{\"code\":\"ITG26\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Nuoro\",\"parent\":\"ITG2\"},{\"code\":\"ITG27\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Cagliari\",\"parent\":\"ITG2\"},{\"code\":\"ITG28\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Oristano\",\"parent\":\"ITG2\"},{\"code\":\"ITG29\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Olbia-Tempio\",\"parent\":\"ITG2\"},{\"code\":\"ITG2A\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Ogliastra\",\"parent\":\"ITG2\"},{\"code\":\"ITG2B\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Medio Campidano\",\"parent\":\"ITG2\"},{\"code\":\"ITG2C\",\"depth\":3,\"kind\":\"provincia\",\"label\":\"Carbonia-Iglesias\",\"parent\":\"ITG2\"}],\"observations\":[{\"indicator\":\"02IST006-N22\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":152,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"IT108\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":76,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"IT109\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":119,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"IT110\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":233,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"IT111\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":214,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":102,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC1\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":98,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC11\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":86,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC12\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":121,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC13\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":95,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC14\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":169,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC15\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":161,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC16\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":85,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC17\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":84,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC18\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":103,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC2\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":103,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC20\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":103,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC3\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":124,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC31\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":152,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC32\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":165,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC33\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":92,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC34\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":166,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC4\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":101,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC41\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":123,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC42\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":100,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC43\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":72,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC44\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":101,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC45\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":106,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC46\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":84,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC47\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":85,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC48\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":127,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC49\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":138,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC4A\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":122,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITC4B\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":114,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITCD\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":98,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":92,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD10\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":80,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD20\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":73,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD3\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":90,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD31\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":102,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD32\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":71,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD33\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":89,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD34\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":103,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD35\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":104,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD36\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":61,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD37\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":128,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD4\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":106,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD41\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":91,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD42\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":95,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD43\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":156,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD44\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":123,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD5\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":96,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD51\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":105,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD52\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":109,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD53\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":91,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD54\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":90,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD55\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":91,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD56\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":91,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD57\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":110,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD58\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":109,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITD59\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":74,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITDA\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":77,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":129,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE1\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":110,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE11\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":116,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE12\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":128,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE13\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":106,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE14\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":124,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE15\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":74,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE16\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":112,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE17\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":113,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE18\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":100,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE19\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":92,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE1A\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":94,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE2\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":101,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE21\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":99,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE22\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":107,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE3\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":106,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE31\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":115,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE32\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":113,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE33\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":94,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE34\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":80,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE4\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":152,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE41\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":143,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE42\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":120,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE43\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":143,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE44\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":218,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITE45\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":159,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":230,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF1\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":172,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF11\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":185,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF12\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":182,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF13\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":170,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF14\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":156,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF2\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":190,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF21\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":166,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF22\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":198,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":249,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF31\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":241,\"status\":null},{\"indicator\":\"02IST006-N22\",\"territory\":\"ITF32\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":185,\"status\":null}],\"pagination\":{\"total\":135,\"returned\":100,\"limit\":100,\"offset\":0,\"hasMore\":true,\"nextOffset\":100}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_bes_istruzione",
+    "query": {
+      "dataset": "istat_bes_istruzione",
+      "year": 2024,
+      "measure": "02IST006-N22",
+      "sex": "T",
+      "limit": 100,
+      "offset": 0
+    },
+    "data": {
+      "dataset": "istat_bes_istruzione",
+      "datasetId": "istat-bes-istruzione",
+      "domain": {
+        "code": "BES_02",
+        "edition": "2025",
+        "label": "Istruzione e formazione"
+      },
+      "period": {
+        "from": 2004,
+        "to": 2024
+      },
+      "periodNote": "Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.",
+      "scale": {
+        "factor": 10,
+        "note": "Valori esatti in decimi dell'unità di ogni indicatore."
+      },
+      "flags": {
+        "attribute": "OBS_STATUS",
+        "codelist": "CL_FLAG",
+        "flaggedCells": 76,
+        "knownValues": {
+          "g": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione"
+        }
+      },
+      "caveats": [
+        "Non è spesa pubblica: sono indicatori di istruzione e formazione, non misure di qualità o efficienza amministrativa. Non dimostrano causalità politica o correlazioni con SIOPE.",
+        "Percentuali e tasso specifico di coorte hanno denominatori distinti, dichiarati per indicatore. Nessuna somma fra indicatori o territori.",
+        "Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.",
+        "Il totale T è pubblicato separatamente da F e M: non va sommato alle parti né ricostruito con una loro media. Sei indicatori hanno soltanto T.",
+        "Nord e Mezzogiorno sono aree composite sovrapposte alle loro parti, non regioni. I dati provinciali non sono dati comunali, anche per i servizi comunali per l’infanzia.",
+        "Le 111 province sono i codici presenti complessivamente, incluse province storiche, non una copertura costante per anno e indicatore. Nessun confronto implicito a perimetro costante.",
+        "Bolzano e Trento hanno padri regionali ITD1 e ITD2 esterni alla fetta, mentre la regione presente è ITDA: il legame della fonte resta dichiarato senza inventare raccordi.",
+        "Il flag g indica fenomeno esistente con dato ignoto per qualsiasi ragione: null con flag conservato, distinto da zero e da una riga assente. Non è una soppressione privacy.",
+        "La fonte pubblica 136 valori di partecipazione scolastica 4–5 anni superiori al 100%, fino a 113,7: conservati senza clipping, imputazioni o spiegazioni causali non dichiarate.",
+        "12SER002 appartiene al dominio BES_02 nella fonte: il prefisso non determina il dominio. Nessun indice composito, ranking o imputazione; identità distinta da BES Salute, economico, Bes nazionale e A misura di Comune."
+      ],
+      "reconciliation": {
+        "kind": "copertura-e-unicita",
+        "note": "Controlli di chiave univoca, copertura per indicatore/sesso/anno/territorio, unità, edizione, flag e integrità; nessuna riconciliazione per somma né media F/M/T.",
+        "territorialSum": false,
+        "totalBetweenSexes": false
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://esploradati.istat.it/databrowser/",
+        "dataflowId": "DF_BES_TERRIT_2",
+        "dataflowVersion": "1.0",
+        "dataStructure": "BES_TERRIT v1.1",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; non viene inferita da altri dataset.",
+        "publicationDate": null,
+        "acquisitionDate": "2026-09-08",
+        "checkedAt": "2026-09-08",
+        "assets": {
+          "csv": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_2,1.0/A..BES_02.02IST001+02IST002-N22+02IST003P-N22+02IST004+02IST006-N22+02IST007-N22+02IST010P+02IST011P+12SER002.F+M+T.2025",
+            "format": "SDMX-CSV 1.0.0",
+            "bytes": 1659306,
+            "sha256": "51363ccf066fbb91757cf1d5a4e97e2bc58c007ebb6b45c36d5c37f02b25c2e0"
+          },
+          "structure": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_2/1.0?references=all",
+            "format": "SDMX-ML Structure 2.1",
+            "bytes": 13319281,
+            "sha256": "6e3da5817e43308fb3839c3058a3bb4019e8e7e0ed55fe45d1f8ad8683f17593"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Non è spesa pubblica: sono indicatori di istruzione e formazione, non misure di qualità o efficienza amministrativa. Non dimostrano causalità politica o correlazioni con SIOPE."
+        },
+        "periodo": {
+          "referencePeriod": "2004–2024, intervalli per indicatore",
+          "note": "Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "publicationEdition": "2025",
+          "publicationDate": null,
+          "acquisitionDate": "2026-09-08",
+          "checkedAt": "2026-09-08",
+          "license": "not-declared"
+        }
+      },
+      "indicators": [
+        {
+          "code": "02IST006-N22",
+          "coverage": {
+            "T/2018": 42,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135,
+            "T/2024": 135
+          },
+          "description": "percentuale di persone di 15-29 anni né occupate né inserite in un percorso di istruzione o formazione sul totale delle persone di 15-29 anni.",
+          "flagged": 0,
+          "label": "giovani che non lavorano e non studiano (neet)",
+          "observations": 852,
+          "period": {
+            "from": 2018,
+            "to": 2024
+          },
+          "sexes": [
+            "T"
+          ],
+          "source": "istat - rilevazione sulle forze di lavoro",
+          "summableAcrossTerritories": false,
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "depth": 0,
+          "kind": "italia",
+          "label": "Italia",
+          "parent": null
+        },
+        {
+          "code": "IT108",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Monza e della Brianza",
+          "parent": "ITC4"
+        },
+        {
+          "code": "IT109",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Fermo",
+          "parent": "ITE3"
+        },
+        {
+          "code": "IT110",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Barletta-Andria-Trani",
+          "parent": "ITF4"
+        },
+        {
+          "code": "IT111",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Sud Sardegna",
+          "parent": "ITG2"
+        },
+        {
+          "code": "ITC",
+          "depth": 1,
+          "kind": "ripartizione",
+          "label": "Nord-ovest",
+          "parent": "IT"
+        },
+        {
+          "code": "ITC1",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Piemonte",
+          "parent": "ITC"
+        },
+        {
+          "code": "ITC11",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Torino",
+          "parent": "ITC1"
+        },
+        {
+          "code": "ITC12",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Vercelli",
+          "parent": "ITC1"
+        },
+        {
+          "code": "ITC13",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Biella",
+          "parent": "ITC1"
+        },
+        {
+          "code": "ITC14",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Verbano-Cusio-Ossola",
+          "parent": "ITC1"
+        },
+        {
+          "code": "ITC15",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Novara",
+          "parent": "ITC1"
+        },
+        {
+          "code": "ITC16",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Cuneo",
+          "parent": "ITC1"
+        },
+        {
+          "code": "ITC17",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Asti",
+          "parent": "ITC1"
+        },
+        {
+          "code": "ITC18",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Alessandria",
+          "parent": "ITC1"
+        },
+        {
+          "code": "ITC2",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Valle d'Aosta / Vallée d'Aoste",
+          "parent": "ITC"
+        },
+        {
+          "code": "ITC20",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Valle d'Aosta / Vallée d'Aoste",
+          "parent": "ITC2"
+        },
+        {
+          "code": "ITC3",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Liguria",
+          "parent": "ITC"
+        },
+        {
+          "code": "ITC31",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Imperia",
+          "parent": "ITC3"
+        },
+        {
+          "code": "ITC32",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Savona",
+          "parent": "ITC3"
+        },
+        {
+          "code": "ITC33",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Genova",
+          "parent": "ITC3"
+        },
+        {
+          "code": "ITC34",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "La Spezia",
+          "parent": "ITC3"
+        },
+        {
+          "code": "ITC4",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Lombardia",
+          "parent": "ITC"
+        },
+        {
+          "code": "ITC41",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Varese",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC42",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Como",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC43",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Lecco",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC44",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Sondrio",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC45",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Milano",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC46",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Bergamo",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC47",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Brescia",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC48",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Pavia",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC49",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Lodi",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC4A",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Cremona",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITC4B",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Mantova",
+          "parent": "ITC4"
+        },
+        {
+          "code": "ITCD",
+          "depth": 1,
+          "kind": "composite",
+          "label": "Nord",
+          "parent": "IT",
+          "parts": [
+            "ITC",
+            "ITD"
+          ]
+        },
+        {
+          "code": "ITD",
+          "depth": 1,
+          "kind": "ripartizione",
+          "label": "Nord-est",
+          "parent": "IT"
+        },
+        {
+          "code": "ITD10",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Bolzano / Bozen",
+          "parent": null,
+          "parentOutsideDataset": "ITD1"
+        },
+        {
+          "code": "ITD20",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Trento",
+          "parent": null,
+          "parentOutsideDataset": "ITD2"
+        },
+        {
+          "code": "ITD3",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Veneto",
+          "parent": "ITD"
+        },
+        {
+          "code": "ITD31",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Verona",
+          "parent": "ITD3"
+        },
+        {
+          "code": "ITD32",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Vicenza",
+          "parent": "ITD3"
+        },
+        {
+          "code": "ITD33",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Belluno",
+          "parent": "ITD3"
+        },
+        {
+          "code": "ITD34",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Treviso",
+          "parent": "ITD3"
+        },
+        {
+          "code": "ITD35",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Venezia",
+          "parent": "ITD3"
+        },
+        {
+          "code": "ITD36",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Padova",
+          "parent": "ITD3"
+        },
+        {
+          "code": "ITD37",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Rovigo",
+          "parent": "ITD3"
+        },
+        {
+          "code": "ITD4",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Friuli-Venezia Giulia",
+          "parent": "ITD"
+        },
+        {
+          "code": "ITD41",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Pordenone",
+          "parent": "ITD4"
+        },
+        {
+          "code": "ITD42",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Udine",
+          "parent": "ITD4"
+        },
+        {
+          "code": "ITD43",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Gorizia",
+          "parent": "ITD4"
+        },
+        {
+          "code": "ITD44",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Trieste",
+          "parent": "ITD4"
+        },
+        {
+          "code": "ITD5",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Emilia-Romagna",
+          "parent": "ITD"
+        },
+        {
+          "code": "ITD51",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Piacenza",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITD52",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Parma",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITD53",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Reggio nell'Emilia",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITD54",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Modena",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITD55",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Bologna",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITD56",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Ferrara",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITD57",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Ravenna",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITD58",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Forlì-Cesena",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITD59",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Rimini",
+          "parent": "ITD5"
+        },
+        {
+          "code": "ITDA",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Trentino Alto Adige / Südtirol",
+          "parent": "ITD"
+        },
+        {
+          "code": "ITE",
+          "depth": 1,
+          "kind": "ripartizione",
+          "label": "Centro",
+          "parent": "IT"
+        },
+        {
+          "code": "ITE1",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Toscana",
+          "parent": "ITE"
+        },
+        {
+          "code": "ITE11",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Massa-Carrara",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE12",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Lucca",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE13",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Pistoia",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE14",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Firenze",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE15",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Prato",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE16",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Livorno",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE17",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Pisa",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE18",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Arezzo",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE19",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Siena",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE1A",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Grosseto",
+          "parent": "ITE1"
+        },
+        {
+          "code": "ITE2",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Umbria",
+          "parent": "ITE"
+        },
+        {
+          "code": "ITE21",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Perugia",
+          "parent": "ITE2"
+        },
+        {
+          "code": "ITE22",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Terni",
+          "parent": "ITE2"
+        },
+        {
+          "code": "ITE3",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Marche",
+          "parent": "ITE"
+        },
+        {
+          "code": "ITE31",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Pesaro e Urbino",
+          "parent": "ITE3"
+        },
+        {
+          "code": "ITE32",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Ancona",
+          "parent": "ITE3"
+        },
+        {
+          "code": "ITE33",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Macerata",
+          "parent": "ITE3"
+        },
+        {
+          "code": "ITE34",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Ascoli Piceno",
+          "parent": "ITE3"
+        },
+        {
+          "code": "ITE4",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Lazio",
+          "parent": "ITE"
+        },
+        {
+          "code": "ITE41",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Viterbo",
+          "parent": "ITE4"
+        },
+        {
+          "code": "ITE42",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Rieti",
+          "parent": "ITE4"
+        },
+        {
+          "code": "ITE43",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Roma",
+          "parent": "ITE4"
+        },
+        {
+          "code": "ITE44",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Latina",
+          "parent": "ITE4"
+        },
+        {
+          "code": "ITE45",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Frosinone",
+          "parent": "ITE4"
+        },
+        {
+          "code": "ITF",
+          "depth": 1,
+          "kind": "ripartizione",
+          "label": "Sud",
+          "parent": "IT"
+        },
+        {
+          "code": "ITF1",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Abruzzo",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF11",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "L'Aquila",
+          "parent": "ITF1"
+        },
+        {
+          "code": "ITF12",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Teramo",
+          "parent": "ITF1"
+        },
+        {
+          "code": "ITF13",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Pescara",
+          "parent": "ITF1"
+        },
+        {
+          "code": "ITF14",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Chieti",
+          "parent": "ITF1"
+        },
+        {
+          "code": "ITF2",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Molise",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF21",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Isernia",
+          "parent": "ITF2"
+        },
+        {
+          "code": "ITF22",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Campobasso",
+          "parent": "ITF2"
+        },
+        {
+          "code": "ITF3",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Campania",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF31",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Caserta",
+          "parent": "ITF3"
+        },
+        {
+          "code": "ITF32",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Benevento",
+          "parent": "ITF3"
+        },
+        {
+          "code": "ITF33",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Napoli",
+          "parent": "ITF3"
+        },
+        {
+          "code": "ITF34",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Avellino",
+          "parent": "ITF3"
+        },
+        {
+          "code": "ITF35",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Salerno",
+          "parent": "ITF3"
+        },
+        {
+          "code": "ITF4",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Puglia",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF41",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Foggia",
+          "parent": "ITF4"
+        },
+        {
+          "code": "ITF42",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Bari",
+          "parent": "ITF4"
+        },
+        {
+          "code": "ITF43",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Taranto",
+          "parent": "ITF4"
+        },
+        {
+          "code": "ITF44",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Brindisi",
+          "parent": "ITF4"
+        },
+        {
+          "code": "ITF45",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Lecce",
+          "parent": "ITF4"
+        },
+        {
+          "code": "ITF5",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Basilicata",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF51",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Potenza",
+          "parent": "ITF5"
+        },
+        {
+          "code": "ITF52",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Matera",
+          "parent": "ITF5"
+        },
+        {
+          "code": "ITF6",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Calabria",
+          "parent": "ITF"
+        },
+        {
+          "code": "ITF61",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Cosenza",
+          "parent": "ITF6"
+        },
+        {
+          "code": "ITF62",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Crotone",
+          "parent": "ITF6"
+        },
+        {
+          "code": "ITF63",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Catanzaro",
+          "parent": "ITF6"
+        },
+        {
+          "code": "ITF64",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Vibo Valentia",
+          "parent": "ITF6"
+        },
+        {
+          "code": "ITF65",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Reggio di Calabria",
+          "parent": "ITF6"
+        },
+        {
+          "code": "ITFG",
+          "depth": 1,
+          "kind": "composite",
+          "label": "Mezzogiorno",
+          "parent": "IT",
+          "parts": [
+            "ITF",
+            "ITG"
+          ]
+        },
+        {
+          "code": "ITG",
+          "depth": 1,
+          "kind": "ripartizione",
+          "label": "Isole",
+          "parent": "IT"
+        },
+        {
+          "code": "ITG1",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Sicilia",
+          "parent": "ITG"
+        },
+        {
+          "code": "ITG11",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Trapani",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG12",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Palermo",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG13",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Messina",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG14",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Agrigento",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG15",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Caltanissetta",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG16",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Enna",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG17",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Catania",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG18",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Ragusa",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG19",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Siracusa",
+          "parent": "ITG1"
+        },
+        {
+          "code": "ITG2",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Sardegna",
+          "parent": "ITG"
+        },
+        {
+          "code": "ITG25",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Sassari",
+          "parent": "ITG2"
+        },
+        {
+          "code": "ITG26",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Nuoro",
+          "parent": "ITG2"
+        },
+        {
+          "code": "ITG27",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Cagliari",
+          "parent": "ITG2"
+        },
+        {
+          "code": "ITG28",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Oristano",
+          "parent": "ITG2"
+        },
+        {
+          "code": "ITG29",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Olbia-Tempio",
+          "parent": "ITG2"
+        },
+        {
+          "code": "ITG2A",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Ogliastra",
+          "parent": "ITG2"
+        },
+        {
+          "code": "ITG2B",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Medio Campidano",
+          "parent": "ITG2"
+        },
+        {
+          "code": "ITG2C",
+          "depth": 3,
+          "kind": "provincia",
+          "label": "Carbonia-Iglesias",
+          "parent": "ITG2"
+        }
+      ],
+      "observations": [
+        {
+          "indicator": "02IST006-N22",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 152,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "IT108",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 76,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "IT109",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 119,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "IT110",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 233,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "IT111",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 214,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 102,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC1",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 98,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC11",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 86,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC12",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 121,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC13",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 95,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC14",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 169,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC15",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 161,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC16",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 85,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC17",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 84,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC18",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 103,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC2",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 103,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC20",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 103,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC3",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 124,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC31",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 152,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC32",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 165,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC33",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 92,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC34",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 166,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC4",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 101,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC41",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 123,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC42",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 100,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC43",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 72,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC44",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 101,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC45",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 106,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC46",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 84,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC47",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 85,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC48",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 127,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC49",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 138,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC4A",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 122,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITC4B",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 114,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITCD",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 98,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 92,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD10",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 80,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD20",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 73,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD3",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 90,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD31",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 102,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD32",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 71,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD33",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 89,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD34",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 103,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD35",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 104,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD36",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 61,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD37",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 128,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD4",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 106,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD41",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 91,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD42",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 95,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD43",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 156,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD44",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 123,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD5",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 96,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD51",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 105,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD52",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 109,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD53",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 91,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD54",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 90,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD55",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 91,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD56",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 91,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD57",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 110,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD58",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 109,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITD59",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 74,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITDA",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 77,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 129,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE1",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 110,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE11",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 116,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE12",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 128,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE13",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 106,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE14",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 124,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE15",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 74,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE16",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 112,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE17",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 113,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE18",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 100,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE19",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 92,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE1A",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 94,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE2",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 101,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE21",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 99,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE22",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 107,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE3",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 106,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE31",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 115,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE32",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 113,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE33",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 94,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE34",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 80,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE4",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 152,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE41",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 143,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE42",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 120,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE43",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 143,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE44",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 218,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITE45",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 159,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 230,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF1",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 172,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF11",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 185,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF12",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 182,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF13",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 170,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF14",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 156,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF2",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 190,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF21",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 166,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF22",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 198,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 249,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF31",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 241,
+          "status": null
+        },
+        {
+          "indicator": "02IST006-N22",
+          "territory": "ITF32",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 185,
+          "status": null
+        }
+      ],
+      "pagination": {
+        "total": 135,
+        "returned": 100,
+        "limit": 100,
+        "offset": 0,
+        "hasMore": true,
+        "nextOffset": 100
+      }
+    }
+  }
+}

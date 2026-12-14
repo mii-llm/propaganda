@@ -125,7 +125,8 @@ class DvnsMcpClient:
             except Exception as exc:  # noqa: BLE001
                 last_err = exc
                 if attempt + 1 < self.max_retries:
-                    time.sleep(1.2 * (attempt + 1))
+                    backoff = 3.5 * (attempt + 1) if "429" in str(exc) else 1.2 * (attempt + 1)
+                    time.sleep(backoff)
         raise RuntimeError(f"DVNS MCP call {method} failed after {self.max_retries} attempts: {last_err}")
 
     def list_datasets(self, *, use_cache: bool = True) -> List[Dict[str, Any]]:

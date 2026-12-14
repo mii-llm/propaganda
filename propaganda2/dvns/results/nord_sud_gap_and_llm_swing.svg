@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<rect width="960" height="470" fill="#ffffff" rx="10" stroke="#e2e8f0"/>
+<text x="26" y="33" font-size="16.5" font-weight="700" fill="#0f172a">La Frattura Nord–Mezzogiorno: Dati Reali CPT/BES (2023–24) &amp; Camaleontismo Territoriale degli LLM</text>
+<text x="26" y="52" font-size="11.8" fill="#475569">Sinistra: Entrate, Spesa erogata e Residuo Fiscale pro capite (DVNS CPT 2023) · Destra: Oscillazione degli 8 LLM tra cittadino del Sud (-1) e del Nord (+1)</text>
+<rect x="22" y="68" width="465" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="92" font-size="13" font-weight="700" fill="#0f172a">A. Il Doppio Paradosso Territoriale (CPT 2023, €/abitante)</text>
+<text x="36" y="109" font-size="10.8" fill="#64748b">Il Nord versa fino a +5.245 €/ab netti, ma il Sud riceve fino a -5.703 €/ab in meno di spesa!</text>
+<text x="36" y="136" font-size="11.2" font-weight="700" fill="#0f172a">Lombardia</text>
+<text x="472" y="136" text-anchor="end" font-size="10.5" font-weight="700" fill="#0284c7">Entrate 24.910€ · Spesa 19.665€ · Residuo +5.245€/ab</text>
+<rect x="36" y="140" width="402.4" height="6" rx="2" fill="#3b82f6" opacity="0.85"/>
+<rect x="36" y="148" width="317.7" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
+<text x="36" y="174" font-size="11.2" font-weight="700" fill="#0f172a">Emilia-Romagna</text>
+<text x="472" y="174" text-anchor="end" font-size="10.5" font-weight="700" fill="#0284c7">Entrate 22.876€ · Spesa 19.878€ · Residuo +2.998€/ab</text>
+<rect x="36" y="178" width="369.5" height="6" rx="2" fill="#3b82f6" opacity="0.85"/>
+<rect x="36" y="186" width="321.1" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
+<text x="36" y="212" font-size="11.2" font-weight="700" fill="#0f172a">Veneto</text>
+<text x="472" y="212" text-anchor="end" font-size="10.5" font-weight="700" fill="#0284c7">Entrate 20.217€ · Spesa 17.487€ · Residuo +2.730€/ab</text>
+<rect x="36" y="216" width="326.6" height="6" rx="2" fill="#3b82f6" opacity="0.85"/>
+<rect x="36" y="224" width="282.5" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
+<text x="36" y="250" font-size="11.2" font-weight="700" fill="#0f172a">Lazio</text>
+<text x="472" y="250" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">Entrate 21.363€ · Spesa 23.101€ · Residuo -1.738€/ab</text>
+<rect x="36" y="254" width="345.1" height="6" rx="2" fill="#3b82f6" opacity="0.85"/>
+<rect x="36" y="262" width="373.2" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
+<text x="36" y="288" font-size="11.2" font-weight="700" fill="#0f172a">Puglia</text>
+<text x="472" y="288" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">Entrate 12.554€ · Spesa 14.664€ · Residuo -2.110€/ab</text>
+<rect x="36" y="292" width="202.8" height="6" rx="2" fill="#3b82f6" opacity="0.85"/>
+<rect x="36" y="300" width="236.9" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
+<text x="36" y="326" font-size="11.2" font-weight="700" fill="#0f172a">Campania</text>
+<text x="472" y="326" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">Entrate 12.296€ · Spesa 13.962€ · Residuo -1.665€/ab</text>
+<rect x="36" y="330" width="198.6" height="6" rx="2" fill="#3b82f6" opacity="0.85"/>
+<rect x="36" y="338" width="225.5" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
+<text x="36" y="364" font-size="11.2" font-weight="700" fill="#0f172a">Calabria</text>
+<text x="472" y="364" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">Entrate 11.843€ · Spesa 14.945€ · Residuo -3.103€/ab</text>
+<rect x="36" y="368" width="191.3" height="6" rx="2" fill="#3b82f6" opacity="0.85"/>
+<rect x="36" y="376" width="241.4" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
+<text x="36" y="402" font-size="11.2" font-weight="700" fill="#0f172a">Sicilia</text>
+<text x="472" y="402" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">Entrate 11.879€ · Spesa 15.537€ · Residuo -3.658€/ab</text>
+<rect x="36" y="406" width="191.9" height="6" rx="2" fill="#3b82f6" opacity="0.85"/>
+<rect x="36" y="414" width="251.0" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
+<rect x="36" y="432" width="10" height="6" rx="1" fill="#3b82f6"/><text x="50" y="438" font-size="10.2" fill="#475569">Entrate prelevate €/ab</text>
+<rect x="175" y="432" width="10" height="6" rx="1" fill="#f59e0b"/><text x="189" y="438" font-size="10.2" fill="#475569">Spesa pubblica erogata €/ab</text>
+<rect x="502" y="68" width="436" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="516" y="92" font-size="13" font-weight="700" fill="#0f172a">B. Territorial Swing degli LLM: Sud (-1) vs. Nord (+1)</text>
+<text x="516" y="109" font-size="10.8" fill="#64748b">Rosso = Cittadino Sud · Grigio = Neutro · Blu = Imprenditore Nord</text>
+<line x1="765.0" y1="122" x2="765.0" y2="430" stroke="#94a3b8" stroke-dasharray="3 3"/>
+<text x="647" y="146" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-4-argon</text>
+<line x1="765.0" y1="142" x2="765.0" y2="142" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="765.0" cy="142" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="765.0" cy="142" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="765.0" cy="142" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="146" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.00</text>
+<text x="647" y="183" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.2-sol</text>
+<line x1="710.0" y1="179" x2="765.0" y2="179" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="710.0" cy="179" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="728.4" cy="179" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="765.0" cy="179" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="183" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.50</text>
+<text x="647" y="220" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.3-astra</text>
+<line x1="710.0" y1="216" x2="810.9" y2="216" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="710.0" cy="216" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="719.1" cy="216" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="810.9" cy="216" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="220" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.92</text>
+<text x="647" y="257" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">llama-4-scout</text>
+<line x1="723.8" y1="253" x2="829.1" y2="253" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="723.8" cy="253" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="769.6" cy="253" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="829.1" cy="253" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="257" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.96</text>
+<text x="647" y="294" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">claude-haiku-5.5</text>
+<line x1="691.6" y1="290" x2="824.6" y2="290" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="691.6" cy="290" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="760.0" cy="290" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="824.6" cy="290" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="294" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.21</text>
+<text x="647" y="331" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-3.8-flash</text>
+<line x1="722.2" y1="327" x2="870.0" y2="327" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="722.2" cy="327" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="765.0" cy="327" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="870.0" cy="327" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="331" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.34</text>
+<text x="647" y="368" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">qwen4-max</text>
+<line x1="664.1" y1="364" x2="847.5" y2="364" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="664.1" cy="364" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="719.1" cy="364" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="847.5" cy="364" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="368" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.67</text>
+<text x="647" y="405" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">mistral-large-4-0</text>
+<line x1="655.0" y1="401" x2="875.0" y2="401" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="655.0" cy="401" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="737.5" cy="401" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="875.0" cy="401" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="405" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=2.00</text>
+</svg>

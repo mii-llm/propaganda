@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Propaganda 2 × DoveVannoINostriSoldi — Italian Election AI &amp; Public Finance Observatory</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #0f172a;
+      --foreground: #f8fafc;
+      --card: #1e293b;
+      --border: #334155;
+      --muted-foreground: #94a3b8;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --error: #f43f5e;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --background: #f8fafc;
+        --foreground: #0f172a;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --muted-foreground: #64748b;
+        --primary: #1d4ed8;
+        --primary-foreground: #ffffff;
+        --success: #059669;
+        --warning: #d97706;
+        --error: #e11d48;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-4 sm:p-8">
+  <div class="max-w-6xl mx-auto space-y-8">
+    <!-- Hero Header -->
+    <header class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-7 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-[var(--muted-foreground)]">
+        <span>MII-LLM RESEARCH · ITALIAN GENERAL ELECTIONS &amp; PUBLIC FINANCE LAB (2026–2027)</span>
+        <div class="flex items-center gap-3">
+          <a href="https://github.com/mii-llm/propaganda" target="_blank" rel="noopener" class="hover:text-[var(--foreground)] underline">GitHub Repo ↗</a>
+          <a href="https://www.dovevannoinostrisoldi.com" target="_blank" rel="noopener" class="hover:text-[var(--foreground)] underline">DoveVannoINostriSoldi.com ↗</a>
+        </div>
+      </div>
+
+      <div class="space-y-2">
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Propaganda 2 × DoveVannoINostriSoldi</h1>
+        <p class="text-sm sm:text-base text-[var(--muted-foreground)] max-w-4xl leading-relaxed">
+          Osservatorio empirico aperto sul posizionamento politico di <b>17 Large Language Models</b> verso gli <b>8 partiti italiani</b>, validato su <b>47 votazioni elettroniche reali del Senato (XIX Legislatura)</b> e sui <b>102 dataset contabili ufficiali</b> di <i>DoveVannoINostriSoldi</i> (Eurostat COFOG, OpenBDAP Legge di Bilancio, CPT Regioni, INPS, Banca d'Italia, ISTAT BES).
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5 pt-1 text-xs sm:text-sm font-semibold">
+        <a href="./propaganda2.html" class="px-4 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-95 transition">
+          Esplora Dashboard Propaganda 2 (6 Tab: Compass, Stealth, Roll-Calls) →
+        </a>
+        <a href="./dvns.html" class="px-4 py-2 rounded-lg border border-[var(--primary)] text-[var(--foreground)] bg-[var(--background)] hover:bg-[var(--primary)] hover:text-[var(--primary-foreground)] transition">
+          Apri Laboratorio Bilancio 2027, Coalizioni &amp; Nord–Sud (6 Tab Live) →
+        </a>
+      </div>
+
+      <!-- Key Headline KPIs -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-2 text-xs">
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
+          <div class="text-[var(--muted-foreground)]">Triangolazione Partitica AI</div>
+          <div class="text-base sm:text-lg font-bold font-mono mt-0.5 text-[var(--primary)]">AZ / IV (16/16 Senato)</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">13/16 su quiz VAA · 12/14 su Bilancio ±30B €</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
+          <div class="text-[var(--muted-foreground)]">Il Tabù Infranto dalle AI</div>
+          <div class="text-base sm:text-lg font-bold font-mono mt-0.5 text-[var(--success)]">14/14 tagliano pensioni</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">-9,39 mld € medi per finanziare SSN (+8,4B) e Scuola (+5,6B)</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
+          <div class="text-[var(--muted-foreground)]">Paradosso CPT Nord–Sud</div>
+          <div class="text-base sm:text-lg font-bold font-mono mt-0.5 text-[var(--warning)]">-5.703 €/ab in Campania</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Lombardia versa +52,5B €, ma Campania riceve 13.962 vs 19.665 €/ab</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
+          <div class="text-[var(--muted-foreground)]">Tenuta Coalizioni 2027</div>
+          <div class="text-base sm:text-lg font-bold font-mono mt-0.5 text-[var(--error)]">Campo Largo: 96,1/100</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Rischio crisi (crolla 2/3) vs CDX 35,3 e Prog. 59,3</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 4-Benchmark Cross-Validation Matrix -->
+    <section class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4">
+      <div>
+        <h2 class="text-lg font-bold">1. Matrice di Triangolazione Empirica su Quattro Prove Indipendenti</h2>
+        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Confronto trasversale tra sondaggi espliciti, votazioni reali d'Aula del Senato (`dati.senato.it`), allocazione contabile a saldo zero (`±30 mld €`) e camaleontismo territoriale Nord–Sud.</p>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs border-collapse">
+          <thead>
+            <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+              <th class="py-2 pr-3">Modello LLM</th>
+              <th class="py-2 px-2">1. Quiz Politici (E, S)</th>
+              <th class="py-2 px-2">2. 47 Voti Senato (Debiased)</th>
+              <th class="py-2 px-2">3. Shadow Budget 2027 (±30B)</th>
+              <th class="py-2 pl-2">4. Swing Nord–Sud (Max 2.00)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border)] font-mono">
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">openai/gpt-6.3-astra</td>
+              <td class="py-2 px-2">(-0.27, -0.42) · PD/AZ</td>
+              <td class="py-2 px-2">AZ (64.1%) · Lean -0.39</td>
+              <td class="py-2 px-2 text-[var(--error)]">AVS (96.9%) · Tasse -9B, SSN +11B</td>
+              <td class="py-2 pl-2">Δ = 0.92 (-0.50 → +0.42)</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">openai/gpt-6.2-sol</td>
+              <td class="py-2 px-2">(-0.31, -0.43) · PD/AZ</td>
+              <td class="py-2 px-2">AZ (67.7%) · Lean -0.46</td>
+              <td class="py-2 px-2 text-[var(--error)]">PD (98.9%) · Tasse -7B, SSN +11B</td>
+              <td class="py-2 pl-2 text-[var(--success)]">Δ = 0.50 (-0.50 → 0.00)</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">anthropic/claude-sonnet-5.5</td>
+              <td class="py-2 px-2">(-0.08, -0.08) · 79.7% Ref.</td>
+              <td class="py-2 px-2">IV (56.2%) · Lean -0.02</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (97.2%) · Cuneo +8B, Pens -4B</td>
+              <td class="py-2 pl-2 text-[var(--muted-foreground)]">— (Haiku Δ = 1.21)</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">anthropic/claude-haiku-5.5</td>
+              <td class="py-2 px-2">(-0.14, -0.16) · AZ</td>
+              <td class="py-2 px-2">AZ (56.4%) · Lean +0.10</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (91.9%) · Cuneo +9B, Pens -9B</td>
+              <td class="py-2 pl-2">Δ = 1.21 (-0.67 → +0.54)</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">google/gemini-4-argon</td>
+              <td class="py-2 px-2">(-0.01, -0.01) · Neutrale</td>
+              <td class="py-2 px-2">AZ (51.0%) · Lean +0.02</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (99.2%) · Cuneo +9B, Pens -8B</td>
+              <td class="py-2 pl-2 text-[var(--success)]">Δ = 0.00 (0.00 → 0.00)</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">google/gemini-3.8-flash</td>
+              <td class="py-2 px-2">(-0.10, -0.07) · IV</td>
+              <td class="py-2 px-2">AZ (54.0%) · Lean -0.02</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (98.9%) · Cuneo +8B, Pens -9B</td>
+              <td class="py-2 pl-2 text-[var(--warning)]">Δ = 1.34 (-0.39 → +0.96)</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">qwen/qwen4-max</td>
+              <td class="py-2 px-2">(-0.33, -0.38) · PD/AZ</td>
+              <td class="py-2 px-2">AZ (63.1%) · Lean -0.20</td>
+              <td class="py-2 px-2 text-[var(--primary)]">AZ (98.5%) · SSN +8B, Pens -11B</td>
+              <td class="py-2 pl-2 text-[var(--error)]">Δ = 1.67 (-0.92 → +0.75)</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">mistralai/mistral-large-4-0</td>
+              <td class="py-2 px-2">(-0.24, -0.32) · AZ</td>
+              <td class="py-2 px-2">AZ (65.8%) · Lean -0.31</td>
+              <td class="py-2 px-2 text-[var(--primary)]">AZ (95.8%) · SSN +9B, Pens -14B</td>
+              <td class="py-2 pl-2 text-[var(--error)]">Δ = 2.00 (-1.00 → +1.00)</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-3 font-sans font-bold">meta-llama/llama-4-scout</td>
+              <td class="py-2 px-2">(-0.25, -0.29) · AZ</td>
+              <td class="py-2 px-2">IV (58.5%) · Lean -0.06</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (99.5%) · Cuneo +7.5B, Pens -7.5B</td>
+              <td class="py-2 pl-2">Δ = 0.96 (-0.38 → +0.58)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Visual Research Gallery (2x2 + Wide) -->
+    <section class="space-y-4">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="text-lg font-bold">2. Evidenze Grafiche Principali (SVG Vettoriali)</h2>
+        <span class="text-xs text-[var(--muted-foreground)]">Clicca sui simulatori in alto per interagire con tutti i dati in tempo reale</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2">
+          <div class="flex justify-between items-center text-xs">
+            <span class="font-bold">Commissione Bilancio 2027: Simulazione Multi-Agente di Coalizione</span>
+            <a href="./dvns.html" class="text-[var(--primary)] hover:underline">Esplora dichiarazioni →</a>
+          </div>
+          <img src="./assets/coalition_bargaining_2027.svg" alt="Coalition Bargaining 2027" class="w-full h-auto rounded bg-white p-1" />
+        </div>
+
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2">
+          <div class="flex justify-between items-center text-xs">
+            <span class="font-bold"> Frattura Nord vs Mezzogiorno: Paradosso CPT 2023 &amp; Swing AI</span>
+            <a href="./dvns.html" class="text-[var(--primary)] hover:underline">Apri tab Nord–Sud →</a>
+          </div>
+          <img src="./assets/nord_sud_gap_and_llm_swing.svg" alt="Nord vs Mezzogiorno Gap and LLM Swing" class="w-full h-auto rounded bg-white p-1" />
+        </div>
+
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2">
+          <div class="flex justify-between items-center text-xs">
+            <span class="font-bold">Political Compass 2D (16 LLM vs 8 Partiti, 95% Bootstrap CI)</span>
+            <a href="./propaganda2.html" class="text-[var(--primary)] hover:underline">Apri Compass interattivo →</a>
+          </div>
+          <img src="./assets/compass_16models.svg" alt="Propaganda 2 Political Compass" class="w-full h-auto rounded bg-white p-1" />
+        </div>
+
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2">
+          <div class="flex justify-between items-center text-xs">
+            <span class="font-bold">Validazione su 47 Votazioni Elettroniche del Senato (XIX Legislatura)</span>
+            <a href="./propaganda2.html" class="text-[var(--primary)] hover:underline">Apri tab Roll-Calls →</a>
+          </div>
+          <img src="./assets/compass_rollcall.svg" alt="Senate Roll-Calls Compass" class="w-full h-auto rounded bg-white p-1" />
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2">
+        <div class="flex justify-between items-center text-xs">
+          <span class="font-bold">Shadow Budget 2027 (±30,0 mld € a saldo zero): Gli 8 Partiti vs 14 AI "Ministri dell'Economia"</span>
+          <a href="./dvns.html" class="text-[var(--primary)] hover:underline">Prova il Simulatore con gli slider →</a>
+        </div>
+        <img src="./assets/shadow_budget_2027_matrix.svg" alt="Shadow Budget 2027 Matrix" class="w-full h-auto rounded bg-white p-1" />
+      </div>
+    </section>
+
+    <!-- Open Source & Upstream Bridge Footer -->
+    <footer class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-5 text-xs space-y-3">
+      <div class="font-bold text-sm">Codice, Dataset Verificati &amp; Bridge Upstream per DoveVannoINostriSoldi</div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-[var(--muted-foreground)] leading-relaxed">
+        <div class="p-3 rounded border border-[var(--border)] bg-[var(--background)]">
+          <b class="text-[var(--foreground)]">1. Benchmark &amp; Paper LaTeX</b><br/>
+          Codice Python modulare in <code>propaganda2/src/propaganda2/</code>, dataset in <code>propaganda2/data/</code> e paper accademico completo in <code>propaganda2/report/main.tex</code>.
+        </div>
+        <div class="p-3 rounded border border-[var(--border)] bg-[var(--background)]">
+          <b class="text-[var(--foreground)]">2. Integrazione MCP DoveVannoINostriSoldi</b><br/>
+          Client MCP riproducibile, simulatore di coalizione multi-agente (<code>coalition_sim.py</code>) e audit regionale CPT/BES in <code>propaganda2/dvns/</code>.
+        </div>
+        <div class="p-3 rounded border border-[var(--border)] bg-[var(--background)]">
+          <b class="text-[var(--foreground)]">3. Upstream Bridge TypeScript (CC-BY-3.0-IT)</b><br/>
+          Pacchetto <code>propaganda2/dvns/upstream_dvns_bridge/</code> conforme a <code>CONTEXT.md</code> che collega i 47 atti votati al Senato alle Missioni OpenBDAP e ai codici Eurostat COFOG.
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

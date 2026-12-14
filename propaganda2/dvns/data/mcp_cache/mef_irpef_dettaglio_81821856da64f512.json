@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Specificare almeno un filtro fra famiglia, taglio e anno di dichiarazione."
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "dataset": "mef_irpef_dettaglio",
+    "error": "Specificare almeno un filtro fra famiglia, taglio e anno di dichiarazione."
+  },
+  "isError": true
+}

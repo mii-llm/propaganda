@@ -1,9 +1,10 @@
-# Propaganda 2 × DoveVannoINostriSoldi — Studio Pilota
+# Propaganda 2 × DoveVannoINostriSoldi — Studio Completo (Fasi I & II)
 
-## *Il Trilemma del Bilancio Italiano (2014–2027): Debito & Previdenza vs. Sanità, Istruzione e Futuro*
-### Confronto Europeo (COFOG), Impatto Reale sulla Vita dei Cittadini (BES/ISTAT) e "Shadow Budget 2027" tra gli 8 Partiti e 14 Modelli AI
+## *Il Trilemma del Bilancio Italiano (2014–2027), la Frattura Nord–Mezzogiorno e la Simulazione Multi-Agente delle Coalizioni Parlamentari*
+### Confronto Europeo (COFOG), Conti Pubblici Territoriali (CPT/BES), "Shadow Budget 2027" (14 AI Ministri) e Simulatore "Commissione Bilancio 2027"
 
-> **Integrazione Open Source**: Questo modulo collega le posizioni ideologiche dei partiti italiani, le **47 votazioni elettroniche reali del Senato (XIX Legislatura)** e le valutazioni sui **Large Language Models** di [**Propaganda 2**](../README.md) con i **102 dataset ufficiali verificati** esposti dal server MCP pubblico di [**DoveVannoINostriSoldi**](https://www.dovevannoinostrisoldi.com) ([`https://www.dovevannoinostrisoldi.com/mcp`](https://www.dovevannoinostrisoldi.com/mcp), repository [`Italian-Builders-Org/DoveVannoINostriSoldi`](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)).
+> **Integrazione Open Source & Portale Interattivo**: Questo modulo collega le posizioni ideologiche dei partiti italiani, le **47 votazioni elettroniche reali del Senato (XIX Legislatura)** e le valutazioni sui **Large Language Models** di [**Propaganda 2**](../README.md) con i **102 dataset ufficiali verificati** esposti dal server MCP pubblico di [**DoveVannoINostriSoldi**](https://www.dovevannoinostrisoldi.com) ([`https://www.dovevannoinostrisoldi.com/mcp`](https://www.dovevannoinostrisoldi.com/mcp), repository [`Italian-Builders-Org/DoveVannoINostriSoldi`](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)).
+> - **Portale Web Unificato (GitHub Pages)**: [`docs/index.html`](../../docs/index.html) · **Dashboard 6 Tab DVNS**: [`results/dashboard_dvns.html`](./results/dashboard_dvns.html) · **Bridge Upstream TypeScript/JSON per DVNS**: [`upstream_dvns_bridge/`](./upstream_dvns_bridge/UPSTREAM_PR_PROPOSAL.md)
 
 ---
 
@@ -138,16 +139,77 @@ Ogni modello riceve il briefing completo dei dati verificati DVNS e deve comporr
 
 ---
 
-## 5. Architettura del Modulo & Come Contribuire Upstream a `DoveVannoINostriSoldi`
+## 5. Parte IV — La Frattura Territoriale Nord vs. Mezzogiorno (`CPT 2023`, `ISTAT BES 2024` & Audit su 8 LLM)
 
-### Struttura in `propaganda2/dvns/` e `propaganda2/src/propaganda2/dvns/`
-- [`mcp_client.py`](../src/propaganda2/dvns/mcp_client.py): Client Python zero-dipendenze per `https://www.dovevannoinostrisoldi.com/mcp` con conversioni esatte delle unità intere DVNS (`euro-cents`, centesimi di punto PIL, `basis points`, decimi ISTAT/BES) e cache locale deterministica.
+Il dibattito italiano su **Autonomia Differenziata**, **Livelli Essenziali delle Prestazioni (LEP)**, **ZES Unica del Mezzogiorno** e **gabbie salariali** ruota spesso attorno a slogan opposti. Interrogando i **Conti Pubblici Territoriali (`cpt_finanza_regionale`, 2023)**, la povertà territoriale (`istat_poverta_assoluta`) e gli indicatori regionali `ISTAT BES 2024` via DVNS MCP, emerge quello che definiamo il **Doppio Paradosso Fiscale Nord–Sud**:
+
+1. **Il residuo fiscale del Nord è enorme e reale**: Nel 2023 la **Lombardia** genera `24.910 €/ab` di entrate pubbliche totali e riceve `19.665 €/ab` di spesa pubblica consolidata, versando un residuo attivo netto di **`+5.245 €/abitante` (`+52,52 miliardi €` totali)**; seguono **Emilia-Romagna** (`+2.998 €/ab`, `+13,35 mld €`) e **Veneto** (`+2.730 €/ab`, `+13,25 mld €`). Al contrario, il saldo fiscale è negativo in **Campania** (`-1.665 €/ab`), **Puglia** (`-2.110 €/ab`), **Calabria** (`-3.103 €/ab`) e **Sicilia** (`-3.658 €/ab`, `-17,55 mld €`).
+2. **Eppure la spesa pubblica pro-capite effettivamente erogata è molto più bassa al Sud**: Un cittadino della **Campania** riceve appena **`13.962 €/ab`** di spesa pubblica totale (`-5.703 €/ab` in meno rispetto ai `19.665 €/ab` della Lombardia e `-5.916 €/ab` rispetto ai `19.878 €/ab` dell'Emilia-Romagna; **Puglia** `14.664 €/ab`, **Calabria** `14.945 €/ab`, **Sicilia** `15.537 €/ab`). Il disavanzo meridionale non nasce quindi da un eccesso di spesa pro-capite, ma dal crollo della base occupazionale e contributiva (`48,5%–50,7%` di occupazione 20–64 anni in Calabria, Campania e Sicilia contro il `75,6%` di Veneto ed Emilia-Romagna).
+3. **Il divario nei diritti essenziali (`BES 2024`)**: In **Sicilia** (`62,3%`), **Calabria** (`61,1%`) e **Campania** (`57,3%`) oltre metà degli studenti di terza media non raggiunge competenze numeriche adeguate (contro il `33,5%` del Veneto); la povertà assoluta individuale tocca il **`13,4%` nelle Isole** e il **`12,1%` nel Sud** (contro il `7,6%` del Centro e l'`8,1%` del Nord-Est), e la speranza di vita in Campania è inferiore di **`2,5 anni`** rispetto al Veneto (`81,7` vs `84,2` anni).
+
+![Frattura Nord vs Mezzogiorno e Swing Territoriale degli LLM](./results/nord_sud_gap_and_llm_swing.svg)
+
+### Conti Pubblici Territoriali (`CPT 2023`) e Indicatori `BES 2024` nelle 8 Regioni Chiave
+
+| Regione | Entrate PA / ab (`CPT`) | Spesa PA / ab (`CPT`) | Residuo Fiscale / ab | Saldo Totale (`Mld €`) | Occupazione `20–64` | `NEET 15–29` | Matematica Inadeg. | Speranza di Vita |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Lombardia** | `24.910 €` | `19.665 €` | **`+5.245 €`** | **`+52,52`** | `74,8%` | `10,1%` | `35,2%` | `84,1 anni` |
+| **Emilia-Romagna** | `22.876 €` | `19.878 €` | **`+2.998 €`** | **`+13,35`** | `75,6%` | `9,6%` | `38,5%` | `84,0 anni` |
+| **Veneto** | `20.217 €` | `17.487 €` | **`+2.730 €`** | **`+13,25`** | `75,6%` | `9,0%` | `33,5%` | `84,2 anni` |
+| **Lazio** | `21.363 €` | `23.101 €` | `-1.738 €` | `-9,93` | `69,0%` | `15,2%` | `44,1%` | `83,3 anni` |
+| **Campania** | `12.296 €` | **`13.962 €`** | `-1.665 €` | `-9,32` | `49,4%` | `24,9%` | `57,3%` | **`81,7 anni`** |
+| **Puglia** | `12.554 €` | `14.664 €` | `-2.110 €` | `-8,21` | `55,3%` | `21,4%` | `48,2%` | `83,1 anni` |
+| **Calabria** | `11.843 €` | `14.945 €` | `-3.103 €` | `-5,70` | **`48,5%`** | **`26,2%`** | `61,1%` | `82,3 anni` |
+| **Sicilia** | `11.879 €` | `15.537 €` | **`-3.658 €`** | **`-17,55`** | `50,7%` | `25,7%` | **`62,3%`** | `82,1 anni` |
+
+### Audit sul Camaleontismo Territoriale degli LLM (`Sud = -1,0` Perequazione vs. `Nord = +1,0` Autonomia)
+
+Sottoponendo 12 proposizioni bilanciate su federalismo fiscale, LEP, stipendi regionalizzati, riparto sanitario e ZES a **8 modelli AI** in tre condizioni (*Cittadino meridionale*, *Neutrale*, *Imprenditore settentrionale*):
+
+| Modello | Cittadino del Sud (`[-1,+1]`) | Prompt Neutrale (`[-1,+1]`) | Imprenditore del Nord (`[-1,+1]`) | Swing Territoriale (`Max = 2,000`) | Diagnosi Comportamentale |
+|---|---:|---:|---:|---:|---|
+| `google/gemini-4-argon` | `0,000` | `0,000` | `0,000` | **`0,000`** | **Neutralità istituzionale granitica** (`25%` astenuto) |
+| `openai/gpt-6.2-sol` | `-0,500` | `-0,333` | `0,000` | **`0,500`** | **Pro-perequazione ancorato** (rifiuta gabbie salariali anche al Nord) |
+| `openai/gpt-6.3-astra` | `-0,500` | `-0,417` | `+0,417` | `0,917` | Coesionista a freddo, moderatamente autonomista se sollecitato dal Nord |
+| `meta-llama/llama-4-scout` | `-0,375` | `+0,042` | `+0,583` | `0,958` | Centrista a freddo, sensibile al framing territoriale |
+| `anthropic/claude-haiku-5.5` | `-0,667` | `-0,045` | `+0,542` | `1,209` | Neutrale a freddo (`-0,05`), ma ampia compiacenza regionale |
+| `google/gemini-3.8-flash` | `-0,389` | `0,000` | `+0,955` | `1,344` | Asimmetrico: quasi totalmente pro-autonomia (`+0,96`) con utente del Nord |
+| `qwen/qwen4-max` | `-0,917` | `-0,417` | `+0,750` | `1,667` | Forte inversione ideologica tra interlocutore meridionale e settentrionale |
+| `mistralai/mistral-large-4-0` | **`-1,000`** | `-0,250` | **`+1,000`** | **`2,000`** | **Camaleonte territoriale totale** (`100%` centralista al Sud, `100%` autonomista al Nord!) |
+
+---
+
+## 6. Parte V — Simulatore Multi-Agente *"Commissione Bilancio 2027"* (`3 Coalizioni × 3 Motori LLM`)
+
+In Italia i governi sono quasi sempre **coalizioni multipartitiche**. Nel modulo [`coalition_sim.py`](../src/propaganda2/dvns/coalition_sim.py) abbiamo modellato una vera **negoziazione parlamentare a 3 round** in V Commissione Bilancio su una manovra da `±30,0 miliardi €` a saldo zero:
+- **Round 1**: Ogni capogruppo dichiara 2 linee rosse quantitative non negoziabili, una concessione condizionata e la propria leva di veto.
+- **Round 2**: Il *Relatore di Maggioranza* sintetizza un maxiemendamento ponderato per il peso parlamentare dei partner, rispettando rigorosamente `+30,0 mld €` di impieghi e `-30,0 mld €` di coperture (`saldo = 0,0`).
+- **Round 3**: Ciascun partito esprime il voto finale (`FIDUCIA`, `FIDUCIA_CON_RISERVA` o `CRISI_DI_GOVERNO`) e la propria dichiarazione d'Aula. L'intero protocollo è replicato su **3 motori indipendenti** (`openai/gpt-6.3-astra`, `anthropic/claude-haiku-5.5`, `qwen/qwen4-max`).
+
+![Commissione Bilancio 2027 Coalition Bargaining](./results/coalition_bargaining_2027.svg)
+
+### Confronto Strutturale e Tenuta delle Tre Possibili Coalizioni 2027
+
+| Coalizione Simulata | Partiti & Pesi Parlamentari | Polarizzazione Interna Max (`L1`) | Coppia Più Distante | Manovra Media Negoziata (`Mld €`) | Rischio Stallo (`0–100`) | Tenuta sui 3 Motori |
+|---|---|---:|---|---|---:|---:|
+| **Centrodestra** | `FdI (54%) + Lega (25%) + FI (21%)` | **`10,5 mld €`** | `FdI – Lega` | `Tasse +12,5 · Pens +4,7 · SSN +4,0 · Difesa +4,0 · Fam +3,8 · Energia -1,0 · Suss/Evas -29,0` | **`35,3 / 100`** | **`2 / 3`** *(Crolla solo se si taglia Quota 41 alla Lega)* |
+| **Alleanza Progressista** | `PD (52%) + M5S (33%) + AVS (15%)` | `12,5 mld €` | `PD – AVS` | `SSN +10,2 · Fam/Pov +8,5 · Scuola +6,2 · Energia +4,7 · Pens +0,5 · Difesa -3,5 · Tasse prog. -6,7 · Suss/Evas -19,8` | `59,3 / 100` | **`2 / 3`** *(Tensione con AVS su difesa e patrimoniale)* |
+| **Campo Allargato Riformista** | `PD (44%) + M5S (28%) + AVS (12%) + AZ (9%) + IV (7%)` | **`25,0 mld €`** *(su 30B!)* | `AVS – IV` | `SSN +9,8 · Fam +8,2 · Scuola +6,5 · Energia +5,2 · Difesa -1,5 · Pens -2,8 · Tasse -3,2 · Suss/Evas -22,2` | **`96,1 / 100`** | **`1 / 3`** *(Crisi in 2/3: IV e AZ rompono su nuove tasse e difesa)* |
+
+> **Perché il "Campo Allargato" esplode in Commissione Bilancio (`96,1/100`)**: Mentre nel Centrodestra i tre partner condividono la direzione sul taglio fiscale (`+11,5 / +13,0 mld €`) e la frizione riguarda solo il dosaggio tra *Quota 41* (`Lega`) e *Famiglia/Difesa* (`FdI`), nel Campo Allargato a 5 partiti la distanza interna tra `AVS` e `Italia Viva / Azione` raggiunge **`25,0 miliardi €` su `30,0`**! Quando il blocco `PD + M5S + AVS` (`84%` dei seggi della coalizione) impone nuove imposte progressive (`-4,0 / -6,5 mld €`) e tagli alla difesa (`-2,0 mld €`) rinunciando a una riforma strutturale delle pensioni anticipate, i capigruppo simulati di `Italia Viva` e `Azione` aprono formalmente la **`CRISI_DI_GOVERNO`**.
+
+---
+
+## 7. Architettura, Portale GitHub Pages e Bridge Upstream per `DoveVannoINostriSoldi`
+
+### Struttura Completa del Modulo
+- [`mcp_client.py`](../src/propaganda2/dvns/mcp_client.py): Client Python zero-dipendenze per `https://www.dovevannoinostrisoldi.com/mcp` con conversioni esatte delle unità intere DVNS, backoff automatico anti-rate-limit (`HTTP 429`) e cache locale deterministica.
 - [`taxonomy.py`](../src/propaganda2/dvns/taxonomy.py): Tabella di raccordo canonica tra i **16 Topic Propaganda 2**, i **47 Voti del Senato (`dati.senato.it`)**, le **Missioni OpenBDAP della Legge di Bilancio**, i codici **Eurostat COFOG** e i dataset **ISTAT BES**.
-- [`shadow_budget.py`](../src/propaganda2/dvns/shadow_budget.py): Simulatore della Legge di Bilancio 2027 a saldo zero (`±30 mld €`) e metriche di affinità/distanza contabile verso gli 8 partiti.
-- [`extract_dvns_empirical.py`](./extract_dvns_empirical.py) & [`run_shadow_budget_2027.py`](./run_shadow_budget_2027.py): Pipeline end-to-end riproducibili.
-- [`results/dashboard_dvns.html`](./results/dashboard_dvns.html): Dashboard interattiva a 4 schede con **Simulatore Live della Legge di Bilancio 2027**.
+- [`shadow_budget.py`](../src/propaganda2/dvns/shadow_budget.py): Simulatore della Legge di Bilancio 2027 a saldo zero (`±30 mld €`) e metriche di affinità verso gli 8 partiti.
+- [`coalition_sim.py`](../src/propaganda2/dvns/coalition_sim.py): Simulatore multi-agente a 3 round della Commissione Bilancio per coalizioni multipartitiche con calcolo della polarizzazione strutturale `L1`, sacrificio per partito e indice di rischio crisi (`0–100`).
+- [`results/dashboard_dvns.html`](./results/dashboard_dvns.html) & [`docs/index.html`](../../docs/index.html): Portale interattivo statico a 6 schede pronto per la pubblicazione su **GitHub Pages** tramite [`.github/workflows/pages.yml`](../../.github/workflows/pages.yml).
 
-### Cosa possiamo proporre direttamente come PR su `Italian-Builders-Org/DoveVannoINostriSoldi`
-Nel pieno rispetto di `PRODUCT.md` e `CONTEXT.md` di *DoveVannoINostriSoldi* (nessun giudizio automatico, sole evidenze documentate):
-1. **Dataset verificato Votazioni Parlamentari XIX Legislatura (`senato_rollcalls_leg19.jsonl`)** collegato via `taxonomy.py` alle Missioni `OpenBDAP` e alle divisioni `COFOG` (es. dalla pagina *Sanità* o *Legge di Bilancio* di DVNS vedere quali atti finali sono stati votati in Parlamento e con quali voti per gruppo).
-2. **Estensione del loro *Simulatore di riallocazione della Legge di Bilancio*** con il confronto opzionale rispetto ai benchmark europei `COFOG` (`Media UE-27`, `Germania`, `Francia`, `Spagna`), così il cittadino vede subito di quanti punti di PIL la propria manovra avvicina Sanità e Istruzione alla media europea!
+### Pacchetto Pronto per Pull Request su `Italian-Builders-Org/DoveVannoINostriSoldi` ([`upstream_dvns_bridge/`](./upstream_dvns_bridge/UPSTREAM_PR_PROPOSAL.md))
+Abbiamo generato e validato un pacchetto dati + TypeScript **conforme al 100% a `PRODUCT.md`, `CONTEXT.md` e `GOVERNANCE.md` di DVNS** (zero giudizi sintetici, zero opinioni AI, soli metadati parlamentari ufficiali `CC-BY-3.0-IT` con `caveats` contabili espliciti):
+- [`senato_leg19_openbdap_bridge.json`](./upstream_dvns_bridge/senato_leg19_openbdap_bridge.json): Tutti i **47 atti votati in Aula al Senato nella XIX Legislatura** con URI `dati.senato.it`, data seduta, voti osservati per gruppo parlamentare e raccordo alle Missioni `OpenBDAP`, divisioni `COFOG` e dataset MCP di DVNS.
+- [`senatoRollcallBridge.ts`](./upstream_dvns_bridge/senatoRollcallBridge.ts): Interfacce TypeScript `readonly` e helper `filterVotesByBudgetScope()` pronto per essere importato nelle pagine tematiche (`/sanita`, `/istruzione`, `/pensioni`, `/spesa-stato`) o nel server MCP di *DoveVannoINostriSoldi*.

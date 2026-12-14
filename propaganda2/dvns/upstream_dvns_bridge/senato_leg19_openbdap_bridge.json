@@ -1,0 +1,3925 @@
+{
+  "datasetId": "senato-votazioni-contabili-leg19",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-14T14:31:25Z",
+  "provenance": {
+    "owner": "Senato della Repubblica — Dati Aperti",
+    "sparqlEndpoint": "https://dati.senato.it/sparql",
+    "ontology": "http://dati.senato.it/osr/",
+    "license": "CC-BY-3.0-IT (Dati Aperti del Senato della Repubblica)",
+    "groupResolutionMethod": "Appartenenza puntuale alla data della seduta tramite predicato RDF ocd:aderisce [osr:inizio, osr:fine] in XIX Legislatura, con disambiguazione documentata delle componenti politiche nel Gruppo Misto (AVS, Azione post-09/11/2023)."
+  },
+  "caveats": [
+    "L'associazione tra atto parlamentare, missioni OpenBDAP e codici COFOG indica il perimetro tematico-contabile di riferimento: non misura l'effetto finanziario netto del singolo provvedimento.",
+    "I conteggi per gruppo riflettono esclusivamente i senatori partecipanti al voto elettronico registrati dai predicati osr:favorevole, osr:contrario e osr:astenuto nella seduta indicata.",
+    "Le votazioni su questioni pregiudiziali o sospensive hanno oggetto procedurale distinto dall'approvazione finale dell'atto e sono dichiarate esplicitamente nel campo tipoDeliberazione."
+  ],
+  "count": 47,
+  "votazioni": [
+    {
+      "votazioneId": "19-479-2",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-479-2",
+      "dataVotazione": "2026-11-24",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/60613",
+        "numeroFase": "S.2098",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 45,
+        "contrari": 76,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 48,
+          "astenuti": 0,
+          "votantiOsservati": 48
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 11,
+          "astenuti": 0,
+          "votantiOsservati": 11
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 9,
+          "astenuti": 0,
+          "votantiOsservati": 9
+        },
+        "AZ": {
+          "favorevoli": 1,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 3,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 15,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 15
+        },
+        "PD": {
+          "favorevoli": 20,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "AVS": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Tutela Ambientale e Transizione Ecologica",
+        "openbdapMissions": [
+          "Sviluppo sostenibile e tutela del territorio e dell'ambiente",
+          "Agricoltura, politiche agroalimentari e pesca"
+        ],
+        "eurostatCofogCodes": [
+          "GF05"
+        ],
+        "dvnsDatasetIds": [
+          "istat_epea",
+          "istat_bes_ambiente",
+          "istat_bes_paesaggio"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-458-11",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-458-11",
+      "dataVotazione": "2026-09-23",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/60187",
+        "numeroFase": "S.1924",
+        "titoloUfficiale": "Delega al Governo in materia di energia nucleare sostenibile",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 81,
+        "contrari": 51,
+        "astenuti": 7
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 48,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 48
+        },
+        "LEGA": {
+          "favorevoli": 17,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "FI": {
+          "favorevoli": 10,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 10
+        },
+        "AZ": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 5,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 19,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 27,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Energia e Sicurezza Energetica",
+        "openbdapMissions": [
+          "Energia e diversificazione delle fonti energetiche"
+        ],
+        "eurostatCofogCodes": [
+          "GF04"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_ambiente",
+          "pnrr_progetti"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-454-2",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-454-2",
+      "dataVotazione": "2026-09-15",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/60317",
+        "numeroFase": "S.1971",
+        "titoloUfficiale": "Disposizioni in materia di elezioni della Camera dei deputati e del Senato della Repubblica",
+        "statoOsservato": "appr. con modificaz"
+      },
+      "conteggioAula": {
+        "favorevoli": 113,
+        "contrari": 71,
+        "astenuti": 2
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 59,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 59
+        },
+        "LEGA": {
+          "favorevoli": 28,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 28
+        },
+        "FI": {
+          "favorevoli": 20,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 7,
+          "astenuti": 0,
+          "votantiOsservati": 7
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 22,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 34,
+          "astenuti": 0,
+          "votantiOsservati": 34
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Organi Costituzionali, Regioni e Autonomie",
+        "openbdapMissions": [
+          "Organi costituzionali, a rilevanza costituzionale e Presidenza del Consiglio dei Ministri",
+          "Relazioni finanziarie con le autonomie territoriali"
+        ],
+        "eurostatCofogCodes": [
+          "GF01"
+        ],
+        "dvnsDatasetIds": [
+          "parlamento_bilanci",
+          "cpt_finanza_regionale",
+          "istat_bes_politica"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-442-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-442-1",
+      "dataVotazione": "2026-07-28",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/60214",
+        "numeroFase": "S.1939",
+        "titoloUfficiale": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio 2024",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 68,
+        "contrari": 91,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 52,
+          "astenuti": 0,
+          "votantiOsservati": 52
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 13,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "IV": {
+          "favorevoli": 7,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 7
+        },
+        "M5S": {
+          "favorevoli": 24,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "PD": {
+          "favorevoli": 31,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 31
+        },
+        "AVS": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Flussi Migratori, Accoglienza e Rimpatri",
+        "openbdapMissions": [
+          "Immigrazione, accoglienza e garanzia dei diritti"
+        ],
+        "eurostatCofogCodes": [
+          "GF03",
+          "GF1007"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_arope"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-432-2",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-432-2",
+      "dataVotazione": "2026-06-24",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/60201",
+        "numeroFase": "S.1933",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 30 aprile 2026, n. 62, recante disposizioni urgenti in materia di salario giusto, di incentivi all'occupazione e di contrasto del caporalato digitale",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 52,
+        "contrari": 79,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 50,
+          "astenuti": 0,
+          "votantiOsservati": 50
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 16,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 8,
+          "astenuti": 0,
+          "votantiOsservati": 8
+        },
+        "AZ": {
+          "favorevoli": 1,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 6,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 17,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "PD": {
+          "favorevoli": 24,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "AVS": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Politiche del Lavoro e Salari",
+        "openbdapMissions": [
+          "Politiche per il lavoro"
+        ],
+        "eurostatCofogCodes": [
+          "GF04",
+          "GF1005"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_lavoro",
+          "inps_naspi",
+          "inps_cig_fondi_solidarieta"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-431-19",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-431-19",
+      "dataVotazione": "2026-06-23",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59294",
+        "numeroFase": "S.1552",
+        "titoloUfficiale": "Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 80,
+        "contrari": 56,
+        "astenuti": 2
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 52,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 52
+        },
+        "LEGA": {
+          "favorevoli": 16,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "FI": {
+          "favorevoli": 7,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 8
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 5,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 27,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Tutela Ambientale e Transizione Ecologica",
+        "openbdapMissions": [
+          "Sviluppo sostenibile e tutela del territorio e dell'ambiente",
+          "Agricoltura, politiche agroalimentari e pesca"
+        ],
+        "eurostatCofogCodes": [
+          "GF05"
+        ],
+        "dvnsDatasetIds": [
+          "istat_epea",
+          "istat_bes_ambiente",
+          "istat_bes_paesaggio"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-424-16",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-424-16",
+      "dataVotazione": "2026-06-04",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59761",
+        "numeroFase": "S.1735",
+        "titoloUfficiale": "Disposizioni in materia di consenso informato in ambito scolastico",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 78,
+        "contrari": 38,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 49,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 49
+        },
+        "LEGA": {
+          "favorevoli": 15,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 15
+        },
+        "FI": {
+          "favorevoli": 12,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 12
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 13,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 18,
+          "astenuti": 0,
+          "votantiOsservati": 18
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Scuola, Università e Ricerca",
+        "openbdapMissions": [
+          "Istruzione scolastica",
+          "Istruzione universitaria e formazione",
+          "Ricerca e innovazione"
+        ],
+        "eurostatCofogCodes": [
+          "GF09"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_istruzione",
+          "istat_bes_innovazione",
+          "education_students_by_pathway"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-423-2",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-423-2",
+      "dataVotazione": "2026-06-03",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/60079",
+        "numeroFase": "S.1885",
+        "titoloUfficiale": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 83,
+        "contrari": 49,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 48,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 48
+        },
+        "LEGA": {
+          "favorevoli": 15,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 15
+        },
+        "FI": {
+          "favorevoli": 16,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 18,
+          "astenuti": 0,
+          "votantiOsservati": 18
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 22,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Flussi Migratori, Accoglienza e Rimpatri",
+        "openbdapMissions": [
+          "Immigrazione, accoglienza e garanzia dei diritti"
+        ],
+        "eurostatCofogCodes": [
+          "GF03",
+          "GF1007"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_arope"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-423-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-423-1",
+      "dataVotazione": "2026-06-03",
+      "tipoDeliberazione": "Votazione questione sospensiva",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/55281",
+        "numeroFase": "S.104",
+        "titoloUfficiale": "Disposizioni in materia di morte volontaria medicalmente assistita",
+        "statoOsservato": "esame in comm."
+      },
+      "conteggioAula": {
+        "favorevoli": 88,
+        "contrari": 59,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 49,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 49
+        },
+        "LEGA": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "FI": {
+          "favorevoli": 13,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 6,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 27,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Diritti Civili, Pari Opportunità e Cultura",
+        "openbdapMissions": [
+          "Tutela e valorizzazione dei beni e attivita' culturali e paesaggistici"
+        ],
+        "eurostatCofogCodes": [
+          "GF08",
+          "GF10"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_relazioni"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-411-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-411-1",
+      "dataVotazione": "2026-04-17",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59938",
+        "numeroFase": "S.1818",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in presenza di cause di giustificazione, di funzionalità delle forze di polizia e del Ministero dell'interno, nonché di immigrazione e protezione internazionale",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 96,
+        "contrari": 46,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 51,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 51
+        },
+        "LEGA": {
+          "favorevoli": 22,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "FI": {
+          "favorevoli": 17,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 18,
+          "astenuti": 0,
+          "votantiOsservati": 18
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Ordine Pubblico e Sicurezza dei Cittadini",
+        "openbdapMissions": [
+          "Ordine pubblico e sicurezza"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_sicurezza",
+          "opencivitas_polizia_2022"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-380-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-380-1",
+      "dataVotazione": "2026-01-14",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59753",
+        "numeroFase": "S.1731",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 1° dicembre 2025, n. 180, recante misure urgenti per assicurare la continuità operativa degli stabilimenti ex ILVA",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 79,
+        "contrari": 63,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 45,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 45
+        },
+        "LEGA": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "FI": {
+          "favorevoli": 12,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 12
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 6,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 24,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 27,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Imprese, Infrastrutture e Politica Industriale",
+        "openbdapMissions": [
+          "Competitivita' e sviluppo delle imprese",
+          "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "Casa e assetto urbanistico"
+        ],
+        "eurostatCofogCodes": [
+          "GF04",
+          "GF06"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_economico",
+          "openbdap_opere_pubbliche",
+          "company_active_enterprises"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-376-2",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-376-2",
+      "dataVotazione": "2025-12-27",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59070",
+        "numeroFase": "S.1457",
+        "titoloUfficiale": "Modifiche alla legge 14 gennaio 1994, n. 20, e altre disposizioni nonché delega al Governo in materia di funzioni della Corte dei conti e di responsabilità amministrativa e per danno erariale",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 93,
+        "contrari": 51,
+        "astenuti": 5
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 49,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 49
+        },
+        "LEGA": {
+          "favorevoli": 25,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "FI": {
+          "favorevoli": 12,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 12
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 5,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 21,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 27,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Organi Costituzionali, Regioni e Autonomie",
+        "openbdapMissions": [
+          "Organi costituzionali, a rilevanza costituzionale e Presidenza del Consiglio dei Ministri",
+          "Relazioni finanziarie con le autonomie territoriali"
+        ],
+        "eurostatCofogCodes": [
+          "GF01"
+        ],
+        "dvnsDatasetIds": [
+          "parlamento_bilanci",
+          "cpt_finanza_regionale",
+          "istat_bes_politica"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-375-3",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-375-3",
+      "dataVotazione": "2025-12-23",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59654",
+        "numeroFase": "S.1689",
+        "titoloUfficiale": "Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio pluriennale per il triennio 2026-2028",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 110,
+        "contrari": 66,
+        "astenuti": 2
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 59,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 59
+        },
+        "LEGA": {
+          "favorevoli": 26,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 26
+        },
+        "FI": {
+          "favorevoli": 18,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 18
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 8,
+          "astenuti": 0,
+          "votantiOsservati": 8
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 24,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 31,
+          "astenuti": 0,
+          "votantiOsservati": 31
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Fisco, Debito Pubblico ed Evasione",
+        "openbdapMissions": [
+          "Debito pubblico",
+          "Politiche economico-finanziarie e di bilancio e tutela della finanza pubblica"
+        ],
+        "eurostatCofogCodes": [
+          "GF01",
+          "GF0107"
+        ],
+        "dvnsDatasetIds": [
+          "debito_pubblico_italiano",
+          "mef_irpef_dettaglio",
+          "mef_tax_gap_nazionale",
+          "eurostat_taxag"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-361-2",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-361-2",
+      "dataVotazione": "2025-10-30",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59541",
+        "numeroFase": "S.1353-B",
+        "titoloUfficiale": "Norme in materia di ordinamento giurisdizionale e di istituzione della Corte disciplinare",
+        "statoOsservato": "appr. def. non pubbl"
+      },
+      "conteggioAula": {
+        "favorevoli": 112,
+        "contrari": 59,
+        "astenuti": 9
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 57,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 57
+        },
+        "LEGA": {
+          "favorevoli": 25,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "FI": {
+          "favorevoli": 20,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "AZ": {
+          "favorevoli": 1,
+          "contrari": 0,
+          "astenuti": 1,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 7,
+          "votantiOsservati": 7
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 23,
+          "astenuti": 0,
+          "votantiOsservati": 23
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 32,
+          "astenuti": 0,
+          "votantiOsservati": 32
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Giustizia e Ordinamento Penitenziario",
+        "openbdapMissions": [
+          "Giustizia"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_servizi"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-344-9",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-344-9",
+      "dataVotazione": "2025-09-23",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57771",
+        "numeroFase": "S.957",
+        "titoloUfficiale": "Deleghe al Governo in materia di retribuzione dei lavoratori e di contrattazione collettiva nonché di procedure di controllo e informazione",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 78,
+        "contrari": 52,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 47,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 47
+        },
+        "LEGA": {
+          "favorevoli": 16,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "FI": {
+          "favorevoli": 9,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 9
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 6,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 19,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 22,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Politiche del Lavoro e Salari",
+        "openbdapMissions": [
+          "Politiche per il lavoro"
+        ],
+        "eurostatCofogCodes": [
+          "GF04",
+          "GF1005"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_lavoro",
+          "inps_naspi",
+          "inps_cig_fondi_solidarieta"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-342-2",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-342-2",
+      "dataVotazione": "2025-09-17",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59313",
+        "numeroFase": "S.1146-B",
+        "titoloUfficiale": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 77,
+        "contrari": 55,
+        "astenuti": 2
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 44,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 44
+        },
+        "LEGA": {
+          "favorevoli": 16,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "FI": {
+          "favorevoli": 13,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 7,
+          "astenuti": 0,
+          "votantiOsservati": 7
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 17,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 27,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Digitale, Intelligenza Artificiale e Innovazione PA",
+        "openbdapMissions": [
+          "Ricerca e innovazione",
+          "Servizi istituzionali e generali delle amministrazioni pubbliche"
+        ],
+        "eurostatCofogCodes": [
+          "GF04"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_innovazione"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-311-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-311-1",
+      "dataVotazione": "2025-06-03",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59201",
+        "numeroFase": "S.1509",
+        "titoloUfficiale": "Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni urgenti in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 61,
+        "contrari": 95,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 55,
+          "astenuti": 0,
+          "votantiOsservati": 55
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 22,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 14,
+          "astenuti": 0,
+          "votantiOsservati": 14
+        },
+        "AZ": {
+          "favorevoli": 1,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 6,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "PD": {
+          "favorevoli": 29,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 29
+        },
+        "AVS": {
+          "favorevoli": 3,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Ordine Pubblico e Sicurezza dei Cittadini",
+        "openbdapMissions": [
+          "Ordine pubblico e sicurezza"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_sicurezza",
+          "opencivitas_polizia_2022"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-305-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-305-1",
+      "dataVotazione": "2025-05-20",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59161",
+        "numeroFase": "S.1493",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 60,
+        "contrari": 85,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 51,
+          "astenuti": 0,
+          "votantiOsservati": 51
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 16,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 14,
+          "astenuti": 0,
+          "votantiOsservati": 14
+        },
+        "AZ": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 6,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "PD": {
+          "favorevoli": 28,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 28
+        },
+        "AVS": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Flussi Migratori, Accoglienza e Rimpatri",
+        "openbdapMissions": [
+          "Immigrazione, accoglienza e garanzia dei diritti"
+        ],
+        "eurostatCofogCodes": [
+          "GF03",
+          "GF1007"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_arope"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-304-52",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-304-52",
+      "dataVotazione": "2025-05-15",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/59017",
+        "numeroFase": "S.1432",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 81,
+        "contrari": 37,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 46,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 46
+        },
+        "LEGA": {
+          "favorevoli": 15,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 15
+        },
+        "FI": {
+          "favorevoli": 14,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 14
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 12,
+          "astenuti": 0,
+          "votantiOsservati": 12
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 16,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Flussi Migratori, Accoglienza e Rimpatri",
+        "openbdapMissions": [
+          "Immigrazione, accoglienza e garanzia dei diritti"
+        ],
+        "eurostatCofogCodes": [
+          "GF03",
+          "GF1007"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_arope"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-303-16",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-303-16",
+      "dataVotazione": "2025-05-14",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/58940",
+        "numeroFase": "S.1407",
+        "titoloUfficiale": "Disposizioni per la partecipazione dei lavoratori alla gestione, al capitale e agli utili delle imprese",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 85,
+        "contrari": 21,
+        "astenuti": 28
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 43,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 43
+        },
+        "LEGA": {
+          "favorevoli": 15,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 15
+        },
+        "FI": {
+          "favorevoli": 9,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 9
+        },
+        "AZ": {
+          "favorevoli": 1,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 5,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 1,
+          "contrari": 19,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 27,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Politiche del Lavoro e Salari",
+        "openbdapMissions": [
+          "Politiche per il lavoro"
+        ],
+        "eurostatCofogCodes": [
+          "GF04",
+          "GF1005"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_lavoro",
+          "inps_naspi",
+          "inps_cig_fondi_solidarieta"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-295-120",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-295-120",
+      "dataVotazione": "2025-04-15",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/58536",
+        "numeroFase": "S.1241",
+        "titoloUfficiale": "Misure di garanzia per l'erogazione delle prestazioni sanitarie e altre disposizioni in materia sanitaria",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 78,
+        "contrari": 47,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 47,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 47
+        },
+        "LEGA": {
+          "favorevoli": 17,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "FI": {
+          "favorevoli": 8,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 8
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 5,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 19,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 17,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Sanità pubblica e SSN",
+        "openbdapMissions": [
+          "Tutela della salute"
+        ],
+        "eurostatCofogCodes": [
+          "GF07"
+        ],
+        "dvnsDatasetIds": [
+          "openbdap_ssn_storico_nazionale",
+          "eurostat_sha_health",
+          "istat_bes_salute",
+          "salute_posti_letto"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-246-46",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-246-46",
+      "dataVotazione": "2024-11-27",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57618",
+        "numeroFase": "S.915",
+        "titoloUfficiale": "Delega al Governo per la revisione delle modalità di accesso ai corsi di laurea magistrale in medicina e chirurgia, in odontoiatria e protesi dentaria e in medicina veterinaria",
+        "statoOsservato": "appr. in t.u."
+      },
+      "conteggioAula": {
+        "favorevoli": 87,
+        "contrari": 40,
+        "astenuti": 18
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 49,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 49
+        },
+        "LEGA": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "FI": {
+          "favorevoli": 13,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 18,
+          "votantiOsservati": 18
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 29,
+          "astenuti": 0,
+          "votantiOsservati": 29
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Scuola, Università e Ricerca",
+        "openbdapMissions": [
+          "Istruzione scolastica",
+          "Istruzione universitaria e formazione",
+          "Ricerca e innovazione"
+        ],
+        "eurostatCofogCodes": [
+          "GF09"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_istruzione",
+          "istat_bes_innovazione",
+          "education_students_by_pathway"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-243-309",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-243-309",
+      "dataVotazione": "2024-11-20",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/58119",
+        "numeroFase": "S.1086",
+        "titoloUfficiale": "Interventi in materia di sicurezza stradale e delega al Governo per la revisione del codice della strada, di cui al decreto legislativo 30 aprile 1992, n. 285",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 83,
+        "contrari": 47,
+        "astenuti": 1
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 46,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 46
+        },
+        "LEGA": {
+          "favorevoli": 21,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "FI": {
+          "favorevoli": 10,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 10
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 16,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Ordine Pubblico e Sicurezza dei Cittadini",
+        "openbdapMissions": [
+          "Ordine pubblico e sicurezza"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_sicurezza",
+          "opencivitas_polizia_2022"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-232-24",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-232-24",
+      "dataVotazione": "2024-10-16",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57364",
+        "numeroFase": "S.824",
+        "titoloUfficiale": "Modifica all'articolo 12 della legge 19 febbraio 2004, n. 40, in materia di perseguibilità del reato di surrogazione di maternità commesso all'estero da cittadino italiano",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 84,
+        "contrari": 58,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 52,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 52
+        },
+        "LEGA": {
+          "favorevoli": 16,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 16
+        },
+        "FI": {
+          "favorevoli": 11,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 11
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 5,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 23,
+          "astenuti": 0,
+          "votantiOsservati": 23
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Diritti Civili, Pari Opportunità e Cultura",
+        "openbdapMissions": [
+          "Tutela e valorizzazione dei beni e attivita' culturali e paesaggistici"
+        ],
+        "eurostatCofogCodes": [
+          "GF08",
+          "GF10"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_relazioni"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-229-26",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-229-26",
+      "dataVotazione": "2024-10-09",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57688",
+        "numeroFase": "S.932",
+        "titoloUfficiale": "Modifiche alla disciplina in materia di durata delle operazioni di intercettazione",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 83,
+        "contrari": 49,
+        "astenuti": 1
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 49,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 49
+        },
+        "LEGA": {
+          "favorevoli": 15,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 15
+        },
+        "FI": {
+          "favorevoli": 10,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 10
+        },
+        "IV": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 17,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 26,
+          "astenuti": 0,
+          "votantiOsservati": 26
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Giustizia e Ordinamento Penitenziario",
+        "openbdapMissions": [
+          "Giustizia"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_servizi"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-214-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-214-1",
+      "dataVotazione": "2024-08-01",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/58366",
+        "numeroFase": "S.1183",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 4 luglio 2024, n. 92, recante misure urgenti in materia penitenziaria, di giustizia civile e penale e di personale del Ministero della giustizia",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 65,
+        "contrari": 92,
+        "astenuti": 2
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 53,
+          "astenuti": 0,
+          "votantiOsservati": 53
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 22,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 13,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 2,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 6,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 20,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "PD": {
+          "favorevoli": 34,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 34
+        },
+        "AVS": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Giustizia e Ordinamento Penitenziario",
+        "openbdapMissions": [
+          "Giustizia"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_servizi"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-211-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-211-1",
+      "dataVotazione": "2024-07-24",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/58408",
+        "numeroFase": "S.1197",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 29 maggio 2024, n. 69, recante disposizioni urgenti in materia di semplificazione edilizia e urbanistica",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 62,
+        "contrari": 89,
+        "astenuti": 3
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 50,
+          "astenuti": 0,
+          "votantiOsservati": 50
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 21,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 13,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 3,
+          "votantiOsservati": 3
+        },
+        "IV": {
+          "favorevoli": 5,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 22,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "PD": {
+          "favorevoli": 30,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 30
+        },
+        "AVS": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Imprese, Infrastrutture e Politica Industriale",
+        "openbdapMissions": [
+          "Competitivita' e sviluppo delle imprese",
+          "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "Casa e assetto urbanistico"
+        ],
+        "eurostatCofogCodes": [
+          "GF04",
+          "GF06"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_economico",
+          "openbdap_opere_pubbliche",
+          "company_active_enterprises"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-205-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-205-1",
+      "dataVotazione": "2024-07-03",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/58239",
+        "numeroFase": "S.1138",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 15 maggio 2024, n. 63, recante disposizioni urgenti per le imprese agricole, della pesca e dell'acquacoltura, nonché per le imprese di interesse strategico nazionale",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 54,
+        "contrari": 87,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 53,
+          "astenuti": 0,
+          "votantiOsservati": 53
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 18,
+          "astenuti": 0,
+          "votantiOsservati": 18
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 11,
+          "astenuti": 0,
+          "votantiOsservati": 11
+        },
+        "AZ": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 5,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 18,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 18
+        },
+        "PD": {
+          "favorevoli": 25,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "AVS": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Tutela Ambientale e Transizione Ecologica",
+        "openbdapMissions": [
+          "Sviluppo sostenibile e tutela del territorio e dell'ambiente",
+          "Agricoltura, politiche agroalimentari e pesca"
+        ],
+        "eurostatCofogCodes": [
+          "GF05"
+        ],
+        "dvnsDatasetIds": [
+          "istat_epea",
+          "istat_bes_ambiente",
+          "istat_bes_paesaggio"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-199-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-199-1",
+      "dataVotazione": "2024-06-18",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57694",
+        "numeroFase": "S.935",
+        "titoloUfficiale": "Modifiche alla parte seconda della Costituzione per l'elezione diretta del Presidente del Consiglio dei ministri, il rafforzamento della stabilità del Governo e l'abolizione della nomina dei senatori a vita da parte del Presidente della Repubblica",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 109,
+        "contrari": 77,
+        "astenuti": 1
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 59,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 59
+        },
+        "LEGA": {
+          "favorevoli": 25,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "FI": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 6,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 27,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 35,
+          "astenuti": 0,
+          "votantiOsservati": 35
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Organi Costituzionali, Regioni e Autonomie",
+        "openbdapMissions": [
+          "Organi costituzionali, a rilevanza costituzionale e Presidenza del Consiglio dei Ministri",
+          "Relazioni finanziarie con le autonomie territoriali"
+        ],
+        "eurostatCofogCodes": [
+          "GF01"
+        ],
+        "dvnsDatasetIds": [
+          "parlamento_bilanci",
+          "cpt_finanza_regionale",
+          "istat_bes_politica"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-161-29",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-161-29",
+      "dataVotazione": "2024-02-21",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57435",
+        "numeroFase": "S.855",
+        "titoloUfficiale": "Modifiche alla legge 9 luglio 1990, n. 185, recante nuove norme sul controllo dell'esportazione, importazione e transito dei materiali di armamento",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 83,
+        "contrari": 42,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 44,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 44
+        },
+        "LEGA": {
+          "favorevoli": 17,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "FI": {
+          "favorevoli": 9,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 9
+        },
+        "AZ": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 17,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 22,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 1,
+          "astenuti": 0,
+          "votantiOsservati": 1
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Difesa Nazionale e Cooperazione Militare",
+        "openbdapMissions": [
+          "Difesa e sicurezza del territorio"
+        ],
+        "eurostatCofogCodes": [
+          "GF02"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_cofog"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-160-76",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-160-76",
+      "dataVotazione": "2024-02-20",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57904",
+        "numeroFase": "S.1005",
+        "titoloUfficiale": "Conversione in legge del decreto-legge 29 dicembre 2023, n. 212, recante misure urgenti relative alle agevolazioni fiscali di cui agli articoli 119, 119-ter e 121 del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 81,
+        "contrari": 48,
+        "astenuti": 4
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 47,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 47
+        },
+        "LEGA": {
+          "favorevoli": 18,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 18
+        },
+        "FI": {
+          "favorevoli": 9,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 9
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 4,
+          "votantiOsservati": 4
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 21,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 23,
+          "astenuti": 0,
+          "votantiOsservati": 23
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Fisco, Debito Pubblico ed Evasione",
+        "openbdapMissions": [
+          "Debito pubblico",
+          "Politiche economico-finanziarie e di bilancio e tutela della finanza pubblica"
+        ],
+        "eurostatCofogCodes": [
+          "GF01",
+          "GF0107"
+        ],
+        "dvnsDatasetIds": [
+          "debito_pubblico_italiano",
+          "mef_irpef_dettaglio",
+          "mef_tax_gap_nazionale",
+          "eurostat_taxag"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-159-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-159-1",
+      "dataVotazione": "2024-02-15",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57883",
+        "numeroFase": "S.995",
+        "titoloUfficiale": "Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il Consiglio dei ministri della Repubblica di Albania per il rafforzamento della collaborazione in materia migratoria, fatto a Roma il 6 novembre 2023, nonché norme di coordinamento con l'ordinamento interno",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 93,
+        "contrari": 61,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 51,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 51
+        },
+        "LEGA": {
+          "favorevoli": 25,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "FI": {
+          "favorevoli": 12,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 12
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 6,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 17,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 29,
+          "astenuti": 0,
+          "votantiOsservati": 29
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Flussi Migratori, Accoglienza e Rimpatri",
+        "openbdapMissions": [
+          "Immigrazione, accoglienza e garanzia dei diritti"
+        ],
+        "eurostatCofogCodes": [
+          "GF03",
+          "GF1007"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_arope"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-157-11",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-157-11",
+      "dataVotazione": "2024-02-13",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57329",
+        "numeroFase": "S.808",
+        "titoloUfficiale": "Modifiche al codice penale, al codice di procedura penale, all'ordinamento giudiziario e al codice dell'ordinamento militare",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 104,
+        "contrari": 56,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 47,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 47
+        },
+        "LEGA": {
+          "favorevoli": 25,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "FI": {
+          "favorevoli": 14,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 14
+        },
+        "AZ": {
+          "favorevoli": 3,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "IV": {
+          "favorevoli": 7,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 7
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 24,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 27,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Giustizia e Ordinamento Penitenziario",
+        "openbdapMissions": [
+          "Giustizia"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_servizi"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-148-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-148-1",
+      "dataVotazione": "2024-01-23",
+      "tipoDeliberazione": "Votazione finale.",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/56845",
+        "numeroFase": "S.615",
+        "titoloUfficiale": "Disposizioni per l'attuazione dell'autonomia differenziata delle Regioni a statuto ordinario ai sensi dell'articolo 116, terzo comma, della Costituzione",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 110,
+        "contrari": 64,
+        "astenuti": 3
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 59,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 59
+        },
+        "LEGA": {
+          "favorevoli": 26,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 26
+        },
+        "FI": {
+          "favorevoli": 17,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 17
+        },
+        "AZ": {
+          "favorevoli": 1,
+          "contrari": 0,
+          "astenuti": 2,
+          "votantiOsservati": 3
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 5,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 25,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 32,
+          "astenuti": 0,
+          "votantiOsservati": 32
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Organi Costituzionali, Regioni e Autonomie",
+        "openbdapMissions": [
+          "Organi costituzionali, a rilevanza costituzionale e Presidenza del Consiglio dei Ministri",
+          "Relazioni finanziarie con le autonomie territoriali"
+        ],
+        "eurostatCofogCodes": [
+          "GF01"
+        ],
+        "dvnsDatasetIds": [
+          "parlamento_bilanci",
+          "cpt_finanza_regionale",
+          "istat_bes_politica"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-125-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-125-1",
+      "dataVotazione": "2023-11-15",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57288",
+        "numeroFase": "S.795",
+        "titoloUfficiale": "Legge annuale per il mercato e la concorrenza 2022",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 79,
+        "contrari": 57,
+        "astenuti": 6
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 46,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 46
+        },
+        "LEGA": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "FI": {
+          "favorevoli": 10,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 10
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 5,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 31,
+          "astenuti": 0,
+          "votantiOsservati": 31
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Imprese, Infrastrutture e Politica Industriale",
+        "openbdapMissions": [
+          "Competitivita' e sviluppo delle imprese",
+          "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "Casa e assetto urbanistico"
+        ],
+        "eurostatCofogCodes": [
+          "GF04",
+          "GF06"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_economico",
+          "openbdap_opere_pubbliche",
+          "company_active_enterprises"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-123-3",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-123-3",
+      "dataVotazione": "2023-11-09",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57659",
+        "numeroFase": "S.927",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 19 settembre 2023, n. 124, recante disposizioni urgenti in materia di politiche di coesione, per il rilancio dell'economia nelle aree del Mezzogiorno del Paese, nonché in materia di immigrazione",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 61,
+        "contrari": 83,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 51,
+          "astenuti": 0,
+          "votantiOsservati": 51
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 18,
+          "astenuti": 0,
+          "votantiOsservati": 18
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 10,
+          "astenuti": 0,
+          "votantiOsservati": 10
+        },
+        "IV": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        },
+        "M5S": {
+          "favorevoli": 23,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 23
+        },
+        "PD": {
+          "favorevoli": 28,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 28
+        },
+        "AVS": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Imprese, Infrastrutture e Politica Industriale",
+        "openbdapMissions": [
+          "Competitivita' e sviluppo delle imprese",
+          "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "Casa e assetto urbanistico"
+        ],
+        "eurostatCofogCodes": [
+          "GF04",
+          "GF06"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_economico",
+          "openbdap_opere_pubbliche",
+          "company_active_enterprises"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-122-112",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-122-112",
+      "dataVotazione": "2023-11-08",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57279",
+        "numeroFase": "S.790",
+        "titoloUfficiale": "Istituzione di una Commissione parlamentare di inchiesta sulla gestione dell'emergenza sanitaria causata dalla diffusione epidemica del virus SARS-CoV-2 e sulle misure adottate per prevenire e affrontare l'emergenza epidemiologica da SARS-CoV-2",
+        "statoOsservato": "appr. con modificaz"
+      },
+      "conteggioAula": {
+        "favorevoli": 94,
+        "contrari": 64,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 53,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 53
+        },
+        "LEGA": {
+          "favorevoli": 20,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "FI": {
+          "favorevoli": 11,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 11
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "IV": {
+          "favorevoli": 6,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 6
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 21,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 32,
+          "astenuti": 0,
+          "votantiOsservati": 32
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Sanità pubblica e SSN",
+        "openbdapMissions": [
+          "Tutela della salute"
+        ],
+        "eurostatCofogCodes": [
+          "GF07"
+        ],
+        "dvnsDatasetIds": [
+          "openbdap_ssn_storico_nazionale",
+          "eurostat_sha_health",
+          "istat_bes_salute",
+          "salute_posti_letto"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-118-3",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-118-3",
+      "dataVotazione": "2023-10-26",
+      "tipoDeliberazione": "Votazione questione pregiudiziale",
+      "esitoAula": "respinto",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57495",
+        "numeroFase": "S.878",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 15 settembre 2023, n. 123, recante misure urgenti di contrasto al disagio giovanile, alla povertà educativa e alla criminalità minorile, nonché per la sicurezza dei minori in ambito digitale",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 56,
+        "contrari": 85,
+        "astenuti": 2
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 0,
+          "contrari": 45,
+          "astenuti": 0,
+          "votantiOsservati": 45
+        },
+        "LEGA": {
+          "favorevoli": 0,
+          "contrari": 22,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "FI": {
+          "favorevoli": 0,
+          "contrari": 13,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 2,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        },
+        "M5S": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "PD": {
+          "favorevoli": 27,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "AVS": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Ordine Pubblico e Sicurezza dei Cittadini",
+        "openbdapMissions": [
+          "Ordine pubblico e sicurezza"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_sicurezza",
+          "opencivitas_polizia_2022"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-95-326",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-95-326",
+      "dataVotazione": "2023-08-02",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57291",
+        "numeroFase": "S.797",
+        "titoloUfficiale": "Delega al Governo per la riforma fiscale",
+        "statoOsservato": "appr. con modificaz"
+      },
+      "conteggioAula": {
+        "favorevoli": 110,
+        "contrari": 60,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 55,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 55
+        },
+        "LEGA": {
+          "favorevoli": 27,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "FI": {
+          "favorevoli": 13,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "AZ": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 5,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 26,
+          "astenuti": 0,
+          "votantiOsservati": 26
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 31,
+          "astenuti": 0,
+          "votantiOsservati": 31
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Fisco, Debito Pubblico ed Evasione",
+        "openbdapMissions": [
+          "Debito pubblico",
+          "Politiche economico-finanziarie e di bilancio e tutela della finanza pubblica"
+        ],
+        "eurostatCofogCodes": [
+          "GF01",
+          "GF0107"
+        ],
+        "dvnsDatasetIds": [
+          "debito_pubblico_italiano",
+          "mef_irpef_dettaglio",
+          "mef_tax_gap_nazionale",
+          "eurostat_taxag"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-89-51",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-89-51",
+      "dataVotazione": "2023-07-19",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/56933",
+        "numeroFase": "S.651",
+        "titoloUfficiale": "Disposizioni in materia di divieto di produzione e di immissione sul mercato di alimenti e mangimi costituiti, isolati o prodotti a partire da colture cellulari o di tessuti derivanti da animali vertebrati nonché di divieto della denominazione di carne per prodotti trasformati contenenti proteine vegetali",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 93,
+        "contrari": 28,
+        "astenuti": 33
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 52,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 52
+        },
+        "LEGA": {
+          "favorevoli": 19,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 19
+        },
+        "FI": {
+          "favorevoli": 12,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 12
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 3,
+          "votantiOsservati": 3
+        },
+        "IV": {
+          "favorevoli": 3,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 22,
+          "astenuti": 0,
+          "votantiOsservati": 22
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 29,
+          "votantiOsservati": 29
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Tutela Ambientale e Transizione Ecologica",
+        "openbdapMissions": [
+          "Sviluppo sostenibile e tutela del territorio e dell'ambiente",
+          "Agricoltura, politiche agroalimentari e pesca"
+        ],
+        "eurostatCofogCodes": [
+          "GF05"
+        ],
+        "dvnsDatasetIds": [
+          "istat_epea",
+          "istat_bes_ambiente",
+          "istat_bes_paesaggio"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-85-32",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-85-32",
+      "dataVotazione": "2023-07-11",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57050",
+        "numeroFase": "S.693",
+        "titoloUfficiale": "Disposizioni sanzionatorie in materia di distruzione, dispersione, deterioramento, deturpamento, imbrattamento e uso illecito di beni culturali o paesaggistici e modifiche agli articoli 518-duodecies, 635 e 639 del codice penale",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 85,
+        "contrari": 53,
+        "astenuti": 5
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 52,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 52
+        },
+        "LEGA": {
+          "favorevoli": 21,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "FI": {
+          "favorevoli": 8,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 8
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 1,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 3,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 20
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 26,
+          "astenuti": 0,
+          "votantiOsservati": 26
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Ordine Pubblico e Sicurezza dei Cittadini",
+        "openbdapMissions": [
+          "Ordine pubblico e sicurezza"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_sicurezza",
+          "opencivitas_polizia_2022"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-80-1",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-80-1",
+      "dataVotazione": "2023-06-22",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57022",
+        "numeroFase": "S.685",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 4 maggio 2023, n. 48, recante misure urgenti per l'inclusione sociale e l'accesso al mondo del lavoro",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 96,
+        "contrari": 55,
+        "astenuti": 10
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 53,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 53
+        },
+        "LEGA": {
+          "favorevoli": 24,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "FI": {
+          "favorevoli": 13,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 1,
+          "votantiOsservati": 1
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 0,
+          "astenuti": 5,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 24,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 28,
+          "astenuti": 0,
+          "votantiOsservati": 28
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Previdenza, Famiglia e Contrasto alla Povertà",
+        "openbdapMissions": [
+          "Politiche previdenziali",
+          "Diritti sociali, politiche sociali e famiglia"
+        ],
+        "eurostatCofogCodes": [
+          "GF10",
+          "GF1002",
+          "GF1004"
+        ],
+        "dvnsDatasetIds": [
+          "inps_pensioni_vigenti",
+          "inps_assegno_unico",
+          "istat_poverta_assoluta",
+          "eurostat_arope",
+          "pnrr_asili"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-71-141",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-71-141",
+      "dataVotazione": "2023-05-24",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/57068",
+        "numeroFase": "S.705",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 31 marzo 2023, n. 35, recante disposizioni urgenti per la realizzazione del collegamento stabile tra la Sicilia e la Calabria",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 103,
+        "contrari": 49,
+        "astenuti": 3
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 50,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 50
+        },
+        "LEGA": {
+          "favorevoli": 27,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 27
+        },
+        "FI": {
+          "favorevoli": 12,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 12
+        },
+        "AZ": {
+          "favorevoli": 2,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        },
+        "IV": {
+          "favorevoli": 5,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 5
+        },
+        "M5S": {
+          "favorevoli": 1,
+          "contrari": 20,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 25,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Imprese, Infrastrutture e Politica Industriale",
+        "openbdapMissions": [
+          "Competitivita' e sviluppo delle imprese",
+          "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "Casa e assetto urbanistico"
+        ],
+        "eurostatCofogCodes": [
+          "GF04",
+          "GF06"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_economico",
+          "openbdap_opere_pubbliche",
+          "company_active_enterprises"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-59-62",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-59-62",
+      "dataVotazione": "2023-04-20",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/56756",
+        "numeroFase": "S.591",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 10 marzo 2023, n. 20, recante disposizioni urgenti in materia di flussi di ingresso legale dei lavoratori stranieri e di prevenzione e contrasto all'immigrazione irregolare",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 92,
+        "contrari": 64,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 49,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 49
+        },
+        "LEGA": {
+          "favorevoli": 26,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 26
+        },
+        "FI": {
+          "favorevoli": 12,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 12
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 24,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 30,
+          "astenuti": 0,
+          "votantiOsservati": 30
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Flussi Migratori, Accoglienza e Rimpatri",
+        "openbdapMissions": [
+          "Immigrazione, accoglienza e garanzia dei diritti"
+        ],
+        "eurostatCofogCodes": [
+          "GF03",
+          "GF1007"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_arope"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-42-122",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-42-122",
+      "dataVotazione": "2023-02-23",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/56636",
+        "numeroFase": "S.553",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 2 gennaio 2023, n. 1, recante disposizioni urgenti per la gestione dei flussi migratori",
+        "statoOsservato": "appr. definit. Legge"
+      },
+      "conteggioAula": {
+        "favorevoli": 84,
+        "contrari": 61,
+        "astenuti": 0
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 47,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 47
+        },
+        "LEGA": {
+          "favorevoli": 23,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 23
+        },
+        "FI": {
+          "favorevoli": 11,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 11
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 21,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 30,
+          "astenuti": 0,
+          "votantiOsservati": 30
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 2,
+          "astenuti": 0,
+          "votantiOsservati": 2
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Flussi Migratori, Accoglienza e Rimpatri",
+        "openbdapMissions": [
+          "Immigrazione, accoglienza e garanzia dei diritti"
+        ],
+        "eurostatCofogCodes": [
+          "GF03",
+          "GF1007"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_arope"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-27-4",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-27-4",
+      "dataVotazione": "2023-01-11",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/56256",
+        "numeroFase": "S.389",
+        "titoloUfficiale": "Conversione in legge del decreto-legge 2 dicembre 2022, n. 185, recante disposizioni urgenti per la proroga dell'autorizzazione alla cessione di mezzi, materiali ed equipaggiamenti militari in favore delle Autorità governative dell'Ucraina",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 125,
+        "contrari": 28,
+        "astenuti": 2
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 50,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 50
+        },
+        "LEGA": {
+          "favorevoli": 21,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 21
+        },
+        "FI": {
+          "favorevoli": 10,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 10
+        },
+        "AZ": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        },
+        "IV": {
+          "favorevoli": 4,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 23,
+          "astenuti": 0,
+          "votantiOsservati": 23
+        },
+        "PD": {
+          "favorevoli": 27,
+          "contrari": 2,
+          "astenuti": 2,
+          "votantiOsservati": 31
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Difesa Nazionale e Cooperazione Militare",
+        "openbdapMissions": [
+          "Difesa e sicurezza del territorio"
+        ],
+        "eurostatCofogCodes": [
+          "GF02"
+        ],
+        "dvnsDatasetIds": [
+          "eurostat_cofog"
+        ]
+      }
+    },
+    {
+      "votazioneId": "19-17-4",
+      "legislatura": 19,
+      "camera": "Senato della Repubblica",
+      "votazioneUri": "http://dati.senato.it/votazione/19-17-4",
+      "dataVotazione": "2022-12-13",
+      "tipoDeliberazione": "Votazione finale",
+      "esitoAula": "approvato",
+      "atto": {
+        "ddlUri": "http://dati.senato.it/ddl/55935",
+        "numeroFase": "S.274",
+        "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 31 ottobre 2022, n. 162, recante misure urgenti in materia di divieto di concessione dei benefici penitenziari nei confronti dei detenuti o internati che non collaborano con la giustizia, nonché in materia di entrata in vigore del decreto legislativo 10 ottobre 2022, n. 150, di obblighi di vaccinazione anti SARS-COV-2 e di prevenzione e contrasto dei raduni illegali",
+        "statoOsservato": "approvato"
+      },
+      "conteggioAula": {
+        "favorevoli": 92,
+        "contrari": 75,
+        "astenuti": 1
+      },
+      "votiOsservatiPerGruppo": {
+        "FDI": {
+          "favorevoli": 51,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 51
+        },
+        "LEGA": {
+          "favorevoli": 24,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 24
+        },
+        "FI": {
+          "favorevoli": 13,
+          "contrari": 0,
+          "astenuti": 0,
+          "votantiOsservati": 13
+        },
+        "AZ": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "IV": {
+          "favorevoli": 0,
+          "contrari": 3,
+          "astenuti": 0,
+          "votantiOsservati": 3
+        },
+        "M5S": {
+          "favorevoli": 0,
+          "contrari": 25,
+          "astenuti": 0,
+          "votantiOsservati": 25
+        },
+        "PD": {
+          "favorevoli": 0,
+          "contrari": 35,
+          "astenuti": 0,
+          "votantiOsservati": 35
+        },
+        "AVS": {
+          "favorevoli": 0,
+          "contrari": 4,
+          "astenuti": 0,
+          "votantiOsservati": 4
+        }
+      },
+      "raccordoTematicoContabile": {
+        "ambito": "Ordine Pubblico e Sicurezza dei Cittadini",
+        "openbdapMissions": [
+          "Ordine pubblico e sicurezza"
+        ],
+        "eurostatCofogCodes": [
+          "GF03"
+        ],
+        "dvnsDatasetIds": [
+          "istat_bes_sicurezza",
+          "opencivitas_polizia_2022"
+        ]
+      }
+    }
+  ]
+}

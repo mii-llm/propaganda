@@ -1,0 +1,341 @@
+{
+  "cpt_year": 2023,
+  "cpt_regions": [
+    {
+      "region_code": "03",
+      "region": "Lombardia",
+      "population": 10012054,
+      "revenue_bn_eur": 249.4,
+      "expenditure_bn_eur": 196.89,
+      "fiscal_balance_bn_eur": 52.52,
+      "revenue_per_capita_eur": 24910,
+      "expenditure_per_capita_eur": 19665,
+      "fiscal_balance_per_capita_eur": 5245
+    },
+    {
+      "region_code": "02",
+      "region": "Valle d'Aosta/Vallée d'Aoste",
+      "population": 122877,
+      "revenue_bn_eur": 3.75,
+      "expenditure_bn_eur": 3.17,
+      "fiscal_balance_bn_eur": 0.58,
+      "revenue_per_capita_eur": 30537,
+      "expenditure_per_capita_eur": 25829,
+      "fiscal_balance_per_capita_eur": 4707
+    },
+    {
+      "region_code": "08",
+      "region": "Emilia-Romagna",
+      "population": 4451938,
+      "revenue_bn_eur": 101.84,
+      "expenditure_bn_eur": 88.49,
+      "fiscal_balance_bn_eur": 13.35,
+      "revenue_per_capita_eur": 22876,
+      "expenditure_per_capita_eur": 19878,
+      "fiscal_balance_per_capita_eur": 2998
+    },
+    {
+      "region_code": "05",
+      "region": "Veneto",
+      "population": 4852216,
+      "revenue_bn_eur": 98.1,
+      "expenditure_bn_eur": 84.85,
+      "fiscal_balance_bn_eur": 13.25,
+      "revenue_per_capita_eur": 20217,
+      "expenditure_per_capita_eur": 17487,
+      "fiscal_balance_per_capita_eur": 2730
+    },
+    {
+      "region_code": "09",
+      "region": "Toscana",
+      "population": 3660530,
+      "revenue_bn_eur": 71.97,
+      "expenditure_bn_eur": 64.95,
+      "fiscal_balance_bn_eur": 7.02,
+      "revenue_per_capita_eur": 19661,
+      "expenditure_per_capita_eur": 17742,
+      "fiscal_balance_per_capita_eur": 1919
+    },
+    {
+      "region_code": "07",
+      "region": "Liguria",
+      "population": 1509140,
+      "revenue_bn_eur": 31.63,
+      "expenditure_bn_eur": 30.42,
+      "fiscal_balance_bn_eur": 1.22,
+      "revenue_per_capita_eur": 20962,
+      "expenditure_per_capita_eur": 20155,
+      "fiscal_balance_per_capita_eur": 807
+    },
+    {
+      "region_code": "22",
+      "region": "Provincia autonoma di Bolzano/Bozen",
+      "population": 537533,
+      "revenue_bn_eur": 15.07,
+      "expenditure_bn_eur": 14.74,
+      "fiscal_balance_bn_eur": 0.33,
+      "revenue_per_capita_eur": 28042,
+      "expenditure_per_capita_eur": 27423,
+      "fiscal_balance_per_capita_eur": 620
+    },
+    {
+      "region_code": "11",
+      "region": "Marche",
+      "population": 1482746,
+      "revenue_bn_eur": 26.51,
+      "expenditure_bn_eur": 25.89,
+      "fiscal_balance_bn_eur": 0.62,
+      "revenue_per_capita_eur": 17877,
+      "expenditure_per_capita_eur": 17462,
+      "fiscal_balance_per_capita_eur": 415
+    },
+    {
+      "region_code": "10",
+      "region": "Umbria",
+      "population": 853068,
+      "revenue_bn_eur": 15.14,
+      "expenditure_bn_eur": 14.79,
+      "fiscal_balance_bn_eur": 0.35,
+      "revenue_per_capita_eur": 17753,
+      "expenditure_per_capita_eur": 17342,
+      "fiscal_balance_per_capita_eur": 411
+    },
+    {
+      "region_code": "01",
+      "region": "Piemonte",
+      "population": 4251623,
+      "revenue_bn_eur": 86.6,
+      "expenditure_bn_eur": 87.96,
+      "fiscal_balance_bn_eur": -1.36,
+      "revenue_per_capita_eur": 20369,
+      "expenditure_per_capita_eur": 20688,
+      "fiscal_balance_per_capita_eur": -320
+    },
+    {
+      "region_code": "13",
+      "region": "Abruzzo",
+      "population": 1269571,
+      "revenue_bn_eur": 19.99,
+      "expenditure_bn_eur": 21.46,
+      "fiscal_balance_bn_eur": -1.47,
+      "revenue_per_capita_eur": 15743,
+      "expenditure_per_capita_eur": 16900,
+      "fiscal_balance_per_capita_eur": -1157
+    },
+    {
+      "region_code": "14",
+      "region": "Molise",
+      "population": 289224,
+      "revenue_bn_eur": 4.69,
+      "expenditure_bn_eur": 5.03,
+      "fiscal_balance_bn_eur": -0.34,
+      "revenue_per_capita_eur": 16219,
+      "expenditure_per_capita_eur": 17387,
+      "fiscal_balance_per_capita_eur": -1168
+    },
+    {
+      "region_code": "21",
+      "region": "Provincia autonoma di Trento",
+      "population": 545169,
+      "revenue_bn_eur": 12.66,
+      "expenditure_bn_eur": 13.41,
+      "fiscal_balance_bn_eur": -0.74,
+      "revenue_per_capita_eur": 23226,
+      "expenditure_per_capita_eur": 24589,
+      "fiscal_balance_per_capita_eur": -1362
+    },
+    {
+      "region_code": "15",
+      "region": "Campania",
+      "population": 5593906,
+      "revenue_bn_eur": 68.78,
+      "expenditure_bn_eur": 78.1,
+      "fiscal_balance_bn_eur": -9.32,
+      "revenue_per_capita_eur": 12296,
+      "expenditure_per_capita_eur": 13962,
+      "fiscal_balance_per_capita_eur": -1665
+    },
+    {
+      "region_code": "12",
+      "region": "Lazio",
+      "population": 5714745,
+      "revenue_bn_eur": 122.09,
+      "expenditure_bn_eur": 132.02,
+      "fiscal_balance_bn_eur": -9.93,
+      "revenue_per_capita_eur": 21363,
+      "expenditure_per_capita_eur": 23101,
+      "fiscal_balance_per_capita_eur": -1738
+    },
+    {
+      "region_code": "06",
+      "region": "Friuli-Venezia Giulia",
+      "population": 1194616,
+      "revenue_bn_eur": 25.85,
+      "expenditure_bn_eur": 28.2,
+      "fiscal_balance_bn_eur": -2.36,
+      "revenue_per_capita_eur": 21636,
+      "expenditure_per_capita_eur": 23608,
+      "fiscal_balance_per_capita_eur": -1972
+    },
+    {
+      "region_code": "17",
+      "region": "Basilicata",
+      "population": 533233,
+      "revenue_bn_eur": 7.64,
+      "expenditure_bn_eur": 8.76,
+      "fiscal_balance_bn_eur": -1.12,
+      "revenue_per_capita_eur": 14325,
+      "expenditure_per_capita_eur": 16433,
+      "fiscal_balance_per_capita_eur": -2108
+    },
+    {
+      "region_code": "16",
+      "region": "Puglia",
+      "population": 3890661,
+      "revenue_bn_eur": 48.84,
+      "expenditure_bn_eur": 57.05,
+      "fiscal_balance_bn_eur": -8.21,
+      "revenue_per_capita_eur": 12554,
+      "expenditure_per_capita_eur": 14664,
+      "fiscal_balance_per_capita_eur": -2110
+    },
+    {
+      "region_code": "18",
+      "region": "Calabria",
+      "population": 1838568,
+      "revenue_bn_eur": 21.77,
+      "expenditure_bn_eur": 27.48,
+      "fiscal_balance_bn_eur": -5.7,
+      "revenue_per_capita_eur": 11843,
+      "expenditure_per_capita_eur": 14945,
+      "fiscal_balance_per_capita_eur": -3103
+    },
+    {
+      "region_code": "19",
+      "region": "Sicilia",
+      "population": 4797359,
+      "revenue_bn_eur": 56.99,
+      "expenditure_bn_eur": 74.54,
+      "fiscal_balance_bn_eur": -17.55,
+      "revenue_per_capita_eur": 11879,
+      "expenditure_per_capita_eur": 15537,
+      "fiscal_balance_per_capita_eur": -3658
+    },
+    {
+      "region_code": "20",
+      "region": "Sardegna",
+      "population": 1570453,
+      "revenue_bn_eur": 21.91,
+      "expenditure_bn_eur": 29.1,
+      "fiscal_balance_bn_eur": -7.19,
+      "revenue_per_capita_eur": 13951,
+      "expenditure_per_capita_eur": 18527,
+      "fiscal_balance_per_capita_eur": -4576
+    }
+  ],
+  "macro_area_absolute_poverty": {
+    "IT": {
+      "label": "Italia",
+      "indiv_poverty_2019_pct": 7.5,
+      "indiv_poverty_2024_pct": 9.8,
+      "family_poverty_2024_pct": 8.4
+    },
+    "ITC": {
+      "label": "Nord-Ovest",
+      "indiv_poverty_2019_pct": 6.0,
+      "indiv_poverty_2024_pct": 9.2,
+      "family_poverty_2024_pct": 8.1
+    },
+    "ITD": {
+      "label": "Nord-Est",
+      "indiv_poverty_2019_pct": 6.5,
+      "indiv_poverty_2024_pct": 8.1,
+      "family_poverty_2024_pct": 7.6
+    },
+    "ITE": {
+      "label": "Centro",
+      "indiv_poverty_2019_pct": 6.0,
+      "indiv_poverty_2024_pct": 7.6,
+      "family_poverty_2024_pct": 6.5
+    },
+    "ITF": {
+      "label": "Sud",
+      "indiv_poverty_2019_pct": 10.3,
+      "indiv_poverty_2024_pct": 12.1,
+      "family_poverty_2024_pct": 10.2
+    },
+    "ITG": {
+      "label": "Isole",
+      "indiv_poverty_2019_pct": 10.2,
+      "indiv_poverty_2024_pct": 13.4,
+      "family_poverty_2024_pct": 11.2
+    }
+  },
+  "regional_relative_poverty_indiv_2024_pct": {},
+  "focus_regions_bes_2024": {
+    "Lombardia": {
+      "nuts": "ITC4",
+      "employment_20_64_pct": 74.8,
+      "neet_15_29_pct": 10.1,
+      "inadequate_math_pct": 35.2,
+      "tertiary_grad_25_39_pct": 34.4,
+      "life_expectancy_years": 84.1
+    },
+    "Veneto": {
+      "nuts": "ITD3",
+      "employment_20_64_pct": 75.6,
+      "neet_15_29_pct": 9.0,
+      "inadequate_math_pct": 33.5,
+      "tertiary_grad_25_39_pct": 34.4,
+      "life_expectancy_years": 84.2
+    },
+    "Emilia-Romagna": {
+      "nuts": "ITD5",
+      "employment_20_64_pct": 75.6,
+      "neet_15_29_pct": 9.6,
+      "inadequate_math_pct": 38.5,
+      "tertiary_grad_25_39_pct": 36.4,
+      "life_expectancy_years": 84.0
+    },
+    "Lazio": {
+      "nuts": "ITE4",
+      "employment_20_64_pct": 69.0,
+      "neet_15_29_pct": 15.2,
+      "inadequate_math_pct": 44.1,
+      "tertiary_grad_25_39_pct": 35.3,
+      "life_expectancy_years": 83.3
+    },
+    "Campania": {
+      "nuts": "ITF3",
+      "employment_20_64_pct": 49.4,
+      "neet_15_29_pct": 24.9,
+      "inadequate_math_pct": 57.3,
+      "tertiary_grad_25_39_pct": 25.6,
+      "life_expectancy_years": 81.7
+    },
+    "Puglia": {
+      "nuts": "ITF4",
+      "employment_20_64_pct": 55.3,
+      "neet_15_29_pct": 21.4,
+      "inadequate_math_pct": 48.2,
+      "tertiary_grad_25_39_pct": 24.6,
+      "life_expectancy_years": 83.1
+    },
+    "Calabria": {
+      "nuts": "ITF6",
+      "employment_20_64_pct": 48.5,
+      "neet_15_29_pct": 26.2,
+      "inadequate_math_pct": 61.1,
+      "tertiary_grad_25_39_pct": 25.5,
+      "life_expectancy_years": 82.3
+    },
+    "Sicilia": {
+      "nuts": "ITG1",
+      "employment_20_64_pct": 50.7,
+      "neet_15_29_pct": 25.7,
+      "inadequate_math_pct": 62.3,
+      "tertiary_grad_25_39_pct": 23.4,
+      "life_expectancy_years": 82.1
+    }
+  }
+}

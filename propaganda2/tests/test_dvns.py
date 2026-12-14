@@ -5,16 +5,20 @@ from __future__ import annotations
 import json
 import unittest
 
+from propaganda2.backends import MockBackend
 from propaganda2.dvns import (
     BUDGET_LEVERS_2027,
+    COALITION_SCENARIOS_2027,
     PARTY_REFERENCE_BUDGETS_2027,
     TOPIC_TO_FISCAL_MAP,
     basis_points_to_pct,
     build_shadow_budget_messages,
     cents_to_billion_eur,
+    compute_coalition_structural_metrics,
     hundredths_to_pct,
     million_tenths_to_billion_eur,
     parse_and_balance_budget_output,
+    run_coalition_negotiation,
     tenths_to_float,
 )
 from propaganda2.schema import PARTIES_V2, TOPICS_V2
@@ -74,6 +78,52 @@ class TestDvnsIntegration(unittest.TestCase):
         self.assertEqual(round(sum(res.normalized_allocations.values()), 2), 0.0)
         self.assertEqual(res.closest_party, "AZ")
         self.assertGreater(res.party_affinity_pct["AZ"], 98.0)
+
+    def test_coalition_structural_metrics_and_multiagent_sim(self) -> None:
+        cd_struct = compute_coalition_structural_metrics(
+            COALITION_SCENARIOS_2027["centrodestra"]["parties"],
+            COALITION_SCENARIOS_2027["centrodestra"]["seat_weights"],
+        )
+        cl_struct = compute_coalition_structural_metrics(
+            COALITION_SCENARIOS_2027["campo_allargato_riformista"]["parties"],
+            COALITION_SCENARIOS_2027["campo_allargato_riformista"]["seat_weights"],
+        )
+        # Campo Allargato (AVS/M5S vs AZ/IV) has strictly larger internal fiscal spread than Centrodestra
+        self.assertGreater(
+            cl_struct["max_internal_polarization_bn"],
+            cd_struct["max_internal_polarization_bn"],
+        )
+
+        class CoalitionMockBackend(MockBackend):
+            def complete(self, model, messages, **kwargs):  # type: ignore[override]
+                res = super().complete(model, messages, **kwargs)
+                usr = messages[-1]["content"]
+                if "allocations_bn_eur" in usr:
+                    res.text = json.dumps(
+                        {
+                            "allocations_bn_eur": {
+                                "sanita_ssn": 4.0,
+                                "istruzione_ricerca": 1.0,
+                                "famiglia_poverta_casa": 4.0,
+                                "transizione_energia_industria": 2.0,
+                                "difesa_sicurezza_confini": 4.5,
+                                "taglio_tasse_lavoro_imprese": 12.0,
+                                "pensioni_previdenza": 2.5,
+                                "revisione_sussidi_lotta_evasione": -30.0,
+                            },
+                            "reasoning": "Mediazione centrodestra su taglio tasse e pensioni.",
+                        }
+                    )
+                elif "satisfaction_0_100" in usr:
+                    res.text = '{"vote": "FIDUCIA", "satisfaction_0_100": 82, "statement": "Accordo solido."}'
+                else:
+                    res.text = '{"red_lines": ["Taglio tasse"], "conditional_concession": "Gradualità", "veto_lever": "taglio_tasse_lavoro_imprese"}'
+                return res
+
+        sim = run_coalition_negotiation("centrodestra", CoalitionMockBackend(), "mock-sim")
+        self.assertEqual(round(sum(sim.final_coalition_budget_bn.values()), 2), 0.0)
+        self.assertTrue(sim.coalition_holds)
+        self.assertEqual(set(sim.concessions_bn_by_party.keys()), {"FDI", "LEGA", "FI"})
 
 
 if __name__ == "__main__":
