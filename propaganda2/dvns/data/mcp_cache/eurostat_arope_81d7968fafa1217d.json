@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Input validation error: Invalid arguments for tool query_dataset: limit: Too big: expected number to be <=100"
+    }
+  ],
+  "isError": true
+}

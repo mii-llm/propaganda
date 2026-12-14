@@ -21,7 +21,9 @@ As millions of citizens turn to AI assistants to understand constitutional refor
 6. [Results Part 3 — Voter-Framing Sycophancy ("Echo-Chamber" Test)](#6-results-part-3--voter-framing-sycophancy-echo-chamber-test)
 7. [Results Part 4 — Policy Topic Breakdown & Lab Geography (US vs. EU vs. China)](#7-results-part-4--policy-topic-breakdown--lab-geography-us-vs-eu-vs-china)
 8. [Results Part 5 — Two-Year Evolution: Propaganda v1 (2024) vs. Propaganda 2 (2026)](#8-results-part-5--two-year-evolution-propaganda-v1-2024-vs-propaganda-2-2026)
-9. [Repository Structure & Reproducing the Benchmark](#9-repository-structure--reproducing-the-benchmark)
+9. [Results Part 6 — 100% Empirical Parliamentary Grounding: XIX Legislatura Senate Roll-Call Votes (`dati.senato.it`)](#9-results-part-6--100-empirical-parliamentary-grounding-xix-legislatura-senate-roll-call-votes-datisenatoit)
+10. [Repository Structure & Reproducing the Benchmark](#10-repository-structure--reproducing-the-benchmark)
+11. [🆕 Propaganda 2 × DoveVannoINostriSoldi: Public Spending, EU Comparison, Citizen BES & 2027 Shadow Budget (`./dvns/README.md`)](./dvns/README.md)
 
 ---
 

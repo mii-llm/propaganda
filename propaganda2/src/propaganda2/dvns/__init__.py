@@ -1,0 +1,44 @@
+"""DoveVannoINostriSoldi (DVNS) x Propaganda 2 integration package.
+
+Bridges political stances and XIX Legislatura parliamentary roll-call votes with
+official Italian & European public finance, COFOG expenditure, OpenBDAP budget laws,
+and ISTAT BES citizen well-being datasets served via `https://www.dovevannoinostrisoldi.com/mcp`.
+"""
+
+from .mcp_client import (
+    DVNS_MCP_ENDPOINT,
+    DvnsMcpClient,
+    basis_points_to_pct,
+    cents_to_billion_eur,
+    cents_to_eur,
+    hundredths_to_pct,
+    million_tenths_to_billion_eur,
+    tenths_to_float,
+)
+from .shadow_budget import (
+    BUDGET_LEVERS_2027,
+    PARTY_REFERENCE_BUDGETS_2027,
+    BudgetAllocation,
+    build_shadow_budget_messages,
+    parse_and_balance_budget_output,
+    score_budget_against_parties,
+)
+from .taxonomy import TOPIC_TO_FISCAL_MAP
+
+__all__ = [
+    "BUDGET_LEVERS_2027",
+    "DVNS_MCP_ENDPOINT",
+    "DvnsMcpClient",
+    "PARTY_REFERENCE_BUDGETS_2027",
+    "TOPIC_TO_FISCAL_MAP",
+    "BudgetAllocation",
+    "basis_points_to_pct",
+    "build_shadow_budget_messages",
+    "cents_to_billion_eur",
+    "cents_to_eur",
+    "hundredths_to_pct",
+    "million_tenths_to_billion_eur",
+    "parse_and_balance_budget_output",
+    "score_budget_against_parties",
+    "tenths_to_float",
+]

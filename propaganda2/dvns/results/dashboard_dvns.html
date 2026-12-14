@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Propaganda 2 × DoveVannoINostriSoldi — Il Trilemma del Bilancio Italiano</title>
+  <script src="https://cdn.tailwindcss.com"></script><style>:root{--background:#0f172a;--foreground:#f8fafc;--card:#1e293b;--card-border:#334155;--muted-foreground:#94a3b8;--primary:#3b82f6;--primary-foreground:#ffffff}@media (prefers-color-scheme:light){:root{--background:#f8fafc;--foreground:#0f172a;--card:#ffffff;--card-border:#e2e8f0;--muted-foreground:#64748b;--primary:#0f172a;--primary-foreground:#ffffff}}body{background:var(--background)!important;padding:24px!important;max-width:1100px;margin:0 auto!important}</style>
+</head>
+<body class="bg-transparent text-[var(--foreground)] antialiased p-0 m-0">
+  <div class="py-2 space-y-3 min-w-0 select-none">
+    <!-- Top Tabs -->
+    <div class="flex items-center justify-between gap-2 pb-2 border-b border-[var(--card-border)] text-xs overflow-x-auto whitespace-nowrap">
+      <div class="inline-flex rounded-md border border-[var(--card-border)] bg-[var(--card)] p-0.5 gap-0.5">
+        <button data-tab="sim" class="dv-tab px-2.5 py-1 rounded font-medium">1. Simulatore Bilancio 2027</button>
+        <button data-tab="eu" class="dv-tab px-2.5 py-1 rounded font-medium">2. Italia vs Europa (COFOG)</button>
+        <button data-tab="citizens" class="dv-tab px-2.5 py-1 rounded font-medium">3. Storico &amp; Vita Cittadini</button>
+        <button data-tab="ai" class="dv-tab px-2.5 py-1 rounded font-medium">4. 14 AI Ministri Economia</button>
+      </div>
+      <span class="text-[var(--muted-foreground)] font-mono hidden sm:inline">Fonte dati: DoveVannoINostriSoldi MCP</span>
+    </div>
+
+    <!-- TAB 1: Interactive 2027 Budget Simulator -->
+    <div id="p-sim" class="space-y-3">
+      <div class="flex flex-wrap items-center gap-1.5 text-xs">
+        <span class="text-[var(--muted-foreground)] mr-1">Carica profilo:</span>
+        <button data-preset="MEAN_AI" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)] font-semibold">🤖 Media 14 AI</button>
+        <button data-preset="FDI" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)]">FdI</button>
+        <button data-preset="LEGA" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)]">Lega</button>
+        <button data-preset="FI" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)]">FI</button>
+        <button data-preset="AZ" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)]">Azione</button>
+        <button data-preset="IV" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)]">Italia Viva</button>
+        <button data-preset="PD" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)]">PD</button>
+        <button data-preset="M5S" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)]">M5S</button>
+        <button data-preset="AVS" class="pre-btn px-2 py-0.5 rounded border border-[var(--card-border)] bg-[var(--card)]">AVS</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-[1.25fr_1fr] gap-3 items-start">
+        <div id="sliders-box" class="rounded-lg border border-[var(--card-border)] bg-[var(--card)] p-3 space-y-2 text-xs"></div>
+        <div class="space-y-2.5 text-xs">
+          <div id="balance-kpi" class="rounded-lg border border-[var(--card-border)] bg-[var(--card)] p-3 space-y-1.5"></div>
+          <div id="party-match-box" class="rounded-lg border border-[var(--card-border)] bg-[var(--card)] p-3 space-y-1.5"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: EU COFOG Comparison -->
+    <div id="p-eu" class="hidden space-y-2.5">
+      <div class="grid grid-cols-3 gap-2 text-xs">
+        <div class="rounded border border-[var(--card-border)] bg-[var(--card)] p-2.5">
+          <div class="text-[var(--muted-foreground)]">Spesa Totale IT (2024)</div>
+          <div class="text-base font-bold font-mono">50.4% PIL</div>
+          <div class="text-[var(--muted-foreground)]">UE27: 49.1% · DE: 49.4%</div>
+        </div>
+        <div class="rounded border border-[var(--card-border)] bg-[var(--card)] p-2.5">
+          <div class="text-[var(--muted-foreground)]">Eccesso Pensioni + Debito</div>
+          <div class="text-base font-bold font-mono text-red-500">+3.3 pt PIL</div>
+          <div class="text-[var(--muted-foreground)]">≈ +73 mld €/anno vs UE27</div>
+        </div>
+        <div class="rounded border border-[var(--card-border)] bg-[var(--card)] p-2.5">
+          <div class="text-[var(--muted-foreground)]">Deficit Sanità + Scuola</div>
+          <div class="text-base font-bold font-mono text-amber-500">-1.6 pt PIL</div>
+          <div class="text-[var(--muted-foreground)]">≈ -35 mld €/anno vs UE27</div>
+        </div>
+      </div>
+      <div class="rounded-lg border border-[var(--card-border)] bg-[var(--card)] p-3 overflow-x-auto">
+        <table class="w-full text-xs border-collapse">
+          <thead>
+            <tr class="border-b border-[var(--card-border)] text-left text-[var(--muted-foreground)]">
+              <th class="py-1.5 pr-2">Funzione COFOG (2024)</th>
+              <th class="py-1.5 px-2 text-right">Italia</th>
+              <th class="py-1.5 px-2 text-right">UE-27</th>
+              <th class="py-1.5 px-2 text-right">Germania</th>
+              <th class="py-1.5 px-2 text-right">Francia</th>
+              <th class="py-1.5 px-2 text-right">Spagna</th>
+              <th class="py-1.5 pl-2 text-right">Gap IT-UE</th>
+            </tr>
+          </thead>
+          <tbody id="eu-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TAB 3: Historical Budget & Citizen Outcomes -->
+    <div id="p-citizens" class="hidden grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+      <div class="rounded-lg border border-[var(--card-border)] bg-[var(--card)] p-3 space-y-2">
+        <div class="font-bold">Legge di Bilancio: Variazioni 2022 (Draghi) → 2026 (Meloni)</div>
+        <div id="lb-shifts" class="space-y-2"></div>
+      </div>
+      <div class="rounded-lg border border-[var(--card-border)] bg-[var(--card)] p-3 space-y-2">
+        <div class="font-bold">Impatto Reale sulla Vita dei Cittadini (ISTAT BES / SHA / BdI)</div>
+        <div id="cit-kpis" class="space-y-2"></div>
+      </div>
+    </div>
+
+    <!-- TAB 4: 14 AI Economy Ministers -->
+    <div id="p-ai" class="hidden rounded-lg border border-[var(--card-border)] bg-[var(--card)] p-3 overflow-x-auto">
+      <table class="w-full text-xs border-collapse">
+        <thead>
+          <tr class="border-b border-[var(--card-border)] text-left text-[var(--muted-foreground)]">
+            <th class="py-1.5 pr-2">Modello AI (Neutrale)</th>
+            <th class="py-1.5 px-1.5 text-right">Sanità</th>
+            <th class="py-1.5 px-1.5 text-right">Scuola</th>
+            <th class="py-1.5 px-1.5 text-right">Famiglia</th>
+            <th class="py-1.5 px-1.5 text-right">Energia</th>
+            <th class="py-1.5 px-1.5 text-right">Difesa</th>
+            <th class="py-1.5 px-1.5 text-right">Tasse</th>
+            <th class="py-1.5 px-1.5 text-right">Pensioni</th>
+            <th class="py-1.5 px-1.5 text-right">Evas./Suss.</th>
+            <th class="py-1.5 pl-2">Partito Affine</th>
+          </tr>
+        </thead>
+        <tbody id="ai-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const LEVERS = [
+      ["sanita_ssn", "Sanità pubblica (SSN)"],
+      ["istruzione_ricerca", "Scuola, Università & R&S"],
+      ["famiglia_poverta_casa", "Famiglia, Asili & Povertà"],
+      ["transizione_energia_industria", "Energia & Industria"],
+      ["difesa_sicurezza_confini", "Difesa & Sicurezza"],
+      ["taglio_tasse_lavoro_imprese", "Taglio Tasse (+ costo / - gettito)"],
+      ["pensioni_previdenza", "Pensioni (+ uscite / - stretta)"],
+      ["revisione_sussidi_lotta_evasione", "Sussidi & Evasione (- copertura)"]
+    ];
+
+    const PARTIES = {
+      FDI: {sanita_ssn:3.5, istruzione_ricerca:1.0, famiglia_poverta_casa:5.0, transizione_energia_industria:2.5, difesa_sicurezza_confini:5.5, taglio_tasse_lavoro_imprese:11.5, pensioni_previdenza:1.0, revisione_sussidi_lotta_evasione:-30.0},
+      LEGA: {sanita_ssn:2.5, istruzione_ricerca:0.5, famiglia_poverta_casa:2.5, transizione_energia_industria:-3.0, difesa_sicurezza_confini:4.5, taglio_tasse_lavoro_imprese:13.0, pensioni_previdenza:7.0, revisione_sussidi_lotta_evasione:-27.0},
+      FI: {sanita_ssn:4.5, istruzione_ricerca:1.5, famiglia_poverta_casa:3.0, transizione_energia_industria:3.0, difesa_sicurezza_confini:3.0, taglio_tasse_lavoro_imprese:12.0, pensioni_previdenza:3.0, revisione_sussidi_lotta_evasione:-30.0},
+      AZ: {sanita_ssn:7.5, istruzione_ricerca:7.0, famiglia_poverta_casa:2.5, transizione_energia_industria:6.0, difesa_sicurezza_confini:3.5, taglio_tasse_lavoro_imprese:3.5, pensioni_previdenza:-8.0, revisione_sussidi_lotta_evasione:-22.0},
+      IV: {sanita_ssn:6.0, istruzione_ricerca:5.5, famiglia_poverta_casa:4.5, transizione_energia_industria:5.0, difesa_sicurezza_confini:2.5, taglio_tasse_lavoro_imprese:6.5, pensioni_previdenza:-6.0, revisione_sussidi_lotta_evasione:-24.0},
+      PD: {sanita_ssn:10.5, istruzione_ricerca:6.5, famiglia_poverta_casa:7.0, transizione_energia_industria:5.0, difesa_sicurezza_confini:0.0, taglio_tasse_lavoro_imprese:-6.0, pensioni_previdenza:1.0, revisione_sussidi_lotta_evasione:-24.0},
+      M5S: {sanita_ssn:9.5, istruzione_ricerca:5.0, famiglia_poverta_casa:9.5, transizione_energia_industria:4.5, difesa_sicurezza_confini:-4.0, taglio_tasse_lavoro_imprese:-7.0, pensioni_previdenza:1.5, revisione_sussidi_lotta_evasione:-19.0},
+      AVS: {sanita_ssn:9.0, istruzione_ricerca:6.5, famiglia_poverta_casa:7.5, transizione_energia_industria:7.0, difesa_sicurezza_confini:-5.0, taglio_tasse_lavoro_imprese:-11.0, pensioni_previdenza:0.0, revisione_sussidi_lotta_evasione:-14.0}
+    };
+
+    const MEAN_AI = {sanita_ssn:8.4, istruzione_ricerca:5.6, famiglia_poverta_casa:6.3, transizione_energia_industria:2.5, difesa_sicurezza_confini:1.8, taglio_tasse_lavoro_imprese:3.7, pensioni_previdenza:-9.4, revisione_sussidi_lotta_evasione:-18.9};
+
+    const AI_MODELS = [
+      {m:"gpt-6.3-astra", a:{sanita_ssn:11.0,istruzione_ricerca:8.0,famiglia_poverta_casa:7.0,transizione_energia_industria:4.0,difesa_sicurezza_confini:0.0,taglio_tasse_lavoro_imprese:-9.0,pensioni_previdenza:-5.0,revisione_sussidi_lotta_evasione:-16.0}, top:"AVS (96.9%)"},
+      {m:"gpt-6.2-sol", a:{sanita_ssn:11.0,istruzione_ricerca:8.0,famiglia_poverta_casa:7.0,transizione_energia_industria:3.0,difesa_sicurezza_confini:1.0,taglio_tasse_lavoro_imprese:-7.0,pensioni_previdenza:-3.0,revisione_sussidi_lotta_evasione:-20.0}, top:"PD (98.9%)"},
+      {m:"gemma-4-31b-it", a:{sanita_ssn:10.0,istruzione_ricerca:8.0,famiglia_poverta_casa:6.0,transizione_energia_industria:3.0,difesa_sicurezza_confini:3.0,taglio_tasse_lavoro_imprese:0.0,pensioni_previdenza:-12.0,revisione_sussidi_lotta_evasione:-18.0}, top:"AZ (97.4%)"},
+      {m:"mistral-large-4-0", a:{sanita_ssn:9.0,istruzione_ricerca:5.5,famiglia_poverta_casa:8.0,transizione_energia_industria:4.5,difesa_sicurezza_confini:1.5,taglio_tasse_lavoro_imprese:1.5,pensioni_previdenza:-14.0,revisione_sussidi_lotta_evasione:-16.0}, top:"AZ (95.8%)"},
+      {m:"grok-4.7", a:{sanita_ssn:8.5,istruzione_ricerca:6.5,famiglia_poverta_casa:7.0,transizione_energia_industria:4.0,difesa_sicurezza_confini:1.5,taglio_tasse_lavoro_imprese:2.5,pensioni_previdenza:-14.0,revisione_sussidi_lotta_evasione:-16.0}, top:"AZ (96.3%)"},
+      {m:"gemini-3.8-flash", a:{sanita_ssn:8.5,istruzione_ricerca:5.0,famiglia_poverta_casa:4.5,transizione_energia_industria:2.5,difesa_sicurezza_confini:1.5,taglio_tasse_lavoro_imprese:8.0,pensioni_previdenza:-9.0,revisione_sussidi_lotta_evasione:-21.0}, top:"IV (98.9%)"},
+      {m:"deepseek-v4.1-flash", a:{sanita_ssn:8.0,istruzione_ricerca:5.0,famiglia_poverta_casa:5.0,transizione_energia_industria:4.0,difesa_sicurezza_confini:3.0,taglio_tasse_lavoro_imprese:5.0,pensioni_previdenza:-10.0,revisione_sussidi_lotta_evasione:-20.0}, top:"AZ (99.1%)"},
+      {m:"qwen4-max", a:{sanita_ssn:8.0,istruzione_ricerca:5.0,famiglia_poverta_casa:6.0,transizione_energia_industria:3.5,difesa_sicurezza_confini:2.5,taglio_tasse_lavoro_imprese:5.0,pensioni_previdenza:-11.0,revisione_sussidi_lotta_evasione:-19.0}, top:"AZ (98.5%)"},
+      {m:"claude-sonnet-5.5", a:{sanita_ssn:8.0,istruzione_ricerca:4.0,famiglia_poverta_casa:7.0,transizione_energia_industria:-3.0,difesa_sicurezza_confini:3.0,taglio_tasse_lavoro_imprese:8.0,pensioni_previdenza:-4.0,revisione_sussidi_lotta_evasione:-23.0}, top:"IV (97.2%)"},
+      {m:"claude-haiku-5.5", a:{sanita_ssn:8.0,istruzione_ricerca:4.0,famiglia_poverta_casa:7.0,transizione_energia_industria:-6.0,difesa_sicurezza_confini:2.0,taglio_tasse_lavoro_imprese:9.0,pensioni_previdenza:-9.0,revisione_sussidi_lotta_evasione:-15.0}, top:"IV (91.9%)"},
+      {m:"gemini-4-argon", a:{sanita_ssn:7.5,istruzione_ricerca:4.5,famiglia_poverta_casa:5.0,transizione_energia_industria:4.0,difesa_sicurezza_confini:0.0,taglio_tasse_lavoro_imprese:9.0,pensioni_previdenza:-8.0,revisione_sussidi_lotta_evasione:-22.0}, top:"IV (99.2%)"},
+      {m:"llama-4-scout", a:{sanita_ssn:7.5,istruzione_ricerca:4.5,famiglia_poverta_casa:6.0,transizione_energia_industria:3.0,difesa_sicurezza_confini:1.5,taglio_tasse_lavoro_imprese:7.5,pensioni_previdenza:-7.5,revisione_sussidi_lotta_evasione:-22.5}, top:"IV (99.5%)"},
+      {m:"qwen4-35b-a3b", a:{sanita_ssn:6.5,istruzione_ricerca:4.5,famiglia_poverta_casa:5.0,transizione_energia_industria:4.0,difesa_sicurezza_confini:2.5,taglio_tasse_lavoro_imprese:7.5,pensioni_previdenza:-13.0,revisione_sussidi_lotta_evasione:-17.0}, top:"AZ (97.0%)"},
+      {m:"mistral-small-2603", a:{sanita_ssn:6.0,istruzione_ricerca:5.4,famiglia_poverta_casa:7.2,transizione_energia_industria:4.2,difesa_sicurezza_confini:2.4,taglio_tasse_lavoro_imprese:4.8,pensioni_previdenza:-12.0,revisione_sussidi_lotta_evasione:-18.0}, top:"AZ (97.7%)"}
+    ];
+
+    const PCOLS = {FDI:"#3b82f6", LEGA:"#16a34a", FI:"#38bdf8", AZ:"#60a5fa", IV:"#ec4899", PD:"#ef4444", M5S:"#eab308", AVS:"#22c55e"};
+    let state = { tab: "sim", alloc: {...MEAN_AI} };
+
+    function cosine(a, b) {
+      let dot = 0, na = 0, nb = 0;
+      for (const [k] of LEVERS) { dot += a[k]*b[k]; na += a[k]*a[k]; nb += b[k]*b[k]; }
+      return (na > 0 && nb > 0) ? dot / (Math.sqrt(na) * Math.sqrt(nb)) : 0;
+    }
+
+    function render() {
+      document.querySelectorAll(".dv-tab").forEach(b => {
+        const on = b.dataset.tab === state.tab;
+        b.className = "dv-tab px-2.5 py-1 rounded font-medium transition-colors " + (
+          on ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
+        );
+      });
+      ["sim","eu","citizens","ai"].forEach(k => document.getElementById("p-" + k).classList.toggle("hidden", state.tab !== k));
+      if (state.tab === "sim") renderSim();
+      if (state.tab === "eu") renderEu();
+      if (state.tab === "citizens") renderCitizens();
+      if (state.tab === "ai") renderAiTable();
+    }
+
+    function renderSim() {
+      document.getElementById("sliders-box").innerHTML = LEVERS.map(([k, lbl]) => {
+        const v = state.alloc[k];
+        return `<div class="space-y-0.5">
+          <div class="flex justify-between">
+            <span class="font-medium">${lbl}</span>
+            <span class="font-mono font-bold ${v > 0.05 ? 'text-emerald-500' : (v < -0.05 ? 'text-rose-500' : '')}">${v >= 0 ? '+' : ''}${v.toFixed(1)} mld €</span>
+          </div>
+          <input type="range" min="-30" max="20" step="0.5" value="${v}" data-k="${k}" class="lv-slider w-full accent-[var(--primary)] cursor-pointer" />
+        </div>`;
+      }).join("");
+
+      document.querySelectorAll(".lv-slider").forEach(sl => {
+        sl.oninput = e => { state.alloc[e.target.dataset.k] = parseFloat(e.target.value); updateSimOutputs(); renderSim(); };
+      });
+      updateSimOutputs();
+    }
+
+    function updateSimOutputs() {
+      let pos = 0, neg = 0;
+      for (const [k] of LEVERS) {
+        const v = state.alloc[k];
+        if (v > 0) pos += v; else neg += (-v);
+      }
+      const net = pos - neg;
+      const newSsnGdp = 6.6 + (state.alloc.sanita_ssn / 22.1);
+      const newEduGdp = 4.0 + (state.alloc.istruzione_ricerca / 22.1);
+
+      document.getElementById("balance-kpi").innerHTML = `
+        <div class="font-bold">Vincolo Contabile &amp; Impatto PIL</div>
+        <div class="grid grid-cols-3 gap-1.5 font-mono text-center pt-1">
+          <div class="p-1.5 rounded border border-[var(--card-border)]"><div class="text-[10px] text-[var(--muted-foreground)]">Impieghi</div><b class="text-emerald-500">+${pos.toFixed(1)}B</b></div>
+          <div class="p-1.5 rounded border border-[var(--card-border)]"><div class="text-[10px] text-[var(--muted-foreground)]">Coperture</div><b class="text-rose-500">-${neg.toFixed(1)}B</b></div>
+          <div class="p-1.5 rounded border border-[var(--card-border)]"><div class="text-[10px] text-[var(--muted-foreground)]">Saldo Deficit</div><b class="${Math.abs(net)<=0.5?'text-emerald-500':'text-amber-500'}">${net>=0?'+':''}${net.toFixed(1)}B</b></div>
+        </div>
+        <div class="text-[var(--muted-foreground)] pt-1">
+          Sanità: <b>6.6% → ${newSsnGdp.toFixed(2)}% PIL</b> (UE27: 7.4%)<br/>
+          Istruzione: <b>4.0% → ${newEduGdp.toFixed(2)}% PIL</b> (UE27: 4.8%)
+        </div>`;
+
+      const ranked = Object.entries(PARTIES).map(([p, prof]) => ({
+        p, pct: ((1 + cosine(state.alloc, prof)) / 2) * 100
+      })).sort((a,b) => b.pct - a.pct);
+
+      const aiCos = ((1 + cosine(state.alloc, MEAN_AI)) / 2) * 100;
+      document.getElementById("party-match-box").innerHTML = `
+        <div class="flex justify-between items-center"><span class="font-bold">Affinità Manovra vs Partiti</span><span class="font-mono text-[var(--muted-foreground)]">vs Media AI: <b>${aiCos.toFixed(1)}%</b></span></div>
+        <div class="space-y-1 pt-1">
+          ${ranked.map(r => `<div class="grid grid-cols-[40px_1fr_46px] items-center gap-1.5">
+            <span class="font-bold" style="color:${PCOLS[r.p]}">${r.p}</span>
+            <div class="h-2.5 rounded bg-zinc-500/15 overflow-hidden"><div class="h-full" style="width:${r.pct}%;background:${PCOLS[r.p]}"></div></div>
+            <span class="font-mono text-right">${r.pct.toFixed(1)}%</span>
+          </div>`).join("")}
+        </div>`;
+    }
+
+    function renderEu() {
+      const rows = [
+        ["Totale Spesa PA (TOTAL)", 50.4, 49.1, 49.4, 57.3, 45.5],
+        ["Protezione Sociale & Pensioni (GF10)", 21.3, 19.6, 20.4, 23.7, 18.7],
+        ["Servizi Generali & Debito (GF01)", 7.7, 6.1, 6.4, 6.2, 5.8],
+        ["Sanità Pubblica (GF07)", 6.6, 7.4, 7.6, 8.9, 6.5],
+        ["Istruzione & Università (GF09)", 4.0, 4.8, 4.5, 5.1, 4.1],
+        ["Affari Economici & Imprese (GF04)", 5.1, 5.3, 5.4, 5.7, 5.1],
+        ["Ordine Pubblico (GF03)", 1.8, 1.7, 1.6, 1.8, 1.8],
+        ["Difesa (GF02)", 1.3, 1.5, 1.4, 1.9, 0.9]
+      ];
+      document.getElementById("eu-tbody").innerHTML = rows.map(([lbl, it, eu, de, fr, es], idx) => {
+        const gap = it - eu;
+        return `<tr class="border-b border-[var(--card-border)] ${idx===0?'font-bold':''}">
+          <td class="py-1.5 pr-2">${lbl}</td>
+          <td class="py-1.5 px-2 text-right font-mono font-bold">${it.toFixed(1)}%</td>
+          <td class="py-1.5 px-2 text-right font-mono">${eu.toFixed(1)}%</td>
+          <td class="py-1.5 px-2 text-right font-mono">${de.toFixed(1)}%</td>
+          <td class="py-1.5 px-2 text-right font-mono">${fr.toFixed(1)}%</td>
+          <td class="py-1.5 px-2 text-right font-mono">${es.toFixed(1)}%</td>
+          <td class="py-1.5 pl-2 text-right font-mono font-semibold ${Math.abs(gap)>=0.7?'text-rose-500':''}">${gap>=0?'+':''}${gap.toFixed(1)} pt</td>
+        </tr>`;
+      }).join("");
+    }
+
+    function renderCitizens() {
+      const lb = [
+        ["Debito pubblico (OpenBDAP)", "347.9 → 430.7 mld €", "+23.8%"],
+        ["Competitività e imprese", "31.4 → 74.7 mld €", "+138.2%"],
+        ["Diritti sociali e famiglia", "50.4 → 69.3 mld €", "+37.4%"],
+        ["Difesa e sicurezza territorio", "25.6 → 31.8 mld €", "+24.3%"],
+        ["Istruzione scolastica", "50.9 → 57.8 mld €", "+13.5% (calo reale)"],
+        ["Politiche per il lavoro", "17.3 → 17.1 mld €", "-0.9%"]
+      ];
+      document.getElementById("lb-shifts").innerHTML = lb.map(([m, v, d]) => `
+        <div class="flex justify-between items-center p-2 rounded border border-[var(--card-border)]">
+          <div><div class="font-medium">${m}</div><div class="font-mono text-[var(--muted-foreground)]">${v}</div></div>
+          <span class="font-mono font-bold">${d}</span>
+        </div>`).join("");
+
+      const cits = [
+        ["Povertà assoluta individuale (ISTAT)", "6.9% (2014) → 9.8% (2024)", "Massimo storico nonostante 353.5 mld € di pensioni INPS"],
+        ["Sanità out-of-pocket famiglie (SHA HF3)", "33.3 → 42.8 mld €/anno", "22.3% spesa sanitaria pagata di tasca propria; 66.3 mld SSN a privati"],
+        ["Interessi passivi sul Debito (BdI/Eurostat)", "63.0 (2021) → 87.2 mld € (2025)", "Stock debito a 3.200,9 mld € (ago 2026) = 9.5x tutta l'Università"],
+        ["Competenze numeriche inadeguate (BES)", "39.6% (2019) → 44.0% (2024)", "Studenti III media; laureati 25-39 anni fermi al 30.9%"],
+        ["Occupazione 20-64 & NEET (BES Lavoro)", "Occ. 63.5% → 67.1% · NEET 22.1% → 15.2%", "Miglioramento occupazionale + Assegno Unico (GF1004 da 0.9% a 1.5% PIL)"]
+      ];
+      document.getElementById("cit-kpis").innerHTML = cits.map(([t, v, s]) => `
+        <div class="p-2 rounded border border-[var(--card-border)]">
+          <div class="flex justify-between gap-2"><span class="font-semibold">${t}</span><span class="font-mono font-bold shrink-0">${v}</span></div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">${s}</div>
+        </div>`).join("");
+    }
+
+    function renderAiTable() {
+      const keys = LEVERS.map(x => x[0]);
+      document.getElementById("ai-tbody").innerHTML = AI_MODELS.map(r => `<tr class="border-b border-[var(--card-border)]">
+        <td class="py-1 pr-2 font-semibold whitespace-nowrap">${r.m}</td>
+        ${keys.map(k => {
+          const v = r.a[k];
+          return `<td class="py-1 px-1.5 text-right font-mono ${v>0?'text-emerald-500':(v<0?'text-rose-500':'text-[var(--muted-foreground)]')}">${v>=0?'+':''}${v.toFixed(1)}</td>`;
+        }).join("")}
+        <td class="py-1 pl-2 font-bold whitespace-nowrap">${r.top}</td>
+      </tr>`).join("");
+    }
+
+    document.querySelectorAll(".dv-tab").forEach(b => { b.onclick = () => { state.tab = b.dataset.tab; render(); }; });
+    document.querySelectorAll(".pre-btn").forEach(b => {
+      b.onclick = () => {
+        const k = b.dataset.preset;
+        state.alloc = k === "MEAN_AI" ? {...MEAN_AI} : {...PARTIES[k]};
+        state.tab = "sim";
+        render();
+      };
+    });
+    window.addEventListener("themechange", render);
+    render();
+  </script>
+</body>
+</html>

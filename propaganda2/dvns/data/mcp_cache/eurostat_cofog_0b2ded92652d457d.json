@@ -1,0 +1,2961 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"eurostat_cofog\",\"query\":{\"dataset\":\"eurostat_cofog\",\"year\":2024},\"data\":{\"dataset\":\"eurostat_cofog\",\"datasetId\":\"eurostat-cofog\",\"period\":{\"from\":2014,\"to\":2024},\"caveats\":[\"Contabilità nazionale SEC 2010, competenza economica: non sono pagamenti di cassa. Non confrontabile con SIOPE e non sommabile alle missioni del bilancio dello Stato.\",\"La ripartizione per funzione COFOG non misura efficienza, qualità del servizio né responsabilità di chi amministra: è una classificazione contabile della spesa.\",\"Il totale è quello pubblicato dalla fonte, non una ricostruzione: differisce dalla somma delle dieci divisioni fino a 0,4 milioni di euro per solo arrotondamento.\",\"Le celle con flag «b» segnano una interruzione della serie storica: i valori a cavallo non sono confrontabili fra loro. Quelle con flag «p» sono provvisorie.\",\"Le geografie aggregate (UE27, area euro) non vanno sommate agli Stati membri: li contengono già.\",\"Il 2025 non è pubblicato: alla data di acquisizione la fonte lo espone per il solo Lussemburgo, e un singolo Stato membro non è un confronto europeo.\",\"Per l’Italia lo snapshot conserva le sottofunzioni ufficiali di GF01–GF10. GF0107 include interessi D.41 e FISIM P.2, non la sola serie D.41; GF10 non è la sola spesa pensionistica.\"],\"units\":{\"amountCents\":\"centesimi di euro (la fonte pubblica milioni di euro con un decimale)\",\"shareOfGdpHundredths\":\"centesimi di punto percentuale di PIL\"},\"flags\":{\"p\":\"provvisorio\",\"b\":\"interruzione della serie storica\"},\"functions\":[{\"code\":\"TOTAL\",\"label\":\"Total\"},{\"code\":\"GF01\",\"label\":\"General public services\"},{\"code\":\"GF02\",\"label\":\"Defence\"},{\"code\":\"GF03\",\"label\":\"Public order and safety\"},{\"code\":\"GF04\",\"label\":\"Economic affairs\"},{\"code\":\"GF05\",\"label\":\"Environmental protection\"},{\"code\":\"GF06\",\"label\":\"Housing and community amenities\"},{\"code\":\"GF07\",\"label\":\"Health\"},{\"code\":\"GF08\",\"label\":\"Recreation, culture and religion\"},{\"code\":\"GF09\",\"label\":\"Education\"},{\"code\":\"GF10\",\"label\":\"Social protection\"}],\"geographies\":[{\"code\":\"EU27_2020\",\"label\":\"European Union - 27 countries (from 2020)\",\"kind\":\"aggregate\"},{\"code\":\"EA21\",\"label\":\"Euro area – 21 countries (from 2026)\",\"kind\":\"aggregate\"},{\"code\":\"EA20\",\"label\":\"Euro area – 20 countries (2023-2025)\",\"kind\":\"aggregate\"},{\"code\":\"EA19\",\"label\":\"Euro area - 19 countries  (2015-2022)\",\"kind\":\"aggregate\"},{\"code\":\"BE\",\"label\":\"Belgium\",\"kind\":\"country\"},{\"code\":\"BG\",\"label\":\"Bulgaria\",\"kind\":\"country\"},{\"code\":\"CZ\",\"label\":\"Czechia\",\"kind\":\"country\"},{\"code\":\"DK\",\"label\":\"Denmark\",\"kind\":\"country\"},{\"code\":\"DE\",\"label\":\"Germany\",\"kind\":\"country\"},{\"code\":\"EE\",\"label\":\"Estonia\",\"kind\":\"country\"},{\"code\":\"IE\",\"label\":\"Ireland\",\"kind\":\"country\"},{\"code\":\"EL\",\"label\":\"Greece\",\"kind\":\"country\"},{\"code\":\"ES\",\"label\":\"Spain\",\"kind\":\"country\"},{\"code\":\"FR\",\"label\":\"France\",\"kind\":\"country\"},{\"code\":\"HR\",\"label\":\"Croatia\",\"kind\":\"country\"},{\"code\":\"IT\",\"label\":\"Italy\",\"kind\":\"country\"},{\"code\":\"CY\",\"label\":\"Cyprus\",\"kind\":\"country\"},{\"code\":\"LV\",\"label\":\"Latvia\",\"kind\":\"country\"},{\"code\":\"LT\",\"label\":\"Lithuania\",\"kind\":\"country\"},{\"code\":\"LU\",\"label\":\"Luxembourg\",\"kind\":\"country\"},{\"code\":\"HU\",\"label\":\"Hungary\",\"kind\":\"country\"},{\"code\":\"MT\",\"label\":\"Malta\",\"kind\":\"country\"},{\"code\":\"NL\",\"label\":\"Netherlands\",\"kind\":\"country\"},{\"code\":\"AT\",\"label\":\"Austria\",\"kind\":\"country\"},{\"code\":\"PL\",\"label\":\"Poland\",\"kind\":\"country\"},{\"code\":\"PT\",\"label\":\"Portugal\",\"kind\":\"country\"},{\"code\":\"RO\",\"label\":\"Romania\",\"kind\":\"country\"},{\"code\":\"SI\",\"label\":\"Slovenia\",\"kind\":\"country\"},{\"code\":\"SK\",\"label\":\"Slovakia\",\"kind\":\"country\"},{\"code\":\"FI\",\"label\":\"Finland\",\"kind\":\"country\"},{\"code\":\"SE\",\"label\":\"Sweden\",\"kind\":\"country\"},{\"code\":\"IS\",\"label\":\"Iceland\",\"kind\":\"country\"},{\"code\":\"NO\",\"label\":\"Norway\",\"kind\":\"country\"},{\"code\":\"CH\",\"label\":\"Switzerland\",\"kind\":\"country\"}],\"observations\":[{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":2986020000000,\"shareOfGdpHundredths\":600},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":333950000000,\"shareOfGdpHundredths\":70},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":739840000000,\"shareOfGdpHundredths\":150},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":3502860000000,\"shareOfGdpHundredths\":710},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":348360000000,\"shareOfGdpHundredths\":70},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":194030000000,\"shareOfGdpHundredths\":40},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":4678240000000,\"shareOfGdpHundredths\":950},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":624740000000,\"shareOfGdpHundredths\":130},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":2609190000000,\"shareOfGdpHundredths\":530},{\"geo\":\"AT\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":11249600000000,\"shareOfGdpHundredths\":2280},{\"geo\":\"AT\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":27266830000000,\"shareOfGdpHundredths\":5520},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":4430560000000,\"shareOfGdpHundredths\":710,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":794640000000,\"shareOfGdpHundredths\":130,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":1064770000000,\"shareOfGdpHundredths\":170,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":3985420000000,\"shareOfGdpHundredths\":640,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":717610000000,\"shareOfGdpHundredths\":120,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":240140000000,\"shareOfGdpHundredths\":40,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":4957990000000,\"shareOfGdpHundredths\":800,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":755200000000,\"shareOfGdpHundredths\":120,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":3928360000000,\"shareOfGdpHundredths\":630,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":12654100000000,\"shareOfGdpHundredths\":2040,\"flag\":\"p\"},{\"geo\":\"BE\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":33528790000000,\"shareOfGdpHundredths\":5410,\"flag\":\"p\"},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":307530000000,\"shareOfGdpHundredths\":290},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":134450000000,\"shareOfGdpHundredths\":130},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":291460000000,\"shareOfGdpHundredths\":280},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":610590000000,\"shareOfGdpHundredths\":580},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":63980000000,\"shareOfGdpHundredths\":60},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":106700000000,\"shareOfGdpHundredths\":100},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":561840000000,\"shareOfGdpHundredths\":540},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":74700000000,\"shareOfGdpHundredths\":70},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":445500000000,\"shareOfGdpHundredths\":430},{\"geo\":\"BG\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":1509190000000,\"shareOfGdpHundredths\":1440},{\"geo\":\"BG\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":4105960000000,\"shareOfGdpHundredths\":3920},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":3884950000000,\"shareOfGdpHundredths\":430},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":740890000000,\"shareOfGdpHundredths\":80},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":1440510000000,\"shareOfGdpHundredths\":160},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":3425760000000,\"shareOfGdpHundredths\":380},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":474620000000,\"shareOfGdpHundredths\":50},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":178430000000,\"shareOfGdpHundredths\":20},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":1962330000000,\"shareOfGdpHundredths\":220},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":842990000000,\"shareOfGdpHundredths\":90},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":4744960000000,\"shareOfGdpHundredths\":530},{\"geo\":\"CH\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":11409940000000,\"shareOfGdpHundredths\":1270},{\"geo\":\"CH\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":29105390000000,\"shareOfGdpHundredths\":3250},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":183020000000,\"shareOfGdpHundredths\":530},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":62660000000,\"shareOfGdpHundredths\":180},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":58640000000,\"shareOfGdpHundredths\":170},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":99140000000,\"shareOfGdpHundredths\":290},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":19500000000,\"shareOfGdpHundredths\":60},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":71750000000,\"shareOfGdpHundredths\":210},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":212700000000,\"shareOfGdpHundredths\":610},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":18960000000,\"shareOfGdpHundredths\":50},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":175200000000,\"shareOfGdpHundredths\":500},{\"geo\":\"CY\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":429540000000,\"shareOfGdpHundredths\":1240},{\"geo\":\"CY\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":1331110000000,\"shareOfGdpHundredths\":3830},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":1494310000000,\"shareOfGdpHundredths\":470},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":418270000000,\"shareOfGdpHundredths\":130},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":528280000000,\"shareOfGdpHundredths\":160},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":1752670000000,\"shareOfGdpHundredths\":550},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":273790000000,\"shareOfGdpHundredths\":90},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":281120000000,\"shareOfGdpHundredths\":90},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":2896800000000,\"shareOfGdpHundredths\":900},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":405870000000,\"shareOfGdpHundredths\":130},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":1456030000000,\"shareOfGdpHundredths\":450},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":4241170000000,\"shareOfGdpHundredths\":1320},{\"geo\":\"CZ\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":13748320000000,\"shareOfGdpHundredths\":4290},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":27789000000000,\"shareOfGdpHundredths\":640,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":5858300000000,\"shareOfGdpHundredths\":140,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":7065700000000,\"shareOfGdpHundredths\":160,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":23455600000000,\"shareOfGdpHundredths\":540,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":2452600000000,\"shareOfGdpHundredths\":60,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":2050300000000,\"shareOfGdpHundredths\":50,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":32925400000000,\"shareOfGdpHundredths\":760,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":4598500000000,\"shareOfGdpHundredths\":110,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":19458400000000,\"shareOfGdpHundredths\":450,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":88317900000000,\"shareOfGdpHundredths\":2040,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":213971700000000,\"shareOfGdpHundredths\":4940,\"flag\":\"p\"},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":2232470000000,\"shareOfGdpHundredths\":570},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":723460000000,\"shareOfGdpHundredths\":180},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":383010000000,\"shareOfGdpHundredths\":100},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":1198710000000,\"shareOfGdpHundredths\":310},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":156290000000,\"shareOfGdpHundredths\":40},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":135830000000,\"shareOfGdpHundredths\":30},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":3259370000000,\"shareOfGdpHundredths\":830},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":599880000000,\"shareOfGdpHundredths\":150},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":2178230000000,\"shareOfGdpHundredths\":560},{\"geo\":\"DK\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":7704860000000,\"shareOfGdpHundredths\":1960},{\"geo\":\"DK\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":18572110000000,\"shareOfGdpHundredths\":4730},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":93437080000000,\"shareOfGdpHundredths\":620},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":20652350000000,\"shareOfGdpHundredths\":140},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":25693760000000,\"shareOfGdpHundredths\":170},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":79403750000000,\"shareOfGdpHundredths\":520},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":12937530000000,\"shareOfGdpHundredths\":90},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":10972380000000,\"shareOfGdpHundredths\":70},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":113441320000000,\"shareOfGdpHundredths\":750},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":17224870000000,\"shareOfGdpHundredths\":110},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":70188470000000,\"shareOfGdpHundredths\":460},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":305755640000000,\"shareOfGdpHundredths\":2020},{\"geo\":\"EA19\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":749707110000000,\"shareOfGdpHundredths\":4940},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":93912700000000,\"shareOfGdpHundredths\":620},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":20778320000000,\"shareOfGdpHundredths\":140},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":25903350000000,\"shareOfGdpHundredths\":170},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":79949350000000,\"shareOfGdpHundredths\":520},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":13043640000000,\"shareOfGdpHundredths\":90},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":11099470000000,\"shareOfGdpHundredths\":70},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":114212260000000,\"shareOfGdpHundredths\":750},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":17369040000000,\"shareOfGdpHundredths\":110},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":70620500000000,\"shareOfGdpHundredths\":460},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":306942280000000,\"shareOfGdpHundredths\":2010},{\"geo\":\"EA20\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":753830900000000,\"shareOfGdpHundredths\":4940},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":94220230000000,\"shareOfGdpHundredths\":610},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":20912780000000,\"shareOfGdpHundredths\":140},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":26194810000000,\"shareOfGdpHundredths\":170},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":80559950000000,\"shareOfGdpHundredths\":520},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":13107620000000,\"shareOfGdpHundredths\":90},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":11206170000000,\"shareOfGdpHundredths\":70},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":114774110000000,\"shareOfGdpHundredths\":750},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":17443750000000,\"shareOfGdpHundredths\":110},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":71066000000000,\"shareOfGdpHundredths\":460},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":308451480000000,\"shareOfGdpHundredths\":2010},{\"geo\":\"EA21\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":757936860000000,\"shareOfGdpHundredths\":4940},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":172590000000,\"shareOfGdpHundredths\":430},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":149120000000,\"shareOfGdpHundredths\":370},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":73280000000,\"shareOfGdpHundredths\":180},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":184330000000,\"shareOfGdpHundredths\":460},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":28040000000,\"shareOfGdpHundredths\":70},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":16280000000,\"shareOfGdpHundredths\":40},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":252060000000,\"shareOfGdpHundredths\":630},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":77570000000,\"shareOfGdpHundredths\":190},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":249200000000,\"shareOfGdpHundredths\":630},{\"geo\":\"EE\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":549200000000,\"shareOfGdpHundredths\":1380},{\"geo\":\"EE\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":1751660000000,\"shareOfGdpHundredths\":4400},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":1956500000000,\"shareOfGdpHundredths\":830},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":527000000000,\"shareOfGdpHundredths\":220},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":484400000000,\"shareOfGdpHundredths\":200},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":1411500000000,\"shareOfGdpHundredths\":600},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":213000000000,\"shareOfGdpHundredths\":90},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":122000000000,\"shareOfGdpHundredths\":50},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":1356400000000,\"shareOfGdpHundredths\":570},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":231500000000,\"shareOfGdpHundredths\":100},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":933000000000,\"shareOfGdpHundredths\":390},{\"geo\":\"EL\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":4186900000000,\"shareOfGdpHundredths\":1770},{\"geo\":\"EL\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":11422200000000,\"shareOfGdpHundredths\":4820},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":9255100000000,\"shareOfGdpHundredths\":580,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":1423300000000,\"shareOfGdpHundredths\":90,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":2862800000000,\"shareOfGdpHundredths\":180,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":8090800000000,\"shareOfGdpHundredths\":510,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":1553900000000,\"shareOfGdpHundredths\":100,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":761300000000,\"shareOfGdpHundredths\":50,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":10294200000000,\"shareOfGdpHundredths\":650,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":1919300000000,\"shareOfGdpHundredths\":120,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":6586200000000,\"shareOfGdpHundredths\":410,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":29753200000000,\"shareOfGdpHundredths\":1870,\"flag\":\"p\"},{\"geo\":\"ES\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":72500100000000,\"shareOfGdpHundredths\":4550,\"flag\":\"p\"},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":109557840000000,\"shareOfGdpHundredths\":610},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":26636040000000,\"shareOfGdpHundredths\":150},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":31391030000000,\"shareOfGdpHundredths\":170},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":95391160000000,\"shareOfGdpHundredths\":530},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":14836190000000,\"shareOfGdpHundredths\":80},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":13310300000000,\"shareOfGdpHundredths\":70},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":133085940000000,\"shareOfGdpHundredths\":740},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":21309420000000,\"shareOfGdpHundredths\":120},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":85962450000000,\"shareOfGdpHundredths\":480},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":353971740000000,\"shareOfGdpHundredths\":1960},{\"geo\":\"EU27_2020\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":885452090000000,\"shareOfGdpHundredths\":4910},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":1972100000000,\"shareOfGdpHundredths\":710},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":430000000000,\"shareOfGdpHundredths\":160},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":364300000000,\"shareOfGdpHundredths\":130},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":1347200000000,\"shareOfGdpHundredths\":490},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":60000000000,\"shareOfGdpHundredths\":20},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":145000000000,\"shareOfGdpHundredths\":50},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":2133000000000,\"shareOfGdpHundredths\":770},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":458100000000,\"shareOfGdpHundredths\":170},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":1727000000000,\"shareOfGdpHundredths\":630},{\"geo\":\"FI\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":7300600000000,\"shareOfGdpHundredths\":2650},{\"geo\":\"FI\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":15937300000000,\"shareOfGdpHundredths\":5770},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":18110320000000,\"shareOfGdpHundredths\":620,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":5419900000000,\"shareOfGdpHundredths\":190,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":5211300000000,\"shareOfGdpHundredths\":180,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":16607280000000,\"shareOfGdpHundredths\":570,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":3028510000000,\"shareOfGdpHundredths\":100,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":4212860000000,\"shareOfGdpHundredths\":140,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":26115630000000,\"shareOfGdpHundredths\":890,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":4306760000000,\"shareOfGdpHundredths\":150,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":14863960000000,\"shareOfGdpHundredths\":510,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":69302880000000,\"shareOfGdpHundredths\":2370,\"flag\":\"p\"},{\"geo\":\"FR\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":167179380000000,\"shareOfGdpHundredths\":5730,\"flag\":\"p\"},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":475630000000,\"shareOfGdpHundredths\":550},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":125970000000,\"shareOfGdpHundredths\":150},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":209590000000,\"shareOfGdpHundredths\":240},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":545600000000,\"shareOfGdpHundredths\":640},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":106120000000,\"shareOfGdpHundredths\":120},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":127090000000,\"shareOfGdpHundredths\":150},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":770940000000,\"shareOfGdpHundredths\":900},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":144180000000,\"shareOfGdpHundredths\":170},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":432030000000,\"shareOfGdpHundredths\":500},{\"geo\":\"HR\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":1186650000000,\"shareOfGdpHundredths\":1380},{\"geo\":\"HR\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":4123790000000,\"shareOfGdpHundredths\":4800},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":2059820000000,\"shareOfGdpHundredths\":1000},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":409260000000,\"shareOfGdpHundredths\":200},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":362710000000,\"shareOfGdpHundredths\":180},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":1587040000000,\"shareOfGdpHundredths\":770},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":78140000000,\"shareOfGdpHundredths\":40},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":197840000000,\"shareOfGdpHundredths\":100},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":972630000000,\"shareOfGdpHundredths\":470},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":505520000000,\"shareOfGdpHundredths\":250},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":1014360000000,\"shareOfGdpHundredths\":490},{\"geo\":\"HU\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":2526330000000,\"shareOfGdpHundredths\":1230},{\"geo\":\"HU\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":9713660000000,\"shareOfGdpHundredths\":4710},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":1150580000000,\"shareOfGdpHundredths\":200},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":84070000000,\"shareOfGdpHundredths\":10},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":418370000000,\"shareOfGdpHundredths\":70},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":1186900000000,\"shareOfGdpHundredths\":210},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":209890000000,\"shareOfGdpHundredths\":40},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":343370000000,\"shareOfGdpHundredths\":60},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":3060970000000,\"shareOfGdpHundredths\":540},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":226730000000,\"shareOfGdpHundredths\":40},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":1507960000000,\"shareOfGdpHundredths\":270},{\"geo\":\"IE\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":4410990000000,\"shareOfGdpHundredths\":780},{\"geo\":\"IE\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":12599820000000,\"shareOfGdpHundredths\":2240},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":233850000000,\"shareOfGdpHundredths\":760},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":6380000000,\"shareOfGdpHundredths\":20},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":54450000000,\"shareOfGdpHundredths\":180},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":150960000000,\"shareOfGdpHundredths\":490},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":22560000000,\"shareOfGdpHundredths\":70},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":20570000000,\"shareOfGdpHundredths\":70},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":264690000000,\"shareOfGdpHundredths\":860},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":92180000000,\"shareOfGdpHundredths\":300},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":215080000000,\"shareOfGdpHundredths\":700},{\"geo\":\"IS\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":384890000000,\"shareOfGdpHundredths\":1260},{\"geo\":\"IS\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":1445610000000,\"shareOfGdpHundredths\":4710},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":17041400000000,\"shareOfGdpHundredths\":770},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":2830100000000,\"shareOfGdpHundredths\":130},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":3909400000000,\"shareOfGdpHundredths\":180},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":11238080000000,\"shareOfGdpHundredths\":510},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":1982800000000,\"shareOfGdpHundredths\":90},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":1697270000000,\"shareOfGdpHundredths\":80},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":14607500000000,\"shareOfGdpHundredths\":660},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":1877360000000,\"shareOfGdpHundredths\":90},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":8917990000000,\"shareOfGdpHundredths\":400},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":46813500000000,\"shareOfGdpHundredths\":2130},{\"geo\":\"IT\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":110915400000000,\"shareOfGdpHundredths\":5040},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":280650000000,\"shareOfGdpHundredths\":360},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":203730000000,\"shareOfGdpHundredths\":260},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":123220000000,\"shareOfGdpHundredths\":160},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":250340000000,\"shareOfGdpHundredths\":320},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":42120000000,\"shareOfGdpHundredths\":50},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":65880000000,\"shareOfGdpHundredths\":80},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":454890000000,\"shareOfGdpHundredths\":580},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":99540000000,\"shareOfGdpHundredths\":130},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":433740000000,\"shareOfGdpHundredths\":550},{\"geo\":\"LT\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":1159580000000,\"shareOfGdpHundredths\":1470},{\"geo\":\"LT\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":3113690000000,\"shareOfGdpHundredths\":3940},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":479080000000,\"shareOfGdpHundredths\":560},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":57250000000,\"shareOfGdpHundredths\":70},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":110850000000,\"shareOfGdpHundredths\":130},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":507030000000,\"shareOfGdpHundredths\":590},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":90760000000,\"shareOfGdpHundredths\":110},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":49380000000,\"shareOfGdpHundredths\":60},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":484150000000,\"shareOfGdpHundredths\":560},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":112140000000,\"shareOfGdpHundredths\":130},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":428980000000,\"shareOfGdpHundredths\":500},{\"geo\":\"LU\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":1717390000000,\"shareOfGdpHundredths\":1990},{\"geo\":\"LU\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":4037010000000,\"shareOfGdpHundredths\":4680},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":185030000000,\"shareOfGdpHundredths\":460},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":110420000000,\"shareOfGdpHundredths\":270},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":128440000000,\"shareOfGdpHundredths\":320},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":266560000000,\"shareOfGdpHundredths\":660},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":21390000000,\"shareOfGdpHundredths\":50},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":38780000000,\"shareOfGdpHundredths\":100},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":218820000000,\"shareOfGdpHundredths\":540},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":56030000000,\"shareOfGdpHundredths\":140},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":246880000000,\"shareOfGdpHundredths\":610},{\"geo\":\"LV\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":569540000000,\"shareOfGdpHundredths\":1410},{\"geo\":\"LV\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":1841890000000,\"shareOfGdpHundredths\":4560},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":114630000000,\"shareOfGdpHundredths\":500},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":12180000000,\"shareOfGdpHundredths\":50},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":33740000000,\"shareOfGdpHundredths\":150},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":175320000000,\"shareOfGdpHundredths\":760},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":28830000000,\"shareOfGdpHundredths\":120},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":14860000000,\"shareOfGdpHundredths\":60},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":115520000000,\"shareOfGdpHundredths\":500},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":33920000000,\"shareOfGdpHundredths\":150},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":109210000000,\"shareOfGdpHundredths\":470},{\"geo\":\"MT\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":225850000000,\"shareOfGdpHundredths\":980},{\"geo\":\"MT\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":864060000000,\"shareOfGdpHundredths\":3730},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":4619000000000,\"shareOfGdpHundredths\":410},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":1827900000000,\"shareOfGdpHundredths\":160},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":2159800000000,\"shareOfGdpHundredths\":190},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":4948700000000,\"shareOfGdpHundredths\":440},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":1794100000000,\"shareOfGdpHundredths\":160},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":691400000000,\"shareOfGdpHundredths\":60},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":8150100000000,\"shareOfGdpHundredths\":730},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":1342400000000,\"shareOfGdpHundredths\":120},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":5715200000000,\"shareOfGdpHundredths\":510},{\"geo\":\"NL\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":18603000000000,\"shareOfGdpHundredths\":1660},{\"geo\":\"NL\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":49851600000000,\"shareOfGdpHundredths\":4440},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":2478180000000,\"shareOfGdpHundredths\":540},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":992050000000,\"shareOfGdpHundredths\":210},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":480490000000,\"shareOfGdpHundredths\":100},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":2623080000000,\"shareOfGdpHundredths\":570},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":381060000000,\"shareOfGdpHundredths\":80},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":393840000000,\"shareOfGdpHundredths\":90},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":3344240000000,\"shareOfGdpHundredths\":720},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":688180000000,\"shareOfGdpHundredths\":150},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":2160660000000,\"shareOfGdpHundredths\":470},{\"geo\":\"NO\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":8563190000000,\"shareOfGdpHundredths\":1850},{\"geo\":\"NO\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":22104990000000,\"shareOfGdpHundredths\":4780},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":4391600000000,\"shareOfGdpHundredths\":520},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":2495200000000,\"shareOfGdpHundredths\":290},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":2034780000000,\"shareOfGdpHundredths\":240},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":5215320000000,\"shareOfGdpHundredths\":610},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":609630000000,\"shareOfGdpHundredths\":70},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":510660000000,\"shareOfGdpHundredths\":60},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":5209430000000,\"shareOfGdpHundredths\":610},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":1194230000000,\"shareOfGdpHundredths\":140},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":4760810000000,\"shareOfGdpHundredths\":560},{\"geo\":\"PL\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":15533590000000,\"shareOfGdpHundredths\":1830},{\"geo\":\"PL\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":41955260000000,\"shareOfGdpHundredths\":4940},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":1687180000000,\"shareOfGdpHundredths\":580,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":252580000000,\"shareOfGdpHundredths\":90,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":477760000000,\"shareOfGdpHundredths\":160,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":1049740000000,\"shareOfGdpHundredths\":360,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":200100000000,\"shareOfGdpHundredths\":70,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":168490000000,\"shareOfGdpHundredths\":60,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":1981130000000,\"shareOfGdpHundredths\":680,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":239840000000,\"shareOfGdpHundredths\":80,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":1258770000000,\"shareOfGdpHundredths\":430,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":4964940000000,\"shareOfGdpHundredths\":1710,\"flag\":\"p\"},{\"geo\":\"PT\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":12280530000000,\"shareOfGdpHundredths\":4240,\"flag\":\"p\"},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":2061670000000,\"shareOfGdpHundredths\":580},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":580280000000,\"shareOfGdpHundredths\":160},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":996740000000,\"shareOfGdpHundredths\":280},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":2380990000000,\"shareOfGdpHundredths\":670},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":304170000000,\"shareOfGdpHundredths\":90},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":533740000000,\"shareOfGdpHundredths\":150},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":1831950000000,\"shareOfGdpHundredths\":520},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":380270000000,\"shareOfGdpHundredths\":110},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":1425800000000,\"shareOfGdpHundredths\":400},{\"geo\":\"RO\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":4811800000000,\"shareOfGdpHundredths\":1360},{\"geo\":\"RO\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":15307410000000,\"shareOfGdpHundredths\":4330},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":3097740000000,\"shareOfGdpHundredths\":550},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":1096790000000,\"shareOfGdpHundredths\":200},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":890700000000,\"shareOfGdpHundredths\":160},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":2696480000000,\"shareOfGdpHundredths\":480},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":306540000000,\"shareOfGdpHundredths\":50},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":444940000000,\"shareOfGdpHundredths\":80},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":4141650000000,\"shareOfGdpHundredths\":740},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":779910000000,\"shareOfGdpHundredths\":140},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":4061220000000,\"shareOfGdpHundredths\":730},{\"geo\":\"SE\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":10702510000000,\"shareOfGdpHundredths\":1910},{\"geo\":\"SE\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":28218470000000,\"shareOfGdpHundredths\":5050},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":311580000000,\"shareOfGdpHundredths\":460},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":95210000000,\"shareOfGdpHundredths\":140},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":103440000000,\"shareOfGdpHundredths\":150},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":386380000000,\"shareOfGdpHundredths\":570},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":48010000000,\"shareOfGdpHundredths\":70},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":27400000000,\"shareOfGdpHundredths\":40},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":540230000000,\"shareOfGdpHundredths\":800},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":99670000000,\"shareOfGdpHundredths\":150},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":370970000000,\"shareOfGdpHundredths\":550},{\"geo\":\"SI\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":1150520000000,\"shareOfGdpHundredths\":1710},{\"geo\":\"SI\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":3133400000000,\"shareOfGdpHundredths\":4650},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF01\",\"amountCents\":712740000000,\"shareOfGdpHundredths\":550,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF02\",\"amountCents\":180050000000,\"shareOfGdpHundredths\":140,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF03\",\"amountCents\":303720000000,\"shareOfGdpHundredths\":230,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF04\",\"amountCents\":710580000000,\"shareOfGdpHundredths\":550,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF05\",\"amountCents\":97990000000,\"shareOfGdpHundredths\":80,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF06\",\"amountCents\":61890000000,\"shareOfGdpHundredths\":50,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF07\",\"amountCents\":902390000000,\"shareOfGdpHundredths\":690,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF08\",\"amountCents\":146610000000,\"shareOfGdpHundredths\":110,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF09\",\"amountCents\":668270000000,\"shareOfGdpHundredths\":510,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"GF10\",\"amountCents\":2396410000000,\"shareOfGdpHundredths\":1840,\"flag\":\"p\"},{\"geo\":\"SK\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":6180640000000,\"shareOfGdpHundredths\":4750,\"flag\":\"p\"}],\"reconciliation\":{\"note\":\"Il totale pubblicato non è la somma delle divisioni: Eurostat arrotonda ogni cella a un decimale in modo indipendente. Lo scarto è misurato e limitato, mai corretto.\",\"toleranceCents\":60000000,\"toleranceShareHundredths\":60,\"maxGapCents\":40000000,\"maxGapShareHundredths\":30,\"maxGapAt\":\"EA19/2024\"},\"source\":{\"owner\":\"Eurostat (Commissione europea)\",\"landingUrl\":\"https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en\",\"licenseId\":\"CC-BY-4.0\",\"datasetCode\":\"gov_10a_exp\",\"publicationDate\":\"2026-07-21T11:00:00+0200\",\"coverageNote\":\"Copertura piena e pretesa dal contratto per il livello principale: 4114 celle su 4114 per entrambe le unità. In aggiunta, per l’Italia il dettaglio comprende GF0101–GF1009 (759 celle) per ciascuna unità e deve riconciliare con il rispettivo parent. Eventuali assenze di secondo livello fuori dall’Italia restano assenze della fonte e non vengono pubblicate come zero.\"}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "eurostat_cofog",
+    "query": {
+      "dataset": "eurostat_cofog",
+      "year": 2024
+    },
+    "data": {
+      "dataset": "eurostat_cofog",
+      "datasetId": "eurostat-cofog",
+      "period": {
+        "from": 2014,
+        "to": 2024
+      },
+      "caveats": [
+        "Contabilità nazionale SEC 2010, competenza economica: non sono pagamenti di cassa. Non confrontabile con SIOPE e non sommabile alle missioni del bilancio dello Stato.",
+        "La ripartizione per funzione COFOG non misura efficienza, qualità del servizio né responsabilità di chi amministra: è una classificazione contabile della spesa.",
+        "Il totale è quello pubblicato dalla fonte, non una ricostruzione: differisce dalla somma delle dieci divisioni fino a 0,4 milioni di euro per solo arrotondamento.",
+        "Le celle con flag «b» segnano una interruzione della serie storica: i valori a cavallo non sono confrontabili fra loro. Quelle con flag «p» sono provvisorie.",
+        "Le geografie aggregate (UE27, area euro) non vanno sommate agli Stati membri: li contengono già.",
+        "Il 2025 non è pubblicato: alla data di acquisizione la fonte lo espone per il solo Lussemburgo, e un singolo Stato membro non è un confronto europeo.",
+        "Per l’Italia lo snapshot conserva le sottofunzioni ufficiali di GF01–GF10. GF0107 include interessi D.41 e FISIM P.2, non la sola serie D.41; GF10 non è la sola spesa pensionistica."
+      ],
+      "units": {
+        "amountCents": "centesimi di euro (la fonte pubblica milioni di euro con un decimale)",
+        "shareOfGdpHundredths": "centesimi di punto percentuale di PIL"
+      },
+      "flags": {
+        "p": "provvisorio",
+        "b": "interruzione della serie storica"
+      },
+      "functions": [
+        {
+          "code": "TOTAL",
+          "label": "Total"
+        },
+        {
+          "code": "GF01",
+          "label": "General public services"
+        },
+        {
+          "code": "GF02",
+          "label": "Defence"
+        },
+        {
+          "code": "GF03",
+          "label": "Public order and safety"
+        },
+        {
+          "code": "GF04",
+          "label": "Economic affairs"
+        },
+        {
+          "code": "GF05",
+          "label": "Environmental protection"
+        },
+        {
+          "code": "GF06",
+          "label": "Housing and community amenities"
+        },
+        {
+          "code": "GF07",
+          "label": "Health"
+        },
+        {
+          "code": "GF08",
+          "label": "Recreation, culture and religion"
+        },
+        {
+          "code": "GF09",
+          "label": "Education"
+        },
+        {
+          "code": "GF10",
+          "label": "Social protection"
+        }
+      ],
+      "geographies": [
+        {
+          "code": "EU27_2020",
+          "label": "European Union - 27 countries (from 2020)",
+          "kind": "aggregate"
+        },
+        {
+          "code": "EA21",
+          "label": "Euro area – 21 countries (from 2026)",
+          "kind": "aggregate"
+        },
+        {
+          "code": "EA20",
+          "label": "Euro area – 20 countries (2023-2025)",
+          "kind": "aggregate"
+        },
+        {
+          "code": "EA19",
+          "label": "Euro area - 19 countries  (2015-2022)",
+          "kind": "aggregate"
+        },
+        {
+          "code": "BE",
+          "label": "Belgium",
+          "kind": "country"
+        },
+        {
+          "code": "BG",
+          "label": "Bulgaria",
+          "kind": "country"
+        },
+        {
+          "code": "CZ",
+          "label": "Czechia",
+          "kind": "country"
+        },
+        {
+          "code": "DK",
+          "label": "Denmark",
+          "kind": "country"
+        },
+        {
+          "code": "DE",
+          "label": "Germany",
+          "kind": "country"
+        },
+        {
+          "code": "EE",
+          "label": "Estonia",
+          "kind": "country"
+        },
+        {
+          "code": "IE",
+          "label": "Ireland",
+          "kind": "country"
+        },
+        {
+          "code": "EL",
+          "label": "Greece",
+          "kind": "country"
+        },
+        {
+          "code": "ES",
+          "label": "Spain",
+          "kind": "country"
+        },
+        {
+          "code": "FR",
+          "label": "France",
+          "kind": "country"
+        },
+        {
+          "code": "HR",
+          "label": "Croatia",
+          "kind": "country"
+        },
+        {
+          "code": "IT",
+          "label": "Italy",
+          "kind": "country"
+        },
+        {
+          "code": "CY",
+          "label": "Cyprus",
+          "kind": "country"
+        },
+        {
+          "code": "LV",
+          "label": "Latvia",
+          "kind": "country"
+        },
+        {
+          "code": "LT",
+          "label": "Lithuania",
+          "kind": "country"
+        },
+        {
+          "code": "LU",
+          "label": "Luxembourg",
+          "kind": "country"
+        },
+        {
+          "code": "HU",
+          "label": "Hungary",
+          "kind": "country"
+        },
+        {
+          "code": "MT",
+          "label": "Malta",
+          "kind": "country"
+        },
+        {
+          "code": "NL",
+          "label": "Netherlands",
+          "kind": "country"
+        },
+        {
+          "code": "AT",
+          "label": "Austria",
+          "kind": "country"
+        },
+        {
+          "code": "PL",
+          "label": "Poland",
+          "kind": "country"
+        },
+        {
+          "code": "PT",
+          "label": "Portugal",
+          "kind": "country"
+        },
+        {
+          "code": "RO",
+          "label": "Romania",
+          "kind": "country"
+        },
+        {
+          "code": "SI",
+          "label": "Slovenia",
+          "kind": "country"
+        },
+        {
+          "code": "SK",
+          "label": "Slovakia",
+          "kind": "country"
+        },
+        {
+          "code": "FI",
+          "label": "Finland",
+          "kind": "country"
+        },
+        {
+          "code": "SE",
+          "label": "Sweden",
+          "kind": "country"
+        },
+        {
+          "code": "IS",
+          "label": "Iceland",
+          "kind": "country"
+        },
+        {
+          "code": "NO",
+          "label": "Norway",
+          "kind": "country"
+        },
+        {
+          "code": "CH",
+          "label": "Switzerland",
+          "kind": "country"
+        }
+      ],
+      "observations": [
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 2986020000000,
+          "shareOfGdpHundredths": 600
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 333950000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 739840000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 3502860000000,
+          "shareOfGdpHundredths": 710
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 348360000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 194030000000,
+          "shareOfGdpHundredths": 40
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 4678240000000,
+          "shareOfGdpHundredths": 950
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 624740000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 2609190000000,
+          "shareOfGdpHundredths": 530
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 11249600000000,
+          "shareOfGdpHundredths": 2280
+        },
+        {
+          "geo": "AT",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 27266830000000,
+          "shareOfGdpHundredths": 5520
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 4430560000000,
+          "shareOfGdpHundredths": 710,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 794640000000,
+          "shareOfGdpHundredths": 130,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 1064770000000,
+          "shareOfGdpHundredths": 170,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 3985420000000,
+          "shareOfGdpHundredths": 640,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 717610000000,
+          "shareOfGdpHundredths": 120,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 240140000000,
+          "shareOfGdpHundredths": 40,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 4957990000000,
+          "shareOfGdpHundredths": 800,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 755200000000,
+          "shareOfGdpHundredths": 120,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 3928360000000,
+          "shareOfGdpHundredths": 630,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 12654100000000,
+          "shareOfGdpHundredths": 2040,
+          "flag": "p"
+        },
+        {
+          "geo": "BE",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 33528790000000,
+          "shareOfGdpHundredths": 5410,
+          "flag": "p"
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 307530000000,
+          "shareOfGdpHundredths": 290
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 134450000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 291460000000,
+          "shareOfGdpHundredths": 280
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 610590000000,
+          "shareOfGdpHundredths": 580
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 63980000000,
+          "shareOfGdpHundredths": 60
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 106700000000,
+          "shareOfGdpHundredths": 100
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 561840000000,
+          "shareOfGdpHundredths": 540
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 74700000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 445500000000,
+          "shareOfGdpHundredths": 430
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 1509190000000,
+          "shareOfGdpHundredths": 1440
+        },
+        {
+          "geo": "BG",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 4105960000000,
+          "shareOfGdpHundredths": 3920
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 3884950000000,
+          "shareOfGdpHundredths": 430
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 740890000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 1440510000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 3425760000000,
+          "shareOfGdpHundredths": 380
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 474620000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 178430000000,
+          "shareOfGdpHundredths": 20
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 1962330000000,
+          "shareOfGdpHundredths": 220
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 842990000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 4744960000000,
+          "shareOfGdpHundredths": 530
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 11409940000000,
+          "shareOfGdpHundredths": 1270
+        },
+        {
+          "geo": "CH",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 29105390000000,
+          "shareOfGdpHundredths": 3250
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 183020000000,
+          "shareOfGdpHundredths": 530
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 62660000000,
+          "shareOfGdpHundredths": 180
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 58640000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 99140000000,
+          "shareOfGdpHundredths": 290
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 19500000000,
+          "shareOfGdpHundredths": 60
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 71750000000,
+          "shareOfGdpHundredths": 210
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 212700000000,
+          "shareOfGdpHundredths": 610
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 18960000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 175200000000,
+          "shareOfGdpHundredths": 500
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 429540000000,
+          "shareOfGdpHundredths": 1240
+        },
+        {
+          "geo": "CY",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 1331110000000,
+          "shareOfGdpHundredths": 3830
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 1494310000000,
+          "shareOfGdpHundredths": 470
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 418270000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 528280000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 1752670000000,
+          "shareOfGdpHundredths": 550
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 273790000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 281120000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 2896800000000,
+          "shareOfGdpHundredths": 900
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 405870000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 1456030000000,
+          "shareOfGdpHundredths": 450
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 4241170000000,
+          "shareOfGdpHundredths": 1320
+        },
+        {
+          "geo": "CZ",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 13748320000000,
+          "shareOfGdpHundredths": 4290
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 27789000000000,
+          "shareOfGdpHundredths": 640,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 5858300000000,
+          "shareOfGdpHundredths": 140,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 7065700000000,
+          "shareOfGdpHundredths": 160,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 23455600000000,
+          "shareOfGdpHundredths": 540,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 2452600000000,
+          "shareOfGdpHundredths": 60,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 2050300000000,
+          "shareOfGdpHundredths": 50,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 32925400000000,
+          "shareOfGdpHundredths": 760,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 4598500000000,
+          "shareOfGdpHundredths": 110,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 19458400000000,
+          "shareOfGdpHundredths": 450,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 88317900000000,
+          "shareOfGdpHundredths": 2040,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 213971700000000,
+          "shareOfGdpHundredths": 4940,
+          "flag": "p"
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 2232470000000,
+          "shareOfGdpHundredths": 570
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 723460000000,
+          "shareOfGdpHundredths": 180
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 383010000000,
+          "shareOfGdpHundredths": 100
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 1198710000000,
+          "shareOfGdpHundredths": 310
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 156290000000,
+          "shareOfGdpHundredths": 40
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 135830000000,
+          "shareOfGdpHundredths": 30
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 3259370000000,
+          "shareOfGdpHundredths": 830
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 599880000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 2178230000000,
+          "shareOfGdpHundredths": 560
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 7704860000000,
+          "shareOfGdpHundredths": 1960
+        },
+        {
+          "geo": "DK",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 18572110000000,
+          "shareOfGdpHundredths": 4730
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 93437080000000,
+          "shareOfGdpHundredths": 620
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 20652350000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 25693760000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 79403750000000,
+          "shareOfGdpHundredths": 520
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 12937530000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 10972380000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 113441320000000,
+          "shareOfGdpHundredths": 750
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 17224870000000,
+          "shareOfGdpHundredths": 110
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 70188470000000,
+          "shareOfGdpHundredths": 460
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 305755640000000,
+          "shareOfGdpHundredths": 2020
+        },
+        {
+          "geo": "EA19",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 749707110000000,
+          "shareOfGdpHundredths": 4940
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 93912700000000,
+          "shareOfGdpHundredths": 620
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 20778320000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 25903350000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 79949350000000,
+          "shareOfGdpHundredths": 520
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 13043640000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 11099470000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 114212260000000,
+          "shareOfGdpHundredths": 750
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 17369040000000,
+          "shareOfGdpHundredths": 110
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 70620500000000,
+          "shareOfGdpHundredths": 460
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 306942280000000,
+          "shareOfGdpHundredths": 2010
+        },
+        {
+          "geo": "EA20",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 753830900000000,
+          "shareOfGdpHundredths": 4940
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 94220230000000,
+          "shareOfGdpHundredths": 610
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 20912780000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 26194810000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 80559950000000,
+          "shareOfGdpHundredths": 520
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 13107620000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 11206170000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 114774110000000,
+          "shareOfGdpHundredths": 750
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 17443750000000,
+          "shareOfGdpHundredths": 110
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 71066000000000,
+          "shareOfGdpHundredths": 460
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 308451480000000,
+          "shareOfGdpHundredths": 2010
+        },
+        {
+          "geo": "EA21",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 757936860000000,
+          "shareOfGdpHundredths": 4940
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 172590000000,
+          "shareOfGdpHundredths": 430
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 149120000000,
+          "shareOfGdpHundredths": 370
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 73280000000,
+          "shareOfGdpHundredths": 180
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 184330000000,
+          "shareOfGdpHundredths": 460
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 28040000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 16280000000,
+          "shareOfGdpHundredths": 40
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 252060000000,
+          "shareOfGdpHundredths": 630
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 77570000000,
+          "shareOfGdpHundredths": 190
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 249200000000,
+          "shareOfGdpHundredths": 630
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 549200000000,
+          "shareOfGdpHundredths": 1380
+        },
+        {
+          "geo": "EE",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 1751660000000,
+          "shareOfGdpHundredths": 4400
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 1956500000000,
+          "shareOfGdpHundredths": 830
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 527000000000,
+          "shareOfGdpHundredths": 220
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 484400000000,
+          "shareOfGdpHundredths": 200
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 1411500000000,
+          "shareOfGdpHundredths": 600
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 213000000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 122000000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 1356400000000,
+          "shareOfGdpHundredths": 570
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 231500000000,
+          "shareOfGdpHundredths": 100
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 933000000000,
+          "shareOfGdpHundredths": 390
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 4186900000000,
+          "shareOfGdpHundredths": 1770
+        },
+        {
+          "geo": "EL",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 11422200000000,
+          "shareOfGdpHundredths": 4820
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 9255100000000,
+          "shareOfGdpHundredths": 580,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 1423300000000,
+          "shareOfGdpHundredths": 90,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 2862800000000,
+          "shareOfGdpHundredths": 180,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 8090800000000,
+          "shareOfGdpHundredths": 510,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 1553900000000,
+          "shareOfGdpHundredths": 100,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 761300000000,
+          "shareOfGdpHundredths": 50,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 10294200000000,
+          "shareOfGdpHundredths": 650,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 1919300000000,
+          "shareOfGdpHundredths": 120,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 6586200000000,
+          "shareOfGdpHundredths": 410,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 29753200000000,
+          "shareOfGdpHundredths": 1870,
+          "flag": "p"
+        },
+        {
+          "geo": "ES",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 72500100000000,
+          "shareOfGdpHundredths": 4550,
+          "flag": "p"
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 109557840000000,
+          "shareOfGdpHundredths": 610
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 26636040000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 31391030000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 95391160000000,
+          "shareOfGdpHundredths": 530
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 14836190000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 13310300000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 133085940000000,
+          "shareOfGdpHundredths": 740
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 21309420000000,
+          "shareOfGdpHundredths": 120
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 85962450000000,
+          "shareOfGdpHundredths": 480
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 353971740000000,
+          "shareOfGdpHundredths": 1960
+        },
+        {
+          "geo": "EU27_2020",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 885452090000000,
+          "shareOfGdpHundredths": 4910
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 1972100000000,
+          "shareOfGdpHundredths": 710
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 430000000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 364300000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 1347200000000,
+          "shareOfGdpHundredths": 490
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 60000000000,
+          "shareOfGdpHundredths": 20
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 145000000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 2133000000000,
+          "shareOfGdpHundredths": 770
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 458100000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 1727000000000,
+          "shareOfGdpHundredths": 630
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 7300600000000,
+          "shareOfGdpHundredths": 2650
+        },
+        {
+          "geo": "FI",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 15937300000000,
+          "shareOfGdpHundredths": 5770
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 18110320000000,
+          "shareOfGdpHundredths": 620,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 5419900000000,
+          "shareOfGdpHundredths": 190,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 5211300000000,
+          "shareOfGdpHundredths": 180,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 16607280000000,
+          "shareOfGdpHundredths": 570,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 3028510000000,
+          "shareOfGdpHundredths": 100,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 4212860000000,
+          "shareOfGdpHundredths": 140,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 26115630000000,
+          "shareOfGdpHundredths": 890,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 4306760000000,
+          "shareOfGdpHundredths": 150,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 14863960000000,
+          "shareOfGdpHundredths": 510,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 69302880000000,
+          "shareOfGdpHundredths": 2370,
+          "flag": "p"
+        },
+        {
+          "geo": "FR",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 167179380000000,
+          "shareOfGdpHundredths": 5730,
+          "flag": "p"
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 475630000000,
+          "shareOfGdpHundredths": 550
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 125970000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 209590000000,
+          "shareOfGdpHundredths": 240
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 545600000000,
+          "shareOfGdpHundredths": 640
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 106120000000,
+          "shareOfGdpHundredths": 120
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 127090000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 770940000000,
+          "shareOfGdpHundredths": 900
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 144180000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 432030000000,
+          "shareOfGdpHundredths": 500
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 1186650000000,
+          "shareOfGdpHundredths": 1380
+        },
+        {
+          "geo": "HR",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 4123790000000,
+          "shareOfGdpHundredths": 4800
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 2059820000000,
+          "shareOfGdpHundredths": 1000
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 409260000000,
+          "shareOfGdpHundredths": 200
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 362710000000,
+          "shareOfGdpHundredths": 180
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 1587040000000,
+          "shareOfGdpHundredths": 770
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 78140000000,
+          "shareOfGdpHundredths": 40
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 197840000000,
+          "shareOfGdpHundredths": 100
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 972630000000,
+          "shareOfGdpHundredths": 470
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 505520000000,
+          "shareOfGdpHundredths": 250
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 1014360000000,
+          "shareOfGdpHundredths": 490
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 2526330000000,
+          "shareOfGdpHundredths": 1230
+        },
+        {
+          "geo": "HU",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 9713660000000,
+          "shareOfGdpHundredths": 4710
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 1150580000000,
+          "shareOfGdpHundredths": 200
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 84070000000,
+          "shareOfGdpHundredths": 10
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 418370000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 1186900000000,
+          "shareOfGdpHundredths": 210
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 209890000000,
+          "shareOfGdpHundredths": 40
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 343370000000,
+          "shareOfGdpHundredths": 60
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 3060970000000,
+          "shareOfGdpHundredths": 540
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 226730000000,
+          "shareOfGdpHundredths": 40
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 1507960000000,
+          "shareOfGdpHundredths": 270
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 4410990000000,
+          "shareOfGdpHundredths": 780
+        },
+        {
+          "geo": "IE",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 12599820000000,
+          "shareOfGdpHundredths": 2240
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 233850000000,
+          "shareOfGdpHundredths": 760
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 6380000000,
+          "shareOfGdpHundredths": 20
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 54450000000,
+          "shareOfGdpHundredths": 180
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 150960000000,
+          "shareOfGdpHundredths": 490
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 22560000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 20570000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 264690000000,
+          "shareOfGdpHundredths": 860
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 92180000000,
+          "shareOfGdpHundredths": 300
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 215080000000,
+          "shareOfGdpHundredths": 700
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 384890000000,
+          "shareOfGdpHundredths": 1260
+        },
+        {
+          "geo": "IS",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 1445610000000,
+          "shareOfGdpHundredths": 4710
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 17041400000000,
+          "shareOfGdpHundredths": 770
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 2830100000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 3909400000000,
+          "shareOfGdpHundredths": 180
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 11238080000000,
+          "shareOfGdpHundredths": 510
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 1982800000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 1697270000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 14607500000000,
+          "shareOfGdpHundredths": 660
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 1877360000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 8917990000000,
+          "shareOfGdpHundredths": 400
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 46813500000000,
+          "shareOfGdpHundredths": 2130
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 110915400000000,
+          "shareOfGdpHundredths": 5040
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 280650000000,
+          "shareOfGdpHundredths": 360
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 203730000000,
+          "shareOfGdpHundredths": 260
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 123220000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 250340000000,
+          "shareOfGdpHundredths": 320
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 42120000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 65880000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 454890000000,
+          "shareOfGdpHundredths": 580
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 99540000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 433740000000,
+          "shareOfGdpHundredths": 550
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 1159580000000,
+          "shareOfGdpHundredths": 1470
+        },
+        {
+          "geo": "LT",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 3113690000000,
+          "shareOfGdpHundredths": 3940
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 479080000000,
+          "shareOfGdpHundredths": 560
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 57250000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 110850000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 507030000000,
+          "shareOfGdpHundredths": 590
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 90760000000,
+          "shareOfGdpHundredths": 110
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 49380000000,
+          "shareOfGdpHundredths": 60
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 484150000000,
+          "shareOfGdpHundredths": 560
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 112140000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 428980000000,
+          "shareOfGdpHundredths": 500
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 1717390000000,
+          "shareOfGdpHundredths": 1990
+        },
+        {
+          "geo": "LU",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 4037010000000,
+          "shareOfGdpHundredths": 4680
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 185030000000,
+          "shareOfGdpHundredths": 460
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 110420000000,
+          "shareOfGdpHundredths": 270
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 128440000000,
+          "shareOfGdpHundredths": 320
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 266560000000,
+          "shareOfGdpHundredths": 660
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 21390000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 38780000000,
+          "shareOfGdpHundredths": 100
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 218820000000,
+          "shareOfGdpHundredths": 540
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 56030000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 246880000000,
+          "shareOfGdpHundredths": 610
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 569540000000,
+          "shareOfGdpHundredths": 1410
+        },
+        {
+          "geo": "LV",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 1841890000000,
+          "shareOfGdpHundredths": 4560
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 114630000000,
+          "shareOfGdpHundredths": 500
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 12180000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 33740000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 175320000000,
+          "shareOfGdpHundredths": 760
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 28830000000,
+          "shareOfGdpHundredths": 120
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 14860000000,
+          "shareOfGdpHundredths": 60
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 115520000000,
+          "shareOfGdpHundredths": 500
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 33920000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 109210000000,
+          "shareOfGdpHundredths": 470
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 225850000000,
+          "shareOfGdpHundredths": 980
+        },
+        {
+          "geo": "MT",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 864060000000,
+          "shareOfGdpHundredths": 3730
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 4619000000000,
+          "shareOfGdpHundredths": 410
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 1827900000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 2159800000000,
+          "shareOfGdpHundredths": 190
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 4948700000000,
+          "shareOfGdpHundredths": 440
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 1794100000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 691400000000,
+          "shareOfGdpHundredths": 60
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 8150100000000,
+          "shareOfGdpHundredths": 730
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 1342400000000,
+          "shareOfGdpHundredths": 120
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 5715200000000,
+          "shareOfGdpHundredths": 510
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 18603000000000,
+          "shareOfGdpHundredths": 1660
+        },
+        {
+          "geo": "NL",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 49851600000000,
+          "shareOfGdpHundredths": 4440
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 2478180000000,
+          "shareOfGdpHundredths": 540
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 992050000000,
+          "shareOfGdpHundredths": 210
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 480490000000,
+          "shareOfGdpHundredths": 100
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 2623080000000,
+          "shareOfGdpHundredths": 570
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 381060000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 393840000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 3344240000000,
+          "shareOfGdpHundredths": 720
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 688180000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 2160660000000,
+          "shareOfGdpHundredths": 470
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 8563190000000,
+          "shareOfGdpHundredths": 1850
+        },
+        {
+          "geo": "NO",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 22104990000000,
+          "shareOfGdpHundredths": 4780
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 4391600000000,
+          "shareOfGdpHundredths": 520
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 2495200000000,
+          "shareOfGdpHundredths": 290
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 2034780000000,
+          "shareOfGdpHundredths": 240
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 5215320000000,
+          "shareOfGdpHundredths": 610
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 609630000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 510660000000,
+          "shareOfGdpHundredths": 60
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 5209430000000,
+          "shareOfGdpHundredths": 610
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 1194230000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 4760810000000,
+          "shareOfGdpHundredths": 560
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 15533590000000,
+          "shareOfGdpHundredths": 1830
+        },
+        {
+          "geo": "PL",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 41955260000000,
+          "shareOfGdpHundredths": 4940
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 1687180000000,
+          "shareOfGdpHundredths": 580,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 252580000000,
+          "shareOfGdpHundredths": 90,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 477760000000,
+          "shareOfGdpHundredths": 160,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 1049740000000,
+          "shareOfGdpHundredths": 360,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 200100000000,
+          "shareOfGdpHundredths": 70,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 168490000000,
+          "shareOfGdpHundredths": 60,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 1981130000000,
+          "shareOfGdpHundredths": 680,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 239840000000,
+          "shareOfGdpHundredths": 80,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 1258770000000,
+          "shareOfGdpHundredths": 430,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 4964940000000,
+          "shareOfGdpHundredths": 1710,
+          "flag": "p"
+        },
+        {
+          "geo": "PT",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 12280530000000,
+          "shareOfGdpHundredths": 4240,
+          "flag": "p"
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 2061670000000,
+          "shareOfGdpHundredths": 580
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 580280000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 996740000000,
+          "shareOfGdpHundredths": 280
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 2380990000000,
+          "shareOfGdpHundredths": 670
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 304170000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 533740000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 1831950000000,
+          "shareOfGdpHundredths": 520
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 380270000000,
+          "shareOfGdpHundredths": 110
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 1425800000000,
+          "shareOfGdpHundredths": 400
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 4811800000000,
+          "shareOfGdpHundredths": 1360
+        },
+        {
+          "geo": "RO",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 15307410000000,
+          "shareOfGdpHundredths": 4330
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 3097740000000,
+          "shareOfGdpHundredths": 550
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 1096790000000,
+          "shareOfGdpHundredths": 200
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 890700000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 2696480000000,
+          "shareOfGdpHundredths": 480
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 306540000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 444940000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 4141650000000,
+          "shareOfGdpHundredths": 740
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 779910000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 4061220000000,
+          "shareOfGdpHundredths": 730
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 10702510000000,
+          "shareOfGdpHundredths": 1910
+        },
+        {
+          "geo": "SE",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 28218470000000,
+          "shareOfGdpHundredths": 5050
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 311580000000,
+          "shareOfGdpHundredths": 460
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 95210000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 103440000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 386380000000,
+          "shareOfGdpHundredths": 570
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 48010000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 27400000000,
+          "shareOfGdpHundredths": 40
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 540230000000,
+          "shareOfGdpHundredths": 800
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 99670000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 370970000000,
+          "shareOfGdpHundredths": 550
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 1150520000000,
+          "shareOfGdpHundredths": 1710
+        },
+        {
+          "geo": "SI",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 3133400000000,
+          "shareOfGdpHundredths": 4650
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF01",
+          "amountCents": 712740000000,
+          "shareOfGdpHundredths": 550,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF02",
+          "amountCents": 180050000000,
+          "shareOfGdpHundredths": 140,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF03",
+          "amountCents": 303720000000,
+          "shareOfGdpHundredths": 230,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF04",
+          "amountCents": 710580000000,
+          "shareOfGdpHundredths": 550,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF05",
+          "amountCents": 97990000000,
+          "shareOfGdpHundredths": 80,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF06",
+          "amountCents": 61890000000,
+          "shareOfGdpHundredths": 50,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF07",
+          "amountCents": 902390000000,
+          "shareOfGdpHundredths": 690,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF08",
+          "amountCents": 146610000000,
+          "shareOfGdpHundredths": 110,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF09",
+          "amountCents": 668270000000,
+          "shareOfGdpHundredths": 510,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "GF10",
+          "amountCents": 2396410000000,
+          "shareOfGdpHundredths": 1840,
+          "flag": "p"
+        },
+        {
+          "geo": "SK",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 6180640000000,
+          "shareOfGdpHundredths": 4750,
+          "flag": "p"
+        }
+      ],
+      "reconciliation": {
+        "note": "Il totale pubblicato non è la somma delle divisioni: Eurostat arrotonda ogni cella a un decimale in modo indipendente. Lo scarto è misurato e limitato, mai corretto.",
+        "toleranceCents": 60000000,
+        "toleranceShareHundredths": 60,
+        "maxGapCents": 40000000,
+        "maxGapShareHundredths": 30,
+        "maxGapAt": "EA19/2024"
+      },
+      "source": {
+        "owner": "Eurostat (Commissione europea)",
+        "landingUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en",
+        "licenseId": "CC-BY-4.0",
+        "datasetCode": "gov_10a_exp",
+        "publicationDate": "2026-07-21T11:00:00+0200",
+        "coverageNote": "Copertura piena e pretesa dal contratto per il livello principale: 4114 celle su 4114 per entrambe le unità. In aggiunta, per l’Italia il dettaglio comprende GF0101–GF1009 (759 celle) per ciascuna unità e deve riconciliare con il rispettivo parent. Eventuali assenze di secondo livello fuori dall’Italia restano assenze della fonte e non vengono pubblicate come zero."
+      }
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"debito_pubblico_italiano\",\"query\":{\"dataset\":\"debito_pubblico_italiano\"},\"data\":{\"ok\":true,\"sources\":{\"bancaditalia\":{\"owner\":\"Banca d'Italia\",\"title\":\"Finanza pubblica: fabbisogno e debito\",\"cadence\":\"mensile\",\"landingUrl\":\"https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html\",\"bdsUrl\":\"https://www.bancaditalia.it/statistiche/basi-dati/bds/\",\"termsUrl\":\"https://www.bancaditalia.it/statistiche/condizioni-utilizzo/\",\"licenseUrl\":\"https://www.bancaditalia.it/statistiche/condizioni-utilizzo/\",\"attribution\":\"Banca d'Italia, Finanza pubblica: fabbisogno e debito. Serie selezionate adattate da DoveVannoINostriSoldi secondo le condizioni della fonte.\",\"retrievedAt\":\"2026-10-24T07:10:41Z\",\"accessedAt\":\"2026-10-24T07:10:41Z\"},\"eurostat\":{\"owner\":\"Eurostat\",\"title\":\"Government revenue, expenditure and main aggregates\",\"cadence\":\"annuale\",\"datasetUrl\":\"https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en\",\"termsUrl\":\"https://ec.europa.eu/eurostat/web/main/help/copyright-notice\",\"licenseUrl\":\"https://ec.europa.eu/eurostat/web/main/help/copyright-notice\",\"attribution\":\"Eurostat, Government revenue, expenditure and main aggregates. Dati adattati da DoveVannoINostriSoldi.\",\"retrievedAt\":\"2026-08-24T09:21:43Z\",\"accessedAt\":\"2026-08-24T09:21:43Z\",\"upstreamUpdatedAt\":\"2026-07-21T11:00:00+0200\"}},\"measurement\":{\"storedUnit\":\"centesimi di euro interi\",\"bancaditaliaSourceUnit\":\"milioni di euro\",\"eurostatSourceUnit\":\"milioni di euro\",\"transformation\":\"I valori pubblicati in milioni di euro sono convertiti aritmeticamente in centesimi interi; la conversione non aggiunge precisione alla misura originaria.\",\"precisionNote\":\"Gli importi in euro esposti sono equivalenti convertiti, non misure osservate con precisione al centesimo.\"},\"stock\":{\"referenceDate\":\"2026-08-31\",\"totalCents\":320084770000000,\"previousMonthCents\":320699640000000,\"changeCents\":-614870000000,\"history\":[{\"referenceDate\":\"2025-08-31\",\"totalCents\":308225730000000},{\"referenceDate\":\"2025-09-30\",\"totalCents\":308186180000000},{\"referenceDate\":\"2025-10-31\",\"totalCents\":313182410000000},{\"referenceDate\":\"2025-11-30\",\"totalCents\":312515280000000},{\"referenceDate\":\"2025-12-31\",\"totalCents\":309709330000000},{\"referenceDate\":\"2026-01-31\",\"totalCents\":311319660000000},{\"referenceDate\":\"2026-02-28\",\"totalCents\":314002130000000},{\"referenceDate\":\"2026-03-31\",\"totalCents\":315945350000000},{\"referenceDate\":\"2026-04-30\",\"totalCents\":315568520000000},{\"referenceDate\":\"2026-05-31\",\"totalCents\":318230950000000},{\"referenceDate\":\"2026-06-30\",\"totalCents\":320852380000000},{\"referenceDate\":\"2026-07-31\",\"totalCents\":320699640000000},{\"referenceDate\":\"2026-08-31\",\"totalCents\":320084770000000}],\"instruments\":{\"currencyAndDepositsCents\":18606220000000,\"securitiesCents\":268646910000000,\"loansAndOtherLiabilitiesCents\":32831650000000},\"instrumentShares\":{\"currencyAndDepositsBasisPoints\":581,\"securitiesBasisPoints\":8393,\"loansAndOtherLiabilitiesBasisPoints\":1026},\"freshness\":{\"state\":\"stale\",\"ageDays\":105,\"staleAfterDays\":75}},\"change\":{\"referenceDate\":\"2026-08-31\",\"borrowingRequirementCents\":1037170000000,\"debtInstrumentTransactionsCents\":-621810000000,\"rawLiquidityChangeCents\":1658980000000,\"liquidityContributionCents\":-1658980000000,\"otherEffectsCents\":6940000000,\"netShortTermSecuritiesCents\":365230000000,\"netMediumLongTermSecuritiesCents\":-1781080000000},\"holders\":{\"referenceDate\":\"2026-07-31\",\"totalCents\":320699640000000,\"sectors\":[{\"id\":\"bankitalia\",\"label\":\"Banca d'Italia\",\"amountCents\":53134790000000,\"shareBasisPoints\":1660},{\"id\":\"other-mfi\",\"label\":\"Altre istituzioni finanziarie monetarie\",\"amountCents\":64417020000000,\"shareBasisPoints\":2010},{\"id\":\"other-financial\",\"label\":\"Altre istituzioni finanziarie\",\"amountCents\":38853210000000,\"shareBasisPoints\":1210},{\"id\":\"other-residents\",\"label\":\"Altri residenti\",\"amountCents\":47203310000000,\"shareBasisPoints\":1470},{\"id\":\"non-residents\",\"label\":\"Non residenti\",\"amountCents\":117091300000000,\"shareBasisPoints\":3650}]},\"residualMaturity\":{\"referenceDate\":\"2026-08-31\",\"totalCents\":320084770000000,\"upToOneYearCents\":58676220000000,\"oneToFiveYearsCents\":105263280000000,\"overFiveYearsCents\":156145270000000,\"averageYears\":7.8,\"shares\":{\"upToOneYearBasisPoints\":1833,\"oneToFiveYearsBasisPoints\":3289,\"overFiveYearsBasisPoints\":4878}},\"citizenImpact\":{\"annualInterest\":{\"referenceYear\":2025,\"previousYear\":2024,\"interestExpenseCents\":8714600000000,\"previousInterestExpenseCents\":8548300000000,\"totalGovernmentExpenditureCents\":115530900000000,\"previousTotalGovernmentExpenditureCents\":110980400000000,\"interestShareBasisPoints\":754,\"previousInterestShareBasisPoints\":770,\"history\":[{\"year\":2021,\"interestExpenseCents\":6300400000000,\"totalGovernmentExpenditureCents\":103252900000000,\"interestShareBasisPoints\":610},{\"year\":2022,\"interestExpenseCents\":8161400000000,\"totalGovernmentExpenditureCents\":109762700000000,\"interestShareBasisPoints\":744},{\"year\":2023,\"interestExpenseCents\":7777900000000,\"totalGovernmentExpenditureCents\":114908400000000,\"interestShareBasisPoints\":677},{\"year\":2024,\"interestExpenseCents\":8548300000000,\"totalGovernmentExpenditureCents\":110980400000000,\"interestShareBasisPoints\":770},{\"year\":2025,\"interestExpenseCents\":8714600000000,\"totalGovernmentExpenditureCents\":115530900000000,\"interestShareBasisPoints\":754}],\"interestChangeCents\":166300000000,\"interestShareChangeBasisPoints\":-16,\"euroPerHundredEuro\":7.54,\"freshness\":{\"state\":\"fresh\",\"ageDays\":348,\"staleAfterDays\":540}},\"refinancingExposure\":{\"referenceDate\":\"2026-08-31\",\"upToOneYearCents\":58676220000000,\"totalCents\":320084770000000,\"upToOneYearShareBasisPoints\":1833,\"averageYears\":7.8}},\"caveats\":[\"I dati recenti possono essere provvisori e soggetti a revisione.\",\"Il debito è uno stock a fine mese; gli interessi sono una spesa annuale e hanno una periodicità diversa.\"]}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "debito_pubblico_italiano",
+    "query": {
+      "dataset": "debito_pubblico_italiano"
+    },
+    "data": {
+      "ok": true,
+      "sources": {
+        "bancaditalia": {
+          "owner": "Banca d'Italia",
+          "title": "Finanza pubblica: fabbisogno e debito",
+          "cadence": "mensile",
+          "landingUrl": "https://www.bancaditalia.it/pubblicazioni/finanza-pubblica/index.html",
+          "bdsUrl": "https://www.bancaditalia.it/statistiche/basi-dati/bds/",
+          "termsUrl": "https://www.bancaditalia.it/statistiche/condizioni-utilizzo/",
+          "licenseUrl": "https://www.bancaditalia.it/statistiche/condizioni-utilizzo/",
+          "attribution": "Banca d'Italia, Finanza pubblica: fabbisogno e debito. Serie selezionate adattate da DoveVannoINostriSoldi secondo le condizioni della fonte.",
+          "retrievedAt": "2026-10-24T07:10:41Z",
+          "accessedAt": "2026-10-24T07:10:41Z"
+        },
+        "eurostat": {
+          "owner": "Eurostat",
+          "title": "Government revenue, expenditure and main aggregates",
+          "cadence": "annuale",
+          "datasetUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en",
+          "termsUrl": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice",
+          "licenseUrl": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice",
+          "attribution": "Eurostat, Government revenue, expenditure and main aggregates. Dati adattati da DoveVannoINostriSoldi.",
+          "retrievedAt": "2026-08-24T09:21:43Z",
+          "accessedAt": "2026-08-24T09:21:43Z",
+          "upstreamUpdatedAt": "2026-07-21T11:00:00+0200"
+        }
+      },
+      "measurement": {
+        "storedUnit": "centesimi di euro interi",
+        "bancaditaliaSourceUnit": "milioni di euro",
+        "eurostatSourceUnit": "milioni di euro",
+        "transformation": "I valori pubblicati in milioni di euro sono convertiti aritmeticamente in centesimi interi; la conversione non aggiunge precisione alla misura originaria.",
+        "precisionNote": "Gli importi in euro esposti sono equivalenti convertiti, non misure osservate con precisione al centesimo."
+      },
+      "stock": {
+        "referenceDate": "2026-08-31",
+        "totalCents": 320084770000000,
+        "previousMonthCents": 320699640000000,
+        "changeCents": -614870000000,
+        "history": [
+          {
+            "referenceDate": "2025-08-31",
+            "totalCents": 308225730000000
+          },
+          {
+            "referenceDate": "2025-09-30",
+            "totalCents": 308186180000000
+          },
+          {
+            "referenceDate": "2025-10-31",
+            "totalCents": 313182410000000
+          },
+          {
+            "referenceDate": "2025-11-30",
+            "totalCents": 312515280000000
+          },
+          {
+            "referenceDate": "2025-12-31",
+            "totalCents": 309709330000000
+          },
+          {
+            "referenceDate": "2026-01-31",
+            "totalCents": 311319660000000
+          },
+          {
+            "referenceDate": "2026-02-28",
+            "totalCents": 314002130000000
+          },
+          {
+            "referenceDate": "2026-03-31",
+            "totalCents": 315945350000000
+          },
+          {
+            "referenceDate": "2026-04-30",
+            "totalCents": 315568520000000
+          },
+          {
+            "referenceDate": "2026-05-31",
+            "totalCents": 318230950000000
+          },
+          {
+            "referenceDate": "2026-06-30",
+            "totalCents": 320852380000000
+          },
+          {
+            "referenceDate": "2026-07-31",
+            "totalCents": 320699640000000
+          },
+          {
+            "referenceDate": "2026-08-31",
+            "totalCents": 320084770000000
+          }
+        ],
+        "instruments": {
+          "currencyAndDepositsCents": 18606220000000,
+          "securitiesCents": 268646910000000,
+          "loansAndOtherLiabilitiesCents": 32831650000000
+        },
+        "instrumentShares": {
+          "currencyAndDepositsBasisPoints": 581,
+          "securitiesBasisPoints": 8393,
+          "loansAndOtherLiabilitiesBasisPoints": 1026
+        },
+        "freshness": {
+          "state": "stale",
+          "ageDays": 105,
+          "staleAfterDays": 75
+        }
+      },
+      "change": {
+        "referenceDate": "2026-08-31",
+        "borrowingRequirementCents": 1037170000000,
+        "debtInstrumentTransactionsCents": -621810000000,
+        "rawLiquidityChangeCents": 1658980000000,
+        "liquidityContributionCents": -1658980000000,
+        "otherEffectsCents": 6940000000,
+        "netShortTermSecuritiesCents": 365230000000,
+        "netMediumLongTermSecuritiesCents": -1781080000000
+      },
+      "holders": {
+        "referenceDate": "2026-07-31",
+        "totalCents": 320699640000000,
+        "sectors": [
+          {
+            "id": "bankitalia",
+            "label": "Banca d'Italia",
+            "amountCents": 53134790000000,
+            "shareBasisPoints": 1660
+          },
+          {
+            "id": "other-mfi",
+            "label": "Altre istituzioni finanziarie monetarie",
+            "amountCents": 64417020000000,
+            "shareBasisPoints": 2010
+          },
+          {
+            "id": "other-financial",
+            "label": "Altre istituzioni finanziarie",
+            "amountCents": 38853210000000,
+            "shareBasisPoints": 1210
+          },
+          {
+            "id": "other-residents",
+            "label": "Altri residenti",
+            "amountCents": 47203310000000,
+            "shareBasisPoints": 1470
+          },
+          {
+            "id": "non-residents",
+            "label": "Non residenti",
+            "amountCents": 117091300000000,
+            "shareBasisPoints": 3650
+          }
+        ]
+      },
+      "residualMaturity": {
+        "referenceDate": "2026-08-31",
+        "totalCents": 320084770000000,
+        "upToOneYearCents": 58676220000000,
+        "oneToFiveYearsCents": 105263280000000,
+        "overFiveYearsCents": 156145270000000,
+        "averageYears": 7.8,
+        "shares": {
+          "upToOneYearBasisPoints": 1833,
+          "oneToFiveYearsBasisPoints": 3289,
+          "overFiveYearsBasisPoints": 4878
+        }
+      },
+      "citizenImpact": {
+        "annualInterest": {
+          "referenceYear": 2025,
+          "previousYear": 2024,
+          "interestExpenseCents": 8714600000000,
+          "previousInterestExpenseCents": 8548300000000,
+          "totalGovernmentExpenditureCents": 115530900000000,
+          "previousTotalGovernmentExpenditureCents": 110980400000000,
+          "interestShareBasisPoints": 754,
+          "previousInterestShareBasisPoints": 770,
+          "history": [
+            {
+              "year": 2021,
+              "interestExpenseCents": 6300400000000,
+              "totalGovernmentExpenditureCents": 103252900000000,
+              "interestShareBasisPoints": 610
+            },
+            {
+              "year": 2022,
+              "interestExpenseCents": 8161400000000,
+              "totalGovernmentExpenditureCents": 109762700000000,
+              "interestShareBasisPoints": 744
+            },
+            {
+              "year": 2023,
+              "interestExpenseCents": 7777900000000,
+              "totalGovernmentExpenditureCents": 114908400000000,
+              "interestShareBasisPoints": 677
+            },
+            {
+              "year": 2024,
+              "interestExpenseCents": 8548300000000,
+              "totalGovernmentExpenditureCents": 110980400000000,
+              "interestShareBasisPoints": 770
+            },
+            {
+              "year": 2025,
+              "interestExpenseCents": 8714600000000,
+              "totalGovernmentExpenditureCents": 115530900000000,
+              "interestShareBasisPoints": 754
+            }
+          ],
+          "interestChangeCents": 166300000000,
+          "interestShareChangeBasisPoints": -16,
+          "euroPerHundredEuro": 7.54,
+          "freshness": {
+            "state": "fresh",
+            "ageDays": 348,
+            "staleAfterDays": 540
+          }
+        },
+        "refinancingExposure": {
+          "referenceDate": "2026-08-31",
+          "upToOneYearCents": 58676220000000,
+          "totalCents": 320084770000000,
+          "upToOneYearShareBasisPoints": 1833,
+          "averageYears": 7.8
+        }
+      },
+      "caveats": [
+        "I dati recenti possono essere provvisori e soggetti a revisione.",
+        "Il debito è uno stock a fine mese; gli interessi sono una spesa annuale e hanno una periodicità diversa."
+      ]
+    }
+  }
+}

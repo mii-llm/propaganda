@@ -1,0 +1,1821 @@
+{
+  "source_portal": "https://www.dovevannoinostrisoldi.com",
+  "mcp_endpoint": "https://www.dovevannoinostrisoldi.com/mcp",
+  "eu_cofog_2024": {
+    "IT": {
+      "GF01": {
+        "label": "General public services",
+        "gdp_pct": 7.7,
+        "amount_bn_eur": 170.41
+      },
+      "GF02": {
+        "label": "Defence",
+        "gdp_pct": 1.3,
+        "amount_bn_eur": 28.3
+      },
+      "GF03": {
+        "label": "Public order and safety",
+        "gdp_pct": 1.8,
+        "amount_bn_eur": 39.09
+      },
+      "GF04": {
+        "label": "Economic affairs",
+        "gdp_pct": 5.1,
+        "amount_bn_eur": 112.38
+      },
+      "GF05": {
+        "label": "Environmental protection",
+        "gdp_pct": 0.9,
+        "amount_bn_eur": 19.83
+      },
+      "GF06": {
+        "label": "Housing and community amenities",
+        "gdp_pct": 0.8,
+        "amount_bn_eur": 16.97
+      },
+      "GF07": {
+        "label": "Health",
+        "gdp_pct": 6.6,
+        "amount_bn_eur": 146.07
+      },
+      "GF08": {
+        "label": "Recreation, culture and religion",
+        "gdp_pct": 0.9,
+        "amount_bn_eur": 18.77
+      },
+      "GF09": {
+        "label": "Education",
+        "gdp_pct": 4.0,
+        "amount_bn_eur": 89.18
+      },
+      "GF10": {
+        "label": "Social protection",
+        "gdp_pct": 21.3,
+        "amount_bn_eur": 468.13
+      },
+      "TOTAL": {
+        "label": "Total",
+        "gdp_pct": 50.4,
+        "amount_bn_eur": 1109.15
+      }
+    },
+    "DE": {
+      "GF01": {
+        "label": "General public services",
+        "gdp_pct": 6.4,
+        "amount_bn_eur": 277.89
+      },
+      "GF02": {
+        "label": "Defence",
+        "gdp_pct": 1.4,
+        "amount_bn_eur": 58.58
+      },
+      "GF03": {
+        "label": "Public order and safety",
+        "gdp_pct": 1.6,
+        "amount_bn_eur": 70.66
+      },
+      "GF04": {
+        "label": "Economic affairs",
+        "gdp_pct": 5.4,
+        "amount_bn_eur": 234.56
+      },
+      "GF05": {
+        "label": "Environmental protection",
+        "gdp_pct": 0.6,
+        "amount_bn_eur": 24.53
+      },
+      "GF06": {
+        "label": "Housing and community amenities",
+        "gdp_pct": 0.5,
+        "amount_bn_eur": 20.5
+      },
+      "GF07": {
+        "label": "Health",
+        "gdp_pct": 7.6,
+        "amount_bn_eur": 329.25
+      },
+      "GF08": {
+        "label": "Recreation, culture and religion",
+        "gdp_pct": 1.1,
+        "amount_bn_eur": 45.98
+      },
+      "GF09": {
+        "label": "Education",
+        "gdp_pct": 4.5,
+        "amount_bn_eur": 194.58
+      },
+      "GF10": {
+        "label": "Social protection",
+        "gdp_pct": 20.4,
+        "amount_bn_eur": 883.18
+      },
+      "TOTAL": {
+        "label": "Total",
+        "gdp_pct": 49.4,
+        "amount_bn_eur": 2139.72
+      }
+    },
+    "FR": {
+      "GF01": {
+        "label": "General public services",
+        "gdp_pct": 6.2,
+        "amount_bn_eur": 181.1
+      },
+      "GF02": {
+        "label": "Defence",
+        "gdp_pct": 1.9,
+        "amount_bn_eur": 54.2
+      },
+      "GF03": {
+        "label": "Public order and safety",
+        "gdp_pct": 1.8,
+        "amount_bn_eur": 52.11
+      },
+      "GF04": {
+        "label": "Economic affairs",
+        "gdp_pct": 5.7,
+        "amount_bn_eur": 166.07
+      },
+      "GF05": {
+        "label": "Environmental protection",
+        "gdp_pct": 1.0,
+        "amount_bn_eur": 30.29
+      },
+      "GF06": {
+        "label": "Housing and community amenities",
+        "gdp_pct": 1.4,
+        "amount_bn_eur": 42.13
+      },
+      "GF07": {
+        "label": "Health",
+        "gdp_pct": 8.9,
+        "amount_bn_eur": 261.16
+      },
+      "GF08": {
+        "label": "Recreation, culture and religion",
+        "gdp_pct": 1.5,
+        "amount_bn_eur": 43.07
+      },
+      "GF09": {
+        "label": "Education",
+        "gdp_pct": 5.1,
+        "amount_bn_eur": 148.64
+      },
+      "GF10": {
+        "label": "Social protection",
+        "gdp_pct": 23.7,
+        "amount_bn_eur": 693.03
+      },
+      "TOTAL": {
+        "label": "Total",
+        "gdp_pct": 57.3,
+        "amount_bn_eur": 1671.79
+      }
+    },
+    "ES": {
+      "GF01": {
+        "label": "General public services",
+        "gdp_pct": 5.8,
+        "amount_bn_eur": 92.55
+      },
+      "GF02": {
+        "label": "Defence",
+        "gdp_pct": 0.9,
+        "amount_bn_eur": 14.23
+      },
+      "GF03": {
+        "label": "Public order and safety",
+        "gdp_pct": 1.8,
+        "amount_bn_eur": 28.63
+      },
+      "GF04": {
+        "label": "Economic affairs",
+        "gdp_pct": 5.1,
+        "amount_bn_eur": 80.91
+      },
+      "GF05": {
+        "label": "Environmental protection",
+        "gdp_pct": 1.0,
+        "amount_bn_eur": 15.54
+      },
+      "GF06": {
+        "label": "Housing and community amenities",
+        "gdp_pct": 0.5,
+        "amount_bn_eur": 7.61
+      },
+      "GF07": {
+        "label": "Health",
+        "gdp_pct": 6.5,
+        "amount_bn_eur": 102.94
+      },
+      "GF08": {
+        "label": "Recreation, culture and religion",
+        "gdp_pct": 1.2,
+        "amount_bn_eur": 19.19
+      },
+      "GF09": {
+        "label": "Education",
+        "gdp_pct": 4.1,
+        "amount_bn_eur": 65.86
+      },
+      "GF10": {
+        "label": "Social protection",
+        "gdp_pct": 18.7,
+        "amount_bn_eur": 297.53
+      },
+      "TOTAL": {
+        "label": "Total",
+        "gdp_pct": 45.5,
+        "amount_bn_eur": 725.0
+      }
+    },
+    "EU27_2020": {
+      "GF01": {
+        "label": "General public services",
+        "gdp_pct": 6.1,
+        "amount_bn_eur": 1095.58
+      },
+      "GF02": {
+        "label": "Defence",
+        "gdp_pct": 1.5,
+        "amount_bn_eur": 266.36
+      },
+      "GF03": {
+        "label": "Public order and safety",
+        "gdp_pct": 1.7,
+        "amount_bn_eur": 313.91
+      },
+      "GF04": {
+        "label": "Economic affairs",
+        "gdp_pct": 5.3,
+        "amount_bn_eur": 953.91
+      },
+      "GF05": {
+        "label": "Environmental protection",
+        "gdp_pct": 0.8,
+        "amount_bn_eur": 148.36
+      },
+      "GF06": {
+        "label": "Housing and community amenities",
+        "gdp_pct": 0.7,
+        "amount_bn_eur": 133.1
+      },
+      "GF07": {
+        "label": "Health",
+        "gdp_pct": 7.4,
+        "amount_bn_eur": 1330.86
+      },
+      "GF08": {
+        "label": "Recreation, culture and religion",
+        "gdp_pct": 1.2,
+        "amount_bn_eur": 213.09
+      },
+      "GF09": {
+        "label": "Education",
+        "gdp_pct": 4.8,
+        "amount_bn_eur": 859.62
+      },
+      "GF10": {
+        "label": "Social protection",
+        "gdp_pct": 19.6,
+        "amount_bn_eur": 3539.72
+      },
+      "TOTAL": {
+        "label": "Total",
+        "gdp_pct": 49.1,
+        "amount_bn_eur": 8854.52
+      }
+    }
+  },
+  "it_cofog_history_2014_2024": {
+    "GF01": {
+      "label": "General public services",
+      "years": {
+        "2014": {
+          "gdp_pct": 8.9,
+          "amount_bn_eur": 146.36
+        },
+        "2015": {
+          "gdp_pct": 8.2,
+          "amount_bn_eur": 136.93
+        },
+        "2016": {
+          "gdp_pct": 8.0,
+          "amount_bn_eur": 137.22
+        },
+        "2017": {
+          "gdp_pct": 7.7,
+          "amount_bn_eur": 134.57
+        },
+        "2018": {
+          "gdp_pct": 7.7,
+          "amount_bn_eur": 136.53
+        },
+        "2019": {
+          "gdp_pct": 7.3,
+          "amount_bn_eur": 132.18
+        },
+        "2020": {
+          "gdp_pct": 8.0,
+          "amount_bn_eur": 133.86
+        },
+        "2021": {
+          "gdp_pct": 7.7,
+          "amount_bn_eur": 141.81
+        },
+        "2022": {
+          "gdp_pct": 8.1,
+          "amount_bn_eur": 162.39
+        },
+        "2023": {
+          "gdp_pct": 7.4,
+          "amount_bn_eur": 158.23
+        },
+        "2024": {
+          "gdp_pct": 7.7,
+          "amount_bn_eur": 170.41
+        }
+      }
+    },
+    "GF02": {
+      "label": "Defence",
+      "years": {
+        "2014": {
+          "gdp_pct": 1.2,
+          "amount_bn_eur": 19.32
+        },
+        "2015": {
+          "gdp_pct": 1.2,
+          "amount_bn_eur": 19.72
+        },
+        "2016": {
+          "gdp_pct": 1.3,
+          "amount_bn_eur": 22.05
+        },
+        "2017": {
+          "gdp_pct": 1.3,
+          "amount_bn_eur": 22.31
+        },
+        "2018": {
+          "gdp_pct": 1.2,
+          "amount_bn_eur": 22.0
+        },
+        "2019": {
+          "gdp_pct": 1.3,
+          "amount_bn_eur": 23.06
+        },
+        "2020": {
+          "gdp_pct": 1.4,
+          "amount_bn_eur": 22.73
+        },
+        "2021": {
+          "gdp_pct": 1.4,
+          "amount_bn_eur": 24.99
+        },
+        "2022": {
+          "gdp_pct": 1.2,
+          "amount_bn_eur": 24.04
+        },
+        "2023": {
+          "gdp_pct": 1.2,
+          "amount_bn_eur": 25.51
+        },
+        "2024": {
+          "gdp_pct": 1.3,
+          "amount_bn_eur": 28.3
+        }
+      }
+    },
+    "GF03": {
+      "label": "Public order and safety",
+      "years": {
+        "2014": {
+          "gdp_pct": 1.9,
+          "amount_bn_eur": 30.32
+        },
+        "2015": {
+          "gdp_pct": 1.9,
+          "amount_bn_eur": 30.78
+        },
+        "2016": {
+          "gdp_pct": 1.8,
+          "amount_bn_eur": 30.89
+        },
+        "2017": {
+          "gdp_pct": 1.8,
+          "amount_bn_eur": 31.68
+        },
+        "2018": {
+          "gdp_pct": 1.8,
+          "amount_bn_eur": 32.5
+        },
+        "2019": {
+          "gdp_pct": 1.8,
+          "amount_bn_eur": 32.92
+        },
+        "2020": {
+          "gdp_pct": 2.0,
+          "amount_bn_eur": 33.51
+        },
+        "2021": {
+          "gdp_pct": 1.8,
+          "amount_bn_eur": 33.9
+        },
+        "2022": {
+          "gdp_pct": 1.8,
+          "amount_bn_eur": 35.2
+        },
+        "2023": {
+          "gdp_pct": 1.7,
+          "amount_bn_eur": 36.21
+        },
+        "2024": {
+          "gdp_pct": 1.8,
+          "amount_bn_eur": 39.09
+        }
+      }
+    },
+    "GF04": {
+      "label": "Economic affairs",
+      "years": {
+        "2014": {
+          "gdp_pct": 4.5,
+          "amount_bn_eur": 74.25
+        },
+        "2015": {
+          "gdp_pct": 4.7,
+          "amount_bn_eur": 78.45
+        },
+        "2016": {
+          "gdp_pct": 4.2,
+          "amount_bn_eur": 71.41
+        },
+        "2017": {
+          "gdp_pct": 4.6,
+          "amount_bn_eur": 80.55
+        },
+        "2018": {
+          "gdp_pct": 4.2,
+          "amount_bn_eur": 75.13
+        },
+        "2019": {
+          "gdp_pct": 4.2,
+          "amount_bn_eur": 75.92
+        },
+        "2020": {
+          "gdp_pct": 5.9,
+          "amount_bn_eur": 98.82
+        },
+        "2021": {
+          "gdp_pct": 6.7,
+          "amount_bn_eur": 124.31
+        },
+        "2022": {
+          "gdp_pct": 6.5,
+          "amount_bn_eur": 129.52
+        },
+        "2023": {
+          "gdp_pct": 5.8,
+          "amount_bn_eur": 124.43
+        },
+        "2024": {
+          "gdp_pct": 5.1,
+          "amount_bn_eur": 112.38
+        }
+      }
+    },
+    "GF05": {
+      "label": "Environmental protection",
+      "years": {
+        "2014": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 15.19
+        },
+        "2015": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 15.46
+        },
+        "2016": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 15.62
+        },
+        "2017": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 15.37
+        },
+        "2018": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 15.33
+        },
+        "2019": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 16.38
+        },
+        "2020": {
+          "gdp_pct": 1.0,
+          "amount_bn_eur": 16.19
+        },
+        "2021": {
+          "gdp_pct": 1.0,
+          "amount_bn_eur": 17.58
+        },
+        "2022": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 18.17
+        },
+        "2023": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 18.63
+        },
+        "2024": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 19.83
+        }
+      }
+    },
+    "GF07": {
+      "label": "Health",
+      "years": {
+        "2014": {
+          "gdp_pct": 7.0,
+          "amount_bn_eur": 115.26
+        },
+        "2015": {
+          "gdp_pct": 7.0,
+          "amount_bn_eur": 115.78
+        },
+        "2016": {
+          "gdp_pct": 6.8,
+          "amount_bn_eur": 116.52
+        },
+        "2017": {
+          "gdp_pct": 6.8,
+          "amount_bn_eur": 117.95
+        },
+        "2018": {
+          "gdp_pct": 6.7,
+          "amount_bn_eur": 119.53
+        },
+        "2019": {
+          "gdp_pct": 6.7,
+          "amount_bn_eur": 121.08
+        },
+        "2020": {
+          "gdp_pct": 7.8,
+          "amount_bn_eur": 130.3
+        },
+        "2021": {
+          "gdp_pct": 7.4,
+          "amount_bn_eur": 135.91
+        },
+        "2022": {
+          "gdp_pct": 6.9,
+          "amount_bn_eur": 137.43
+        },
+        "2023": {
+          "gdp_pct": 6.5,
+          "amount_bn_eur": 139.65
+        },
+        "2024": {
+          "gdp_pct": 6.6,
+          "amount_bn_eur": 146.07
+        }
+      }
+    },
+    "GF09": {
+      "label": "Education",
+      "years": {
+        "2014": {
+          "gdp_pct": 4.1,
+          "amount_bn_eur": 66.82
+        },
+        "2015": {
+          "gdp_pct": 4.0,
+          "amount_bn_eur": 67.19
+        },
+        "2016": {
+          "gdp_pct": 3.9,
+          "amount_bn_eur": 67.31
+        },
+        "2017": {
+          "gdp_pct": 4.0,
+          "amount_bn_eur": 69.16
+        },
+        "2018": {
+          "gdp_pct": 4.0,
+          "amount_bn_eur": 70.3
+        },
+        "2019": {
+          "gdp_pct": 4.0,
+          "amount_bn_eur": 71.37
+        },
+        "2020": {
+          "gdp_pct": 4.3,
+          "amount_bn_eur": 72.14
+        },
+        "2021": {
+          "gdp_pct": 4.2,
+          "amount_bn_eur": 77.16
+        },
+        "2022": {
+          "gdp_pct": 4.0,
+          "amount_bn_eur": 80.07
+        },
+        "2023": {
+          "gdp_pct": 3.9,
+          "amount_bn_eur": 84.36
+        },
+        "2024": {
+          "gdp_pct": 4.0,
+          "amount_bn_eur": 89.18
+        }
+      }
+    },
+    "GF10": {
+      "label": "Social protection",
+      "years": {
+        "2014": {
+          "gdp_pct": 21.0,
+          "amount_bn_eur": 344.01
+        },
+        "2015": {
+          "gdp_pct": 21.2,
+          "amount_bn_eur": 352.48
+        },
+        "2016": {
+          "gdp_pct": 20.8,
+          "amount_bn_eur": 353.85
+        },
+        "2017": {
+          "gdp_pct": 20.6,
+          "amount_bn_eur": 359.39
+        },
+        "2018": {
+          "gdp_pct": 20.6,
+          "amount_bn_eur": 366.31
+        },
+        "2019": {
+          "gdp_pct": 21.0,
+          "amount_bn_eur": 378.91
+        },
+        "2020": {
+          "gdp_pct": 25.0,
+          "amount_bn_eur": 417.06
+        },
+        "2021": {
+          "gdp_pct": 22.6,
+          "amount_bn_eur": 415.62
+        },
+        "2022": {
+          "gdp_pct": 21.4,
+          "amount_bn_eur": 427.14
+        },
+        "2023": {
+          "gdp_pct": 21.0,
+          "amount_bn_eur": 449.34
+        },
+        "2024": {
+          "gdp_pct": 21.3,
+          "amount_bn_eur": 468.13
+        }
+      }
+    },
+    "TOTAL": {
+      "label": "Total",
+      "years": {
+        "2014": {
+          "gdp_pct": 50.7,
+          "amount_bn_eur": 829.63
+        },
+        "2015": {
+          "gdp_pct": 50.2,
+          "amount_bn_eur": 835.69
+        },
+        "2016": {
+          "gdp_pct": 49.0,
+          "amount_bn_eur": 835.04
+        },
+        "2017": {
+          "gdp_pct": 48.8,
+          "amount_bn_eur": 851.01
+        },
+        "2018": {
+          "gdp_pct": 48.3,
+          "amount_bn_eur": 859.02
+        },
+        "2019": {
+          "gdp_pct": 48.4,
+          "amount_bn_eur": 873.6
+        },
+        "2020": {
+          "gdp_pct": 56.8,
+          "amount_bn_eur": 948.3
+        },
+        "2021": {
+          "gdp_pct": 56.0,
+          "amount_bn_eur": 1032.53
+        },
+        "2022": {
+          "gdp_pct": 54.9,
+          "amount_bn_eur": 1097.63
+        },
+        "2023": {
+          "gdp_pct": 53.6,
+          "amount_bn_eur": 1149.21
+        },
+        "2024": {
+          "gdp_pct": 50.4,
+          "amount_bn_eur": 1109.15
+        }
+      }
+    },
+    "GF1002": {
+      "label": "Old age",
+      "years": {
+        "2014": {
+          "gdp_pct": 13.7,
+          "amount_bn_eur": 223.48
+        },
+        "2015": {
+          "gdp_pct": 13.7,
+          "amount_bn_eur": 227.41
+        },
+        "2016": {
+          "gdp_pct": 13.3,
+          "amount_bn_eur": 227.36
+        },
+        "2017": {
+          "gdp_pct": 13.3,
+          "amount_bn_eur": 231.81
+        },
+        "2018": {
+          "gdp_pct": 13.3,
+          "amount_bn_eur": 236.73
+        },
+        "2019": {
+          "gdp_pct": 13.6,
+          "amount_bn_eur": 244.53
+        },
+        "2020": {
+          "gdp_pct": 15.1,
+          "amount_bn_eur": 252.21
+        },
+        "2021": {
+          "gdp_pct": 14.0,
+          "amount_bn_eur": 258.26
+        },
+        "2022": {
+          "gdp_pct": 13.5,
+          "amount_bn_eur": 269.71
+        },
+        "2023": {
+          "gdp_pct": 13.6,
+          "amount_bn_eur": 290.9
+        },
+        "2024": {
+          "gdp_pct": 13.9,
+          "amount_bn_eur": 306.36
+        }
+      }
+    },
+    "GF1004": {
+      "label": "Family and children",
+      "years": {
+        "2014": {
+          "gdp_pct": 1.0,
+          "amount_bn_eur": 15.76
+        },
+        "2015": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 15.42
+        },
+        "2016": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 16.06
+        },
+        "2017": {
+          "gdp_pct": 1.0,
+          "amount_bn_eur": 16.68
+        },
+        "2018": {
+          "gdp_pct": 1.0,
+          "amount_bn_eur": 16.96
+        },
+        "2019": {
+          "gdp_pct": 0.9,
+          "amount_bn_eur": 16.68
+        },
+        "2020": {
+          "gdp_pct": 1.0,
+          "amount_bn_eur": 17.41
+        },
+        "2021": {
+          "gdp_pct": 1.0,
+          "amount_bn_eur": 18.84
+        },
+        "2022": {
+          "gdp_pct": 1.3,
+          "amount_bn_eur": 26.62
+        },
+        "2023": {
+          "gdp_pct": 1.4,
+          "amount_bn_eur": 29.92
+        },
+        "2024": {
+          "gdp_pct": 1.5,
+          "amount_bn_eur": 32.27
+        }
+      }
+    },
+    "GF0107": {
+      "label": "Public debt transactions",
+      "years": {
+        "2014": {
+          "gdp_pct": 4.7,
+          "amount_bn_eur": 77.5
+        },
+        "2015": {
+          "gdp_pct": 4.3,
+          "amount_bn_eur": 71.31
+        },
+        "2016": {
+          "gdp_pct": 4.1,
+          "amount_bn_eur": 69.73
+        },
+        "2017": {
+          "gdp_pct": 3.9,
+          "amount_bn_eur": 68.78
+        },
+        "2018": {
+          "gdp_pct": 3.8,
+          "amount_bn_eur": 67.78
+        },
+        "2019": {
+          "gdp_pct": 3.5,
+          "amount_bn_eur": 63.71
+        },
+        "2020": {
+          "gdp_pct": 3.6,
+          "amount_bn_eur": 60.54
+        },
+        "2021": {
+          "gdp_pct": 3.6,
+          "amount_bn_eur": 66.67
+        },
+        "2022": {
+          "gdp_pct": 4.3,
+          "amount_bn_eur": 85.29
+        },
+        "2023": {
+          "gdp_pct": 3.7,
+          "amount_bn_eur": 80.25
+        },
+        "2024": {
+          "gdp_pct": 4.0,
+          "amount_bn_eur": 87.79
+        }
+      }
+    },
+    "GF0904": {
+      "label": "Tertiary education",
+      "years": {
+        "2014": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 6.83
+        },
+        "2015": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 6.69
+        },
+        "2016": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 6.59
+        },
+        "2017": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 6.41
+        },
+        "2018": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 6.38
+        },
+        "2019": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 6.58
+        },
+        "2020": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 6.3
+        },
+        "2021": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 6.78
+        },
+        "2022": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 7.68
+        },
+        "2023": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 8.23
+        },
+        "2024": {
+          "gdp_pct": 0.4,
+          "amount_bn_eur": 9.14
+        }
+      }
+    }
+  },
+  "openbdap_legge_bilancio_totals_bn": {
+    "2021": 1060.699,
+    "2022": 1093.958,
+    "2023": 1183.724,
+    "2024": 1215.086,
+    "2025": 1199.548,
+    "2026": 1253.159
+  },
+  "openbdap_legge_bilancio_missions_2021_2026": [
+    {
+      "mission": "Debito pubblico",
+      "eur_bn_2021": 363.406,
+      "eur_bn_2022": 347.852,
+      "eur_bn_2023": 385.126,
+      "eur_bn_2024": 418.396,
+      "eur_bn_2025": 383.046,
+      "eur_bn_2026": 430.697,
+      "delta_2022_2026_bn": 82.845,
+      "delta_2022_2026_pct": 23.82
+    },
+    {
+      "mission": "Relazioni finanziarie con le autonomie territoriali",
+      "eur_bn_2021": 132.581,
+      "eur_bn_2022": 141.063,
+      "eur_bn_2023": 143.15,
+      "eur_bn_2024": 147.386,
+      "eur_bn_2025": 151.105,
+      "eur_bn_2026": 156.924,
+      "delta_2022_2026_bn": 15.861,
+      "delta_2022_2026_pct": 11.24
+    },
+    {
+      "mission": "Politiche economico-finanziarie e di bilancio e tutela della finanza pubblica",
+      "eur_bn_2021": 96.942,
+      "eur_bn_2022": 103.626,
+      "eur_bn_2023": 107.601,
+      "eur_bn_2024": 118.89,
+      "eur_bn_2025": 121.513,
+      "eur_bn_2026": 124.689,
+      "delta_2022_2026_bn": 21.063,
+      "delta_2022_2026_pct": 20.33
+    },
+    {
+      "mission": "Politiche previdenziali",
+      "eur_bn_2021": 109.227,
+      "eur_bn_2022": 107.597,
+      "eur_bn_2023": 113.598,
+      "eur_bn_2024": 135.111,
+      "eur_bn_2025": 122.496,
+      "eur_bn_2026": 112.703,
+      "delta_2022_2026_bn": 5.106,
+      "delta_2022_2026_pct": 4.75
+    },
+    {
+      "mission": "Competitivita' e sviluppo delle imprese",
+      "eur_bn_2021": 38.295,
+      "eur_bn_2022": 31.358,
+      "eur_bn_2023": 35.519,
+      "eur_bn_2024": 63.633,
+      "eur_bn_2025": 78.299,
+      "eur_bn_2026": 74.693,
+      "delta_2022_2026_bn": 43.335,
+      "delta_2022_2026_pct": 138.19
+    },
+    {
+      "mission": "Diritti sociali, politiche sociali e famiglia",
+      "eur_bn_2021": 45.78,
+      "eur_bn_2022": 50.401,
+      "eur_bn_2023": 60.77,
+      "eur_bn_2024": 63.174,
+      "eur_bn_2025": 66.21,
+      "eur_bn_2026": 69.266,
+      "delta_2022_2026_bn": 18.865,
+      "delta_2022_2026_pct": 37.43
+    },
+    {
+      "mission": "Istruzione scolastica",
+      "eur_bn_2021": 50.424,
+      "eur_bn_2022": 50.916,
+      "eur_bn_2023": 51.88,
+      "eur_bn_2024": 52.09,
+      "eur_bn_2025": 56.821,
+      "eur_bn_2026": 57.798,
+      "delta_2022_2026_bn": 6.882,
+      "delta_2022_2026_pct": 13.52
+    },
+    {
+      "mission": "L'Italia in Europa e nel mondo",
+      "eur_bn_2021": 63.78,
+      "eur_bn_2022": 85.894,
+      "eur_bn_2023": 91.18,
+      "eur_bn_2024": 32.572,
+      "eur_bn_2025": 38.422,
+      "eur_bn_2026": 43.213,
+      "delta_2022_2026_bn": -42.681,
+      "delta_2022_2026_pct": -49.69
+    },
+    {
+      "mission": "Difesa e sicurezza del territorio",
+      "eur_bn_2021": 24.336,
+      "eur_bn_2022": 25.599,
+      "eur_bn_2023": 27.54,
+      "eur_bn_2024": 29.015,
+      "eur_bn_2025": 30.963,
+      "eur_bn_2026": 31.829,
+      "delta_2022_2026_bn": 6.23,
+      "delta_2022_2026_pct": 24.34
+    },
+    {
+      "mission": "Fondi da ripartire",
+      "eur_bn_2021": 19.05,
+      "eur_bn_2022": 19.562,
+      "eur_bn_2023": 19.516,
+      "eur_bn_2024": 23.53,
+      "eur_bn_2025": 21.583,
+      "eur_bn_2026": 29.788,
+      "delta_2022_2026_bn": 10.226,
+      "delta_2022_2026_pct": 52.27
+    },
+    {
+      "mission": "Politiche per il lavoro",
+      "eur_bn_2021": 20.287,
+      "eur_bn_2022": 17.247,
+      "eur_bn_2023": 18.794,
+      "eur_bn_2024": 17.745,
+      "eur_bn_2025": 17.572,
+      "eur_bn_2026": 17.098,
+      "delta_2022_2026_bn": -0.149,
+      "delta_2022_2026_pct": -0.86
+    },
+    {
+      "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+      "eur_bn_2021": 15.413,
+      "eur_bn_2022": 15.589,
+      "eur_bn_2023": 16.557,
+      "eur_bn_2024": 17.641,
+      "eur_bn_2025": 17.104,
+      "eur_bn_2026": 14.493,
+      "delta_2022_2026_bn": -1.096,
+      "delta_2022_2026_pct": -7.03
+    },
+    {
+      "mission": "Ordine pubblico e sicurezza",
+      "eur_bn_2021": 12.147,
+      "eur_bn_2022": 12.138,
+      "eur_bn_2023": 13.306,
+      "eur_bn_2024": 12.953,
+      "eur_bn_2025": 13.071,
+      "eur_bn_2026": 12.96,
+      "delta_2022_2026_bn": 0.822,
+      "delta_2022_2026_pct": 6.77
+    },
+    {
+      "mission": "Giustizia",
+      "eur_bn_2021": 9.242,
+      "eur_bn_2022": 10.442,
+      "eur_bn_2023": 11.351,
+      "eur_bn_2024": 11.456,
+      "eur_bn_2025": 11.732,
+      "eur_bn_2026": 11.632,
+      "delta_2022_2026_bn": 1.19,
+      "delta_2022_2026_pct": 11.4
+    },
+    {
+      "mission": "Istruzione universitaria e formazione post-universitaria",
+      "eur_bn_2021": 9.827,
+      "eur_bn_2022": 10.32,
+      "eur_bn_2023": 11.006,
+      "eur_bn_2024": 11.446,
+      "eur_bn_2025": 11.583,
+      "eur_bn_2026": 11.432,
+      "delta_2022_2026_bn": 1.112,
+      "delta_2022_2026_pct": 10.78
+    },
+    {
+      "mission": "Sviluppo e riequilibrio territoriale",
+      "eur_bn_2021": 10.193,
+      "eur_bn_2022": 15.439,
+      "eur_bn_2023": 9.713,
+      "eur_bn_2024": 13.487,
+      "eur_bn_2025": 14.865,
+      "eur_bn_2026": 8.507,
+      "delta_2022_2026_bn": -6.932,
+      "delta_2022_2026_pct": -44.9
+    },
+    {
+      "mission": "Infrastrutture pubbliche e logistica",
+      "eur_bn_2021": 4.707,
+      "eur_bn_2022": 6.63,
+      "eur_bn_2023": 8.215,
+      "eur_bn_2024": 8.207,
+      "eur_bn_2025": 6.319,
+      "eur_bn_2026": 7.897,
+      "delta_2022_2026_bn": 1.267,
+      "delta_2022_2026_pct": 19.11
+    },
+    {
+      "mission": "Soccorso civile",
+      "eur_bn_2021": 6.292,
+      "eur_bn_2022": 6.191,
+      "eur_bn_2023": 5.02,
+      "eur_bn_2024": 5.814,
+      "eur_bn_2025": 5.644,
+      "eur_bn_2026": 6.576,
+      "delta_2022_2026_bn": 0.385,
+      "delta_2022_2026_pct": 6.22
+    },
+    {
+      "mission": "Servizi istituzionali e generali delle amministrazioni pubbliche",
+      "eur_bn_2021": 4.01,
+      "eur_bn_2022": 4.289,
+      "eur_bn_2023": 4.136,
+      "eur_bn_2024": 4.426,
+      "eur_bn_2025": 4.388,
+      "eur_bn_2026": 4.576,
+      "delta_2022_2026_bn": 0.287,
+      "delta_2022_2026_pct": 6.69
+    },
+    {
+      "mission": "Ricerca e innovazione",
+      "eur_bn_2021": 4.255,
+      "eur_bn_2022": 4.883,
+      "eur_bn_2023": 4.999,
+      "eur_bn_2024": 4.992,
+      "eur_bn_2025": 4.295,
+      "eur_bn_2026": 4.255,
+      "delta_2022_2026_bn": -0.628,
+      "delta_2022_2026_pct": -12.86
+    },
+    {
+      "mission": "Organi costituzionali, a rilevanza costituzionale e Presidenza del Consiglio dei ministri",
+      "eur_bn_2021": 2.426,
+      "eur_bn_2022": 2.932,
+      "eur_bn_2023": 3.08,
+      "eur_bn_2024": 3.054,
+      "eur_bn_2025": 3.694,
+      "eur_bn_2026": 3.373,
+      "delta_2022_2026_bn": 0.441,
+      "delta_2022_2026_pct": 15.04
+    },
+    {
+      "mission": "Immigrazione, accoglienza e garanzia dei diritti",
+      "eur_bn_2021": 3.181,
+      "eur_bn_2022": 3.198,
+      "eur_bn_2023": 3.157,
+      "eur_bn_2024": 3.23,
+      "eur_bn_2025": 3.514,
+      "eur_bn_2026": 3.182,
+      "delta_2022_2026_bn": -0.016,
+      "delta_2022_2026_pct": -0.5
+    },
+    {
+      "mission": "Tutela e valorizzazione dei beni e attivita' culturali e paesaggistici",
+      "eur_bn_2021": 2.68,
+      "eur_bn_2022": 3.585,
+      "eur_bn_2023": 3.554,
+      "eur_bn_2024": 3.287,
+      "eur_bn_2025": 2.962,
+      "eur_bn_2026": 2.884,
+      "delta_2022_2026_bn": -0.701,
+      "delta_2022_2026_pct": -19.55
+    },
+    {
+      "mission": "Sviluppo sostenibile e tutela del territorio e dell'ambiente",
+      "eur_bn_2021": 2.9,
+      "eur_bn_2022": 4.131,
+      "eur_bn_2023": 4.33,
+      "eur_bn_2024": 3.088,
+      "eur_bn_2025": 2.937,
+      "eur_bn_2026": 2.878,
+      "delta_2022_2026_bn": -1.253,
+      "delta_2022_2026_pct": -30.33
+    },
+    {
+      "mission": "Tutela della salute",
+      "eur_bn_2021": 2.56,
+      "eur_bn_2022": 2.131,
+      "eur_bn_2023": 2.808,
+      "eur_bn_2024": 1.93,
+      "eur_bn_2025": 1.993,
+      "eur_bn_2026": 2.121,
+      "delta_2022_2026_bn": -0.01,
+      "delta_2022_2026_pct": -0.47
+    },
+    {
+      "mission": "Agricoltura, politiche agroalimentari e pesca",
+      "eur_bn_2021": 1.7,
+      "eur_bn_2022": 1.827,
+      "eur_bn_2023": 2.475,
+      "eur_bn_2024": 2.485,
+      "eur_bn_2025": 1.938,
+      "eur_bn_2026": 1.643,
+      "delta_2022_2026_bn": -0.184,
+      "delta_2022_2026_pct": -10.07
+    },
+    {
+      "mission": "Giovani e sport",
+      "eur_bn_2021": 1.108,
+      "eur_bn_2022": 1.086,
+      "eur_bn_2023": 0.93,
+      "eur_bn_2024": 0.937,
+      "eur_bn_2025": 1.092,
+      "eur_bn_2026": 1.355,
+      "delta_2022_2026_bn": 0.269,
+      "delta_2022_2026_pct": 24.77
+    },
+    {
+      "mission": "Energia e diversificazione delle fonti energetiche",
+      "eur_bn_2021": 0.327,
+      "eur_bn_2022": 3.733,
+      "eur_bn_2023": 20.369,
+      "eur_bn_2024": 1.109,
+      "eur_bn_2025": 0.908,
+      "eur_bn_2026": 1.047,
+      "delta_2022_2026_bn": -2.686,
+      "delta_2022_2026_pct": -71.95
+    },
+    {
+      "mission": "Comunicazioni",
+      "eur_bn_2021": 1.018,
+      "eur_bn_2022": 1.359,
+      "eur_bn_2023": 1.093,
+      "eur_bn_2024": 1.371,
+      "eur_bn_2025": 1.007,
+      "eur_bn_2026": 0.956,
+      "delta_2022_2026_bn": -0.403,
+      "delta_2022_2026_pct": -29.65
+    },
+    {
+      "mission": "Casa e assetto urbanistico",
+      "eur_bn_2021": 0.669,
+      "eur_bn_2022": 1.371,
+      "eur_bn_2023": 1.053,
+      "eur_bn_2024": 0.863,
+      "eur_bn_2025": 0.714,
+      "eur_bn_2026": 0.925,
+      "delta_2022_2026_bn": -0.446,
+      "delta_2022_2026_pct": -32.53
+    },
+    {
+      "mission": "Amministrazione generale e supporto alla rappresentanza generale di Governo e dello Stato sul territorio",
+      "eur_bn_2021": 0.861,
+      "eur_bn_2022": 0.716,
+      "eur_bn_2023": 0.871,
+      "eur_bn_2024": 0.882,
+      "eur_bn_2025": 0.938,
+      "eur_bn_2026": 0.832,
+      "delta_2022_2026_bn": 0.116,
+      "delta_2022_2026_pct": 16.2
+    },
+    {
+      "mission": "Commercio internazionale ed internazionalizzazione del sistema produttivo",
+      "eur_bn_2021": 0.872,
+      "eur_bn_2022": 0.543,
+      "eur_bn_2023": 0.53,
+      "eur_bn_2024": 0.497,
+      "eur_bn_2025": 0.377,
+      "eur_bn_2026": 0.647,
+      "delta_2022_2026_bn": 0.104,
+      "delta_2022_2026_pct": 19.15
+    },
+    {
+      "mission": "Turismo",
+      "eur_bn_2021": 0.158,
+      "eur_bn_2022": 0.259,
+      "eur_bn_2023": 0.403,
+      "eur_bn_2024": 0.347,
+      "eur_bn_2025": 0.405,
+      "eur_bn_2026": 0.253,
+      "delta_2022_2026_bn": -0.006,
+      "delta_2022_2026_pct": -2.32
+    },
+    {
+      "mission": "Regolazione dei mercati",
+      "eur_bn_2021": 0.045,
+      "eur_bn_2022": 0.051,
+      "eur_bn_2023": 0.094,
+      "eur_bn_2024": 0.042,
+      "eur_bn_2025": 0.038,
+      "eur_bn_2026": 0.037,
+      "delta_2022_2026_bn": -0.014,
+      "delta_2022_2026_pct": -27.45
+    }
+  ],
+  "public_debt_and_interest": {
+    "stock_reference_date": "2026-08-31",
+    "stock_bn_eur": 3200.85,
+    "average_residual_life_years": 7.8,
+    "interest_reference_year": 2025,
+    "interest_bn_eur_2025": 87.15,
+    "interest_share_of_total_exp_pct_2025": 7.54,
+    "interest_history": [
+      {
+        "year": 2021,
+        "interest_bn_eur": 63.0,
+        "total_gov_exp_bn_eur": 1032.53,
+        "share_pct": 6.1
+      },
+      {
+        "year": 2022,
+        "interest_bn_eur": 81.61,
+        "total_gov_exp_bn_eur": 1097.63,
+        "share_pct": 7.44
+      },
+      {
+        "year": 2023,
+        "interest_bn_eur": 77.78,
+        "total_gov_exp_bn_eur": 1149.08,
+        "share_pct": 6.77
+      },
+      {
+        "year": 2024,
+        "interest_bn_eur": 85.48,
+        "total_gov_exp_bn_eur": 1109.8,
+        "share_pct": 7.7
+      },
+      {
+        "year": 2025,
+        "interest_bn_eur": 87.15,
+        "total_gov_exp_bn_eur": 1155.31,
+        "share_pct": 7.54
+      }
+    ]
+  },
+  "inps_pensioni_2026": {
+    "as_of": "2026-01-01",
+    "total_pensions_count": 21257999,
+    "total_annual_amount_bn_eur": 353.48,
+    "previdenziali_share_pct": 79.2,
+    "assistenziali_share_pct": 20.8
+  },
+  "mef_tax_gap_latest": {
+    "irpef-lavoro-dipendente-irregolare": {
+      "label": "IRPEF lavoro dipendente (irregolare)",
+      "year": 2022,
+      "gap_bn_eur": 3.11
+    },
+    "addizionali-locali-irpef-lavoro-dipendente": {
+      "label": "Addizionali locali IRPEF (lavoro dipendente)",
+      "year": 2022,
+      "gap_bn_eur": 0.64
+    },
+    "irpef-lavoro-autonomo-impresa": {
+      "label": "IRPEF lavoro autonomo e impresa",
+      "year": 2022,
+      "gap_bn_eur": 36.95
+    },
+    "ires": {
+      "label": "IRES",
+      "year": 2022,
+      "gap_bn_eur": 10.32
+    },
+    "iva": {
+      "label": "IVA",
+      "year": 2022,
+      "gap_bn_eur": 28.97
+    },
+    "irap": {
+      "label": "IRAP",
+      "year": 2022,
+      "gap_bn_eur": 3.62
+    },
+    "locazioni": {
+      "label": "LOCAZIONI",
+      "year": 2022,
+      "gap_bn_eur": 0.88
+    },
+    "canone-rai": {
+      "label": "CANONE RAI",
+      "year": 2022,
+      "gap_bn_eur": 0.21
+    },
+    "accise-prodotti-energetici": {
+      "label": "ACCISE sui prodotti energetici (benzina e gasolio)",
+      "year": 2022,
+      "gap_bn_eur": 0.71
+    },
+    "imu-tasi": {
+      "label": "IMU-TASI",
+      "year": 2022,
+      "gap_bn_eur": 4.92
+    },
+    "totale-entrate-tributarie": {
+      "label": "Totale entrate tributarie",
+      "year": 2022,
+      "gap_bn_eur": 90.33
+    },
+    "totale-entrate-tributarie-netto-accise-imu": {
+      "label": "Totale entrate tributarie (al netto delle accise e dell'IMU)",
+      "year": 2022,
+      "gap_bn_eur": 84.69
+    },
+    "entrate-contributive-carico-lavoratore": {
+      "label": "Entrate contributive carico lavoratore dipendente",
+      "year": 2022,
+      "gap_bn_eur": 2.41
+    },
+    "entrate-contributive-carico-datore": {
+      "label": "Entrate contributive carico datore di lavoro",
+      "year": 2022,
+      "gap_bn_eur": 7.57
+    },
+    "totale-entrate-contributive": {
+      "label": "Totale entrate contributive",
+      "year": 2022,
+      "gap_bn_eur": 9.97
+    },
+    "totale-entrate-tributarie-e-contributive": {
+      "label": "Totale entrate tributarie e contributive",
+      "year": 2022,
+      "gap_bn_eur": 100.3
+    }
+  },
+  "istat_poverta_assoluta_it": {
+    "INCID_POVASS_FAM": {
+      "2014": 6.2,
+      "2015": 6.4,
+      "2016": 6.5,
+      "2017": 7.2,
+      "2018": 7.3,
+      "2019": 6.7,
+      "2020": 7.8,
+      "2021": 7.7,
+      "2022": 8.3,
+      "2023": 8.4,
+      "2024": 8.4
+    },
+    "INCID_POVASS_INDIV": {
+      "2014": 6.9,
+      "2015": 7.4,
+      "2016": 7.8,
+      "2017": 8.3,
+      "2018": 8.3,
+      "2019": 7.5,
+      "2020": 9.1,
+      "2021": 9.0,
+      "2022": 9.7,
+      "2023": 9.7,
+      "2024": 9.8
+    },
+    "INDIV_POVASS": {
+      "2014": 100.0,
+      "2015": 100.0,
+      "2016": 100.0,
+      "2017": 100.0,
+      "2018": 100.0,
+      "2019": 100.0,
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0
+    }
+  },
+  "eurostat_arope_it_pct": {},
+  "openbdap_ssn_national": [
+    {
+      "year": 2012,
+      "total_production_cost_bn_eur": 115.64,
+      "personnel_cost_bn_eur": 35.1,
+      "purchased_private_services_bn_eur": 56.33
+    },
+    {
+      "year": 2013,
+      "total_production_cost_bn_eur": 115.18,
+      "personnel_cost_bn_eur": 34.62,
+      "purchased_private_services_bn_eur": 56.25
+    },
+    {
+      "year": 2014,
+      "total_production_cost_bn_eur": 116.51,
+      "personnel_cost_bn_eur": 34.31,
+      "purchased_private_services_bn_eur": 56.18
+    },
+    {
+      "year": 2015,
+      "total_production_cost_bn_eur": 117.56,
+      "personnel_cost_bn_eur": 34.15,
+      "purchased_private_services_bn_eur": 56.26
+    },
+    {
+      "year": 2016,
+      "total_production_cost_bn_eur": 117.78,
+      "personnel_cost_bn_eur": 33.88,
+      "purchased_private_services_bn_eur": 56.14
+    },
+    {
+      "year": 2017,
+      "total_production_cost_bn_eur": 120.37,
+      "personnel_cost_bn_eur": 33.86,
+      "purchased_private_services_bn_eur": 56.65
+    },
+    {
+      "year": 2018,
+      "total_production_cost_bn_eur": 122.89,
+      "personnel_cost_bn_eur": 34.38,
+      "purchased_private_services_bn_eur": 57.56
+    },
+    {
+      "year": 2019,
+      "total_production_cost_bn_eur": 124.76,
+      "personnel_cost_bn_eur": 34.97,
+      "purchased_private_services_bn_eur": 58.19
+    },
+    {
+      "year": 2020,
+      "total_production_cost_bn_eur": 130.15,
+      "personnel_cost_bn_eur": 36.24,
+      "purchased_private_services_bn_eur": 58.22
+    },
+    {
+      "year": 2021,
+      "total_production_cost_bn_eur": 131.53,
+      "personnel_cost_bn_eur": 36.09,
+      "purchased_private_services_bn_eur": 59.81
+    },
+    {
+      "year": 2022,
+      "total_production_cost_bn_eur": 139.59,
+      "personnel_cost_bn_eur": 38.26,
+      "purchased_private_services_bn_eur": 62.82
+    },
+    {
+      "year": 2023,
+      "total_production_cost_bn_eur": 143.17,
+      "personnel_cost_bn_eur": 39.23,
+      "purchased_private_services_bn_eur": 63.58
+    },
+    {
+      "year": 2024,
+      "total_production_cost_bn_eur": 149.2,
+      "personnel_cost_bn_eur": 40.38,
+      "purchased_private_services_bn_eur": 66.26
+    }
+  ],
+  "eurostat_sha_health_it_bn_eur": {
+    "TOT_HF": {
+      "label": "Tutti gli schemi di finanziamento",
+      "years": {
+        "2014": 144.92,
+        "2015": 147.13,
+        "2016": 148.67,
+        "2017": 151.61,
+        "2018": 153.86,
+        "2019": 155.43,
+        "2020": 159.72,
+        "2021": 171.01,
+        "2022": 176.83,
+        "2023": 179.25,
+        "2024": 186.23,
+        "2025": 190.12
+      }
+    },
+    "HF1": {
+      "label": "Schemi pubblici e contributivi obbligatori",
+      "years": {
+        "2014": 108.6,
+        "2015": 108.9,
+        "2016": 109.92,
+        "2017": 111.16,
+        "2018": 112.88,
+        "2019": 113.84,
+        "2020": 121.11,
+        "2021": 127.45,
+        "2022": 130.34,
+        "2023": 130.89,
+        "2024": 137.11,
+        "2025": 140.79
+      }
+    },
+    "HF3": {
+      "label": "Pagamenti out-of-pocket delle famiglie",
+      "years": {
+        "2014": 33.27,
+        "2015": 35.01,
+        "2016": 35.23,
+        "2017": 36.58,
+        "2018": 36.87,
+        "2019": 37.11,
+        "2020": 34.31,
+        "2021": 39.02,
+        "2022": 41.24,
+        "2023": 42.48,
+        "2024": 42.79,
+        "2025": 42.36
+      }
+    }
+  },
+  "istat_bes_citizen_indicators": {
+    "02IST001": {
+      "label": "partecipazione al sistema scolastico dei bambini di 4-5 anni",
+      "years": {
+        "2013": 97.9,
+        "2014": 97.4,
+        "2015": 97.2,
+        "2016": 97.3,
+        "2017": 96.1,
+        "2018": 95.8,
+        "2019": 96.0,
+        "2020": 95.9,
+        "2021": 92.8,
+        "2022": 94.0,
+        "2023": 94.7
+      }
+    },
+    "02IST002-N22": {
+      "label": "persone con almeno il diploma (25-64 anni)",
+      "years": {
+        "2018": 61.8,
+        "2019": 62.3,
+        "2020": 62.6,
+        "2021": 62.7,
+        "2022": 63.0,
+        "2023": 65.5,
+        "2024": 66.7
+      }
+    },
+    "02IST003P-N22": {
+      "label": "laureati e altri titoli terziari (25-39 anni)",
+      "years": {
+        "2018": 27.1,
+        "2019": 27.4,
+        "2020": 28.2,
+        "2021": 28.1,
+        "2022": 28.6,
+        "2023": 30.0,
+        "2024": 30.9
+      }
+    },
+    "02IST004": {
+      "label": "passaggio all'università",
+      "years": {
+        "2014": 49.1,
+        "2015": 50.3,
+        "2016": 50.3,
+        "2017": 50.5,
+        "2018": 50.4,
+        "2019": 51.4,
+        "2020": 51.9,
+        "2021": 51.4,
+        "2022": 51.7
+      }
+    },
+    "02IST006-N22": {
+      "label": "giovani che non lavorano e non studiano (neet)",
+      "years": {
+        "2018": 23.2,
+        "2019": 22.1,
+        "2020": 23.7,
+        "2021": 23.1,
+        "2022": 19.0,
+        "2023": 16.1,
+        "2024": 15.2
+      }
+    },
+    "02IST007-N22": {
+      "label": "partecipazione alla formazione continua",
+      "years": {
+        "2018": 8.1,
+        "2019": 8.1,
+        "2020": 7.1,
+        "2021": 9.9,
+        "2022": 9.6,
+        "2024": 10.4
+      }
+    },
+    "02IST010P": {
+      "label": "competenza numerica non adeguata (studenti classi iii scuola secondaria primo grado)",
+      "years": {
+        "2018": 39.3,
+        "2019": 39.6,
+        "2021": 44.5,
+        "2022": 43.6,
+        "2023": 44.2,
+        "2024": 44.0
+      }
+    },
+    "02IST011P": {
+      "label": "competenza alfabetica non adeguata (studenti classi iii scuola secondaria primo grado)",
+      "years": {
+        "2018": 34.4,
+        "2019": 35.2,
+        "2021": 38.5,
+        "2022": 38.6,
+        "2023": 38.5,
+        "2024": 39.9
+      }
+    },
+    "12SER002": {
+      "label": "bambini che hanno usufruito dei servizi comunali per l'infanzia",
+      "years": {
+        "2004": 11.4,
+        "2005": 11.2,
+        "2006": 11.7,
+        "2007": 12.0,
+        "2008": 12.7,
+        "2009": 13.6,
+        "2010": 14.0,
+        "2011": 13.6,
+        "2012": 13.0,
+        "2013": 12.9,
+        "2014": 12.6,
+        "2015": 12.6,
+        "2016": 13.0,
+        "2017": 13.5,
+        "2018": 14.1,
+        "2019": 14.7,
+        "2020": 13.7,
+        "2021": 15.2,
+        "2022": 16.8
+      }
+    },
+    "03LAV001-N22": {
+      "label": "tasso di occupazione (20-64 anni)",
+      "years": {
+        "2018": 63.0,
+        "2019": 63.5,
+        "2020": 61.9,
+        "2021": 62.7,
+        "2022": 64.8,
+        "2023": 66.3,
+        "2024": 67.1
+      }
+    },
+    "03LAV002-N22": {
+      "label": "tasso di mancata partecipazione al lavoro",
+      "years": {
+        "2018": 19.7,
+        "2020": 19.7,
+        "2021": 19.4,
+        "2022": 16.2,
+        "2023": 14.8,
+        "2024": 13.3
+      }
+    },
+    "03LAV003P-N22": {
+      "label": "tasso di occupazione giovanile (15-29 anni)",
+      "years": {
+        "2018": 30.8,
+        "2019": 31.7,
+        "2020": 29.5,
+        "2021": 31.1,
+        "2022": 33.8,
+        "2023": 34.7,
+        "2024": 34.4
+      }
+    },
+    "03LAV004P": {
+      "label": "giornate retribuite nell'anno (lavoratori dipendenti)",
+      "years": {
+        "2008": 78.6,
+        "2009": 77.6,
+        "2010": 77.4,
+        "2011": 77.3,
+        "2012": 76.6,
+        "2013": 77.2,
+        "2014": 77.7,
+        "2015": 76.9,
+        "2016": 78.8,
+        "2017": 77.9,
+        "2018": 77.9,
+        "2019": 77.9,
+        "2020": 71.4,
+        "2021": 75.7,
+        "2022": 78.4,
+        "2023": 78.9
+      }
+    },
+    "03LAV006P-N22": {
+      "label": "tasso di mancata partecipazione al lavoro giovanile (15-29 anni)",
+      "years": {
+        "2018": 37.8,
+        "2019": 35.5,
+        "2020": 38.1,
+        "2021": 35.9,
+        "2022": 29.5,
+        "2023": 27.2,
+        "2024": 25.7
+      }
+    },
+    "03LAV007": {
+      "label": "tasso di infortuni sul lavoro mortali e con inabilità permanente",
+      "years": {
+        "2018": 12.0,
+        "2019": 11.7,
+        "2020": 10.8,
+        "2021": 11.3,
+        "2022": 11.0
+      }
+    }
+  }
+}

@@ -1,0 +1,1556 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"eurostat_sha_health\",\"query\":{\"dataset\":\"eurostat_sha_health\"},\"data\":{\"dataset\":\"eurostat_sha_health\",\"datasetId\":\"eurostat-sha-health\",\"geography\":{\"code\":\"IT\",\"label\":\"Italia\"},\"period\":{\"from\":2014,\"to\":2025},\"units\":{\"money\":\"euro-cents\",\"sourceMoney\":\"million-euro\"},\"schemes\":[{\"code\":\"TOT_HF\",\"labelIt\":\"Tutti gli schemi di finanziamento\"},{\"code\":\"HF1\",\"labelIt\":\"Schemi pubblici e contributivi obbligatori\"},{\"code\":\"HF11\",\"labelIt\":\"Schemi di governo\"},{\"code\":\"HF12_13\",\"labelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\"},{\"code\":\"HF121\",\"labelIt\":\"Assicurazione sanitaria sociale\"},{\"code\":\"HF122\",\"labelIt\":\"Assicurazione privata obbligatoria\"},{\"code\":\"HF13\",\"labelIt\":\"Conti medici obbligatori (CMSA)\"},{\"code\":\"HF2\",\"labelIt\":\"Schemi volontari\"},{\"code\":\"HF21\",\"labelIt\":\"Assicurazione sanitaria volontaria\"},{\"code\":\"HF22\",\"labelIt\":\"Schemi di istituzioni non profit\"},{\"code\":\"HF23\",\"labelIt\":\"Schemi delle imprese\"},{\"code\":\"HF3\",\"labelIt\":\"Pagamenti out-of-pocket delle famiglie\"},{\"code\":\"HF_UNK\",\"labelIt\":\"Schema di finanziamento sconosciuto\"}],\"observations\":[{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2014,\"status\":\"observed\",\"amountCents\":14492400000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2015,\"status\":\"observed\",\"amountCents\":14713300000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2016,\"status\":\"observed\",\"amountCents\":14867100000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2017,\"status\":\"observed\",\"amountCents\":15160700000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2018,\"status\":\"observed\",\"amountCents\":15385800000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2019,\"status\":\"observed\",\"amountCents\":15542700000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2020,\"status\":\"observed\",\"amountCents\":15972500000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2021,\"status\":\"observed\",\"amountCents\":17101500000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2022,\"status\":\"observed\",\"amountCents\":17683400000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2023,\"status\":\"observed\",\"amountCents\":17925200000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2024,\"status\":\"observed\",\"amountCents\":18622800000000,\"flag\":null},{\"scheme\":\"TOT_HF\",\"schemeLabelIt\":\"Tutti gli schemi di finanziamento\",\"schemeLabelEn\":\"All financing schemes\",\"year\":2025,\"status\":\"observed\",\"amountCents\":19011700000000,\"flag\":\"p\"},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2014,\"status\":\"observed\",\"amountCents\":10859800000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2015,\"status\":\"observed\",\"amountCents\":10890200000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2016,\"status\":\"observed\",\"amountCents\":10992500000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2017,\"status\":\"observed\",\"amountCents\":11116300000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2018,\"status\":\"observed\",\"amountCents\":11287700000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2019,\"status\":\"observed\",\"amountCents\":11384000000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2020,\"status\":\"observed\",\"amountCents\":12111300000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2021,\"status\":\"observed\",\"amountCents\":12745000000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2022,\"status\":\"observed\",\"amountCents\":13034500000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2023,\"status\":\"observed\",\"amountCents\":13089000000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2024,\"status\":\"observed\",\"amountCents\":13710800000000,\"flag\":null},{\"scheme\":\"HF1\",\"schemeLabelIt\":\"Schemi pubblici e contributivi obbligatori\",\"schemeLabelEn\":\"Government schemes and compulsory contributory health care financing schemes\",\"year\":2025,\"status\":\"observed\",\"amountCents\":14078900000000,\"flag\":\"p\"},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2014,\"status\":\"observed\",\"amountCents\":10824700000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2015,\"status\":\"observed\",\"amountCents\":10855900000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2016,\"status\":\"observed\",\"amountCents\":10965800000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2017,\"status\":\"observed\",\"amountCents\":11090100000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2018,\"status\":\"observed\",\"amountCents\":11263700000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2019,\"status\":\"observed\",\"amountCents\":11358100000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2020,\"status\":\"observed\",\"amountCents\":12086300000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2021,\"status\":\"observed\",\"amountCents\":12717800000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2022,\"status\":\"observed\",\"amountCents\":13003000000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2023,\"status\":\"observed\",\"amountCents\":13054400000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2024,\"status\":\"observed\",\"amountCents\":13676600000000,\"flag\":null},{\"scheme\":\"HF11\",\"schemeLabelIt\":\"Schemi di governo\",\"schemeLabelEn\":\"Government schemes\",\"year\":2025,\"status\":\"observed\",\"amountCents\":14043900000000,\"flag\":\"p\"},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2014,\"status\":\"observed\",\"amountCents\":35100000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2015,\"status\":\"observed\",\"amountCents\":34300000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2016,\"status\":\"observed\",\"amountCents\":26700000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2017,\"status\":\"observed\",\"amountCents\":26200000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2018,\"status\":\"observed\",\"amountCents\":24000000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2019,\"status\":\"observed\",\"amountCents\":25900000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2020,\"status\":\"observed\",\"amountCents\":25000000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2021,\"status\":\"observed\",\"amountCents\":27200000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2022,\"status\":\"observed\",\"amountCents\":31500000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2023,\"status\":\"observed\",\"amountCents\":34600000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2024,\"status\":\"observed\",\"amountCents\":34200000000,\"flag\":null},{\"scheme\":\"HF12_13\",\"schemeLabelIt\":\"Assicurazione sanitaria obbligatoria e CMSA\",\"schemeLabelEn\":\"Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)\",\"year\":2025,\"status\":\"observed\",\"amountCents\":35000000000,\"flag\":\"p\"},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2014,\"status\":\"observed\",\"amountCents\":35100000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2015,\"status\":\"observed\",\"amountCents\":34300000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2016,\"status\":\"observed\",\"amountCents\":26700000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2017,\"status\":\"observed\",\"amountCents\":26200000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2018,\"status\":\"observed\",\"amountCents\":24000000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2019,\"status\":\"observed\",\"amountCents\":25900000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2020,\"status\":\"observed\",\"amountCents\":25000000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2021,\"status\":\"observed\",\"amountCents\":27200000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2022,\"status\":\"observed\",\"amountCents\":31500000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2023,\"status\":\"observed\",\"amountCents\":34600000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2024,\"status\":\"observed\",\"amountCents\":34200000000,\"flag\":null},{\"scheme\":\"HF121\",\"schemeLabelIt\":\"Assicurazione sanitaria sociale\",\"schemeLabelEn\":\"Social health insurance schemes\",\"year\":2025,\"status\":\"observed\",\"amountCents\":35000000000,\"flag\":\"p\"},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2014,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2015,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2016,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2017,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2018,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2019,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2020,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2021,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2022,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2023,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2024,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF122\",\"schemeLabelIt\":\"Assicurazione privata obbligatoria\",\"schemeLabelEn\":\"Compulsory private insurance scheme\",\"year\":2025,\"status\":\"observed\",\"amountCents\":0,\"flag\":\"p\"},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2014,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2015,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2016,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2017,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2018,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2019,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2020,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2021,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2022,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2023,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2024,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF13\",\"schemeLabelIt\":\"Conti medici obbligatori (CMSA)\",\"schemeLabelEn\":\"Compulsory medical savings accounts (CMSA)\",\"year\":2025,\"status\":\"observed\",\"amountCents\":0,\"flag\":\"p\"},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2014,\"status\":\"observed\",\"amountCents\":305700000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2015,\"status\":\"observed\",\"amountCents\":321900000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2016,\"status\":\"observed\",\"amountCents\":352000000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2017,\"status\":\"observed\",\"amountCents\":386500000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2018,\"status\":\"observed\",\"amountCents\":410800000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2019,\"status\":\"observed\",\"amountCents\":447900000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2020,\"status\":\"observed\",\"amountCents\":429700000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2021,\"status\":\"observed\",\"amountCents\":455000000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2022,\"status\":\"observed\",\"amountCents\":525000000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2023,\"status\":\"observed\",\"amountCents\":588200000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2024,\"status\":\"observed\",\"amountCents\":632900000000,\"flag\":null},{\"scheme\":\"HF2\",\"schemeLabelIt\":\"Schemi volontari\",\"schemeLabelEn\":\"Voluntary health care payment schemes\",\"year\":2025,\"status\":\"observed\",\"amountCents\":697100000000,\"flag\":\"p\"},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2014,\"status\":\"observed\",\"amountCents\":215700000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2015,\"status\":\"observed\",\"amountCents\":225200000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2016,\"status\":\"observed\",\"amountCents\":249500000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2017,\"status\":\"observed\",\"amountCents\":274100000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2018,\"status\":\"observed\",\"amountCents\":293300000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2019,\"status\":\"observed\",\"amountCents\":323600000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2020,\"status\":\"observed\",\"amountCents\":318500000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2021,\"status\":\"observed\",\"amountCents\":328400000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2022,\"status\":\"observed\",\"amountCents\":378100000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2023,\"status\":\"observed\",\"amountCents\":430800000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2024,\"status\":\"observed\",\"amountCents\":469400000000,\"flag\":null},{\"scheme\":\"HF21\",\"schemeLabelIt\":\"Assicurazione sanitaria volontaria\",\"schemeLabelEn\":\"Voluntary health insurance schemes\",\"year\":2025,\"status\":\"observed\",\"amountCents\":529000000000,\"flag\":\"p\"},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2014,\"status\":\"observed\",\"amountCents\":28900000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2015,\"status\":\"observed\",\"amountCents\":32800000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2016,\"status\":\"observed\",\"amountCents\":33400000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2017,\"status\":\"observed\",\"amountCents\":37900000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2018,\"status\":\"observed\",\"amountCents\":41000000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2019,\"status\":\"observed\",\"amountCents\":43900000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2020,\"status\":\"observed\",\"amountCents\":43900000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2021,\"status\":\"observed\",\"amountCents\":50400000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2022,\"status\":\"observed\",\"amountCents\":62200000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2023,\"status\":\"observed\",\"amountCents\":65500000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2024,\"status\":\"observed\",\"amountCents\":67300000000,\"flag\":null},{\"scheme\":\"HF22\",\"schemeLabelIt\":\"Schemi di istituzioni non profit\",\"schemeLabelEn\":\"NPISH financing schemes\",\"year\":2025,\"status\":\"observed\",\"amountCents\":69400000000,\"flag\":\"p\"},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2014,\"status\":\"observed\",\"amountCents\":61100000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2015,\"status\":\"observed\",\"amountCents\":63900000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2016,\"status\":\"observed\",\"amountCents\":69100000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2017,\"status\":\"observed\",\"amountCents\":74500000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2018,\"status\":\"observed\",\"amountCents\":76500000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2019,\"status\":\"observed\",\"amountCents\":80400000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2020,\"status\":\"observed\",\"amountCents\":67300000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2021,\"status\":\"observed\",\"amountCents\":76200000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2022,\"status\":\"observed\",\"amountCents\":84700000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2023,\"status\":\"observed\",\"amountCents\":91900000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2024,\"status\":\"observed\",\"amountCents\":96200000000,\"flag\":null},{\"scheme\":\"HF23\",\"schemeLabelIt\":\"Schemi delle imprese\",\"schemeLabelEn\":\"Enterprise financing schemes\",\"year\":2025,\"status\":\"observed\",\"amountCents\":98700000000,\"flag\":\"p\"},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2014,\"status\":\"observed\",\"amountCents\":3326900000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2015,\"status\":\"observed\",\"amountCents\":3501200000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2016,\"status\":\"observed\",\"amountCents\":3522600000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2017,\"status\":\"observed\",\"amountCents\":3657900000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2018,\"status\":\"observed\",\"amountCents\":3687300000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2019,\"status\":\"observed\",\"amountCents\":3710800000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2020,\"status\":\"observed\",\"amountCents\":3431500000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2021,\"status\":\"observed\",\"amountCents\":3901500000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2022,\"status\":\"observed\",\"amountCents\":4123900000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2023,\"status\":\"observed\",\"amountCents\":4248000000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2024,\"status\":\"observed\",\"amountCents\":4279100000000,\"flag\":null},{\"scheme\":\"HF3\",\"schemeLabelIt\":\"Pagamenti out-of-pocket delle famiglie\",\"schemeLabelEn\":\"Household out-of-pocket payment\",\"year\":2025,\"status\":\"observed\",\"amountCents\":4235700000000,\"flag\":\"p\"},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2014,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2015,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2016,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2017,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2018,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2019,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2020,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2021,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2022,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2023,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2024,\"status\":\"observed\",\"amountCents\":0,\"flag\":null},{\"scheme\":\"HF_UNK\",\"schemeLabelIt\":\"Schema di finanziamento sconosciuto\",\"schemeLabelEn\":\"Financing schemes unknown\",\"year\":2025,\"status\":\"observed\",\"amountCents\":0,\"flag\":\"p\"}],\"coverage\":{\"publishedSchemes\":13,\"years\":12,\"observedCells\":156,\"provisionalYears\":[2025],\"returnedCells\":156},\"source\":{\"owner\":\"Eurostat (Commissione europea)\",\"datasetCode\":\"hlth_sha11_hf\",\"datasetLabel\":\"Health care expenditure by financing scheme\",\"landingUrl\":\"https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table?lang=en\",\"termsUrl\":\"https://ec.europa.eu/eurostat/web/main/help/copyright-notice\",\"licenseId\":\"CC-BY-4.0\",\"licenseNote\":\"Eurostat copyright notice: dati Eurostat riutilizzabili sotto Creative Commons Attribution 4.0 International con attribuzione e indicazione delle modifiche; verifica del 2026-09-14.\",\"publicationDate\":\"2026-09-09\",\"acquiredAt\":\"2026-09-14\",\"checkedAt\":\"2026-09-14\",\"updateFrequency\":\"annuale\",\"assets\":{\"mio-eur\":{\"url\":\"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?format=JSON&lang=EN&freq=A&unit=MIO_EUR&geo=IT&sinceTimePeriod=2014\",\"bytes\":5951,\"sha256\":\"b9601fbbb402abbad1471a071c08eda56d0819d41a2add43ddc8d57236fd066e\",\"sourceUpdated\":\"2026-09-09T23:00:00+0200\",\"structure\":{\"id\":\"HLTH_SHA11_HF\",\"agencyId\":\"ESTAT\",\"version\":\"70.0\"}}}},\"caveats\":[\"Quadro SHA Eurostat sulla spesa sanitaria per schema di finanziamento: non è il Conto Economico SSN OpenBDAP e non è la funzione COFOG GF07.\",\"Non sommare questi importi al CE SSN né a COFOG: perimetri e classificazioni diversi.\",\"HF31, HF32 e HF4 non sono pubblicati per l’Italia in questa estrazione: restano fuori dallo snapshot, non diventano zero.\",\"Il 2025 porta il flag Eurostat «p» (provvisorio) e può essere rivisto.\",\"Importi in competenza di contabilità sanitaria armonizzata UE, non pagamenti di cassa.\"],\"semantics\":{\"soldi\":{\"unit\":\"euro-cents\",\"sourceUnit\":\"million-euro\",\"nature\":\"spesa sanitaria SHA per schema di finanziamento; non CE SSN né COFOG\"},\"periodo\":{\"referencePeriod\":\"2014-2025\",\"frequency\":\"annuale\",\"provisionalYear\":2025},\"provenance\":{\"holder\":\"Eurostat (Commissione europea)\",\"canonicalUrls\":[\"https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table?lang=en\",\"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?format=JSON&lang=EN&freq=A&unit=MIO_EUR&geo=IT&sinceTimePeriod=2014\"],\"publicationDate\":\"2026-09-09\",\"acquisitionDate\":\"2026-09-14\",\"checkedAt\":\"2026-09-14\",\"license\":\"CC-BY-4.0\"}}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "eurostat_sha_health",
+    "query": {
+      "dataset": "eurostat_sha_health"
+    },
+    "data": {
+      "dataset": "eurostat_sha_health",
+      "datasetId": "eurostat-sha-health",
+      "geography": {
+        "code": "IT",
+        "label": "Italia"
+      },
+      "period": {
+        "from": 2014,
+        "to": 2025
+      },
+      "units": {
+        "money": "euro-cents",
+        "sourceMoney": "million-euro"
+      },
+      "schemes": [
+        {
+          "code": "TOT_HF",
+          "labelIt": "Tutti gli schemi di finanziamento"
+        },
+        {
+          "code": "HF1",
+          "labelIt": "Schemi pubblici e contributivi obbligatori"
+        },
+        {
+          "code": "HF11",
+          "labelIt": "Schemi di governo"
+        },
+        {
+          "code": "HF12_13",
+          "labelIt": "Assicurazione sanitaria obbligatoria e CMSA"
+        },
+        {
+          "code": "HF121",
+          "labelIt": "Assicurazione sanitaria sociale"
+        },
+        {
+          "code": "HF122",
+          "labelIt": "Assicurazione privata obbligatoria"
+        },
+        {
+          "code": "HF13",
+          "labelIt": "Conti medici obbligatori (CMSA)"
+        },
+        {
+          "code": "HF2",
+          "labelIt": "Schemi volontari"
+        },
+        {
+          "code": "HF21",
+          "labelIt": "Assicurazione sanitaria volontaria"
+        },
+        {
+          "code": "HF22",
+          "labelIt": "Schemi di istituzioni non profit"
+        },
+        {
+          "code": "HF23",
+          "labelIt": "Schemi delle imprese"
+        },
+        {
+          "code": "HF3",
+          "labelIt": "Pagamenti out-of-pocket delle famiglie"
+        },
+        {
+          "code": "HF_UNK",
+          "labelIt": "Schema di finanziamento sconosciuto"
+        }
+      ],
+      "observations": [
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 14492400000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 14713300000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 14867100000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 15160700000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 15385800000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 15542700000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 15972500000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 17101500000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 17683400000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 17925200000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 18622800000000,
+          "flag": null
+        },
+        {
+          "scheme": "TOT_HF",
+          "schemeLabelIt": "Tutti gli schemi di finanziamento",
+          "schemeLabelEn": "All financing schemes",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 19011700000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 10859800000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 10890200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 10992500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 11116300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 11287700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 11384000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 12111300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 12745000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 13034500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 13089000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 13710800000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF1",
+          "schemeLabelIt": "Schemi pubblici e contributivi obbligatori",
+          "schemeLabelEn": "Government schemes and compulsory contributory health care financing schemes",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 14078900000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 10824700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 10855900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 10965800000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 11090100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 11263700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 11358100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 12086300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 12717800000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 13003000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 13054400000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 13676600000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF11",
+          "schemeLabelIt": "Schemi di governo",
+          "schemeLabelEn": "Government schemes",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 14043900000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 35100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 34300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 26700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 26200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 24000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 25900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 25000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 27200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 31500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 34600000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 34200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF12_13",
+          "schemeLabelIt": "Assicurazione sanitaria obbligatoria e CMSA",
+          "schemeLabelEn": "Compulsory contributory health insurance schemes and compulsory medical saving accounts (CMSA)",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 35000000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 35100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 34300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 26700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 26200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 24000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 25900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 25000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 27200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 31500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 34600000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 34200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF121",
+          "schemeLabelIt": "Assicurazione sanitaria sociale",
+          "schemeLabelEn": "Social health insurance schemes",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 35000000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF122",
+          "schemeLabelIt": "Assicurazione privata obbligatoria",
+          "schemeLabelEn": "Compulsory private insurance scheme",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF13",
+          "schemeLabelIt": "Conti medici obbligatori (CMSA)",
+          "schemeLabelEn": "Compulsory medical savings accounts (CMSA)",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 305700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 321900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 352000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 386500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 410800000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 447900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 429700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 455000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 525000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 588200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 632900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF2",
+          "schemeLabelIt": "Schemi volontari",
+          "schemeLabelEn": "Voluntary health care payment schemes",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 697100000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 215700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 225200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 249500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 274100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 293300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 323600000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 318500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 328400000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 378100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 430800000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 469400000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF21",
+          "schemeLabelIt": "Assicurazione sanitaria volontaria",
+          "schemeLabelEn": "Voluntary health insurance schemes",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 529000000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 28900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 32800000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 33400000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 37900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 41000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 43900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 43900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 50400000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 62200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 65500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 67300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF22",
+          "schemeLabelIt": "Schemi di istituzioni non profit",
+          "schemeLabelEn": "NPISH financing schemes",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 69400000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 61100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 63900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 69100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 74500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 76500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 80400000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 67300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 76200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 84700000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 91900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 96200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF23",
+          "schemeLabelIt": "Schemi delle imprese",
+          "schemeLabelEn": "Enterprise financing schemes",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 98700000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 3326900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 3501200000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 3522600000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 3657900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 3687300000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 3710800000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 3431500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 3901500000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 4123900000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 4248000000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 4279100000000,
+          "flag": null
+        },
+        {
+          "scheme": "HF3",
+          "schemeLabelIt": "Pagamenti out-of-pocket delle famiglie",
+          "schemeLabelEn": "Household out-of-pocket payment",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 4235700000000,
+          "flag": "p"
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2014,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2015,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2016,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2017,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2018,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2019,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2020,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2021,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2022,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2023,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2024,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": null
+        },
+        {
+          "scheme": "HF_UNK",
+          "schemeLabelIt": "Schema di finanziamento sconosciuto",
+          "schemeLabelEn": "Financing schemes unknown",
+          "year": 2025,
+          "status": "observed",
+          "amountCents": 0,
+          "flag": "p"
+        }
+      ],
+      "coverage": {
+        "publishedSchemes": 13,
+        "years": 12,
+        "observedCells": 156,
+        "provisionalYears": [
+          2025
+        ],
+        "returnedCells": 156
+      },
+      "source": {
+        "owner": "Eurostat (Commissione europea)",
+        "datasetCode": "hlth_sha11_hf",
+        "datasetLabel": "Health care expenditure by financing scheme",
+        "landingUrl": "https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table?lang=en",
+        "termsUrl": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice",
+        "licenseId": "CC-BY-4.0",
+        "licenseNote": "Eurostat copyright notice: dati Eurostat riutilizzabili sotto Creative Commons Attribution 4.0 International con attribuzione e indicazione delle modifiche; verifica del 2026-09-14.",
+        "publicationDate": "2026-09-09",
+        "acquiredAt": "2026-09-14",
+        "checkedAt": "2026-09-14",
+        "updateFrequency": "annuale",
+        "assets": {
+          "mio-eur": {
+            "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?format=JSON&lang=EN&freq=A&unit=MIO_EUR&geo=IT&sinceTimePeriod=2014",
+            "bytes": 5951,
+            "sha256": "b9601fbbb402abbad1471a071c08eda56d0819d41a2add43ddc8d57236fd066e",
+            "sourceUpdated": "2026-09-09T23:00:00+0200",
+            "structure": {
+              "id": "HLTH_SHA11_HF",
+              "agencyId": "ESTAT",
+              "version": "70.0"
+            }
+          }
+        }
+      },
+      "caveats": [
+        "Quadro SHA Eurostat sulla spesa sanitaria per schema di finanziamento: non è il Conto Economico SSN OpenBDAP e non è la funzione COFOG GF07.",
+        "Non sommare questi importi al CE SSN né a COFOG: perimetri e classificazioni diversi.",
+        "HF31, HF32 e HF4 non sono pubblicati per l’Italia in questa estrazione: restano fuori dallo snapshot, non diventano zero.",
+        "Il 2025 porta il flag Eurostat «p» (provvisorio) e può essere rivisto.",
+        "Importi in competenza di contabilità sanitaria armonizzata UE, non pagamenti di cassa."
+      ],
+      "semantics": {
+        "soldi": {
+          "unit": "euro-cents",
+          "sourceUnit": "million-euro",
+          "nature": "spesa sanitaria SHA per schema di finanziamento; non CE SSN né COFOG"
+        },
+        "periodo": {
+          "referencePeriod": "2014-2025",
+          "frequency": "annuale",
+          "provisionalYear": 2025
+        },
+        "provenance": {
+          "holder": "Eurostat (Commissione europea)",
+          "canonicalUrls": [
+            "https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table?lang=en",
+            "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?format=JSON&lang=EN&freq=A&unit=MIO_EUR&geo=IT&sinceTimePeriod=2014"
+          ],
+          "publicationDate": "2026-09-09",
+          "acquisitionDate": "2026-09-14",
+          "checkedAt": "2026-09-14",
+          "license": "CC-BY-4.0"
+        }
+      }
+    }
+  }
+}

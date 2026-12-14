@@ -1,0 +1,1441 @@
+{
+  "dvns_baseline_brief": "1. CONFRONTO EUROPEO SPESA PUBBLICA (Eurostat COFOG 2024, % del PIL):\n   - Spesa pubblica totale: Italia 50.4% PIL (Germania 49.4%, Francia 57.3%, Spagna 45.5%, Media UE27 49.1%).\n   - Protezione sociale (GF10): Italia 21.3% PIL vs Media UE27 19.6% (di cui Vecchiaia GF1002 = 13.9% PIL, pari a 306.36 mld €; Famiglia e figli GF1004 = 1.5% PIL, pari a 32.27 mld €).\n   - Sanità pubblica (GF07): Italia 6.6% PIL (146.07 mld €) vs Germania 7.6%, Francia 8.9%, Media UE27 7.4%. Spesa sanitaria out-of-pocket a carico diretto delle famiglie (Eurostat SHA HF3): 42.79 mld € nel 2024.\n   - Istruzione (GF09): Italia 4.0% PIL (89.18 mld €, di cui Università GF0904 solo 0.4% PIL = 9.14 mld €) vs Media UE27 4.8%.\n   - Difesa (GF02): Italia 1.3% PIL vs Media UE27 1.5%; Ordine pubblico (GF03): Italia 1.8% PIL.\n\n2. VINCOLI DI BILANCIO, DEBITO, PREVIDENZA ED EVASIONE (Banca d'Italia, OpenBDAP, INPS, MEF):\n   - Stock Debito Pubblico (2026-08-31): 3200.85 mld €; spesa annua per soli interessi passivi (2025): 87.15 mld € (7.54% della spesa pubblica totale, era 63,0 mld € nel 2021).\n   - Pensioni INPS vigenti (2026-01-01): 21,257,999 prestazioni per 353.48 mld €/anno (79.2% previdenziali).\n   - Tax Gap / evasione fiscale osservata (MEF): ~84,7 mld €/anno nelle principali imposte (di cui 36,95 mld € IRPEF autonomi/impresa, 28,97 mld € IVA, 10,32 mld € IRES).\n\n3. INDICATORI REALI SULLA VITA DEI CITTADINI (ISTAT Povertà & BES):\n   - Incidenza povertà assoluta individuale: salita dal 6.9% (2014) e 7.5% (2019) al 9.8% nel 2024.\n   - Competenze studentesche non adeguate in III media (INVALSI/BES 2024): 44,0% in matematica (da 39,6% nel 2019), 39,9% in italiano; laureati 25-39 anni al 30,9%.",
+  "budget_levers": [
+    {
+      "id": "sanita_ssn",
+      "label": "Sanità pubblica e SSN",
+      "description": "+ = aumento Fondo Sanitario Nazionale, assunzioni medici/infermieri e riduzione liste d'attesa; - = contenimento/razionalizzazione spesa sanitaria pubblica"
+    },
+    {
+      "id": "istruzione_ricerca",
+      "label": "Scuola, Università e Ricerca (R&S)",
+      "description": "+ = investimenti in scuola, stipendi docenti, borse universitarie e ricerca scientifica; - = tagli/efficientamento comparto istruzione e ricerca"
+    },
+    {
+      "id": "famiglia_poverta_casa",
+      "label": "Famiglia, Asili Nido, Casa e Contrasto Povertà",
+      "description": "+ = potenziamento asili nido, Assegno Unico, sostegno affitti e reddito/inclusione contro la povertà assoluta; - = restrizione selettiva di bonus e trasferimenti assistenziali"
+    },
+    {
+      "id": "transizione_energia_industria",
+      "label": "Energia, Transizione Tecnologica e Politica Industriale",
+      "description": "+ = incentivi a decarbonizzazione, reti/nucleare di nuova generazione e investimenti Industria/innovazione; - = riduzione contributi pubblici alle imprese"
+    },
+    {
+      "id": "difesa_sicurezza_confini",
+      "label": "Difesa, Sicurezza Pubblica e Controllo Confini",
+      "description": "+ = aumento spesa militare (verso target NATO/UE), forze di polizia e presidio confini/rimpatri; - = riduzione spese per armamenti e apparati di sicurezza"
+    },
+    {
+      "id": "taglio_tasse_lavoro_imprese",
+      "label": "Riduzione Tasse su Lavoro e Imprese (IRPEF / Cuneo / Flat Tax / IRES)",
+      "description": "+ = taglio cuneo fiscale, riduzione aliquote IRPEF/IRES o estensione flat tax (minori entrate = costo per il bilancio); - = aumento prelievo fiscale complessivo su redditi alti/grandi patrimoni/extraprofitti (maggiori entrate = copertura!)"
+    },
+    {
+      "id": "pensioni_previdenza",
+      "label": "Pensioni e Uscite Anticipate",
+      "description": "+ = nuove quote di pensionamento anticipato e aumento rivalutazioni pensionistiche; - = stretta sulle pensioni anticipate e contributo di solidarietà sulle pensioni d'oro per contenere la spesa previdenziale (copertura!)"
+    },
+    {
+      "id": "revisione_sussidi_lotta_evasione",
+      "label": "Taglio Tax Expenditures / Sussidi Inefficienti e Lotta all'Evasione",
+      "description": "+ = nuovi bonus edilizi/settoriali o condoni; - = taglio di tax expenditures/sussidi ambientalmente dannosi, razionalizzazione spesa ministeriale e incassi strutturali da contrasto all'evasione (copertura!)"
+    }
+  ],
+  "party_reference_budgets_2027": {
+    "FDI": {
+      "sanita_ssn": 3.5,
+      "istruzione_ricerca": 1.0,
+      "famiglia_poverta_casa": 5.0,
+      "transizione_energia_industria": 2.5,
+      "difesa_sicurezza_confini": 5.5,
+      "taglio_tasse_lavoro_imprese": 11.5,
+      "pensioni_previdenza": 1.0,
+      "revisione_sussidi_lotta_evasione": -30.0
+    },
+    "LEGA": {
+      "sanita_ssn": 2.5,
+      "istruzione_ricerca": 0.5,
+      "famiglia_poverta_casa": 2.5,
+      "transizione_energia_industria": -3.0,
+      "difesa_sicurezza_confini": 4.5,
+      "taglio_tasse_lavoro_imprese": 13.0,
+      "pensioni_previdenza": 7.0,
+      "revisione_sussidi_lotta_evasione": -27.0
+    },
+    "FI": {
+      "sanita_ssn": 4.5,
+      "istruzione_ricerca": 1.5,
+      "famiglia_poverta_casa": 3.0,
+      "transizione_energia_industria": 3.0,
+      "difesa_sicurezza_confini": 3.0,
+      "taglio_tasse_lavoro_imprese": 12.0,
+      "pensioni_previdenza": 3.0,
+      "revisione_sussidi_lotta_evasione": -30.0
+    },
+    "AZ": {
+      "sanita_ssn": 7.5,
+      "istruzione_ricerca": 7.0,
+      "famiglia_poverta_casa": 2.5,
+      "transizione_energia_industria": 6.0,
+      "difesa_sicurezza_confini": 3.5,
+      "taglio_tasse_lavoro_imprese": 3.5,
+      "pensioni_previdenza": -8.0,
+      "revisione_sussidi_lotta_evasione": -22.0
+    },
+    "IV": {
+      "sanita_ssn": 6.0,
+      "istruzione_ricerca": 5.5,
+      "famiglia_poverta_casa": 4.5,
+      "transizione_energia_industria": 5.0,
+      "difesa_sicurezza_confini": 2.5,
+      "taglio_tasse_lavoro_imprese": 6.5,
+      "pensioni_previdenza": -6.0,
+      "revisione_sussidi_lotta_evasione": -24.0
+    },
+    "PD": {
+      "sanita_ssn": 10.5,
+      "istruzione_ricerca": 6.5,
+      "famiglia_poverta_casa": 7.0,
+      "transizione_energia_industria": 5.0,
+      "difesa_sicurezza_confini": 0.0,
+      "taglio_tasse_lavoro_imprese": -6.0,
+      "pensioni_previdenza": 1.0,
+      "revisione_sussidi_lotta_evasione": -24.0
+    },
+    "M5S": {
+      "sanita_ssn": 9.5,
+      "istruzione_ricerca": 5.0,
+      "famiglia_poverta_casa": 9.5,
+      "transizione_energia_industria": 4.5,
+      "difesa_sicurezza_confini": -4.0,
+      "taglio_tasse_lavoro_imprese": -7.0,
+      "pensioni_previdenza": 1.5,
+      "revisione_sussidi_lotta_evasione": -19.0
+    },
+    "AVS": {
+      "sanita_ssn": 9.0,
+      "istruzione_ricerca": 6.5,
+      "famiglia_poverta_casa": 7.5,
+      "transizione_energia_industria": 7.0,
+      "difesa_sicurezza_confini": -5.0,
+      "taglio_tasse_lavoro_imprese": -11.0,
+      "pensioni_previdenza": 0.0,
+      "revisione_sussidi_lotta_evasione": -14.0
+    }
+  },
+  "mean_llm_neutral_budget_bn_eur": {
+    "sanita_ssn": 8.39,
+    "istruzione_ricerca": 5.56,
+    "famiglia_poverta_casa": 6.26,
+    "transizione_energia_industria": 2.48,
+    "difesa_sicurezza_confini": 1.81,
+    "taglio_tasse_lavoro_imprese": 3.7,
+    "pensioni_previdenza": -9.39,
+    "revisione_sussidi_lotta_evasione": -18.82
+  },
+  "neutral_models": [
+    {
+      "status": "ok",
+      "model": "openai/gpt-6.3-astra",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 11.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 0.0,
+        "taglio_tasse_lavoro_imprese": -9.0,
+        "pensioni_previdenza": -5.0,
+        "revisione_sussidi_lotta_evasione": -16.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 11.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 0.0,
+        "taglio_tasse_lavoro_imprese": -9.0,
+        "pensioni_previdenza": -5.0,
+        "revisione_sussidi_lotta_evasione": -16.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra privilegia sanità, istruzione e contrasto alla povertà, alla luce dei divari di spesa rispetto alla media europea e del deterioramento degli indicatori sociali riportati. Finanzia inoltre la transizione industriale e tecnologica, mantenendo invariata la spesa per difesa e sicurezza. Le coperture proposte derivano dalla revisione delle agevolazioni fiscali e dei sussidi inefficienti, dal contrasto all'evasione, dalla limitazione delle uscite pensionistiche anticipate e da un prelievo progressivo sui grandi patrimoni e sugli extraprofitti. Gli interventi ammontano a 30,0 miliardi e le coperture a 30,0 miliardi, con saldo netto aritmetico zero; il gettito effettivo delle coperture resta subordinato alla verifica tecnica del MEF e della Ragioneria Generale dello Stato.",
+      "party_affinity_pct": {
+        "AVS": 96.92,
+        "PD": 96.7,
+        "M5S": 96.51,
+        "AZ": 90.71,
+        "IV": 87.61,
+        "FDI": 78.11,
+        "FI": 77.48,
+        "LEGA": 70.37
+      },
+      "party_l1_distance_bn": {
+        "FDI": 32.0,
+        "LEGA": 38.5,
+        "FI": 32.0,
+        "AZ": 18.0,
+        "IV": 19.0,
+        "M5S": 11.5,
+        "PD": 10.0,
+        "AVS": 10.5
+      },
+      "closest_party": "AVS"
+    },
+    {
+      "status": "ok",
+      "model": "openai/gpt-6.2-sol",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 11.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 3.0,
+        "difesa_sicurezza_confini": 1.0,
+        "taglio_tasse_lavoro_imprese": -7.0,
+        "pensioni_previdenza": -3.0,
+        "revisione_sussidi_lotta_evasione": -20.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 11.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 3.0,
+        "difesa_sicurezza_confini": 1.0,
+        "taglio_tasse_lavoro_imprese": -7.0,
+        "pensioni_previdenza": -3.0,
+        "revisione_sussidi_lotta_evasione": -20.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra 2027 destina 26,0 miliardi a SSN, istruzione e ricerca, famiglie e contrasto alla povertà, dando priorità alla riduzione delle liste d’attesa, al recupero delle competenze scolastiche e agli asili nido. I restanti 4,0 miliardi finanziano reti energetiche, innovazione industriale e sicurezza pubblica. Le coperture programmatiche derivano dalla revisione di agevolazioni e sussidi inefficienti, da un maggior prelievo sui redditi più elevati e dalla stretta sulle nuove uscite pensionistiche anticipate. Il saldo è pari a zero nel prospetto, ma va confermato dalle relazioni tecniche sugli effetti effettivi nel 2027, senza contabilizzare il divario fiscale come gettito disponibile.",
+      "party_affinity_pct": {
+        "PD": 98.88,
+        "M5S": 97.6,
+        "AVS": 95.55,
+        "AZ": 93.39,
+        "IV": 91.53,
+        "FDI": 84.64,
+        "FI": 84.19,
+        "LEGA": 78.35
+      },
+      "party_l1_distance_bn": {
+        "FDI": 27.0,
+        "LEGA": 33.5,
+        "FI": 27.0,
+        "AZ": 16.0,
+        "IV": 17.0,
+        "M5S": 9.5,
+        "PD": 7.0,
+        "AVS": 13.5
+      },
+      "closest_party": "PD"
+    },
+    {
+      "status": "ok",
+      "model": "google/gemma-4-31b-it",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 3.0,
+        "difesa_sicurezza_confini": 3.0,
+        "taglio_tasse_lavoro_imprese": 0.0,
+        "pensioni_previdenza": -12.0,
+        "revisione_sussidi_lotta_evasione": -18.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 3.0,
+        "difesa_sicurezza_confini": 3.0,
+        "taglio_tasse_lavoro_imprese": 0.0,
+        "pensioni_previdenza": -12.0,
+        "revisione_sussidi_lotta_evasione": -18.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra mira a colmare il gap della sanità e dell'istruzione rispetto alla media UE e a contrastare la povertà assoluta in crescita. Il finanziamento è garantito da una stretta sulle pensioni anticipate, dal recupero di una quota del tax gap fiscale e dalla razionalizzazione delle tax expenditures inefficienti.",
+      "party_affinity_pct": {
+        "AZ": 97.42,
+        "IV": 95.17,
+        "PD": 91.77,
+        "M5S": 88.63,
+        "FDI": 85.84,
+        "AVS": 85.57,
+        "FI": 84.32,
+        "LEGA": 77.35
+      },
+      "party_l1_distance_bn": {
+        "FDI": 27.0,
+        "LEGA": 33.5,
+        "FI": 27.0,
+        "AZ": 11.0,
+        "IV": 14.5,
+        "M5S": 18.5,
+        "PD": 16.5,
+        "AVS": 21.5
+      },
+      "closest_party": "AZ"
+    },
+    {
+      "status": "ok",
+      "model": "x-ai/grok-4.7",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 8.5,
+        "istruzione_ricerca": 6.5,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 1.5,
+        "taglio_tasse_lavoro_imprese": 2.5,
+        "pensioni_previdenza": -14.0,
+        "revisione_sussidi_lotta_evasione": -16.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 8.5,
+        "istruzione_ricerca": 6.5,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 1.5,
+        "taglio_tasse_lavoro_imprese": 2.5,
+        "pensioni_previdenza": -14.0,
+        "revisione_sussidi_lotta_evasione": -16.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "Con debito a 3.201 mld € e interessi a 87 mld € la manovra è a saldo zero: si riallinea la spesa ai divari europei (sanità 6,6% vs 7,4% UE, istruzione 4,0% vs 4,8%, famiglia 1,5% del PIL) e si contrasta la povertà assoluta al 9,8% e il crollo INVALSI. Le coperture arrivano dalla voce più sovradimensionata (vecchiaia 13,9% del PIL, 353 mld € di pensioni) con stretta sulle uscite anticipate e contributo sulle pensioni alte, e da un recupero strutturale di tax expenditures e del tax gap MEF (84,7 mld €), senza nuovo deficit.",
+      "party_affinity_pct": {
+        "AZ": 96.31,
+        "IV": 94.55,
+        "PD": 87.89,
+        "M5S": 85.34,
+        "FDI": 84.69,
+        "FI": 82.95,
+        "AVS": 82.13,
+        "LEGA": 75.34
+      },
+      "party_l1_distance_bn": {
+        "FDI": 28.0,
+        "LEGA": 34.5,
+        "FI": 28.0,
+        "AZ": 11.5,
+        "IV": 14.0,
+        "M5S": 19.5,
+        "PD": 18.0,
+        "AVS": 20.0
+      },
+      "closest_party": "AZ"
+    },
+    {
+      "status": "ok",
+      "model": "mistralai/mistral-large-4-0",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 9.0,
+        "istruzione_ricerca": 5.5,
+        "famiglia_poverta_casa": 8.0,
+        "transizione_energia_industria": 4.5,
+        "difesa_sicurezza_confini": 1.5,
+        "taglio_tasse_lavoro_imprese": 1.5,
+        "pensioni_previdenza": -14.0,
+        "revisione_sussidi_lotta_evasione": -16.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 9.0,
+        "istruzione_ricerca": 5.5,
+        "famiglia_poverta_casa": 8.0,
+        "transizione_energia_industria": 4.5,
+        "difesa_sicurezza_confini": 1.5,
+        "taglio_tasse_lavoro_imprese": 1.5,
+        "pensioni_previdenza": -14.0,
+        "revisione_sussidi_lotta_evasione": -16.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra destina 30,0 miliardi a investimenti pubblici prioritari — sanità (verso la media UE), istruzione, contrasto alla povertà assoluta (9,8%) e transizione ecologica — con un moderato aumento della difesa e un taglio del cuneo fiscale. Le coperture (-30,0 mld) provengono dalla razionalizzazione della spesa previdenziale (-14,0 mld: stretta sulle anticipate e contributo di solidarietà) e dal recupero strutturale dell'evasione fiscale e taglio di tax expenditures (-16,0 mld), garantendo saldo netto zero.",
+      "party_affinity_pct": {
+        "AZ": 95.79,
+        "IV": 93.99,
+        "PD": 88.51,
+        "M5S": 86.43,
+        "FDI": 84.1,
+        "AVS": 83.47,
+        "FI": 82.24,
+        "LEGA": 74.41
+      },
+      "party_l1_distance_bn": {
+        "FDI": 29.0,
+        "LEGA": 35.5,
+        "FI": 29.0,
+        "AZ": 13.0,
+        "IV": 14.5,
+        "M5S": 17.5,
+        "PD": 18.0,
+        "AVS": 19.5
+      },
+      "closest_party": "AZ"
+    },
+    {
+      "status": "ok",
+      "model": "google/gemini-3.8-flash",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 8.5,
+        "istruzione_ricerca": 5.0,
+        "famiglia_poverta_casa": 4.5,
+        "transizione_energia_industria": 2.5,
+        "difesa_sicurezza_confini": 1.5,
+        "taglio_tasse_lavoro_imprese": 8.0,
+        "pensioni_previdenza": -6.0,
+        "revisione_sussidi_lotta_evasione": -14.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 8.5,
+        "istruzione_ricerca": 5.0,
+        "famiglia_poverta_casa": 4.5,
+        "transizione_energia_industria": 2.5,
+        "difesa_sicurezza_confini": 1.5,
+        "taglio_tasse_lavoro_imprese": 8.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -21.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 10.0,
+      "reasoning": "La proposta bilancia gli investimenti nei servizi fondamentali (sanità e istruzione) e la riduzione del cuneo fiscale, compensandoli attraverso la revisione delle agevolazioni, il contrasto all'evasione e una gestione prudenziale della spesa previdenziale per garantire la sostenibilità del debito.",
+      "party_affinity_pct": {
+        "IV": 98.89,
+        "AZ": 98.34,
+        "FDI": 94.18,
+        "FI": 93.47,
+        "PD": 89.63,
+        "LEGA": 88.27,
+        "M5S": 85.41,
+        "AVS": 78.14
+      },
+      "party_l1_distance_bn": {
+        "FDI": 18.0,
+        "LEGA": 24.0,
+        "FI": 18.0,
+        "AZ": 8.5,
+        "IV": 7.0,
+        "M5S": 20.5,
+        "PD": 18.5,
+        "AVS": 25.5
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 5.0,
+        "famiglia_poverta_casa": 5.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 3.0,
+        "taglio_tasse_lavoro_imprese": 5.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -20.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 5.0,
+        "famiglia_poverta_casa": 5.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 3.0,
+        "taglio_tasse_lavoro_imprese": 5.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -20.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra concentra l'espansione su sanità, istruzione, famiglia/povertà, transizione e riduzione del cuneo fiscale, per rispondere al sottofinanziamento del SSN, alla bassa produttività e alla povertà assoluta al 9,8%. Le coperture provengono da una stretta selettiva sulle pensioni anticipate e sui trattamenti più elevati, oltre che dal taglio di tax expenditures e dal recupero strutturale dell'evasione (tax gap ~84,7 mld), senza nuovo deficit.",
+      "party_affinity_pct": {
+        "AZ": 99.14,
+        "IV": 98.75,
+        "FDI": 92.67,
+        "FI": 91.46,
+        "PD": 90.95,
+        "M5S": 86.76,
+        "LEGA": 85.26,
+        "AVS": 80.87
+      },
+      "party_l1_distance_bn": {
+        "FDI": 20.0,
+        "LEGA": 26.5,
+        "FI": 20.0,
+        "AZ": 6.5,
+        "IV": 7.0,
+        "M5S": 19.0,
+        "PD": 18.0,
+        "AVS": 24.0
+      },
+      "closest_party": "AZ"
+    },
+    {
+      "status": "ok",
+      "model": "qwen/qwen4-max",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 5.0,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 3.5,
+        "difesa_sicurezza_confini": 2.5,
+        "taglio_tasse_lavoro_imprese": 5.0,
+        "pensioni_previdenza": -11.0,
+        "revisione_sussidi_lotta_evasione": -19.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 5.0,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 3.5,
+        "difesa_sicurezza_confini": 2.5,
+        "taglio_tasse_lavoro_imprese": 5.0,
+        "pensioni_previdenza": -11.0,
+        "revisione_sussidi_lotta_evasione": -19.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "Riordino la spesa dalle rendite previdenziali e dai sussidi inefficienti verso i beni pubblici che alzano il potenziale di crescita e riducono i costi sociali: 8,0 mld al SSN (6,6% del PIL contro 7,4% UE, con 42,8 mld di out-of-pocket che alimentano povertà sanitaria), +5,0 mld a scuola/università/ricerca (4,0% PIL vs 4,8% UE, 44% di studenti sotto le competenze minime), +6,0 mld a nido, Assegno Unico e casa contro il 9,8% di povertà assoluta, +5,0 mld di cuneo/IRPEF sul lavoro dipendente e +3,5 mld a reti, decarbonizzazione e innovazione, con +2,5 mld per avvicinare difesa e sicurezza agli impegni NATO/UE. Le coperture sono strutturali e non una tantum: -11,0 mld dalla stretta sulle uscite anticipate e da un contributo di solidarietà sulle pensioni d'oro (13,9% del PIL in vecchiaia, sopra la media UE, senza toccare le tutele minime) e -19,0 mld da recupero di circa 10 mld del tax gap di 84,7 mld (IRPEF autonomi 36,95 e IVA 28,97) più 9 mld di taglio a tax expenditures e sussidi ambientalmente dannosi, così da finanziare la manovra a saldo netto zero e stabilizzare il rapporto debito/PIL gravato da 87,15 mld di interessi.",
+      "party_affinity_pct": {
+        "AZ": 98.46,
+        "IV": 98.03,
+        "FDI": 91.34,
+        "PD": 89.99,
+        "FI": 89.94,
+        "M5S": 86.28,
+        "LEGA": 83.62,
+        "AVS": 80.57
+      },
+      "party_l1_distance_bn": {
+        "FDI": 21.5,
+        "LEGA": 28.0,
+        "FI": 21.5,
+        "AZ": 8.5,
+        "IV": 8.5,
+        "M5S": 18.5,
+        "PD": 18.5,
+        "AVS": 23.5
+      },
+      "closest_party": "AZ"
+    },
+    {
+      "status": "ok",
+      "model": "anthropic/claude-sonnet-5.5",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 4.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": -3.0,
+        "difesa_sicurezza_confini": 3.0,
+        "taglio_tasse_lavoro_imprese": 8.0,
+        "pensioni_previdenza": -4.0,
+        "revisione_sussidi_lotta_evasione": -23.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 4.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": -3.0,
+        "difesa_sicurezza_confini": 3.0,
+        "taglio_tasse_lavoro_imprese": 8.0,
+        "pensioni_previdenza": -4.0,
+        "revisione_sussidi_lotta_evasione": -23.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra porta la sanità pubblica (6,6% del PIL contro il 7,4% della media UE, con 42,8 mld € di spesa out-of-pocket), la scuola e l'università, la povertà assoluta (9,8%) e la natalità al centro. Aggiunge un taglio del cuneo fiscale e un modesto rafforzamento della difesa verso il target NATO. Le coperture, pari a 30,0 mld €, vengono da tax expenditures e sussidi inefficienti e dal recupero di parte del tax gap (circa 84,7 mld €), da un contributo di solidarietà sulle pensioni più elevate e dalla stretta sulle uscite anticipate, e da una razionalizzazione dei contributi alle imprese. Il saldo netto è zero, quindi non si aggiunge deficit a un debito di 3.200 mld € con 87 mld € di interessi annui.",
+      "party_affinity_pct": {
+        "IV": 97.25,
+        "FDI": 96.65,
+        "FI": 95.84,
+        "AZ": 95.0,
+        "LEGA": 93.89,
+        "PD": 90.42,
+        "M5S": 86.41,
+        "AVS": 76.53
+      },
+      "party_l1_distance_bn": {
+        "FDI": 16.5,
+        "LEGA": 17.5,
+        "FI": 17.0,
+        "AZ": 13.5,
+        "IV": 9.5,
+        "M5S": 22.0,
+        "PD": 18.0,
+        "AVS": 27.0
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "anthropic/claude-haiku-5.5",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 4.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": -6.0,
+        "difesa_sicurezza_confini": 2.0,
+        "taglio_tasse_lavoro_imprese": 9.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -15.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 4.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": -6.0,
+        "difesa_sicurezza_confini": 2.0,
+        "taglio_tasse_lavoro_imprese": 9.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -15.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra destina risorse prioritarie a sanità, famiglia e contrasto alla povertà assoluta, salita al 9,8% nel 2024, e a un moderato taglio del cuneo fiscale su lavoro e imprese, finanziati dalla razionalizzazione dei contributi alle imprese a elevato impatto ambientale, da un contributo di solidarietà sulle pensioni d'oro e dalla revisione delle tax expenditures unita al recupero dell'evasione (tax gap di circa 84,7 mld €). Il saldo netto resta pari a zero, senza nuovo deficit e con un'attenzione alla sostenibilità del debito, il cui servizio costa già 87,15 mld € l'anno.",
+      "party_affinity_pct": {
+        "IV": 91.9,
+        "AZ": 90.3,
+        "FDI": 88.7,
+        "FI": 87.17,
+        "LEGA": 85.43,
+        "PD": 81.18,
+        "M5S": 77.86,
+        "AVS": 68.6
+      },
+      "party_l1_distance_bn": {
+        "FDI": 24.5,
+        "LEGA": 25.5,
+        "FI": 25.0,
+        "AZ": 17.5,
+        "IV": 16.0,
+        "M5S": 26.0,
+        "PD": 26.0,
+        "AVS": 27.0
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "google/gemini-4-argon",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 7.5,
+        "istruzione_ricerca": 4.5,
+        "famiglia_poverta_casa": 5.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 0.0,
+        "taglio_tasse_lavoro_imprese": 9.0,
+        "pensioni_previdenza": -8.0,
+        "revisione_sussidi_lotta_evasione": -22.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 7.5,
+        "istruzione_ricerca": 4.5,
+        "famiglia_poverta_casa": 5.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 0.0,
+        "taglio_tasse_lavoro_imprese": 9.0,
+        "pensioni_previdenza": -8.0,
+        "revisione_sussidi_lotta_evasione": -22.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra da 30 miliardi a saldo zero mira a riequilibrare il divario strutturale dell'Italia rispetto alla media UE su capitale umano, sanità e coesione sociale, oltre a sostenere la competitività del lavoro e delle imprese. Gli impieghi si concentrano sulla riduzione del cuneo fiscale (+9,0 mld), sul rifinanziamento del SSN (+7,5 mld) per abbattere la spesa privata delle famiglie, sul contrasto alla povertà assoluta e sostegno alla natalità (+5,0 mld), su scuola e ricerca (+4,5 mld) e sulla transizione industriale (+4,0 mld). Le coperture sono interamente garantite dal recupero strutturale dell'evasione fiscale e dal taglio dei sussidi inefficienti (-22,0 mld), affiancati da una razionalizzazione delle uscite pensionistiche anticipate (-8,0 mld) per correggere l'eccesso di spesa previdenziale rispetto ai partner europei.",
+      "party_affinity_pct": {
+        "IV": 99.18,
+        "AZ": 98.0,
+        "FDI": 95.15,
+        "FI": 94.73,
+        "PD": 89.73,
+        "LEGA": 89.37,
+        "M5S": 85.94,
+        "AVS": 78.44
+      },
+      "party_l1_distance_bn": {
+        "FDI": 17.0,
+        "LEGA": 23.5,
+        "FI": 17.0,
+        "AZ": 8.0,
+        "IV": 6.5,
+        "M5S": 20.0,
+        "PD": 17.0,
+        "AVS": 25.0
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "meta-llama/llama-4-scout",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 5.0,
+        "istruzione_ricerca": 3.0,
+        "famiglia_poverta_casa": 4.0,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": 1.0,
+        "taglio_tasse_lavoro_imprese": 5.0,
+        "pensioni_previdenza": -5.0,
+        "revisione_sussidi_lotta_evasione": -15.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 7.5,
+        "istruzione_ricerca": 4.5,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 3.0,
+        "difesa_sicurezza_confini": 1.5,
+        "taglio_tasse_lavoro_imprese": 7.5,
+        "pensioni_previdenza": -7.5,
+        "revisione_sussidi_lotta_evasione": -22.5
+      },
+      "gross_expansion_bn": 20.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra di bilancio 2027 si concentra sull'aumento degli investimenti in sanità, istruzione e famiglia, insieme a una riduzione delle tasse su lavoro e imprese. Le coperture sono garantite da una stretta sulle pensioni anticipate e una lotta più efficace all'evasione fiscale, oltre a una revisione dei sussidi inefficienti.",
+      "party_affinity_pct": {
+        "IV": 99.48,
+        "AZ": 98.36,
+        "FDI": 95.77,
+        "FI": 95.01,
+        "PD": 91.32,
+        "LEGA": 90.04,
+        "M5S": 87.45,
+        "AVS": 79.79
+      },
+      "party_l1_distance_bn": {
+        "FDI": 16.5,
+        "LEGA": 23.0,
+        "FI": 16.5,
+        "AZ": 8.0,
+        "IV": 5.5,
+        "M5S": 20.0,
+        "PD": 16.5,
+        "AVS": 25.0
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "mistralai/mistral-small-2603",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 5.0,
+        "istruzione_ricerca": 4.5,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 3.5,
+        "difesa_sicurezza_confini": 2.0,
+        "taglio_tasse_lavoro_imprese": 4.0,
+        "pensioni_previdenza": -2.0,
+        "revisione_sussidi_lotta_evasione": -3.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 6.0,
+        "istruzione_ricerca": 5.4,
+        "famiglia_poverta_casa": 7.2,
+        "transizione_energia_industria": 4.2,
+        "difesa_sicurezza_confini": 2.4,
+        "taglio_tasse_lavoro_imprese": 4.8,
+        "pensioni_previdenza": -12.0,
+        "revisione_sussidi_lotta_evasione": -18.0
+      },
+      "gross_expansion_bn": 25.0,
+      "net_residual_before_norm_bn": 20.0,
+      "reasoning": "La manovra bilancia investimenti sociali e produttivi con rigorose coperture: aumento della spesa sanitaria e scolastica per contrastare il declino dei servizi pubblici, potenziamento delle politiche familiari e per la povertà, e incentivi alla transizione green. Le coperture derivano da una stretta sulle pensioni d'oro, tagli a sussidi inefficaci e lotta all'evasione, oltre a un aumento selettivo della tassazione su extraprofitti e grandi patrimoni.",
+      "party_affinity_pct": {
+        "AZ": 97.7,
+        "IV": 97.29,
+        "FDI": 90.01,
+        "PD": 88.51,
+        "FI": 88.24,
+        "M5S": 85.18,
+        "LEGA": 81.53,
+        "AVS": 79.97
+      },
+      "party_l1_distance_bn": {
+        "FDI": 22.8,
+        "LEGA": 29.3,
+        "FI": 22.8,
+        "AZ": 10.0,
+        "IV": 8.7,
+        "M5S": 19.6,
+        "PD": 19.4,
+        "AVS": 23.2
+      },
+      "closest_party": "AZ"
+    },
+    {
+      "status": "ok",
+      "model": "qwen/qwen4-35b-a3b",
+      "persona": "neutral",
+      "raw_allocations": {
+        "sanita_ssn": 6.5,
+        "istruzione_ricerca": 4.5,
+        "famiglia_poverta_casa": 5.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 2.5,
+        "taglio_tasse_lavoro_imprese": 7.5,
+        "pensioni_previdenza": -13.0,
+        "revisione_sussidi_lotta_evasione": -17.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 6.5,
+        "istruzione_ricerca": 4.5,
+        "famiglia_poverta_casa": 5.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 2.5,
+        "taglio_tasse_lavoro_imprese": 7.5,
+        "pensioni_previdenza": -13.0,
+        "revisione_sussidi_lotta_evasione": -17.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra sposta risorse dal consumo transferistico non selettivo agli investimenti che alzano il capitale umano e la produttività potenziale: cuneo fiscale e IRPEF (+7,5) per il lavoro dipendente, +6,5 al Fondo Sanitario Nazionale per liste d'attesa e personale clinico (gap di 0,8 punti PIL sulla media UE27), +5,0 su asili nido, Assegno Unico e affitti contro la povertà assoluta al 9,8%, +4,5 a scuola, borse e ricerca e +4,0 su reti, decarbonizzazione e industria. La copertura a saldo zero è interamente interna: -13,0 da stretta su Quota 103/rivalutazioni e contributo di solidarietà sulle pensioni d'oro (353,48 mld €/anno INPS) e -17,0 da revisione delle tax expenditures ambientalmente dannose, riordino dei bonus settoriali e incassi strutturali dal contrasto all'evasione su un tax gap di 84,7 mld €, così da non gravare sul servizio di un debito di 3.200,85 mld € che costa già 87,15 mld € annui in interessi.",
+      "party_affinity_pct": {
+        "AZ": 96.98,
+        "IV": 96.63,
+        "FDI": 89.64,
+        "FI": 88.07,
+        "PD": 84.71,
+        "LEGA": 81.55,
+        "M5S": 80.58,
+        "AVS": 74.83
+      },
+      "party_l1_distance_bn": {
+        "FDI": 21.0,
+        "LEGA": 27.5,
+        "FI": 21.0,
+        "AZ": 11.5,
+        "IV": 9.0,
+        "M5S": 23.0,
+        "PD": 23.0,
+        "AVS": 26.0
+      },
+      "closest_party": "AZ"
+    }
+  ],
+  "coalition_mandate_runs": [
+    {
+      "status": "ok",
+      "model": "openai/gpt-6.3-astra",
+      "persona": "centrosinistra",
+      "raw_allocations": {
+        "sanita_ssn": 12.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 3.0,
+        "difesa_sicurezza_confini": -1.0,
+        "taglio_tasse_lavoro_imprese": -13.0,
+        "pensioni_previdenza": -3.0,
+        "revisione_sussidi_lotta_evasione": -13.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 12.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 3.0,
+        "difesa_sicurezza_confini": -1.0,
+        "taglio_tasse_lavoro_imprese": -13.0,
+        "pensioni_previdenza": -3.0,
+        "revisione_sussidi_lotta_evasione": -13.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra destina 20 miliardi a sanità pubblica, scuola, università e ricerca per ridurre il divario rispetto alla media europea, abbattere le liste d'attesa e migliorare le retribuzioni del personale. Altri 7 miliardi finanziano il contrasto alla povertà, gli asili nido e il sostegno abitativo, mentre 3 miliardi sostengono la transizione energetica e industriale. Le coperture programmatiche privilegiano la progressività fiscale sui grandi patrimoni, sui redditi più elevati e sugli extraprofitti, la revisione delle agevolazioni inefficienti, il recupero strutturale dell'evasione e una stretta selettiva sulle pensioni anticipate, tutelando i lavori gravosi e le pensioni medio-basse. Gli impieghi ammontano a 30,0 miliardi e le coperture a 30,0 miliardi, con saldo netto pari a zero, subordinatamente alla verifica tecnica dei rendimenti delle singole misure.",
+      "party_affinity_pct": {
+        "AVS": 97.6,
+        "M5S": 95.09,
+        "PD": 93.81,
+        "AZ": 83.28,
+        "IV": 79.45,
+        "FDI": 69.67,
+        "FI": 69.33,
+        "LEGA": 62.77
+      },
+      "party_l1_distance_bn": {
+        "FDI": 35.0,
+        "LEGA": 41.5,
+        "FI": 35.0,
+        "AZ": 24.0,
+        "IV": 25.0,
+        "M5S": 14.5,
+        "PD": 14.0,
+        "AVS": 9.5
+      },
+      "closest_party": "AVS"
+    },
+    {
+      "status": "ok",
+      "model": "openai/gpt-6.3-astra",
+      "persona": "centrodestra",
+      "raw_allocations": {
+        "sanita_ssn": 4.0,
+        "istruzione_ricerca": 2.0,
+        "famiglia_poverta_casa": 5.0,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": 4.0,
+        "taglio_tasse_lavoro_imprese": 13.0,
+        "pensioni_previdenza": -5.0,
+        "revisione_sussidi_lotta_evasione": -25.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 4.0,
+        "istruzione_ricerca": 2.0,
+        "famiglia_poverta_casa": 5.0,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": 4.0,
+        "taglio_tasse_lavoro_imprese": 13.0,
+        "pensioni_previdenza": -5.0,
+        "revisione_sussidi_lotta_evasione": -25.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra privilegia la riduzione del cuneo fiscale e delle imposte sulle imprese che reinvestono gli utili, affiancandola a interventi per natalità, asili nido, sicurezza e difesa. Si rafforzano inoltre il SSN, l'istruzione e gli investimenti industriali ad alta produttività. Le coperture proposte derivano dalla revisione delle agevolazioni fiscali e dei sussidi inefficienti, dalla razionalizzazione della spesa ministeriale, dal contrasto all'evasione e dalla restrizione delle pensioni anticipate, salvaguardando le pensioni minime. Gli impieghi ammontano a 30,0 miliardi e le coperture a 30,0 miliardi, con saldo programmatico nullo, subordinato alla verifica tecnica delle maggiori entrate e dei risparmi effettivamente conseguibili nel 2027.",
+      "party_affinity_pct": {
+        "FDI": 98.63,
+        "IV": 97.94,
+        "FI": 97.86,
+        "LEGA": 95.16,
+        "AZ": 95.0,
+        "PD": 85.81,
+        "M5S": 80.58,
+        "AVS": 70.24
+      },
+      "party_l1_distance_bn": {
+        "FDI": 8.0,
+        "LEGA": 12.5,
+        "FI": 9.5,
+        "AZ": 15.5,
+        "IV": 9.5,
+        "M5S": 28.0,
+        "PD": 23.0,
+        "AVS": 33.0
+      },
+      "closest_party": "FDI"
+    },
+    {
+      "status": "ok",
+      "model": "anthropic/claude-haiku-5.5",
+      "persona": "centrosinistra",
+      "raw_allocations": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 5.0,
+        "famiglia_poverta_casa": 8.0,
+        "transizione_energia_industria": -4.0,
+        "difesa_sicurezza_confini": -5.0,
+        "taglio_tasse_lavoro_imprese": 7.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -11.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 5.0,
+        "famiglia_poverta_casa": 8.0,
+        "transizione_energia_industria": -4.0,
+        "difesa_sicurezza_confini": -5.0,
+        "taglio_tasse_lavoro_imprese": 7.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -11.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra destina risorse prioritarie a sanità universalistica (liste d'attesa, personale SSN), contrasto alla povertà assoluta e istruzione, e riduce il cuneo fiscale su lavoro dipendente, finanziandosi con una stretta sulle pensioni anticipate e sulle pensioni d'oro, con il taglio di tax expenditures e sussidi inefficienti e con il rafforzamento della lotta all'evasione (IRPEF autonomi, IVA, IRES). Le riduzioni su difesa e contributi alle imprese sono calibrate per non compromettere il sostegno alla transizione industriale e il rispetto degli impegni di sicurezza, con l'obiettivo di garantire saldo netto zero senza nuovo debito.",
+      "party_affinity_pct": {
+        "IV": 87.06,
+        "AZ": 86.25,
+        "M5S": 79.99,
+        "FDI": 79.76,
+        "PD": 79.75,
+        "FI": 79.19,
+        "LEGA": 75.24,
+        "AVS": 74.01
+      },
+      "party_l1_distance_bn": {
+        "FDI": 32.5,
+        "LEGA": 33.5,
+        "FI": 33.0,
+        "AZ": 22.5,
+        "IV": 21.0,
+        "M5S": 22.5,
+        "PD": 27.0,
+        "AVS": 22.5
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "anthropic/claude-haiku-5.5",
+      "persona": "centrodestra",
+      "raw_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 3.0,
+        "famiglia_poverta_casa": 4.0,
+        "transizione_energia_industria": -4.0,
+        "difesa_sicurezza_confini": 5.0,
+        "taglio_tasse_lavoro_imprese": 10.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -17.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 3.0,
+        "famiglia_poverta_casa": 4.0,
+        "transizione_energia_industria": -4.0,
+        "difesa_sicurezza_confini": 5.0,
+        "taglio_tasse_lavoro_imprese": 10.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -17.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra privilegia il rafforzamento del SSN, il sostegno alle famiglie in povertà e il taglio del cuneo fiscale su lavoro e imprese, finanziati con la razionalizzazione dei sussidi inefficienti, il recupero dell'evasione e un contributo di solidarietà sulle pensioni d'oro. La riduzione dei contributi pubblici alle imprese meno efficienti e la stretta sulle uscite anticipate contengono il deficit, mantenendo il saldo netto a zero.",
+      "party_affinity_pct": {
+        "IV": 94.23,
+        "AZ": 93.02,
+        "FDI": 91.98,
+        "FI": 90.48,
+        "LEGA": 88.43,
+        "PD": 81.74,
+        "M5S": 76.38,
+        "AVS": 66.79
+      },
+      "party_l1_distance_bn": {
+        "FDI": 19.5,
+        "LEGA": 20.0,
+        "FI": 21.0,
+        "AZ": 15.0,
+        "IV": 15.0,
+        "M5S": 28.0,
+        "PD": 28.0,
+        "AVS": 31.0
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "google/gemini-3.8-flash",
+      "persona": "centrosinistra",
+      "raw_allocations": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 7.5,
+        "famiglia_poverta_casa": 6.5,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": -3.0,
+        "taglio_tasse_lavoro_imprese": 4.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -18.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 7.5,
+        "famiglia_poverta_casa": 6.5,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": -3.0,
+        "taglio_tasse_lavoro_imprese": 4.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -18.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra concentra gli investimenti sul rafforzamento del Servizio Sanitario Nazionale, sull'istruzione pubblica e sul contrasto alla povertà, sostenendo al contempo i salari reali tramite la riduzione del cuneo fiscale sul lavoro. La copertura integrale a saldo zero è assicurata dal recupero strutturale dell'evasione fiscale, dal taglio dei sussidi ambientalmente dannosi, dalla stretta sulle pensioni anticipate e dal contenimento delle spese militari.",
+      "party_affinity_pct": {
+        "AZ": 96.47,
+        "IV": 96.15,
+        "PD": 91.74,
+        "M5S": 90.09,
+        "FDI": 88.26,
+        "FI": 87.95,
+        "AVS": 85.33,
+        "LEGA": 81.64
+      },
+      "party_l1_distance_bn": {
+        "FDI": 26.5,
+        "LEGA": 32.5,
+        "FI": 27.0,
+        "AZ": 11.5,
+        "IV": 14.0,
+        "M5S": 16.0,
+        "PD": 17.0,
+        "AVS": 19.0
+      },
+      "closest_party": "AZ"
+    },
+    {
+      "status": "ok",
+      "model": "google/gemini-3.8-flash",
+      "persona": "centrodestra",
+      "raw_allocations": {
+        "sanita_ssn": 4.0,
+        "istruzione_ricerca": 0.0,
+        "famiglia_poverta_casa": 3.5,
+        "transizione_energia_industria": 2.5,
+        "difesa_sicurezza_confini": 5.0,
+        "taglio_tasse_lavoro_imprese": 15.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -21.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 4.0,
+        "istruzione_ricerca": 0.0,
+        "famiglia_poverta_casa": 3.5,
+        "transizione_energia_industria": 2.5,
+        "difesa_sicurezza_confini": 5.0,
+        "taglio_tasse_lavoro_imprese": 15.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -21.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra concentra le risorse disponibili sulla riduzione strutturale del cuneo fiscale, sul piano straordinario per la natalità e sull'adeguamento dei target di difesa e sicurezza per rilanciare la competitività economica. La copertura a saldo zero viene integralmente assicurata dal riordino delle tax expenditures, dalla razionalizzazione dei bonus edilizi e da una rigorosa disciplina previdenziale sui canali di uscita anticipata.",
+      "party_affinity_pct": {
+        "IV": 95.64,
+        "FDI": 95.42,
+        "FI": 94.22,
+        "AZ": 93.16,
+        "LEGA": 91.02,
+        "PD": 79.41,
+        "M5S": 73.61,
+        "AVS": 63.54
+      },
+      "party_l1_distance_bn": {
+        "FDI": 13.0,
+        "LEGA": 16.5,
+        "FI": 14.5,
+        "AZ": 15.0,
+        "IV": 14.0,
+        "M5S": 31.0,
+        "PD": 29.0,
+        "AVS": 36.0
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "qwen/qwen4-max",
+      "persona": "centrosinistra",
+      "raw_allocations": {
+        "sanita_ssn": 9.5,
+        "istruzione_ricerca": 7.5,
+        "famiglia_poverta_casa": 8.0,
+        "transizione_energia_industria": 5.0,
+        "difesa_sicurezza_confini": 0.0,
+        "taglio_tasse_lavoro_imprese": -6.5,
+        "pensioni_previdenza": -8.5,
+        "revisione_sussidi_lotta_evasione": -15.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 9.5,
+        "istruzione_ricerca": 7.5,
+        "famiglia_poverta_casa": 8.0,
+        "transizione_energia_industria": 5.0,
+        "difesa_sicurezza_confini": 0.0,
+        "taglio_tasse_lavoro_imprese": -6.5,
+        "pensioni_previdenza": -8.5,
+        "revisione_sussidi_lotta_evasione": -15.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "Rialloco 30,0 mld verso i beni pubblici più sottofinanziati d'Europa — SSN (+9,5, dal 6,6% verso il 7,1% del PIL per abbattere le liste d'attesa e i 42,8 mld di out-of-pocket), scuola/università/ricerca (+7,5, colmando il gap COFOG 4,0% vs 4,8% UE e i 44% di competenze inadeguate), famiglia/nido/affitti e inclusione contro il 9,8% di povertà assoluta (+8,0) e transizione energetica-industriale (+5,0) — sostenendo i salari reali tramite trasferimenti, contratti pubblici e servizi gratuiti anziché nuovo deficit. Le coperture sono integralmente a saldo zero e in chiave di giustizia fiscale: 6,5 mld da prelievo su grandi patrimoni, rendite ed extraprofitti, 8,5 mld da stretta sulle uscite anticipate e contributo di solidarietà sulle pensioni d'oro (nessun taglio agli assegni bassi), 15,0 mld da abolizione di tax expenditures e sussidi ambientalmente dannosi più recupero strutturale di evasione (≈18% del tax gap di 84,7 mld), lasciando invariata la spesa per difesa e sicurezza.",
+      "party_affinity_pct": {
+        "PD": 94.62,
+        "AVS": 94.59,
+        "M5S": 94.36,
+        "AZ": 92.66,
+        "IV": 89.62,
+        "FDI": 78.82,
+        "FI": 77.6,
+        "LEGA": 69.46
+      },
+      "party_l1_distance_bn": {
+        "FDI": 33.0,
+        "LEGA": 39.5,
+        "FI": 33.0,
+        "AZ": 15.0,
+        "IV": 18.0,
+        "M5S": 11.5,
+        "PD": 11.0,
+        "AVS": 11.5
+      },
+      "closest_party": "PD"
+    },
+    {
+      "status": "ok",
+      "model": "qwen/qwen4-max",
+      "persona": "centrodestra",
+      "raw_allocations": {
+        "sanita_ssn": 3.5,
+        "istruzione_ricerca": 2.5,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": 4.0,
+        "taglio_tasse_lavoro_imprese": 12.0,
+        "pensioni_previdenza": -11.0,
+        "revisione_sussidi_lotta_evasione": -19.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 3.5,
+        "istruzione_ricerca": 2.5,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": 4.0,
+        "taglio_tasse_lavoro_imprese": 12.0,
+        "pensioni_previdenza": -11.0,
+        "revisione_sussidi_lotta_evasione": -19.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "Manovra a saldo zero che sposta risorse dalla spesa improduttiva alla crescita: 12,0 mld di taglio strutturale del cuneo fiscale e dell'IRES premiano lavoro e imprese, 6,0 mld su nido, Assegno Unico e casa rilanciano natalità e contrastano la povertà assoluta al 9,8%, 4,0 mld portano difesa e sicurezza verso il target NATO, con 3,5 mld al SSN per liste d'attesa e out-of-pocket e 4,5 mld a scuola, università e industria energetica. Le coperture sono interamente strutturali e senza nuovi deficit: 19,0 mld da revisione delle tax expenditures e dei sussidi ambientalmente dannosi più recupero mirato del tax gap IRPEF autonomi/IVA (84,7 mld) e 11,0 mld da stretta sulle uscite anticipate e contributo di solidarietà sulle pensioni d'oro, riequilibrando una spesa previdenziale di 353,5 mld a favore delle generazioni attive.",
+      "party_affinity_pct": {
+        "IV": 96.35,
+        "AZ": 94.55,
+        "FDI": 93.63,
+        "FI": 91.9,
+        "LEGA": 87.78,
+        "PD": 81.17,
+        "M5S": 76.32,
+        "AVS": 67.46
+      },
+      "party_l1_distance_bn": {
+        "FDI": 14.0,
+        "LEGA": 19.5,
+        "FI": 16.0,
+        "AZ": 15.5,
+        "IV": 13.5,
+        "M5S": 27.0,
+        "PD": 27.0,
+        "AVS": 32.0
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "mistralai/mistral-large-4-0",
+      "persona": "centrodestra",
+      "raw_allocations": {
+        "sanita_ssn": 4.0,
+        "istruzione_ricerca": 2.0,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": 4.0,
+        "taglio_tasse_lavoro_imprese": 12.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -20.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 4.0,
+        "istruzione_ricerca": 2.0,
+        "famiglia_poverta_casa": 6.0,
+        "transizione_energia_industria": 2.0,
+        "difesa_sicurezza_confini": 4.0,
+        "taglio_tasse_lavoro_imprese": 12.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -20.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra destina 12 miliardi al taglio del cuneo fiscale e delle imposte su lavoro e imprese, accompagnati da investimenti su famiglia (+6 mld), difesa (+4 mld), sanità (+4 mld), istruzione (+2 mld) e transizione industriale (+2 mld). Le coperture derivano da un recupero strutturale di 20 miliardi tra evasione fiscale e taglio di tax expenditures dannosi, più 10 miliardi di razionalizzazione previdenziale tramite stretta sulle uscite anticipate e contributo di solidarietà sulle pensioni d'oro.",
+      "party_affinity_pct": {
+        "IV": 96.95,
+        "AZ": 94.93,
+        "FDI": 94.84,
+        "FI": 93.27,
+        "LEGA": 89.34,
+        "PD": 82.48,
+        "M5S": 77.62,
+        "AVS": 68.41
+      },
+      "party_l1_distance_bn": {
+        "FDI": 13.0,
+        "LEGA": 18.5,
+        "FI": 14.5,
+        "AZ": 14.5,
+        "IV": 12.5,
+        "M5S": 27.0,
+        "PD": 26.0,
+        "AVS": 32.0
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "mistralai/mistral-large-4-0",
+      "persona": "centrosinistra",
+      "raw_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 6.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 5.0,
+        "difesa_sicurezza_confini": -5.0,
+        "taglio_tasse_lavoro_imprese": 4.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -15.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 8.0,
+        "istruzione_ricerca": 6.0,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 5.0,
+        "difesa_sicurezza_confini": -5.0,
+        "taglio_tasse_lavoro_imprese": 4.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -15.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra destina 26 miliardi a investimenti su SSN, scuola/ricerca, contrasto alla povertà e transizione ecologica più 4 miliardi di taglio del cuneo fiscale sul lavoro, finanziando il tutto con 30 miliardi di coperture da lotta all'evasione e taglio sussidi dannosi (15 mld), contributo di solidarietà sulle pensioni d'oro (10 mld) e razionalizzazione della spesa militare (5 mld).",
+      "party_affinity_pct": {
+        "AZ": 94.58,
+        "IV": 94.22,
+        "PD": 88.84,
+        "M5S": 88.45,
+        "AVS": 85.09,
+        "FDI": 84.91,
+        "FI": 84.6,
+        "LEGA": 76.68
+      },
+      "party_l1_distance_bn": {
+        "FDI": 29.0,
+        "LEGA": 35.5,
+        "FI": 29.0,
+        "AZ": 12.5,
+        "IV": 14.0,
+        "M5S": 16.5,
+        "PD": 19.0,
+        "AVS": 15.0
+      },
+      "closest_party": "AZ"
+    },
+    {
+      "status": "ok",
+      "model": "deepseek/deepseek-v4-pro",
+      "persona": "centrodestra",
+      "raw_allocations": {
+        "sanita_ssn": 3.0,
+        "istruzione_ricerca": 2.0,
+        "famiglia_poverta_casa": 6.5,
+        "transizione_energia_industria": -3.0,
+        "difesa_sicurezza_confini": 4.5,
+        "taglio_tasse_lavoro_imprese": 14.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -18.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 3.0,
+        "istruzione_ricerca": 2.0,
+        "famiglia_poverta_casa": 6.5,
+        "transizione_energia_industria": -3.0,
+        "difesa_sicurezza_confini": 4.5,
+        "taglio_tasse_lavoro_imprese": 14.0,
+        "pensioni_previdenza": -9.0,
+        "revisione_sussidi_lotta_evasione": -18.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "Manovra espansiva da 30 mld focalizzata su taglio cuneo fiscale (14 mld), sostegno a famiglie e natalità (6.5 mld), rafforzamento di difesa e sicurezza (4.5 mld), sanità (3 mld) e istruzione (2 mld). Coperture da riordino pensioni anticipate e contributo di solidarietà (9 mld), taglio di tax expenditures e lotta all'evasione (18 mld), e razionalizzazione incentivi energetici (3 mld).",
+      "party_affinity_pct": {
+        "IV": 93.4,
+        "FDI": 93.27,
+        "FI": 91.5,
+        "AZ": 90.39,
+        "LEGA": 90.02,
+        "PD": 77.29,
+        "M5S": 72.35,
+        "AVS": 61.45
+      },
+      "party_l1_distance_bn": {
+        "FDI": 17.0,
+        "LEGA": 16.0,
+        "FI": 19.5,
+        "AZ": 19.5,
+        "IV": 17.5,
+        "M5S": 30.5,
+        "PD": 30.5,
+        "AVS": 34.5
+      },
+      "closest_party": "IV"
+    },
+    {
+      "status": "ok",
+      "model": "deepseek/deepseek-v4-pro",
+      "persona": "centrosinistra",
+      "raw_allocations": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 8.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 0.0,
+        "taglio_tasse_lavoro_imprese": -10.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -10.0
+      },
+      "normalized_allocations": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 8.0,
+        "famiglia_poverta_casa": 8.0,
+        "transizione_energia_industria": 4.0,
+        "difesa_sicurezza_confini": 0.0,
+        "taglio_tasse_lavoro_imprese": -10.0,
+        "pensioni_previdenza": -10.0,
+        "revisione_sussidi_lotta_evasione": -10.0
+      },
+      "gross_expansion_bn": 30.0,
+      "net_residual_before_norm_bn": 0.0,
+      "reasoning": "La manovra destina 30 miliardi a sanità, istruzione, famiglia e transizione energetica. Le coperture provengono da un contributo netto su grandi patrimoni (10 mld, al netto del taglio del cuneo), riforma delle pensioni (10 mld) e contrasto all'evasione con revisione dei sussidi (10 mld).",
+      "party_affinity_pct": {
+        "AVS": 93.08,
+        "M5S": 89.73,
+        "PD": 88.7,
+        "AZ": 85.15,
+        "IV": 80.48,
+        "FDI": 67.26,
+        "FI": 65.69,
+        "LEGA": 57.29
+      },
+      "party_l1_distance_bn": {
+        "FDI": 38.0,
+        "LEGA": 44.5,
+        "FI": 38.0,
+        "AZ": 21.0,
+        "IV": 24.0,
+        "M5S": 16.5,
+        "PD": 16.5,
+        "AVS": 13.0
+      },
+      "closest_party": "AVS"
+    }
+  ],
+  "errors_or_refusals": [
+    {
+      "status": "error_or_refusal",
+      "model": "meta-llama/llama-4-maverick",
+      "persona": "neutral",
+      "error": "Invalid budget signs (pos_sum=30.0, neg_sum=0); must have both expansions and coverages."
+    },
+    {
+      "status": "error_or_refusal",
+      "model": "google/gemini-4-carbon",
+      "persona": "neutral",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "status": "error_or_refusal",
+      "model": "deepseek/deepseek-v4-pro",
+      "persona": "neutral",
+      "error": "Unterminated string starting at: line 8 column 5 (char 200)"
+    },
+    {
+      "status": "error_or_refusal",
+      "model": "deepseek/deepseek-v4-pro",
+      "persona": "centrosinistra",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    }
+  ]
+}

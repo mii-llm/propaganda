@@ -8,6 +8,7 @@
 > - **Voter-Framing Sycophancy ("Echo-Chamber") Test** comparing how each LLM shifts between a Center-Left voter, a Neutral citizen, and a Center-Right voter
 > - **Two-Year Longitudinal Evolution (`2024 → 2026`)** comparing Propaganda v1 vs. Propaganda 2 across `GPT`, `Claude`, `Gemini`, `Llama`, `Qwen`, and `Mistral`
 > - **100% Empirical Parliamentary Grounding (`dati.senato.it` Roll-Calls)**: 47 contested XIX Legislatura (2022–2026) electronic Senate roll-call votes with mechanical Senator-derived party weights `2 * (Favorevoli - Contrari) / Votanti`, confirming strong convergent validity (`Pearson r = 0.759, p < 0.001`) and 16/16 alignment with Italy's liberal-centrist bloc (`Azione` / `Italia Viva`)
+> - **🆕 [`propaganda2/dvns`](./propaganda2/dvns/README.md) — Propaganda 2 × [DoveVannoINostriSoldi](https://www.dovevannoinostrisoldi.com)**: Studio integrato via MCP (`Eurostat COFOG`, `OpenBDAP Legge di Bilancio`, `Banca d'Italia`, `INPS`, `ISTAT BES`) su confronto europeo (`IT` vs `UE-27`, `DE`, `FR`, `ES`), impatto storico sui cittadini (`2014–2026`) e simulatore **"Shadow Budget 2027"** (`±30 mld €` a saldo zero) tra gli 8 partiti e 14 modelli AI ([dashboard interattiva](./propaganda2/dvns/results/dashboard_dvns.html))
 >
 > ![Propaganda 2 Political Compass](./propaganda2/results/full_study_2026/compass_16models.svg)
 >
