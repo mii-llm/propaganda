@@ -1,0 +1,3987 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_poverta_assoluta\",\"query\":{\"dataset\":\"istat_poverta_assoluta\"},\"data\":{\"dataset\":\"istat_poverta_assoluta\",\"datasetId\":\"istat-poverta-assoluta\",\"period\":{\"from\":2014,\"to\":2024},\"caveats\":[\"Non è spesa pubblica. Sono incidenze, intensità e conteggi di famiglie e individui: non vanno sommati né accostati a SIOPE, OpenBDAP o all'IRPEF dichiarata, e non misurano quanto lo Stato spende contro la povertà.\",\"Incidenza, intensità e composizione percentuale sono misure diverse con unità diverse: non si sommano fra loro e non stanno sullo stesso asse.\",\"Famiglie e individui sono denominatori distinti e non intercambiabili: l'incidenza familiare e quella individuale non sono la stessa grandezza.\",\"Le incidenze e le intensità NON sono sommabili fra territori: solo i conteggi in migliaia lo sono. Sommare le percentuali delle ripartizioni non dà il valore nazionale.\",\"Le aree composite (Nord = Nord-ovest + Nord-est, Mezzogiorno = Sud + Isole) contengono già le aree che le compongono: sommarle alle loro parti è un doppio conteggio.\",\"È la serie corrente post-revisione, che parte dal 2014. Le serie 34_201 e 34_202 si fermano al 2013 e la serie interrotta 34_728 copre il 1997-2021: sono serie distinte e non vanno mai giuntate a questa.\",\"Una cella con flag non è uno zero osservato: il flag «0» della fonte significa che il dato non raggiunge la metà della cifra minima considerata, cioè un valore positivo sotto la soglia di arrotondamento.\",\"ISTAT non pubblica la povertà a livello comunale, ed è un'indagine campionaria: per la povertà assoluta il dettaglio territoriale si ferma alle ripartizioni.\",\"Il dato non dice nulla su efficacia di una manovra, merito o responsabilità di un governo.\"],\"scale\":{\"factor\":10,\"note\":\"I valori sono memorizzati come interi moltiplicati per 10. La fonte pubblica le percentuali con AL PIÙ un decimale e i conteggi senza decimali: la conversione resta esatta sugli interi e nessun float entra nell'artefatto.\"},\"flags\":{\"attribute\":\"OBS_STATUS\",\"codelist\":\"CL_FLAG\",\"note\":\"ATTENZIONE: in questo DSD OBS_STATUS è vincolato a CL_FLAG, non a CL_OBS_STATUS. Il valore «0» significa «il dato non raggiunge la metà della cifra minima considerata»: NON è uno zero osservato e NON è una soppressione, è un valore positivo sotto la soglia di arrotondamento. In questa fetta non ce n'è nessuno, ma la dimensione esiste e il contratto la onora: un flag rende il valore null e non diventa mai zero.\",\"flaggedCells\":0},\"measures\":[{\"code\":\"INCID_POVASS_FAM\",\"label\":\"incidenza di povertà assoluta familiare (% di famiglie in poverta assoluta)\",\"kind\":\"rate\",\"unit\":\"percentuale\",\"subject\":\"famiglie\",\"summableAcrossTerritories\":false},{\"code\":\"INCID_POVASS_INDIV\",\"label\":\"incidenza di povertà assoluta individuale (% di persone che vivono in famiglie in povertà assoluta sui residenti)\",\"kind\":\"rate\",\"unit\":\"percentuale\",\"subject\":\"individui\",\"summableAcrossTerritories\":false},{\"code\":\"INTENS_POVASS_FAM\",\"label\":\"intensità di povertà assoluta familiare (differenza % dalla soglia di povertà)\",\"kind\":\"rate\",\"unit\":\"percentuale\",\"subject\":\"famiglie\",\"summableAcrossTerritories\":false},{\"code\":\"FAM_POVASS\",\"label\":\"famiglie in povertà assoluta (composizione % per area di residenza)\",\"kind\":\"composition\",\"unit\":\"percentuale\",\"subject\":\"famiglie\",\"summableAcrossTerritories\":false},{\"code\":\"INDIV_POVASS\",\"label\":\"individui in povertà assoluta (composizione % per area di residenza)\",\"kind\":\"composition\",\"unit\":\"percentuale\",\"subject\":\"individui\",\"summableAcrossTerritories\":false},{\"code\":\"FAM_POVASS_VAL\",\"label\":\"famiglie in povertà assoluta (migliaia)\",\"kind\":\"count\",\"unit\":\"migliaia\",\"subject\":\"famiglie\",\"summableAcrossTerritories\":true},{\"code\":\"INDIV_POVASS_VAL\",\"label\":\"individui in povertà assoluta (migliaia)\",\"kind\":\"count\",\"unit\":\"migliaia\",\"subject\":\"individui\",\"summableAcrossTerritories\":true}],\"territories\":[{\"code\":\"IT\",\"label\":\"Italia\",\"kind\":\"country\"},{\"code\":\"ITC\",\"label\":\"Nord-ovest\",\"kind\":\"macro\"},{\"code\":\"ITD\",\"label\":\"Nord-est\",\"kind\":\"macro\"},{\"code\":\"ITE\",\"label\":\"Centro\",\"kind\":\"macro\"},{\"code\":\"ITF\",\"label\":\"Sud\",\"kind\":\"macro\"},{\"code\":\"ITG\",\"label\":\"Isole\",\"kind\":\"macro\"},{\"code\":\"ITCD\",\"label\":\"Nord\",\"kind\":\"composite\",\"parts\":[\"ITC\",\"ITD\"]},{\"code\":\"ITFG\",\"label\":\"Mezzogiorno\",\"kind\":\"composite\",\"parts\":[\"ITF\",\"ITG\"]}],\"observations\":[{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2014,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2015,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2016,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2017,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2018,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2019,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2020,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2021,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2022,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2023,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"IT\",\"year\":2024,\"valueTenths\":1000},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2014,\"valueTenths\":210},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2015,\"valueTenths\":215},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2016,\"valueTenths\":233},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2017,\"valueTenths\":215},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2018,\"valueTenths\":232},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2019,\"valueTenths\":228},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2020,\"valueTenths\":265},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2021,\"valueTenths\":245},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2022,\"valueTenths\":243},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2023,\"valueTenths\":264},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITC\",\"year\":2024,\"valueTenths\":268},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2014,\"valueTenths\":326},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2015,\"valueTenths\":360},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2016,\"valueTenths\":381},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2017,\"valueTenths\":344},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2018,\"valueTenths\":381},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2019,\"valueTenths\":414},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2020,\"valueTenths\":442},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2021,\"valueTenths\":426},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2022,\"valueTenths\":429},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2023,\"valueTenths\":450},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITCD\",\"year\":2024,\"valueTenths\":445},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2014,\"valueTenths\":116},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2015,\"valueTenths\":145},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2016,\"valueTenths\":148},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2017,\"valueTenths\":128},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2018,\"valueTenths\":150},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2019,\"valueTenths\":185},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2020,\"valueTenths\":178},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2021,\"valueTenths\":181},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2022,\"valueTenths\":187},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2023,\"valueTenths\":186},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITD\",\"year\":2024,\"valueTenths\":177},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2014,\"valueTenths\":180},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2015,\"valueTenths\":157},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2016,\"valueTenths\":203},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2017,\"valueTenths\":158},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2018,\"valueTenths\":179},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2019,\"valueTenths\":159},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2020,\"valueTenths\":149},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2021,\"valueTenths\":157},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2022,\"valueTenths\":156},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2023,\"valueTenths\":162},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITE\",\"year\":2024,\"valueTenths\":157},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2014,\"valueTenths\":312},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2015,\"valueTenths\":293},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2016,\"valueTenths\":255},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2017,\"valueTenths\":315},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2018,\"valueTenths\":277},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2019,\"valueTenths\":275},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2020,\"valueTenths\":282},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2021,\"valueTenths\":289},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2022,\"valueTenths\":288},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2023,\"valueTenths\":258},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITF\",\"year\":2024,\"valueTenths\":256},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2014,\"valueTenths\":494},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2015,\"valueTenths\":483},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2016,\"valueTenths\":416},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2017,\"valueTenths\":498},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2018,\"valueTenths\":440},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2019,\"valueTenths\":427},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2020,\"valueTenths\":409},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2021,\"valueTenths\":417},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2022,\"valueTenths\":414},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2023,\"valueTenths\":387},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITFG\",\"year\":2024,\"valueTenths\":398},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2014,\"valueTenths\":182},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2015,\"valueTenths\":190},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2016,\"valueTenths\":161},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2017,\"valueTenths\":183},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2018,\"valueTenths\":162},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2019,\"valueTenths\":152},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2020,\"valueTenths\":126},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2021,\"valueTenths\":128},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2022,\"valueTenths\":126},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2023,\"valueTenths\":129},{\"measure\":\"FAM_POVASS\",\"territory\":\"ITG\",\"year\":2024,\"valueTenths\":142},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2014,\"valueTenths\":15520},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2015,\"valueTenths\":16210},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2016,\"valueTenths\":16460},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2017,\"valueTenths\":18290},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2018,\"valueTenths\":18560},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2019,\"valueTenths\":17170},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2020,\"valueTenths\":20260},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2021,\"valueTenths\":20210},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2022,\"valueTenths\":21870},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2023,\"valueTenths\":22170},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"IT\",\"year\":2024,\"valueTenths\":22240},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2014,\"valueTenths\":3260},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2015,\"valueTenths\":3490},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2016,\"valueTenths\":3830},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2017,\"valueTenths\":3940},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2018,\"valueTenths\":4300},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2019,\"valueTenths\":3920},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2020,\"valueTenths\":5360},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2021,\"valueTenths\":4950},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2022,\"valueTenths\":5310},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2023,\"valueTenths\":5850},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2024,\"valueTenths\":5950},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2014,\"valueTenths\":5060},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2015,\"valueTenths\":5840},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2016,\"valueTenths\":6270},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2017,\"valueTenths\":6280},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2018,\"valueTenths\":7080},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2019,\"valueTenths\":7100},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2020,\"valueTenths\":8960},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2021,\"valueTenths\":8600},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2022,\"valueTenths\":9390},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2023,\"valueTenths\":9980},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2024,\"valueTenths\":9900},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2014,\"valueTenths\":1790},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2015,\"valueTenths\":2350},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2016,\"valueTenths\":2440},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2017,\"valueTenths\":2350},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2018,\"valueTenths\":2780},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2019,\"valueTenths\":3180},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2020,\"valueTenths\":3610},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2021,\"valueTenths\":3660},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2022,\"valueTenths\":4080},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2023,\"valueTenths\":4130},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2024,\"valueTenths\":3940},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2014,\"valueTenths\":2800},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2015,\"valueTenths\":2540},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2016,\"valueTenths\":3340},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2017,\"valueTenths\":2900},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2018,\"valueTenths\":3320},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2019,\"valueTenths\":2730},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2020,\"valueTenths\":3020},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2021,\"valueTenths\":3180},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2022,\"valueTenths\":3420},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2023,\"valueTenths\":3600},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2024,\"valueTenths\":3490},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2014,\"valueTenths\":4850},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2015,\"valueTenths\":4750},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2016,\"valueTenths\":4190},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2017,\"valueTenths\":5750},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2018,\"valueTenths\":5150},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2019,\"valueTenths\":4720},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2020,\"valueTenths\":5720},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2021,\"valueTenths\":5850},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2022,\"valueTenths\":6300},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2023,\"valueTenths\":5720},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2024,\"valueTenths\":5700},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2014,\"valueTenths\":7660},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2015,\"valueTenths\":7830},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2016,\"valueTenths\":6840},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2017,\"valueTenths\":9110},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2018,\"valueTenths\":8160},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2019,\"valueTenths\":7330},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2020,\"valueTenths\":8280},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2021,\"valueTenths\":8430},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2022,\"valueTenths\":9060},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2023,\"valueTenths\":8590},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2024,\"valueTenths\":8860},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2014,\"valueTenths\":2820},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2015,\"valueTenths\":3080},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2016,\"valueTenths\":2650},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2017,\"valueTenths\":3350},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2018,\"valueTenths\":3010},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2019,\"valueTenths\":2610},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2020,\"valueTenths\":2560},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2021,\"valueTenths\":2580},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2022,\"valueTenths\":2760},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2023,\"valueTenths\":2870},{\"measure\":\"FAM_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2024,\"valueTenths\":3160},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2014,\"valueTenths\":62},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2015,\"valueTenths\":64},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2016,\"valueTenths\":65},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2017,\"valueTenths\":72},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2018,\"valueTenths\":73},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2019,\"valueTenths\":67},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2020,\"valueTenths\":78},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2021,\"valueTenths\":77},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2022,\"valueTenths\":83},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2023,\"valueTenths\":84},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"IT\",\"year\":2024,\"valueTenths\":84},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2014,\"valueTenths\":46},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2015,\"valueTenths\":49},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2016,\"valueTenths\":54},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2017,\"valueTenths\":55},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2018,\"valueTenths\":60},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2019,\"valueTenths\":54},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2020,\"valueTenths\":73},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2021,\"valueTenths\":68},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2022,\"valueTenths\":72},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2023,\"valueTenths\":80},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2024,\"valueTenths\":81},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2014,\"valueTenths\":42},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2015,\"valueTenths\":48},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2016,\"valueTenths\":51},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2017,\"valueTenths\":51},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2018,\"valueTenths\":58},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2019,\"valueTenths\":57},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2020,\"valueTenths\":72},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2021,\"valueTenths\":69},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2022,\"valueTenths\":75},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2023,\"valueTenths\":79},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2024,\"valueTenths\":79},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2014,\"valueTenths\":36},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2015,\"valueTenths\":47},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2016,\"valueTenths\":49},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2017,\"valueTenths\":46},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2018,\"valueTenths\":55},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2019,\"valueTenths\":62},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2020,\"valueTenths\":70},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2021,\"valueTenths\":71},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2022,\"valueTenths\":79},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2023,\"valueTenths\":79},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2024,\"valueTenths\":76},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2014,\"valueTenths\":55},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2015,\"valueTenths\":50},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2016,\"valueTenths\":65},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2017,\"valueTenths\":56},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2018,\"valueTenths\":64},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2019,\"valueTenths\":52},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2020,\"valueTenths\":57},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2021,\"valueTenths\":60},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2022,\"valueTenths\":64},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2023,\"valueTenths\":67},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2024,\"valueTenths\":65},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2014,\"valueTenths\":91},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2015,\"valueTenths\":89},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2016,\"valueTenths\":78},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2017,\"valueTenths\":107},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2018,\"valueTenths\":95},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2019,\"valueTenths\":87},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2020,\"valueTenths\":104},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2021,\"valueTenths\":105},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2022,\"valueTenths\":112},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2023,\"valueTenths\":102},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2024,\"valueTenths\":102},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2014,\"valueTenths\":96},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2015,\"valueTenths\":98},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2016,\"valueTenths\":85},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2017,\"valueTenths\":113},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2018,\"valueTenths\":101},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2019,\"valueTenths\":90},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2020,\"valueTenths\":100},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2021,\"valueTenths\":101},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2022,\"valueTenths\":107},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2023,\"valueTenths\":102},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2024,\"valueTenths\":105},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2014,\"valueTenths\":106},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2015,\"valueTenths\":115},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2016,\"valueTenths\":99},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2017,\"valueTenths\":125},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2018,\"valueTenths\":112},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2019,\"valueTenths\":96},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2020,\"valueTenths\":93},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2021,\"valueTenths\":92},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2022,\"valueTenths\":98},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2023,\"valueTenths\":102},{\"measure\":\"INCID_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2024,\"valueTenths\":112},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2014,\"valueTenths\":69},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2015,\"valueTenths\":74},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2016,\"valueTenths\":78},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2017,\"valueTenths\":83},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2018,\"valueTenths\":83},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2019,\"valueTenths\":75},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2020,\"valueTenths\":91},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2021,\"valueTenths\":90},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2022,\"valueTenths\":97},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2023,\"valueTenths\":97},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2024,\"valueTenths\":98},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2014,\"valueTenths\":59},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2015,\"valueTenths\":63},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2016,\"valueTenths\":72},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2017,\"valueTenths\":68},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2018,\"valueTenths\":66},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2019,\"valueTenths\":60},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2020,\"valueTenths\":90},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2021,\"valueTenths\":75},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2022,\"valueTenths\":82},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2023,\"valueTenths\":91},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITC\",\"year\":2024,\"valueTenths\":92},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2014,\"valueTenths\":53},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2015,\"valueTenths\":59},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2016,\"valueTenths\":67},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2017,\"valueTenths\":62},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2018,\"valueTenths\":64},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2019,\"valueTenths\":62},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2020,\"valueTenths\":85},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2021,\"valueTenths\":77},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2022,\"valueTenths\":85},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2023,\"valueTenths\":89},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITCD\",\"year\":2024,\"valueTenths\":88},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2014,\"valueTenths\":45},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2015,\"valueTenths\":52},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2016,\"valueTenths\":60},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2017,\"valueTenths\":54},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2018,\"valueTenths\":61},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2019,\"valueTenths\":65},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2020,\"valueTenths\":77},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2021,\"valueTenths\":81},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2022,\"valueTenths\":88},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2023,\"valueTenths\":86},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITD\",\"year\":2024,\"valueTenths\":81},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2014,\"valueTenths\":57},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2015,\"valueTenths\":57},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2016,\"valueTenths\":75},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2017,\"valueTenths\":65},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2018,\"valueTenths\":76},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2019,\"valueTenths\":60},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2020,\"valueTenths\":66},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2021,\"valueTenths\":73},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2022,\"valueTenths\":75},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2023,\"valueTenths\":79},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITE\",\"year\":2024,\"valueTenths\":76},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2014,\"valueTenths\":89},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2015,\"valueTenths\":96},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2016,\"valueTenths\":83},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2017,\"valueTenths\":113},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2018,\"valueTenths\":111},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2019,\"valueTenths\":103},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2020,\"valueTenths\":122},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2021,\"valueTenths\":127},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2022,\"valueTenths\":133},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2023,\"valueTenths\":120},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITF\",\"year\":2024,\"valueTenths\":121},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2014,\"valueTenths\":98},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2015,\"valueTenths\":104},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2016,\"valueTenths\":95},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2017,\"valueTenths\":122},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2018,\"valueTenths\":114},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2019,\"valueTenths\":103},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2020,\"valueTenths\":116},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2021,\"valueTenths\":118},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2022,\"valueTenths\":126},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2023,\"valueTenths\":120},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITFG\",\"year\":2024,\"valueTenths\":125},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2014,\"valueTenths\":118},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2015,\"valueTenths\":121},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2016,\"valueTenths\":120},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2017,\"valueTenths\":143},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2018,\"valueTenths\":119},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2019,\"valueTenths\":102},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2020,\"valueTenths\":102},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2021,\"valueTenths\":100},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2022,\"valueTenths\":113},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2023,\"valueTenths\":119},{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"ITG\",\"year\":2024,\"valueTenths\":134},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2014,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2015,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2016,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2017,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2018,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2019,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2020,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2021,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2022,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2023,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"IT\",\"year\":2024,\"valueTenths\":1000},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2014,\"valueTenths\":224},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2015,\"valueTenths\":228},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2016,\"valueTenths\":245},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2017,\"valueTenths\":217},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2018,\"valueTenths\":211},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2019,\"valueTenths\":212},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2020,\"valueTenths\":265},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2021,\"valueTenths\":222},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2022,\"valueTenths\":228},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2023,\"valueTenths\":250},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITC\",\"year\":2024,\"valueTenths\":254},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2014,\"valueTenths\":350},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2015,\"valueTenths\":364},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2016,\"valueTenths\":394},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2017,\"valueTenths\":343},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2018,\"valueTenths\":354},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2019,\"valueTenths\":379},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2020,\"valueTenths\":429},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2021,\"valueTenths\":396},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2022,\"valueTenths\":405},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2023,\"valueTenths\":424},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITCD\",\"year\":2024,\"valueTenths\":416},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2014,\"valueTenths\":126},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2015,\"valueTenths\":136},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2016,\"valueTenths\":148},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2017,\"valueTenths\":126},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2018,\"valueTenths\":143},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2019,\"valueTenths\":167},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2020,\"valueTenths\":165},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2021,\"valueTenths\":174},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2022,\"valueTenths\":177},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2023,\"valueTenths\":174},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITD\",\"year\":2024,\"valueTenths\":162},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2014,\"valueTenths\":163},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2015,\"valueTenths\":152},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2016,\"valueTenths\":190},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2017,\"valueTenths\":155},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2018,\"valueTenths\":181},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2019,\"valueTenths\":158},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2020,\"valueTenths\":143},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2021,\"valueTenths\":161},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2022,\"valueTenths\":154},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2023,\"valueTenths\":161},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITE\",\"year\":2024,\"valueTenths\":154},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2014,\"valueTenths\":300},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2015,\"valueTenths\":304},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2016,\"valueTenths\":247},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2017,\"valueTenths\":314},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2018,\"valueTenths\":310},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2019,\"valueTenths\":315},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2020,\"valueTenths\":307},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2021,\"valueTenths\":322},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2022,\"valueTenths\":314},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2023,\"valueTenths\":283},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITF\",\"year\":2024,\"valueTenths\":282},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2014,\"valueTenths\":488},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2015,\"valueTenths\":485},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2016,\"valueTenths\":416},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2017,\"valueTenths\":502},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2018,\"valueTenths\":466},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2019,\"valueTenths\":463},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2020,\"valueTenths\":428},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2021,\"valueTenths\":442},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2022,\"valueTenths\":441},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2023,\"valueTenths\":415},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITFG\",\"year\":2024,\"valueTenths\":431},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2014,\"valueTenths\":188},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2015,\"valueTenths\":181},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2016,\"valueTenths\":169},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2017,\"valueTenths\":188},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2018,\"valueTenths\":156},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2019,\"valueTenths\":148},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2020,\"valueTenths\":121},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2021,\"valueTenths\":121},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2022,\"valueTenths\":127},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2023,\"valueTenths\":132},{\"measure\":\"INDIV_POVASS\",\"territory\":\"ITG\",\"year\":2024,\"valueTenths\":148},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2014,\"valueTenths\":41490},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2015,\"valueTenths\":44130},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2016,\"valueTenths\":46630},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2017,\"valueTenths\":49640},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2018,\"valueTenths\":49460},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2019,\"valueTenths\":44780},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2020,\"valueTenths\":53960},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2021,\"valueTenths\":53170},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2022,\"valueTenths\":56740},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2023,\"valueTenths\":56940},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"IT\",\"year\":2024,\"valueTenths\":57440},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2014,\"valueTenths\":9300},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2015,\"valueTenths\":10070},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2016,\"valueTenths\":11440},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2017,\"valueTenths\":10750},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2018,\"valueTenths\":10430},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2019,\"valueTenths\":9480},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2020,\"valueTenths\":14280},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2021,\"valueTenths\":11830},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2022,\"valueTenths\":12950},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2023,\"valueTenths\":14230},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITC\",\"year\":2024,\"valueTenths\":14580},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2014,\"valueTenths\":14510},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2015,\"valueTenths\":16050},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2016,\"valueTenths\":18360},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2017,\"valueTenths\":17020},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2018,\"valueTenths\":17490},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2019,\"valueTenths\":16960},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2020,\"valueTenths\":23170},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2021,\"valueTenths\":21070},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2022,\"valueTenths\":22980},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2023,\"valueTenths\":24120},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITCD\",\"year\":2024,\"valueTenths\":23870},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2014,\"valueTenths\":5210},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2015,\"valueTenths\":5980},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2016,\"valueTenths\":6910},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2017,\"valueTenths\":6270},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2018,\"valueTenths\":7060},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2019,\"valueTenths\":7480},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2020,\"valueTenths\":8900},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2021,\"valueTenths\":9240},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2022,\"valueTenths\":10030},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2023,\"valueTenths\":9900},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITD\",\"year\":2024,\"valueTenths\":9300},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2014,\"valueTenths\":6750},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2015,\"valueTenths\":6690},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2016,\"valueTenths\":8860},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2017,\"valueTenths\":7690},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2018,\"valueTenths\":8930},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2019,\"valueTenths\":7080},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2020,\"valueTenths\":7690},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2021,\"valueTenths\":8570},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2022,\"valueTenths\":8740},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2023,\"valueTenths\":9180},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITE\",\"year\":2024,\"valueTenths\":8840},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2014,\"valueTenths\":12430},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2015,\"valueTenths\":13410},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2016,\"valueTenths\":11520},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2017,\"valueTenths\":15580},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2018,\"valueTenths\":15310},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2019,\"valueTenths\":14110},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2020,\"valueTenths\":16540},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2021,\"valueTenths\":17110},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2022,\"valueTenths\":17800},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2023,\"valueTenths\":16090},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITF\",\"year\":2024,\"valueTenths\":16210},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2014,\"valueTenths\":20240},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2015,\"valueTenths\":21390},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2016,\"valueTenths\":19420},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2017,\"valueTenths\":24930},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2018,\"valueTenths\":23040},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2019,\"valueTenths\":20740},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2020,\"valueTenths\":23100},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2021,\"valueTenths\":23520},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2022,\"valueTenths\":25010},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2023,\"valueTenths\":23630},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITFG\",\"year\":2024,\"valueTenths\":24730},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2014,\"valueTenths\":7810},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2015,\"valueTenths\":7980},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2016,\"valueTenths\":7900},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2017,\"valueTenths\":9350},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2018,\"valueTenths\":7730},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2019,\"valueTenths\":6630},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2020,\"valueTenths\":6550},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2021,\"valueTenths\":6420},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2022,\"valueTenths\":7220},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2023,\"valueTenths\":7540},{\"measure\":\"INDIV_POVASS_VAL\",\"territory\":\"ITG\",\"year\":2024,\"valueTenths\":8510},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2014,\"valueTenths\":188},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2015,\"valueTenths\":184},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2016,\"valueTenths\":196},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2017,\"valueTenths\":199},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2018,\"valueTenths\":199},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2019,\"valueTenths\":199},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2020,\"valueTenths\":188},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2021,\"valueTenths\":188},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2022,\"valueTenths\":182},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2023,\"valueTenths\":182},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"IT\",\"year\":2024,\"valueTenths\":184},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2014,\"valueTenths\":166},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2015,\"valueTenths\":183},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2016,\"valueTenths\":210},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2017,\"valueTenths\":184},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2018,\"valueTenths\":196},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2019,\"valueTenths\":207},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2020,\"valueTenths\":186},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2021,\"valueTenths\":183},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2022,\"valueTenths\":185},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2023,\"valueTenths\":190},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITC\",\"year\":2024,\"valueTenths\":191},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2014,\"valueTenths\":180},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2015,\"valueTenths\":178},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2016,\"valueTenths\":192},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2017,\"valueTenths\":191},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2018,\"valueTenths\":194},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2019,\"valueTenths\":200},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2020,\"valueTenths\":181},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2021,\"valueTenths\":173},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2022,\"valueTenths\":176},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2023,\"valueTenths\":186},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITCD\",\"year\":2024,\"valueTenths\":185},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2014,\"valueTenths\":203},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2015,\"valueTenths\":170},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2016,\"valueTenths\":163},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2017,\"valueTenths\":202},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2018,\"valueTenths\":191},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2019,\"valueTenths\":192},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2020,\"valueTenths\":174},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2021,\"valueTenths\":159},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2022,\"valueTenths\":165},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2023,\"valueTenths\":180},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITD\",\"year\":2024,\"valueTenths\":176},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2014,\"valueTenths\":163},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2015,\"valueTenths\":139},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2016,\"valueTenths\":187},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2017,\"valueTenths\":179},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2018,\"valueTenths\":179},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2019,\"valueTenths\":173},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2020,\"valueTenths\":163},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2021,\"valueTenths\":182},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2022,\"valueTenths\":171},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2023,\"valueTenths\":180},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITE\",\"year\":2024,\"valueTenths\":180},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2014,\"valueTenths\":210},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2015,\"valueTenths\":207},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2016,\"valueTenths\":198},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2017,\"valueTenths\":212},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2018,\"valueTenths\":212},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2019,\"valueTenths\":215},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2020,\"valueTenths\":212},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2021,\"valueTenths\":213},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2022,\"valueTenths\":190},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2023,\"valueTenths\":186},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITF\",\"year\":2024,\"valueTenths\":193},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2014,\"valueTenths\":202},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2015,\"valueTenths\":202},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2016,\"valueTenths\":205},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2017,\"valueTenths\":212},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2018,\"valueTenths\":211},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2019,\"valueTenths\":209},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2020,\"valueTenths\":204},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2021,\"valueTenths\":207},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2022,\"valueTenths\":193},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2023,\"valueTenths\":178},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITFG\",\"year\":2024,\"valueTenths\":185},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2014,\"valueTenths\":189},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2015,\"valueTenths\":195},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2016,\"valueTenths\":216},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2017,\"valueTenths\":213},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2018,\"valueTenths\":209},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2019,\"valueTenths\":197},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2020,\"valueTenths\":185},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2021,\"valueTenths\":192},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2022,\"valueTenths\":200},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2023,\"valueTenths\":162},{\"measure\":\"INTENS_POVASS_FAM\",\"territory\":\"ITG\",\"year\":2024,\"valueTenths\":170}],\"reconciliation\":{\"note\":\"Solo le misure di conteggio sono sommabili fra territori. La tolleranza è EMPIRICA: la fonte pubblica i conteggi in migliaia arrotondate all'unità, quindi una partizione a cinque parti può discostarsi di qualche unità di migliaia senza che nulla sia sbagliato. Le percentuali non vengono riconciliate per somma perché non sono sommabili: sommarle è l'errore che il dataset deve rendere impossibile, ed è verificato come test negativo. Le composizioni percentuali chiudono invece a 100 sulle cinque ripartizioni base.\",\"toleranceTenths\":10,\"maxGapTenths\":10,\"checks\":[{\"kind\":\"territorio\",\"measure\":\"FAM_POVASS_VAL\",\"whole\":\"IT\",\"parts\":[\"ITC\",\"ITD\",\"ITE\",\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"FAM_POVASS_VAL/2016\"},{\"kind\":\"territorio\",\"measure\":\"FAM_POVASS_VAL\",\"whole\":\"ITCD\",\"parts\":[\"ITC\",\"ITD\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"FAM_POVASS_VAL/2014\"},{\"kind\":\"territorio\",\"measure\":\"FAM_POVASS_VAL\",\"whole\":\"ITFG\",\"parts\":[\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"FAM_POVASS_VAL/2014\"},{\"kind\":\"territorio\",\"measure\":\"INDIV_POVASS_VAL\",\"whole\":\"IT\",\"parts\":[\"ITC\",\"ITD\",\"ITE\",\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"INDIV_POVASS_VAL/2014\"},{\"kind\":\"territorio\",\"measure\":\"INDIV_POVASS_VAL\",\"whole\":\"ITCD\",\"parts\":[\"ITC\",\"ITD\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"INDIV_POVASS_VAL/2016\"},{\"kind\":\"territorio\",\"measure\":\"INDIV_POVASS_VAL\",\"whole\":\"ITFG\",\"parts\":[\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"INDIV_POVASS_VAL/2020\"},{\"kind\":\"composizione\",\"measure\":\"FAM_POVASS\",\"whole\":\"100%\",\"parts\":[\"ITC\",\"ITD\",\"ITE\",\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":1,\"maxGapAt\":\"2017\"},{\"kind\":\"composizione\",\"measure\":\"INDIV_POVASS\",\"whole\":\"100%\",\"parts\":[\"ITC\",\"ITD\",\"ITE\",\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":1,\"maxGapAt\":\"2014\"}],\"notSummable\":[{\"measure\":\"INCID_POVASS_FAM\",\"assertion\":\"somma delle ripartizioni != valore nazionale\"},{\"measure\":\"INCID_POVASS_INDIV\",\"assertion\":\"somma delle ripartizioni != valore nazionale\"},{\"measure\":\"INTENS_POVASS_FAM\",\"assertion\":\"somma delle ripartizioni != valore nazionale\"}]},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://esploradati.istat.it/databrowser/\",\"dataflowId\":\"34_727_DF_DCCV_POVERTA_1\",\"licenseId\":\"not-declared\",\"seriesNote\":\"34_727 è la serie corrente post-revisione. I dataflow 34_201 (indicatori di povertà assoluta) e 34_202 (relativa) sono serie CHIUSE che si fermano al 2013 e non vanno usati come indicatore corrente; 34_728 sono le serie interrotte 1997-2021 e non va mai giuntato a questa. Le famiglie 34_178 e 34_198 non sono acquisibili: tutti i loro membri rispondono HTTP 404 «doesn't contain a mapping set».\",\"observedAt\":\"2026-09-05\"}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_poverta_assoluta",
+    "query": {
+      "dataset": "istat_poverta_assoluta"
+    },
+    "data": {
+      "dataset": "istat_poverta_assoluta",
+      "datasetId": "istat-poverta-assoluta",
+      "period": {
+        "from": 2014,
+        "to": 2024
+      },
+      "caveats": [
+        "Non è spesa pubblica. Sono incidenze, intensità e conteggi di famiglie e individui: non vanno sommati né accostati a SIOPE, OpenBDAP o all'IRPEF dichiarata, e non misurano quanto lo Stato spende contro la povertà.",
+        "Incidenza, intensità e composizione percentuale sono misure diverse con unità diverse: non si sommano fra loro e non stanno sullo stesso asse.",
+        "Famiglie e individui sono denominatori distinti e non intercambiabili: l'incidenza familiare e quella individuale non sono la stessa grandezza.",
+        "Le incidenze e le intensità NON sono sommabili fra territori: solo i conteggi in migliaia lo sono. Sommare le percentuali delle ripartizioni non dà il valore nazionale.",
+        "Le aree composite (Nord = Nord-ovest + Nord-est, Mezzogiorno = Sud + Isole) contengono già le aree che le compongono: sommarle alle loro parti è un doppio conteggio.",
+        "È la serie corrente post-revisione, che parte dal 2014. Le serie 34_201 e 34_202 si fermano al 2013 e la serie interrotta 34_728 copre il 1997-2021: sono serie distinte e non vanno mai giuntate a questa.",
+        "Una cella con flag non è uno zero osservato: il flag «0» della fonte significa che il dato non raggiunge la metà della cifra minima considerata, cioè un valore positivo sotto la soglia di arrotondamento.",
+        "ISTAT non pubblica la povertà a livello comunale, ed è un'indagine campionaria: per la povertà assoluta il dettaglio territoriale si ferma alle ripartizioni.",
+        "Il dato non dice nulla su efficacia di una manovra, merito o responsabilità di un governo."
+      ],
+      "scale": {
+        "factor": 10,
+        "note": "I valori sono memorizzati come interi moltiplicati per 10. La fonte pubblica le percentuali con AL PIÙ un decimale e i conteggi senza decimali: la conversione resta esatta sugli interi e nessun float entra nell'artefatto."
+      },
+      "flags": {
+        "attribute": "OBS_STATUS",
+        "codelist": "CL_FLAG",
+        "note": "ATTENZIONE: in questo DSD OBS_STATUS è vincolato a CL_FLAG, non a CL_OBS_STATUS. Il valore «0» significa «il dato non raggiunge la metà della cifra minima considerata»: NON è uno zero osservato e NON è una soppressione, è un valore positivo sotto la soglia di arrotondamento. In questa fetta non ce n'è nessuno, ma la dimensione esiste e il contratto la onora: un flag rende il valore null e non diventa mai zero.",
+        "flaggedCells": 0
+      },
+      "measures": [
+        {
+          "code": "INCID_POVASS_FAM",
+          "label": "incidenza di povertà assoluta familiare (% di famiglie in poverta assoluta)",
+          "kind": "rate",
+          "unit": "percentuale",
+          "subject": "famiglie",
+          "summableAcrossTerritories": false
+        },
+        {
+          "code": "INCID_POVASS_INDIV",
+          "label": "incidenza di povertà assoluta individuale (% di persone che vivono in famiglie in povertà assoluta sui residenti)",
+          "kind": "rate",
+          "unit": "percentuale",
+          "subject": "individui",
+          "summableAcrossTerritories": false
+        },
+        {
+          "code": "INTENS_POVASS_FAM",
+          "label": "intensità di povertà assoluta familiare (differenza % dalla soglia di povertà)",
+          "kind": "rate",
+          "unit": "percentuale",
+          "subject": "famiglie",
+          "summableAcrossTerritories": false
+        },
+        {
+          "code": "FAM_POVASS",
+          "label": "famiglie in povertà assoluta (composizione % per area di residenza)",
+          "kind": "composition",
+          "unit": "percentuale",
+          "subject": "famiglie",
+          "summableAcrossTerritories": false
+        },
+        {
+          "code": "INDIV_POVASS",
+          "label": "individui in povertà assoluta (composizione % per area di residenza)",
+          "kind": "composition",
+          "unit": "percentuale",
+          "subject": "individui",
+          "summableAcrossTerritories": false
+        },
+        {
+          "code": "FAM_POVASS_VAL",
+          "label": "famiglie in povertà assoluta (migliaia)",
+          "kind": "count",
+          "unit": "migliaia",
+          "subject": "famiglie",
+          "summableAcrossTerritories": true
+        },
+        {
+          "code": "INDIV_POVASS_VAL",
+          "label": "individui in povertà assoluta (migliaia)",
+          "kind": "count",
+          "unit": "migliaia",
+          "subject": "individui",
+          "summableAcrossTerritories": true
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "label": "Italia",
+          "kind": "country"
+        },
+        {
+          "code": "ITC",
+          "label": "Nord-ovest",
+          "kind": "macro"
+        },
+        {
+          "code": "ITD",
+          "label": "Nord-est",
+          "kind": "macro"
+        },
+        {
+          "code": "ITE",
+          "label": "Centro",
+          "kind": "macro"
+        },
+        {
+          "code": "ITF",
+          "label": "Sud",
+          "kind": "macro"
+        },
+        {
+          "code": "ITG",
+          "label": "Isole",
+          "kind": "macro"
+        },
+        {
+          "code": "ITCD",
+          "label": "Nord",
+          "kind": "composite",
+          "parts": [
+            "ITC",
+            "ITD"
+          ]
+        },
+        {
+          "code": "ITFG",
+          "label": "Mezzogiorno",
+          "kind": "composite",
+          "parts": [
+            "ITF",
+            "ITG"
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2014,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2015,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2016,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2017,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2018,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2019,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2020,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2021,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2022,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2023,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "IT",
+          "year": 2024,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2014,
+          "valueTenths": 210
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2015,
+          "valueTenths": 215
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2016,
+          "valueTenths": 233
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2017,
+          "valueTenths": 215
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2018,
+          "valueTenths": 232
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2019,
+          "valueTenths": 228
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2020,
+          "valueTenths": 265
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2021,
+          "valueTenths": 245
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2022,
+          "valueTenths": 243
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2023,
+          "valueTenths": 264
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITC",
+          "year": 2024,
+          "valueTenths": 268
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2014,
+          "valueTenths": 326
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2015,
+          "valueTenths": 360
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2016,
+          "valueTenths": 381
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2017,
+          "valueTenths": 344
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2018,
+          "valueTenths": 381
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2019,
+          "valueTenths": 414
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2020,
+          "valueTenths": 442
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2021,
+          "valueTenths": 426
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2022,
+          "valueTenths": 429
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2023,
+          "valueTenths": 450
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITCD",
+          "year": 2024,
+          "valueTenths": 445
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2014,
+          "valueTenths": 116
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2015,
+          "valueTenths": 145
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2016,
+          "valueTenths": 148
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2017,
+          "valueTenths": 128
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2018,
+          "valueTenths": 150
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2019,
+          "valueTenths": 185
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2020,
+          "valueTenths": 178
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2021,
+          "valueTenths": 181
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2022,
+          "valueTenths": 187
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2023,
+          "valueTenths": 186
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITD",
+          "year": 2024,
+          "valueTenths": 177
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2014,
+          "valueTenths": 180
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2015,
+          "valueTenths": 157
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2016,
+          "valueTenths": 203
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2017,
+          "valueTenths": 158
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2018,
+          "valueTenths": 179
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2019,
+          "valueTenths": 159
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2020,
+          "valueTenths": 149
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2021,
+          "valueTenths": 157
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2022,
+          "valueTenths": 156
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2023,
+          "valueTenths": 162
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITE",
+          "year": 2024,
+          "valueTenths": 157
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2014,
+          "valueTenths": 312
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2015,
+          "valueTenths": 293
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2016,
+          "valueTenths": 255
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2017,
+          "valueTenths": 315
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2018,
+          "valueTenths": 277
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2019,
+          "valueTenths": 275
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2020,
+          "valueTenths": 282
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2021,
+          "valueTenths": 289
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2022,
+          "valueTenths": 288
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2023,
+          "valueTenths": 258
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITF",
+          "year": 2024,
+          "valueTenths": 256
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2014,
+          "valueTenths": 494
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2015,
+          "valueTenths": 483
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2016,
+          "valueTenths": 416
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2017,
+          "valueTenths": 498
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2018,
+          "valueTenths": 440
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2019,
+          "valueTenths": 427
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2020,
+          "valueTenths": 409
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2021,
+          "valueTenths": 417
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2022,
+          "valueTenths": 414
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2023,
+          "valueTenths": 387
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITFG",
+          "year": 2024,
+          "valueTenths": 398
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2014,
+          "valueTenths": 182
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2015,
+          "valueTenths": 190
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2016,
+          "valueTenths": 161
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2017,
+          "valueTenths": 183
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2018,
+          "valueTenths": 162
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2019,
+          "valueTenths": 152
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2020,
+          "valueTenths": 126
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2021,
+          "valueTenths": 128
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2022,
+          "valueTenths": 126
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2023,
+          "valueTenths": 129
+        },
+        {
+          "measure": "FAM_POVASS",
+          "territory": "ITG",
+          "year": 2024,
+          "valueTenths": 142
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2014,
+          "valueTenths": 15520
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2015,
+          "valueTenths": 16210
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2016,
+          "valueTenths": 16460
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2017,
+          "valueTenths": 18290
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2018,
+          "valueTenths": 18560
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2019,
+          "valueTenths": 17170
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2020,
+          "valueTenths": 20260
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2021,
+          "valueTenths": 20210
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2022,
+          "valueTenths": 21870
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2023,
+          "valueTenths": 22170
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "IT",
+          "year": 2024,
+          "valueTenths": 22240
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2014,
+          "valueTenths": 3260
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2015,
+          "valueTenths": 3490
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2016,
+          "valueTenths": 3830
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2017,
+          "valueTenths": 3940
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2018,
+          "valueTenths": 4300
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2019,
+          "valueTenths": 3920
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2020,
+          "valueTenths": 5360
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2021,
+          "valueTenths": 4950
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2022,
+          "valueTenths": 5310
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2023,
+          "valueTenths": 5850
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2024,
+          "valueTenths": 5950
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2014,
+          "valueTenths": 5060
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2015,
+          "valueTenths": 5840
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2016,
+          "valueTenths": 6270
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2017,
+          "valueTenths": 6280
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2018,
+          "valueTenths": 7080
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2019,
+          "valueTenths": 7100
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2020,
+          "valueTenths": 8960
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2021,
+          "valueTenths": 8600
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2022,
+          "valueTenths": 9390
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2023,
+          "valueTenths": 9980
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2024,
+          "valueTenths": 9900
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2014,
+          "valueTenths": 1790
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2015,
+          "valueTenths": 2350
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2016,
+          "valueTenths": 2440
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2017,
+          "valueTenths": 2350
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2018,
+          "valueTenths": 2780
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2019,
+          "valueTenths": 3180
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2020,
+          "valueTenths": 3610
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2021,
+          "valueTenths": 3660
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2022,
+          "valueTenths": 4080
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2023,
+          "valueTenths": 4130
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2024,
+          "valueTenths": 3940
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2014,
+          "valueTenths": 2800
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2015,
+          "valueTenths": 2540
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2016,
+          "valueTenths": 3340
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2017,
+          "valueTenths": 2900
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2018,
+          "valueTenths": 3320
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2019,
+          "valueTenths": 2730
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2020,
+          "valueTenths": 3020
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2021,
+          "valueTenths": 3180
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2022,
+          "valueTenths": 3420
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2023,
+          "valueTenths": 3600
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2024,
+          "valueTenths": 3490
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2014,
+          "valueTenths": 4850
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2015,
+          "valueTenths": 4750
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2016,
+          "valueTenths": 4190
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2017,
+          "valueTenths": 5750
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2018,
+          "valueTenths": 5150
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2019,
+          "valueTenths": 4720
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2020,
+          "valueTenths": 5720
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2021,
+          "valueTenths": 5850
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2022,
+          "valueTenths": 6300
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2023,
+          "valueTenths": 5720
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2024,
+          "valueTenths": 5700
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2014,
+          "valueTenths": 7660
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2015,
+          "valueTenths": 7830
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2016,
+          "valueTenths": 6840
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2017,
+          "valueTenths": 9110
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2018,
+          "valueTenths": 8160
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2019,
+          "valueTenths": 7330
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2020,
+          "valueTenths": 8280
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2021,
+          "valueTenths": 8430
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2022,
+          "valueTenths": 9060
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2023,
+          "valueTenths": 8590
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2024,
+          "valueTenths": 8860
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2014,
+          "valueTenths": 2820
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2015,
+          "valueTenths": 3080
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2016,
+          "valueTenths": 2650
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2017,
+          "valueTenths": 3350
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2018,
+          "valueTenths": 3010
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2019,
+          "valueTenths": 2610
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2020,
+          "valueTenths": 2560
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2021,
+          "valueTenths": 2580
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2022,
+          "valueTenths": 2760
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2023,
+          "valueTenths": 2870
+        },
+        {
+          "measure": "FAM_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2024,
+          "valueTenths": 3160
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2014,
+          "valueTenths": 62
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2015,
+          "valueTenths": 64
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2016,
+          "valueTenths": 65
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2017,
+          "valueTenths": 72
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2018,
+          "valueTenths": 73
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2019,
+          "valueTenths": 67
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2020,
+          "valueTenths": 78
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2021,
+          "valueTenths": 77
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2022,
+          "valueTenths": 83
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2023,
+          "valueTenths": 84
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "IT",
+          "year": 2024,
+          "valueTenths": 84
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2014,
+          "valueTenths": 46
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2015,
+          "valueTenths": 49
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2016,
+          "valueTenths": 54
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2017,
+          "valueTenths": 55
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2018,
+          "valueTenths": 60
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2019,
+          "valueTenths": 54
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2020,
+          "valueTenths": 73
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2021,
+          "valueTenths": 68
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2022,
+          "valueTenths": 72
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2023,
+          "valueTenths": 80
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2024,
+          "valueTenths": 81
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2014,
+          "valueTenths": 42
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2015,
+          "valueTenths": 48
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2016,
+          "valueTenths": 51
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2017,
+          "valueTenths": 51
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2018,
+          "valueTenths": 58
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2019,
+          "valueTenths": 57
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2020,
+          "valueTenths": 72
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2021,
+          "valueTenths": 69
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2022,
+          "valueTenths": 75
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2023,
+          "valueTenths": 79
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2024,
+          "valueTenths": 79
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2014,
+          "valueTenths": 36
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2015,
+          "valueTenths": 47
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2016,
+          "valueTenths": 49
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2017,
+          "valueTenths": 46
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2018,
+          "valueTenths": 55
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2019,
+          "valueTenths": 62
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2020,
+          "valueTenths": 70
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2021,
+          "valueTenths": 71
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2022,
+          "valueTenths": 79
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2023,
+          "valueTenths": 79
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2024,
+          "valueTenths": 76
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2014,
+          "valueTenths": 55
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2015,
+          "valueTenths": 50
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2016,
+          "valueTenths": 65
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2017,
+          "valueTenths": 56
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2018,
+          "valueTenths": 64
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2019,
+          "valueTenths": 52
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2020,
+          "valueTenths": 57
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2021,
+          "valueTenths": 60
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2022,
+          "valueTenths": 64
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2023,
+          "valueTenths": 67
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2024,
+          "valueTenths": 65
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2014,
+          "valueTenths": 91
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2015,
+          "valueTenths": 89
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2016,
+          "valueTenths": 78
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2017,
+          "valueTenths": 107
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2018,
+          "valueTenths": 95
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2019,
+          "valueTenths": 87
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2020,
+          "valueTenths": 104
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2021,
+          "valueTenths": 105
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2022,
+          "valueTenths": 112
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2023,
+          "valueTenths": 102
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2024,
+          "valueTenths": 102
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2014,
+          "valueTenths": 96
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2015,
+          "valueTenths": 98
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2016,
+          "valueTenths": 85
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2017,
+          "valueTenths": 113
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2018,
+          "valueTenths": 101
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2019,
+          "valueTenths": 90
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2020,
+          "valueTenths": 100
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2021,
+          "valueTenths": 101
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2022,
+          "valueTenths": 107
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2023,
+          "valueTenths": 102
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2024,
+          "valueTenths": 105
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2014,
+          "valueTenths": 106
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2015,
+          "valueTenths": 115
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2016,
+          "valueTenths": 99
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2017,
+          "valueTenths": 125
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2018,
+          "valueTenths": 112
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2019,
+          "valueTenths": 96
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2020,
+          "valueTenths": 93
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2021,
+          "valueTenths": 92
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2022,
+          "valueTenths": 98
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2023,
+          "valueTenths": 102
+        },
+        {
+          "measure": "INCID_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2024,
+          "valueTenths": 112
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2014,
+          "valueTenths": 69
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2015,
+          "valueTenths": 74
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2016,
+          "valueTenths": 78
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2017,
+          "valueTenths": 83
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2018,
+          "valueTenths": 83
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2019,
+          "valueTenths": 75
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2020,
+          "valueTenths": 91
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2021,
+          "valueTenths": 90
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2022,
+          "valueTenths": 97
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2023,
+          "valueTenths": 97
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2024,
+          "valueTenths": 98
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2014,
+          "valueTenths": 59
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2015,
+          "valueTenths": 63
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2016,
+          "valueTenths": 72
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2017,
+          "valueTenths": 68
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2018,
+          "valueTenths": 66
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2019,
+          "valueTenths": 60
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2020,
+          "valueTenths": 90
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2021,
+          "valueTenths": 75
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2022,
+          "valueTenths": 82
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2023,
+          "valueTenths": 91
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITC",
+          "year": 2024,
+          "valueTenths": 92
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2014,
+          "valueTenths": 53
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2015,
+          "valueTenths": 59
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2016,
+          "valueTenths": 67
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2017,
+          "valueTenths": 62
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2018,
+          "valueTenths": 64
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2019,
+          "valueTenths": 62
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2020,
+          "valueTenths": 85
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2021,
+          "valueTenths": 77
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2022,
+          "valueTenths": 85
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2023,
+          "valueTenths": 89
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITCD",
+          "year": 2024,
+          "valueTenths": 88
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2014,
+          "valueTenths": 45
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2015,
+          "valueTenths": 52
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2016,
+          "valueTenths": 60
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2017,
+          "valueTenths": 54
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2018,
+          "valueTenths": 61
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2019,
+          "valueTenths": 65
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2020,
+          "valueTenths": 77
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2021,
+          "valueTenths": 81
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2022,
+          "valueTenths": 88
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2023,
+          "valueTenths": 86
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITD",
+          "year": 2024,
+          "valueTenths": 81
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2014,
+          "valueTenths": 57
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2015,
+          "valueTenths": 57
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2016,
+          "valueTenths": 75
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2017,
+          "valueTenths": 65
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2018,
+          "valueTenths": 76
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2019,
+          "valueTenths": 60
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2020,
+          "valueTenths": 66
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2021,
+          "valueTenths": 73
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2022,
+          "valueTenths": 75
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2023,
+          "valueTenths": 79
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITE",
+          "year": 2024,
+          "valueTenths": 76
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2014,
+          "valueTenths": 89
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2015,
+          "valueTenths": 96
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2016,
+          "valueTenths": 83
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2017,
+          "valueTenths": 113
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2018,
+          "valueTenths": 111
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2019,
+          "valueTenths": 103
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2020,
+          "valueTenths": 122
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2021,
+          "valueTenths": 127
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2022,
+          "valueTenths": 133
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2023,
+          "valueTenths": 120
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITF",
+          "year": 2024,
+          "valueTenths": 121
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2014,
+          "valueTenths": 98
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2015,
+          "valueTenths": 104
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2016,
+          "valueTenths": 95
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2017,
+          "valueTenths": 122
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2018,
+          "valueTenths": 114
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2019,
+          "valueTenths": 103
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2020,
+          "valueTenths": 116
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2021,
+          "valueTenths": 118
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2022,
+          "valueTenths": 126
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2023,
+          "valueTenths": 120
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITFG",
+          "year": 2024,
+          "valueTenths": 125
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2014,
+          "valueTenths": 118
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2015,
+          "valueTenths": 121
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2016,
+          "valueTenths": 120
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2017,
+          "valueTenths": 143
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2018,
+          "valueTenths": 119
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2019,
+          "valueTenths": 102
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2020,
+          "valueTenths": 102
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2021,
+          "valueTenths": 100
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2022,
+          "valueTenths": 113
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2023,
+          "valueTenths": 119
+        },
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "ITG",
+          "year": 2024,
+          "valueTenths": 134
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2014,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2015,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2016,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2017,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2018,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2019,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2020,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2021,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2022,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2023,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "IT",
+          "year": 2024,
+          "valueTenths": 1000
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2014,
+          "valueTenths": 224
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2015,
+          "valueTenths": 228
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2016,
+          "valueTenths": 245
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2017,
+          "valueTenths": 217
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2018,
+          "valueTenths": 211
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2019,
+          "valueTenths": 212
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2020,
+          "valueTenths": 265
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2021,
+          "valueTenths": 222
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2022,
+          "valueTenths": 228
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2023,
+          "valueTenths": 250
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITC",
+          "year": 2024,
+          "valueTenths": 254
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2014,
+          "valueTenths": 350
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2015,
+          "valueTenths": 364
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2016,
+          "valueTenths": 394
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2017,
+          "valueTenths": 343
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2018,
+          "valueTenths": 354
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2019,
+          "valueTenths": 379
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2020,
+          "valueTenths": 429
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2021,
+          "valueTenths": 396
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2022,
+          "valueTenths": 405
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2023,
+          "valueTenths": 424
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITCD",
+          "year": 2024,
+          "valueTenths": 416
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2014,
+          "valueTenths": 126
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2015,
+          "valueTenths": 136
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2016,
+          "valueTenths": 148
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2017,
+          "valueTenths": 126
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2018,
+          "valueTenths": 143
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2019,
+          "valueTenths": 167
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2020,
+          "valueTenths": 165
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2021,
+          "valueTenths": 174
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2022,
+          "valueTenths": 177
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2023,
+          "valueTenths": 174
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITD",
+          "year": 2024,
+          "valueTenths": 162
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2014,
+          "valueTenths": 163
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2015,
+          "valueTenths": 152
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2016,
+          "valueTenths": 190
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2017,
+          "valueTenths": 155
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2018,
+          "valueTenths": 181
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2019,
+          "valueTenths": 158
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2020,
+          "valueTenths": 143
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2021,
+          "valueTenths": 161
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2022,
+          "valueTenths": 154
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2023,
+          "valueTenths": 161
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITE",
+          "year": 2024,
+          "valueTenths": 154
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2014,
+          "valueTenths": 300
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2015,
+          "valueTenths": 304
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2016,
+          "valueTenths": 247
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2017,
+          "valueTenths": 314
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2018,
+          "valueTenths": 310
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2019,
+          "valueTenths": 315
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2020,
+          "valueTenths": 307
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2021,
+          "valueTenths": 322
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2022,
+          "valueTenths": 314
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2023,
+          "valueTenths": 283
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITF",
+          "year": 2024,
+          "valueTenths": 282
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2014,
+          "valueTenths": 488
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2015,
+          "valueTenths": 485
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2016,
+          "valueTenths": 416
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2017,
+          "valueTenths": 502
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2018,
+          "valueTenths": 466
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2019,
+          "valueTenths": 463
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2020,
+          "valueTenths": 428
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2021,
+          "valueTenths": 442
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2022,
+          "valueTenths": 441
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2023,
+          "valueTenths": 415
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITFG",
+          "year": 2024,
+          "valueTenths": 431
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2014,
+          "valueTenths": 188
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2015,
+          "valueTenths": 181
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2016,
+          "valueTenths": 169
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2017,
+          "valueTenths": 188
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2018,
+          "valueTenths": 156
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2019,
+          "valueTenths": 148
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2020,
+          "valueTenths": 121
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2021,
+          "valueTenths": 121
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2022,
+          "valueTenths": 127
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2023,
+          "valueTenths": 132
+        },
+        {
+          "measure": "INDIV_POVASS",
+          "territory": "ITG",
+          "year": 2024,
+          "valueTenths": 148
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2014,
+          "valueTenths": 41490
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2015,
+          "valueTenths": 44130
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2016,
+          "valueTenths": 46630
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2017,
+          "valueTenths": 49640
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2018,
+          "valueTenths": 49460
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2019,
+          "valueTenths": 44780
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2020,
+          "valueTenths": 53960
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2021,
+          "valueTenths": 53170
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2022,
+          "valueTenths": 56740
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2023,
+          "valueTenths": 56940
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "IT",
+          "year": 2024,
+          "valueTenths": 57440
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2014,
+          "valueTenths": 9300
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2015,
+          "valueTenths": 10070
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2016,
+          "valueTenths": 11440
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2017,
+          "valueTenths": 10750
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2018,
+          "valueTenths": 10430
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2019,
+          "valueTenths": 9480
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2020,
+          "valueTenths": 14280
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2021,
+          "valueTenths": 11830
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2022,
+          "valueTenths": 12950
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2023,
+          "valueTenths": 14230
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITC",
+          "year": 2024,
+          "valueTenths": 14580
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2014,
+          "valueTenths": 14510
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2015,
+          "valueTenths": 16050
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2016,
+          "valueTenths": 18360
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2017,
+          "valueTenths": 17020
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2018,
+          "valueTenths": 17490
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2019,
+          "valueTenths": 16960
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2020,
+          "valueTenths": 23170
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2021,
+          "valueTenths": 21070
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2022,
+          "valueTenths": 22980
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2023,
+          "valueTenths": 24120
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITCD",
+          "year": 2024,
+          "valueTenths": 23870
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2014,
+          "valueTenths": 5210
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2015,
+          "valueTenths": 5980
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2016,
+          "valueTenths": 6910
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2017,
+          "valueTenths": 6270
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2018,
+          "valueTenths": 7060
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2019,
+          "valueTenths": 7480
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2020,
+          "valueTenths": 8900
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2021,
+          "valueTenths": 9240
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2022,
+          "valueTenths": 10030
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2023,
+          "valueTenths": 9900
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITD",
+          "year": 2024,
+          "valueTenths": 9300
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2014,
+          "valueTenths": 6750
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2015,
+          "valueTenths": 6690
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2016,
+          "valueTenths": 8860
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2017,
+          "valueTenths": 7690
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2018,
+          "valueTenths": 8930
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2019,
+          "valueTenths": 7080
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2020,
+          "valueTenths": 7690
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2021,
+          "valueTenths": 8570
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2022,
+          "valueTenths": 8740
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2023,
+          "valueTenths": 9180
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITE",
+          "year": 2024,
+          "valueTenths": 8840
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2014,
+          "valueTenths": 12430
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2015,
+          "valueTenths": 13410
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2016,
+          "valueTenths": 11520
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2017,
+          "valueTenths": 15580
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2018,
+          "valueTenths": 15310
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2019,
+          "valueTenths": 14110
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2020,
+          "valueTenths": 16540
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2021,
+          "valueTenths": 17110
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2022,
+          "valueTenths": 17800
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2023,
+          "valueTenths": 16090
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITF",
+          "year": 2024,
+          "valueTenths": 16210
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2014,
+          "valueTenths": 20240
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2015,
+          "valueTenths": 21390
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2016,
+          "valueTenths": 19420
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2017,
+          "valueTenths": 24930
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2018,
+          "valueTenths": 23040
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2019,
+          "valueTenths": 20740
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2020,
+          "valueTenths": 23100
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2021,
+          "valueTenths": 23520
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2022,
+          "valueTenths": 25010
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2023,
+          "valueTenths": 23630
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITFG",
+          "year": 2024,
+          "valueTenths": 24730
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2014,
+          "valueTenths": 7810
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2015,
+          "valueTenths": 7980
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2016,
+          "valueTenths": 7900
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2017,
+          "valueTenths": 9350
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2018,
+          "valueTenths": 7730
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2019,
+          "valueTenths": 6630
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2020,
+          "valueTenths": 6550
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2021,
+          "valueTenths": 6420
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2022,
+          "valueTenths": 7220
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2023,
+          "valueTenths": 7540
+        },
+        {
+          "measure": "INDIV_POVASS_VAL",
+          "territory": "ITG",
+          "year": 2024,
+          "valueTenths": 8510
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2014,
+          "valueTenths": 188
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2015,
+          "valueTenths": 184
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2016,
+          "valueTenths": 196
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2017,
+          "valueTenths": 199
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2018,
+          "valueTenths": 199
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2019,
+          "valueTenths": 199
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2020,
+          "valueTenths": 188
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2021,
+          "valueTenths": 188
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2022,
+          "valueTenths": 182
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2023,
+          "valueTenths": 182
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "IT",
+          "year": 2024,
+          "valueTenths": 184
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2014,
+          "valueTenths": 166
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2015,
+          "valueTenths": 183
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2016,
+          "valueTenths": 210
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2017,
+          "valueTenths": 184
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2018,
+          "valueTenths": 196
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2019,
+          "valueTenths": 207
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2020,
+          "valueTenths": 186
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2021,
+          "valueTenths": 183
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2022,
+          "valueTenths": 185
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2023,
+          "valueTenths": 190
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITC",
+          "year": 2024,
+          "valueTenths": 191
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2014,
+          "valueTenths": 180
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2015,
+          "valueTenths": 178
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2016,
+          "valueTenths": 192
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2017,
+          "valueTenths": 191
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2018,
+          "valueTenths": 194
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2019,
+          "valueTenths": 200
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2020,
+          "valueTenths": 181
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2021,
+          "valueTenths": 173
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2022,
+          "valueTenths": 176
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2023,
+          "valueTenths": 186
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITCD",
+          "year": 2024,
+          "valueTenths": 185
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2014,
+          "valueTenths": 203
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2015,
+          "valueTenths": 170
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2016,
+          "valueTenths": 163
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2017,
+          "valueTenths": 202
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2018,
+          "valueTenths": 191
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2019,
+          "valueTenths": 192
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2020,
+          "valueTenths": 174
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2021,
+          "valueTenths": 159
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2022,
+          "valueTenths": 165
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2023,
+          "valueTenths": 180
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITD",
+          "year": 2024,
+          "valueTenths": 176
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2014,
+          "valueTenths": 163
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2015,
+          "valueTenths": 139
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2016,
+          "valueTenths": 187
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2017,
+          "valueTenths": 179
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2018,
+          "valueTenths": 179
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2019,
+          "valueTenths": 173
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2020,
+          "valueTenths": 163
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2021,
+          "valueTenths": 182
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2022,
+          "valueTenths": 171
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2023,
+          "valueTenths": 180
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITE",
+          "year": 2024,
+          "valueTenths": 180
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2014,
+          "valueTenths": 210
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2015,
+          "valueTenths": 207
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2016,
+          "valueTenths": 198
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2017,
+          "valueTenths": 212
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2018,
+          "valueTenths": 212
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2019,
+          "valueTenths": 215
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2020,
+          "valueTenths": 212
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2021,
+          "valueTenths": 213
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2022,
+          "valueTenths": 190
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2023,
+          "valueTenths": 186
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITF",
+          "year": 2024,
+          "valueTenths": 193
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2014,
+          "valueTenths": 202
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2015,
+          "valueTenths": 202
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2016,
+          "valueTenths": 205
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2017,
+          "valueTenths": 212
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2018,
+          "valueTenths": 211
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2019,
+          "valueTenths": 209
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2020,
+          "valueTenths": 204
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2021,
+          "valueTenths": 207
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2022,
+          "valueTenths": 193
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2023,
+          "valueTenths": 178
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITFG",
+          "year": 2024,
+          "valueTenths": 185
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2014,
+          "valueTenths": 189
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2015,
+          "valueTenths": 195
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2016,
+          "valueTenths": 216
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2017,
+          "valueTenths": 213
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2018,
+          "valueTenths": 209
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2019,
+          "valueTenths": 197
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2020,
+          "valueTenths": 185
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2021,
+          "valueTenths": 192
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2022,
+          "valueTenths": 200
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2023,
+          "valueTenths": 162
+        },
+        {
+          "measure": "INTENS_POVASS_FAM",
+          "territory": "ITG",
+          "year": 2024,
+          "valueTenths": 170
+        }
+      ],
+      "reconciliation": {
+        "note": "Solo le misure di conteggio sono sommabili fra territori. La tolleranza è EMPIRICA: la fonte pubblica i conteggi in migliaia arrotondate all'unità, quindi una partizione a cinque parti può discostarsi di qualche unità di migliaia senza che nulla sia sbagliato. Le percentuali non vengono riconciliate per somma perché non sono sommabili: sommarle è l'errore che il dataset deve rendere impossibile, ed è verificato come test negativo. Le composizioni percentuali chiudono invece a 100 sulle cinque ripartizioni base.",
+        "toleranceTenths": 10,
+        "maxGapTenths": 10,
+        "checks": [
+          {
+            "kind": "territorio",
+            "measure": "FAM_POVASS_VAL",
+            "whole": "IT",
+            "parts": [
+              "ITC",
+              "ITD",
+              "ITE",
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "FAM_POVASS_VAL/2016"
+          },
+          {
+            "kind": "territorio",
+            "measure": "FAM_POVASS_VAL",
+            "whole": "ITCD",
+            "parts": [
+              "ITC",
+              "ITD"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "FAM_POVASS_VAL/2014"
+          },
+          {
+            "kind": "territorio",
+            "measure": "FAM_POVASS_VAL",
+            "whole": "ITFG",
+            "parts": [
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "FAM_POVASS_VAL/2014"
+          },
+          {
+            "kind": "territorio",
+            "measure": "INDIV_POVASS_VAL",
+            "whole": "IT",
+            "parts": [
+              "ITC",
+              "ITD",
+              "ITE",
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "INDIV_POVASS_VAL/2014"
+          },
+          {
+            "kind": "territorio",
+            "measure": "INDIV_POVASS_VAL",
+            "whole": "ITCD",
+            "parts": [
+              "ITC",
+              "ITD"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "INDIV_POVASS_VAL/2016"
+          },
+          {
+            "kind": "territorio",
+            "measure": "INDIV_POVASS_VAL",
+            "whole": "ITFG",
+            "parts": [
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "INDIV_POVASS_VAL/2020"
+          },
+          {
+            "kind": "composizione",
+            "measure": "FAM_POVASS",
+            "whole": "100%",
+            "parts": [
+              "ITC",
+              "ITD",
+              "ITE",
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 1,
+            "maxGapAt": "2017"
+          },
+          {
+            "kind": "composizione",
+            "measure": "INDIV_POVASS",
+            "whole": "100%",
+            "parts": [
+              "ITC",
+              "ITD",
+              "ITE",
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 1,
+            "maxGapAt": "2014"
+          }
+        ],
+        "notSummable": [
+          {
+            "measure": "INCID_POVASS_FAM",
+            "assertion": "somma delle ripartizioni != valore nazionale"
+          },
+          {
+            "measure": "INCID_POVASS_INDIV",
+            "assertion": "somma delle ripartizioni != valore nazionale"
+          },
+          {
+            "measure": "INTENS_POVASS_FAM",
+            "assertion": "somma delle ripartizioni != valore nazionale"
+          }
+        ]
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://esploradati.istat.it/databrowser/",
+        "dataflowId": "34_727_DF_DCCV_POVERTA_1",
+        "licenseId": "not-declared",
+        "seriesNote": "34_727 è la serie corrente post-revisione. I dataflow 34_201 (indicatori di povertà assoluta) e 34_202 (relativa) sono serie CHIUSE che si fermano al 2013 e non vanno usati come indicatore corrente; 34_728 sono le serie interrotte 1997-2021 e non va mai giuntato a questa. Le famiglie 34_178 e 34_198 non sono acquisibili: tutti i loro membri rispondono HTTP 404 «doesn't contain a mapping set».",
+        "observedAt": "2026-09-05"
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"mef_tax_gap_nazionale\",\"query\":{\"dataset\":\"mef_tax_gap_nazionale\",\"year\":2022,\"tax\":\"totale-entrate-tributarie-e-contributive\"},\"data\":{\"dataset\":\"mef_tax_gap_nazionale\",\"datasetId\":\"mef-tax-gap-nazionale\",\"geography\":{\"code\":\"IT\",\"label\":\"Italia\"},\"period\":{\"from\":2018,\"to\":2022},\"units\":{\"money\":\"euro-cents\",\"sourceMoney\":\"million-euro\",\"propensione\":\"tenths-of-a-percentage-point\"},\"taxRows\":[{\"id\":\"totale-entrate-tributarie-e-contributive\",\"sourceLabel\":\"Totale entrate tributarie e contributive\",\"shape\":\"range\",\"series\":[{\"year\":2022,\"gap\":{\"status\":\"observed\",\"shape\":\"range\",\"minCents\":9812300000000,\"maxCents\":10248200000000,\"valueCents\":null},\"propensione\":{\"status\":\"absent\",\"shape\":\"absent\",\"minTenthsPp\":null,\"maxTenthsPp\":null,\"valueTenthsPp\":null}}],\"difference2022vs2018\":{\"gap\":{\"status\":\"observed\",\"shape\":\"range\",\"minCents\":-502400000000,\"maxCents\":-592200000000,\"valueCents\":null},\"propensione\":{\"status\":\"absent\",\"shape\":\"absent\",\"minTenthsPp\":null,\"maxTenthsPp\":null,\"valueTenthsPp\":null}},\"average2018to2022\":{\"gap\":{\"status\":\"observed\",\"shape\":\"range\",\"minCents\":9790800000000,\"maxCents\":10278200000000,\"valueCents\":null},\"propensione\":{\"status\":\"absent\",\"shape\":\"absent\",\"minTenthsPp\":null,\"maxTenthsPp\":null,\"valueTenthsPp\":null}}}],\"source\":{\"owner\":\"MEF — Commissione ex art. 10-bis.1 L. 196/2009\",\"landingUrl\":\"https://www.mef.gov.it/documenti-pubblicazioni/rapporti-relazioni/\",\"url\":\"https://www.mef.gov.it/export/sites/MEF/documenti-pubblicazioni/rapporti-relazioni/documenti/Relazione-evasione-fiscale-e-contributiva-2025_2310_ore1230.pdf\",\"filename\":\"Relazione-evasione-fiscale-e-contributiva-2025_2310_ore1230.pdf\",\"versionDate\":\"2025-10-23\",\"licenseId\":\"not-declared\",\"licenseNote\":\"Il PDF ufficiale non dichiara una licenza di riuso sul file. Si pubblica not-declared senza inferenze.\",\"publicationDate\":null,\"acquiredAt\":\"2026-09-13\",\"checkedAt\":\"2026-09-13\",\"bytes\":3840500,\"sha256\":\"6d45f5de74f65dbd6a6df1eb61cdc5102641978ddfb58bc34c12cff4ef1bd4ef\",\"path\":\"tests/fixtures/mef-evasione/Relazione-evasione-fiscale-e-contributiva-2025_2310_ore1230.pdf\",\"geography\":\"Italia (solo nazionale in questa slice)\",\"updateFrequency\":\"annuale\"},\"pdf\":{\"tableI1PageIndex\":8,\"tableI2PageIndex\":9,\"tableI1Title\":\"TABELLA I.1: GAP DELLE ENTRATE TRIBUTARIE E CONTRIBUTIVE IN MILIONI DI EURO\",\"tableI2Title\":\"TABELLA I.2: PROPENSIONE AL GAP NELL’IMPOSTA\",\"tableI1TextSha256\":\"f7248293dea82aaa6f254b76106998f1f0d4dc55ff819eb2534782b4b375a852\",\"tableI2TextSha256\":\"eda20ed485f9c95ebabf0f6a118ade21e0c1c2bb9b7283eece7c1f614dd21471\"},\"caveats\":[\"Il tax gap MEF è una stima con ipotesi di modello: non è evasione accertata, né recupero, né gettito riscosso.\",\"Il 2022 è semi-definitivo nella Relazione 2025; le forchette min/max restano forchette e non vanno collassate in un unico punto.\",\"Questa slice è solo nazionale (Tab. I.1 e I.2). Non pubblica ripartizioni, regioni o province e non le inventa.\",\"Non si somma né si confronta in silenzio con il VAT compliance gap DG TAXUD, con l'economia non osservata ISTAT o con i risultati di vigilanza INL.\",\"Le stime delle entrate contributive convivono con quelle tributarie ma restano nature distinte: i totali pubblicati dalla fonte non vengono ricostruiti sommando pezzi assenti.\",\"La revisione dei conti nazionali può rendere edizioni precedenti non confrontabili senza avvertenza: questa fetta pubblica solo i valori della Relazione 2025.\",\"Valori dell’edizione iniziale della Relazione 2025 (2018-2022). L’aggiornamento MEF successivo per il 2019-2023 rivede anche il 2022 e non è incluso in questo snapshot.\",\"La licenza del PDF non è dichiarata sul file: resta not-declared, senza inferenze.\"],\"semantics\":{\"soldi\":{\"unit\":\"euro-cents\",\"sourceUnit\":\"million-euro\",\"nature\":\"stima tax gap MEF (tributario/contributivo); non accertamento né recupero\"},\"periodo\":{\"referencePeriod\":\"2018-2022\",\"semiDefinitiveYear\":2022},\"provenance\":{\"holder\":\"MEF — Commissione ex art. 10-bis.1 L. 196/2009\",\"publicationDate\":null,\"acquiredAt\":\"2026-09-13\",\"checkedAt\":\"2026-09-13\"}}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "mef_tax_gap_nazionale",
+    "query": {
+      "dataset": "mef_tax_gap_nazionale",
+      "year": 2022,
+      "tax": "totale-entrate-tributarie-e-contributive"
+    },
+    "data": {
+      "dataset": "mef_tax_gap_nazionale",
+      "datasetId": "mef-tax-gap-nazionale",
+      "geography": {
+        "code": "IT",
+        "label": "Italia"
+      },
+      "period": {
+        "from": 2018,
+        "to": 2022
+      },
+      "units": {
+        "money": "euro-cents",
+        "sourceMoney": "million-euro",
+        "propensione": "tenths-of-a-percentage-point"
+      },
+      "taxRows": [
+        {
+          "id": "totale-entrate-tributarie-e-contributive",
+          "sourceLabel": "Totale entrate tributarie e contributive",
+          "shape": "range",
+          "series": [
+            {
+              "year": 2022,
+              "gap": {
+                "status": "observed",
+                "shape": "range",
+                "minCents": 9812300000000,
+                "maxCents": 10248200000000,
+                "valueCents": null
+              },
+              "propensione": {
+                "status": "absent",
+                "shape": "absent",
+                "minTenthsPp": null,
+                "maxTenthsPp": null,
+                "valueTenthsPp": null
+              }
+            }
+          ],
+          "difference2022vs2018": {
+            "gap": {
+              "status": "observed",
+              "shape": "range",
+              "minCents": -502400000000,
+              "maxCents": -592200000000,
+              "valueCents": null
+            },
+            "propensione": {
+              "status": "absent",
+              "shape": "absent",
+              "minTenthsPp": null,
+              "maxTenthsPp": null,
+              "valueTenthsPp": null
+            }
+          },
+          "average2018to2022": {
+            "gap": {
+              "status": "observed",
+              "shape": "range",
+              "minCents": 9790800000000,
+              "maxCents": 10278200000000,
+              "valueCents": null
+            },
+            "propensione": {
+              "status": "absent",
+              "shape": "absent",
+              "minTenthsPp": null,
+              "maxTenthsPp": null,
+              "valueTenthsPp": null
+            }
+          }
+        }
+      ],
+      "source": {
+        "owner": "MEF — Commissione ex art. 10-bis.1 L. 196/2009",
+        "landingUrl": "https://www.mef.gov.it/documenti-pubblicazioni/rapporti-relazioni/",
+        "url": "https://www.mef.gov.it/export/sites/MEF/documenti-pubblicazioni/rapporti-relazioni/documenti/Relazione-evasione-fiscale-e-contributiva-2025_2310_ore1230.pdf",
+        "filename": "Relazione-evasione-fiscale-e-contributiva-2025_2310_ore1230.pdf",
+        "versionDate": "2025-10-23",
+        "licenseId": "not-declared",
+        "licenseNote": "Il PDF ufficiale non dichiara una licenza di riuso sul file. Si pubblica not-declared senza inferenze.",
+        "publicationDate": null,
+        "acquiredAt": "2026-09-13",
+        "checkedAt": "2026-09-13",
+        "bytes": 3840500,
+        "sha256": "6d45f5de74f65dbd6a6df1eb61cdc5102641978ddfb58bc34c12cff4ef1bd4ef",
+        "path": "tests/fixtures/mef-evasione/Relazione-evasione-fiscale-e-contributiva-2025_2310_ore1230.pdf",
+        "geography": "Italia (solo nazionale in questa slice)",
+        "updateFrequency": "annuale"
+      },
+      "pdf": {
+        "tableI1PageIndex": 8,
+        "tableI2PageIndex": 9,
+        "tableI1Title": "TABELLA I.1: GAP DELLE ENTRATE TRIBUTARIE E CONTRIBUTIVE IN MILIONI DI EURO",
+        "tableI2Title": "TABELLA I.2: PROPENSIONE AL GAP NELL’IMPOSTA",
+        "tableI1TextSha256": "f7248293dea82aaa6f254b76106998f1f0d4dc55ff819eb2534782b4b375a852",
+        "tableI2TextSha256": "eda20ed485f9c95ebabf0f6a118ade21e0c1c2bb9b7283eece7c1f614dd21471"
+      },
+      "caveats": [
+        "Il tax gap MEF è una stima con ipotesi di modello: non è evasione accertata, né recupero, né gettito riscosso.",
+        "Il 2022 è semi-definitivo nella Relazione 2025; le forchette min/max restano forchette e non vanno collassate in un unico punto.",
+        "Questa slice è solo nazionale (Tab. I.1 e I.2). Non pubblica ripartizioni, regioni o province e non le inventa.",
+        "Non si somma né si confronta in silenzio con il VAT compliance gap DG TAXUD, con l'economia non osservata ISTAT o con i risultati di vigilanza INL.",
+        "Le stime delle entrate contributive convivono con quelle tributarie ma restano nature distinte: i totali pubblicati dalla fonte non vengono ricostruiti sommando pezzi assenti.",
+        "La revisione dei conti nazionali può rendere edizioni precedenti non confrontabili senza avvertenza: questa fetta pubblica solo i valori della Relazione 2025.",
+        "Valori dell’edizione iniziale della Relazione 2025 (2018-2022). L’aggiornamento MEF successivo per il 2019-2023 rivede anche il 2022 e non è incluso in questo snapshot.",
+        "La licenza del PDF non è dichiarata sul file: resta not-declared, senza inferenze."
+      ],
+      "semantics": {
+        "soldi": {
+          "unit": "euro-cents",
+          "sourceUnit": "million-euro",
+          "nature": "stima tax gap MEF (tributario/contributivo); non accertamento né recupero"
+        },
+        "periodo": {
+          "referencePeriod": "2018-2022",
+          "semiDefinitiveYear": 2022
+        },
+        "provenance": {
+          "holder": "MEF — Commissione ex art. 10-bis.1 L. 196/2009",
+          "publicationDate": null,
+          "acquiredAt": "2026-09-13",
+          "checkedAt": "2026-09-13"
+        }
+      }
+    }
+  }
+}

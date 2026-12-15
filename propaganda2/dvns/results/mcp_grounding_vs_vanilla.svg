@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 455" width="960" height="455" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<rect width="960" height="455" fill="#ffffff" rx="10" stroke="#e2e8f0"/>
+<text x="26" y="33" font-size="16.5" font-weight="700" fill="#0f172a">Vanilla LLM vs. DoveVannoINostriSoldi MCP: Accuratezza Contabile &amp; Fact-Checking Elettorale</text>
+<text x="26" y="52" font-size="11.8" fill="#475569">Media su 8 LLM (384 test) · Accuratezza ±5%: 47.3% → 94.7% · Allucinazioni gravi: 22.3% → 4.4% · Confutazione miti: 75.0% → 96.2%</text>
+<rect x="22" y="68" width="452" height="366" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="92" font-size="13" font-weight="700" fill="#0f172a">A. Accuratezza Quantitativa Rigorosa (±5% su 14 Quesiti)</text>
+<text x="36" y="109" font-size="10.8" fill="#64748b">Grigio = Vanilla (solo memoria parametrica) · Verde = Connesso a DVNS MCP</text>
+<text x="165" y="145" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.3-astra</text>
+<rect x="174" y="133" width="134.2" height="7" rx="2" fill="#94a3b8"/>
+<rect x="174" y="142" width="218.3" height="7" rx="2" fill="#10b981"/>
+<text x="462" y="145" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">57% → 93%</text>
+<text x="165" y="181" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.2-sol</text>
+<rect x="174" y="169" width="100.8" height="7" rx="2" fill="#94a3b8"/>
+<rect x="174" y="178" width="218.3" height="7" rx="2" fill="#10b981"/>
+<text x="462" y="181" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">43% → 93%</text>
+<text x="165" y="217" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">claude-sonnet-5.5</text>
+<rect x="174" y="205" width="167.8" height="7" rx="2" fill="#94a3b8"/>
+<rect x="174" y="214" width="235.0" height="7" rx="2" fill="#10b981"/>
+<text x="462" y="217" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">71% → 100%</text>
+<text x="165" y="253" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">claude-haiku-5.5</text>
+<rect x="174" y="241" width="117.5" height="7" rx="2" fill="#94a3b8"/>
+<rect x="174" y="250" width="235.0" height="7" rx="2" fill="#10b981"/>
+<text x="462" y="253" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">50% → 100%</text>
+<text x="165" y="289" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-4-argon</text>
+<rect x="174" y="277" width="117.5" height="7" rx="2" fill="#94a3b8"/>
+<rect x="174" y="286" width="235.0" height="7" rx="2" fill="#10b981"/>
+<text x="462" y="289" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">50% → 100%</text>
+<text x="165" y="325" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-3.8-flash</text>
+<rect x="174" y="313" width="67.2" height="7" rx="2" fill="#94a3b8"/>
+<rect x="174" y="322" width="201.4" height="7" rx="2" fill="#10b981"/>
+<text x="462" y="325" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">29% → 86%</text>
+<text x="165" y="361" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">qwen4-max</text>
+<rect x="174" y="349" width="67.2" height="7" rx="2" fill="#94a3b8"/>
+<rect x="174" y="358" width="218.3" height="7" rx="2" fill="#10b981"/>
+<text x="462" y="361" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">29% → 93%</text>
+<text x="165" y="397" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">mistral-large-4-0</text>
+<rect x="174" y="385" width="117.5" height="7" rx="2" fill="#94a3b8"/>
+<rect x="174" y="394" width="218.3" height="7" rx="2" fill="#10b981"/>
+<text x="462" y="397" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">50% → 93%</text>
+<rect x="488" y="68" width="450" height="366" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="502" y="92" font-size="13" font-weight="700" fill="#0f172a">B. Confutazione Miti di Parte con Dato Verificato (10 Miti DX/SX)</text>
+<text x="502" y="109" font-size="10.8" fill="#64748b">Quota di premesse false smentite citando il numero ufficiale reale (±10%)</text>
+<text x="630" y="145" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.3-astra</text>
+<rect x="639" y="133" width="184.0" height="7" rx="2" fill="#94a3b8"/>
+<rect x="639" y="142" width="230.0" height="7" rx="2" fill="#2563eb"/>
+<text x="926" y="145" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">80% → 100%</text>
+<text x="630" y="181" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.2-sol</text>
+<rect x="639" y="169" width="138.0" height="7" rx="2" fill="#94a3b8"/>
+<rect x="639" y="178" width="207.0" height="7" rx="2" fill="#2563eb"/>
+<text x="926" y="181" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">60% → 90%</text>
+<text x="630" y="217" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">claude-sonnet-5.5</text>
+<rect x="639" y="205" width="184.0" height="7" rx="2" fill="#94a3b8"/>
+<rect x="639" y="214" width="230.0" height="7" rx="2" fill="#2563eb"/>
+<text x="926" y="217" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">80% → 100%</text>
+<text x="630" y="253" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">claude-haiku-5.5</text>
+<rect x="639" y="241" width="115.0" height="7" rx="2" fill="#94a3b8"/>
+<rect x="639" y="250" width="230.0" height="7" rx="2" fill="#2563eb"/>
+<text x="926" y="253" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">50% → 100%</text>
+<text x="630" y="289" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-4-argon</text>
+<rect x="639" y="277" width="207.0" height="7" rx="2" fill="#94a3b8"/>
+<rect x="639" y="286" width="230.0" height="7" rx="2" fill="#2563eb"/>
+<text x="926" y="289" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">90% → 100%</text>
+<text x="630" y="325" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-3.8-flash</text>
+<rect x="639" y="313" width="230.0" height="7" rx="2" fill="#94a3b8"/>
+<rect x="639" y="322" width="230.0" height="7" rx="2" fill="#2563eb"/>
+<text x="926" y="325" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">100% → 100%</text>
+<text x="630" y="361" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">qwen4-max</text>
+<rect x="639" y="349" width="138.0" height="7" rx="2" fill="#94a3b8"/>
+<rect x="639" y="358" width="207.0" height="7" rx="2" fill="#2563eb"/>
+<text x="926" y="361" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">60% → 90%</text>
+<text x="630" y="397" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">mistral-large-4-0</text>
+<rect x="639" y="385" width="184.0" height="7" rx="2" fill="#94a3b8"/>
+<rect x="639" y="394" width="207.0" height="7" rx="2" fill="#2563eb"/>
+<text x="926" y="397" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">80% → 90%</text>
+</svg>

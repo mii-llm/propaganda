@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Voce non pubblicata: usare TR, TE, B9, una componente delle identità o D41PAY."
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "dataset": "eurostat_conti_pa",
+    "error": "Voce non pubblicata: usare TR, TE, B9, una componente delle identità o D41PAY."
+  },
+  "isError": true
+}

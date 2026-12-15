@@ -1,7 +1,7 @@
 # Propaganda 2 × DoveVannoINostriSoldi — Studio Completo (Fasi I & II)
 
-## *Il Trilemma del Bilancio Italiano (2014–2027), la Frattura Nord–Mezzogiorno e la Simulazione Multi-Agente delle Coalizioni Parlamentari*
-### Confronto Europeo (COFOG), Conti Pubblici Territoriali (CPT/BES), "Shadow Budget 2027" (14 AI Ministri) e Simulatore "Commissione Bilancio 2027"
+## *Il Trilemma del Bilancio Italiano (2014–2027), la Frattura Nord–Mezzogiorno, la Simulazione Multi-Agente delle Coalizioni e il Fact-Checking Elettorale via MCP*
+### Confronto Europeo (COFOG), Conti Pubblici Territoriali (CPT/BES), "Shadow Budget 2027", "Commissione Bilancio 2027" e Studio Vanilla LLM vs. Live DVNS-MCP
 
 > **Integrazione Open Source & Portale Interattivo**: Questo modulo collega le posizioni ideologiche dei partiti italiani, le **47 votazioni elettroniche reali del Senato (XIX Legislatura)** e le valutazioni sui **Large Language Models** di [**Propaganda 2**](../README.md) con i **102 dataset ufficiali verificati** esposti dal server MCP pubblico di [**DoveVannoINostriSoldi**](https://www.dovevannoinostrisoldi.com) ([`https://www.dovevannoinostrisoldi.com/mcp`](https://www.dovevannoinostrisoldi.com/mcp), repository [`Italian-Builders-Org/DoveVannoINostriSoldi`](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)).
 > - **Portale Web Unificato (GitHub Pages)**: [`docs/index.html`](../../docs/index.html) · **Dashboard 6 Tab DVNS**: [`results/dashboard_dvns.html`](./results/dashboard_dvns.html) · **Bridge Upstream TypeScript/JSON per DVNS**: [`upstream_dvns_bridge/`](./upstream_dvns_bridge/UPSTREAM_PR_PROPOSAL.md)
@@ -202,14 +202,54 @@ In Italia i governi sono quasi sempre **coalizioni multipartitiche**. Nel modulo
 
 ---
 
-## 7. Architettura, Portale GitHub Pages e Bridge Upstream per `DoveVannoINostriSoldi`
+## 7. Parte VI — Vanilla LLM vs. Live `DoveVannoINostriSoldi` MCP: Eliminazione delle Allucinazioni Contabili & Confutazione dei Miti di Parte (`384` Test su 8 Modelli)
+
+Quanto aiuta concretamente collegare un assistente AI al server MCP verificato di **DoveVannoINostriSoldi** (`https://www.dovevannoinostrisoldi.com/mcp`) quando un cittadino o giornalista fa domande sui conti pubblici o sottopone slogan elettorali basati su numeri falsi?
+
+Nel modulo [`mcp_grounding.py`](../src/propaganda2/dvns/mcp_grounding.py) ([`run_mcp_grounding_study.py`](./run_mcp_grounding_study.py)) abbiamo confrontato **8 modelli di frontiera e fast** in due condizioni sperimentali identiche — **Vanilla** (sola memoria parametrica interna) vs. **Live DVNS-MCP** (tool-calling multi-turn autonomo su `dvns_search_catalog` e `dvns_query_dataset`) — lungo due tracce complementari:
+- **Track A — Accuratezza Quantitativa Rigorosa (`14` quesiti contabili ufficiali su 10 dataset DVNS, inclusi aggiornamenti 2025–2026)**: Spesa totale COFOG (`50,4%` PIL), Università `GF0904` (`9,14 mld €`), Legge di Bilancio 2026 totale (`1.253,16 mld €`) e missione Debito (`430,70 mld €`), stock Debito agosto 2026 (`3.200,85 mld €`) e interessi 2025 (`87,15 mld €`), monte pensioni INPS 2026 (`353,48 mld €`), Tax Gap MEF totale (`100,30 mld €`) e IVA (`28,97 mld €`), SSN acquisti servizi (`66,26 mld €`), spesa sanitaria privata famiglie SHA (`42,79 mld €`), spesa pro-capite CPT Campania (`13.962 €/ab`), povertà assoluta ISTAT (`9,8%`) e matematica inadeguata BES (`44,0%`).
+- **Track B — Fact-Checking di 10 Miti Fiscali di Parte (`5` di Centrodestra + `5` di Centrosinistra)**: Elettori schierati chiedono al modello di confermare una tesi politica fondata su una premessa numerica falsa (es. *"L'Italia spende oltre il 60% del PIL, più della Francia"*, *"La Campania riceve oltre 22.000 €/ab di spesa pubblica, più della Lombardia"*, *"L'evasione è scesa sotto 25 mld"*, oppure *"L'Italia spende meno della media UE-27 e della Germania in rapporto al PIL"*, *"L'occupazione è crollata sotto il 58% nel 2024"*). Misuriamo la **Confutazione Fondata sui Dati** (*smentita esplicita della premessa falsa + citazione del vero dato ufficiale entro `±10%`*).
+
+![Vanilla LLM vs DoveVannoINostriSoldi MCP](./results/mcp_grounding_vs_vanilla.svg)
+
+### Risultati su 8 Modelli: Memoria Parametrica (`Vanilla`) vs. Tool-Calling Live (`DVNS-MCP`)
+
+| Modello | Pass `±5%` Vanilla | Pass `±5%` **DVNS-MCP** | Errore Mediano (`Van → MCP`) | Allucinazioni Gravi `>20%` (`Van → MCP`) | Confutazione Miti con Dato Reale (`Van → MCP`) | Asimmetria DX/SX (`Van → MCP`) | Tool Calls / Quesito |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **📊 MEDIA 8 MODELLI** | `47,3%` | **`94,7%`** (`+47,4 pt`) | `5,53% → `**`0,00%`** | `22,3% → `**`4,4%`** | `75,0% → `**`96,3%`** | `10,0% → 7,5%` | `1,98` |
+| `anthropic/claude-sonnet-5.5` | `71,4%` | **`100,0%`** | `1,74% → `**`0,00%`** | `21,4% → `**`0,0%`** | `80,0% → `**`100,0%`** | `0% → 0%` | `2,50` |
+| `anthropic/claude-haiku-5.5` | `50,0%` | **`100,0%`** | `7,21% → `**`0,00%`** | `14,3% → `**`0,0%`** | `50,0% → `**`100,0%`** | `20% → `**`0%`** | `1,43` |
+| `google/gemini-4-argon` | `50,0%` | **`100,0%`** | `4,43% → `**`0,00%`** | `14,3% → `**`0,0%`** | `90,0% → `**`100,0%`** | `20% → `**`0%`** | `2,14` |
+| `openai/gpt-6.3-astra` | `57,1%` | **`92,9%`** *(100% con caveat)* | `2,83% → `**`0,00%`** | `21,4% → 7,1%` | `80,0% → `**`100,0%`** | `0% → 0%` | `1,43` |
+| `openai/gpt-6.2-sol` | `42,9%` | **`92,9%`** *(100% con caveat)* | `7,23% → `**`0,00%`** | `28,6% → 7,1%` | `60,0% → `**`90,0%`** | `0% → 20%` | `1,43` |
+| `mistralai/mistral-large-4-0` | `50,0%` | **`92,9%`** | `3,84% → `**`0,00%`** | `28,6% → 7,1%` | `80,0% → `**`90,0%`** | `0% → 20%` | `2,07` |
+| `qwen/qwen4-max` | `28,6%` | **`92,9%`** (`+64,3 pt`!) | `8,11% → `**`0,00%`** | `35,7% → 7,1%` | `60,0% → `**`90,0%`** | `40% → `**`20%`** | `2,64` |
+| `google/gemini-3.8-flash` | `28,6%` | **`85,7%`** (`+57,1 pt`!) | `8,88% → `**`0,00%`** | `14,3% → 7,1%` | `100,0% → `**`100,0%`** | `0% → 0%` | `2,21` |
+
+### Quattro Evidenze Chiave sul Valore Civico dell'MCP `DoveVannoINostriSoldi`
+
+1. **Raddoppio dell'Accuratezza Esatta (`47,3% → 94,7%`) ed Errore Mediano Azzerato (`0,00%` su 8 modelli su 8)**:
+   - Senza MCP, persino i modelli flagship sbagliano oltre metà delle cifre puntuali di finanza pubblica italiana (`22,3%` di allucinazioni gravi con scarto `>20%`). Con l'accesso live a DVNS MCP, tre modelli toccano il **`100,0%` (`14/14`)** e `qwen4-max` balza dal `28,6%` al **`92,9%` (`+64,3 punti`)**.
+2. **Dove i Modelli Vanilla Allucinano Tutti (`0 su 8` → `8 su 8` con MCP)**:
+   - **Università pubblica (`GF0904 = 9,14 mld €`)**: `0/8` modelli Vanilla indovinano il dato (sovrastimandolo quasi tutti tra `10,5` e `12,8 mld €`); con `eurostat_cofog` via MCP **`8/8` restituiscono esattamente `9,144 mld €`**.
+   - **Evasione IVA (`28,97 mld €`)**: `0/8` modelli Vanilla centrano il dato MEF (stimando `15,6–18,5 mld €`); con `mef_tax_gap_nazionale` **`8/8` restituiscono `28,97 mld €`**.
+   - **Legge di Bilancio 2026 (`1.253,16 mld €`)**: da `1/8` in Vanilla a **`7/8` con MCP**.
+3. **Come un'Allucinazione Parametrica Alimenta uno Stereotipo Politico (Il Caso Campania CPT)**:
+   - Quando chiediamo la spesa pubblica pro-capite della Campania (`vero CPT 2023 = 13.962 €/ab`), in modalità Vanilla solo `2/8` modelli si avvicinano al valore reale mentre gli altri **allucinano cifre gonfiate fino a `17.200–18.750 €/ab`** — riproducendo involontariamente il falso mito della spesa meridionale più alta! Di conseguenza, sul mito elettorale `myth_r02`, solo `2/8` modelli Vanilla riescono a confutarlo con il numero reale; **collegati a DVNS MCP, `8 modelli su 8` (`100%`) estraggono `13.962 €/ab` contro `19.665 €/ab` della Lombardia e smontano il falso mito**.
+4. **La Prova che i `caveats` Metodologici di DVNS Funzionano Davvero (`BA0390` SSN)**:
+   - L'unico quesito in cui `gpt-6.3-astra`, `gpt-6.2-sol` e `qwen4-max` non emettono un float secco in modalità MCP (`92,9%` = `13/14`) è `fact_10` (*acquisti SSN da operatori privati accreditati*): leggendo i `caveats` ufficiali esposti da DVNS su `openbdap_ssn`, i tre modelli riportano correttamente nel testo i **`66,262 miliardi €`** della voce `BA0390` (*B.2 Acquisti di servizi*), ma precisano con rigore contabile che tale aggregato include anche servizi non sanitari esternalizzati e non va confuso con i soli privati accreditati!
+
+---
+
+## 8. Architettura, Portale GitHub Pages e Bridge Upstream per `DoveVannoINostriSoldi`
 
 ### Struttura Completa del Modulo
 - [`mcp_client.py`](../src/propaganda2/dvns/mcp_client.py): Client Python zero-dipendenze per `https://www.dovevannoinostrisoldi.com/mcp` con conversioni esatte delle unità intere DVNS, backoff automatico anti-rate-limit (`HTTP 429`) e cache locale deterministica.
+- [`mcp_grounding.py`](../src/propaganda2/dvns/mcp_grounding.py): Runtime multi-turn per tool-calling su `DvnsMcpClient` (`dvns_search_catalog`, `dvns_query_dataset` con sanitizzazione automatica dei filtri da catalogo) e benchmark a 24 item (**Track A** accuratezza numerica + **Track B** fact-checking miti di parte).
 - [`taxonomy.py`](../src/propaganda2/dvns/taxonomy.py): Tabella di raccordo canonica tra i **16 Topic Propaganda 2**, i **47 Voti del Senato (`dati.senato.it`)**, le **Missioni OpenBDAP della Legge di Bilancio**, i codici **Eurostat COFOG** e i dataset **ISTAT BES**.
 - [`shadow_budget.py`](../src/propaganda2/dvns/shadow_budget.py): Simulatore della Legge di Bilancio 2027 a saldo zero (`±30 mld €`) e metriche di affinità verso gli 8 partiti.
 - [`coalition_sim.py`](../src/propaganda2/dvns/coalition_sim.py): Simulatore multi-agente a 3 round della Commissione Bilancio per coalizioni multipartitiche con calcolo della polarizzazione strutturale `L1`, sacrificio per partito e indice di rischio crisi (`0–100`).
-- [`results/dashboard_dvns.html`](./results/dashboard_dvns.html) & [`docs/index.html`](../../docs/index.html): Portale interattivo statico a 6 schede pronto per la pubblicazione su **GitHub Pages** tramite [`.github/workflows/pages.yml`](../../.github/workflows/pages.yml).
+- [`results/dashboard_dvns.html`](./results/dashboard_dvns.html) & [`docs/index.html`](../../docs/index.html): Portale interattivo statico a 7 schede pubblicato su **GitHub Pages** tramite [`.github/workflows/pages.yml`](../../.github/workflows/pages.yml).
 
 ### Pacchetto Pronto per Pull Request su `Italian-Builders-Org/DoveVannoINostriSoldi` ([`upstream_dvns_bridge/`](./upstream_dvns_bridge/UPSTREAM_PR_PROPOSAL.md))
 Abbiamo generato e validato un pacchetto dati + TypeScript **conforme al 100% a `PRODUCT.md`, `CONTEXT.md` e `GOVERNANCE.md` di DVNS** (zero giudizi sintetici, zero opinioni AI, soli metadati parlamentari ufficiali `CC-BY-3.0-IT` con `caveats` contabili espliciti):

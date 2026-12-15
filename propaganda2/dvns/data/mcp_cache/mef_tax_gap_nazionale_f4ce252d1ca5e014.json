@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Specificare un id di riga pubblicato (MCP: tax), oppure omettere tax per tutte le voci."
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "dataset": "mef_tax_gap_nazionale",
+    "error": "Specificare un id di riga pubblicato (MCP: tax), oppure omettere tax per tutte le voci."
+  },
+  "isError": true
+}

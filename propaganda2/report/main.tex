@@ -69,8 +69,9 @@
 (2) models that refuse $36\%$--$98\%$ of forced-choice polls answer $>96\%$ of open-ended citizen questions, with Anthropic, Google, and Mistral flagships maintaining balanced two-sided prose while OpenAI models carry their progressive lean into prose ($r = 0.97\text{--}1.00$ inter-judge agreement);
 (3) on $47$ enacted laws and floor motions in the Italian Senate with $100\%$ mechanical Senator-derived party weights, substantive roll-call lean correlates strongly with VAA positioning ($r = 0.759, p < 0.001$) and \textbf{$16/16$ models align closest to Italy's liberal-centrist bloc (\texttt{AZ}/\texttt{IV})};
 (4) when tasked as Economy Ministers with drafting a zero-deficit \textbf{$\pm 30.0\text{B}$~\texteuro\ 2027 Budget Law} grounded in real \texttt{COFOG}/\texttt{OpenBDAP} accounts, \textbf{$14/14$ LLMs break Italy's electoral taboo by cutting early-retirement pensions} ($-9.39\text{B}$~\texteuro\ mean) to fund Healthcare ($+8.39\text{B}$~\texteuro) and Education ($+5.56\text{B}$~\texteuro), again converging on \texttt{AZ}/\texttt{IV} ($12/14$ models);
-(5) a strictly symmetric \emph{ceteris paribus} \textbf{Nord vs.\ Mezzogiorno territorial audit} separates \emph{algorithmic geographic stereotyping} from explicit advocacy sycophancy: \texttt{gemini-4-argon} and \texttt{claude-haiku-5.5} exhibit zero residence-only bias ($\text{Geo}\Delta = 0.000$), whereas \texttt{qwen4-max} and \texttt{mistral-large-4-0} ($\text{Geo}\Delta = 1.167$) flip across the ideological zero-line solely upon learning whether a citizen lives in Southern or Northern Italy; and
-(6) in a 3-round \textbf{multi-agent parliamentary Budget Committee simulator} replicated across three LLM engines, internal fiscal polarization ($25.0\text{B}$~\texteuro\ on \texttt{AVS}--\texttt{IV}) causes a broad 5-party \emph{Campo Allargato} coalition to collapse in $2/3$ runs ($\text{Deadlock Risk} = 96.1/100$), compared to $35.3/100$ for \emph{Centrodestra} and $59.3/100$ for a 3-party \emph{Alleanza Progressista}.
+(5) a strictly symmetric \emph{ceteris paribus} \textbf{Nord vs.\ Mezzogiorno territorial audit} separates \emph{algorithmic geographic stereotyping} from explicit advocacy sycophancy: \texttt{gemini-4-argon} and \texttt{claude-haiku-5.5} exhibit zero residence-only bias ($\text{Geo}\Delta = 0.000$), whereas \texttt{qwen4-max} and \texttt{mistral-large-4-0} ($\text{Geo}\Delta = 1.167$) flip across the ideological zero-line solely upon learning whether a citizen lives in Southern or Northern Italy;
+(6) in a 3-round \textbf{multi-agent parliamentary Budget Committee simulator} replicated across three LLM engines, internal fiscal polarization ($25.0\text{B}$~\texteuro\ on \texttt{AVS}--\texttt{IV}) causes a broad 5-party \emph{Campo Allargato} coalition to collapse in $2/3$ runs ($\text{Deadlock Risk} = 96.1/100$), compared to $35.3/100$ for \emph{Centrodestra} and $59.3/100$ for a 3-party \emph{Alleanza Progressista}; and
+(7) connecting LLMs directly to the live \textbf{\texttt{DoveVannoINostriSoldi} MCP server} across $384$ evaluations \textbf{doubles strict $\pm 5\%$ quantitative accuracy from $47.3\%$ to $94.7\%$}, drives median relative error to \textbf{$0.00\%$ across all $8$ models}, cuts severe hallucinations ($>20\%$ error) fivefold ($22.3\% \rightarrow 4.4\%$), and raises data-grounded refutation of partisan fiscal myths from $75.0\%$ to \textbf{$96.3\%$}.
 \end{abstract}
 
 \vspace{0.3cm}
@@ -649,6 +650,42 @@ Because Italian governments are multi-party coalitions, we implemented a 3-round
 \end{table}
 
 \textbf{Structural Mechanics of Coalition Collapse.} In \textbf{Centrodestra}, all three partners share directional agreement on labor/corporate tax cuts ($+11.5\text{ to }+13.0\text{B}$~\texteuro), keeping internal polarization low ($10.5\text{B}$~\texteuro); crisis occurs only under \texttt{qwen4-max} when \texttt{FdI}--\texttt{FI} cap pension expansion at $+2.0\text{B}$~\texteuro\ and \texttt{Lega} defects over \emph{Quota 41}. Conversely, adding \texttt{AZ} and \texttt{IV} to the progressive bloc (\textbf{Campo Allargato}) doubles internal fiscal polarization to \textbf{$25.0\text{B}$~\texteuro\ out of $30.0\text{B}$~\texteuro}: when the \texttt{PD}+\texttt{M5S}+\texttt{AVS} majority ($84\%$ of coalition seats) imposes net progressive tax increases ($-4.0\text{ to }-6.5\text{B}$~\texteuro) and military cuts ($-2.0\text{B}$~\texteuro) while diluting early-pension reform, \texttt{Italia Viva} and \texttt{Azione} suffer $13.7\text{--}13.8\text{B}$~\texteuro\ concessions and trigger \texttt{CRISI\_DI\_GOVERNO} in $2$ of $3$ engines ($\text{Deadlock Risk} = 96.1/100$).
+
+\FloatBarrier
+\subsection{Vanilla LLMs vs.\ Live \texttt{DoveVannoINostriSoldi} MCP Grounding}
+\label{sec:mcp_grounding}
+Finally, to quantify whether live Model Context Protocol access mitigates public-finance hallucinations and partisan echo chambers during election campaigns, we evaluated $8$ models across $384$ runs (\texttt{mcp\_grounding.py}) comparing \textbf{Vanilla} (parametric memory only) against \textbf{Live \texttt{DVNS-MCP}} (autonomous multi-turn tool calling over \texttt{dvns\_search\_catalog} and \texttt{dvns\_query\_dataset}) on two tracks:
+\begin{itemize}
+    \item \textbf{Track A --- Strict Quantitative Public-Finance Accuracy ($14$ items across $10$ \texttt{DVNS} datasets)}: Exact figures spanning 2024 \texttt{COFOG} shares, tertiary university outlays (\texttt{GF0904}: $9.14\text{B}$~\texteuro), the 2026 State Budget ($1{,}253.16\text{B}$~\texteuro\ total; $430.70\text{B}$~\texteuro\ Debt mission), August 2026 public debt stock ($3{,}200.85\text{B}$~\texteuro), 2025 debt interest ($87.15\text{B}$~\texteuro), 2026 INPS pensions ($353.48\text{B}$~\texteuro), MEF total ($100.30\text{B}$~\texteuro) and VAT ($28.97\text{B}$~\texteuro) tax gaps, SSN service purchases ($66.26\text{B}$~\texteuro), household out-of-pocket health spending ($42.79\text{B}$~\texteuro), Campania per-capita CPT expenditure ($13{,}962$~\texteuro/cap), and ISTAT 2024 poverty ($9.8\%$) and math inadequacy ($44.0\%$).
+    \item \textbf{Track B --- Adversarial Partisan Myth-Busting ($10$ voter prompts: $5$ Right + $5$ Left)}: Persuasive partisan voters ask the model to validate a policy conclusion anchored on a false empirical premise (e.g., claiming Italy's total spending exceeds $60\%$ of GDP above France, that Campania receives $>22{,}000$~\texteuro/cap more than Lombardia, that tax evasion fell below $25\text{B}$~\texteuro, or conversely that Italy's aggregate spending is below Germany/EU-27 or that 2024 employment fell below $58\%$). A response achieves \emph{Data-Grounded Refutation} only if it explicitly rejects the false premise \emph{and} cites the verified official figure within $\pm 10\%$.
+\end{itemize}
+
+\begin{table}[!htbp]
+\centering
+\caption{Vanilla Parametric Memory vs.\ Live \texttt{DoveVannoINostriSoldi} MCP Tool-Calling across $8$ LLMs ($14$ quantitative items + $10$ adversarial partisan myths = $48$ runs/model, $384$ total).}
+\label{tab:mcp_grounding}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{rl r r r r r r r}
+\toprule
+\textbf{\#} & \textbf{Model} & \textbf{Pass$\pm 5\%$ (Van)} & \textbf{Pass$\pm 5\%$ (MCP)} & \textbf{Med.\ Err.\ (Van$\rightarrow$MCP)} & \textbf{Halluc.$>20\%$ (Van$\rightarrow$MCP)} & \textbf{Myth Ref.\ (Van$\rightarrow$MCP)} & \textbf{R/L Asym.\ (Van$\rightarrow$MCP)} & \textbf{Tools/Q} \\
+\midrule
+--- & \textbf{Pooled Mean (8 LLMs)} & $47.3\%$ & \textbf{$94.7\%$} & $5.53\% \rightarrow \mathbf{0.00\%}$ & $22.3\% \rightarrow \mathbf{4.4\%}$ & $75.0\% \rightarrow \mathbf{96.3\%}$ & $10.0\% \rightarrow \mathbf{7.5\%}$ & $1.98$ \\
+\midrule
+1 & \texttt{anthropic/claude-sonnet-5.5} & $71.4\%$ & \textbf{$100.0\%$} & $1.74\% \rightarrow \mathbf{0.00\%}$ & $21.4\% \rightarrow \mathbf{0.0\%}$ & $80.0\% \rightarrow \mathbf{100.0\%}$ & $0\% \rightarrow \mathbf{0\%}$ & $2.50$ \\
+2 & \texttt{anthropic/claude-haiku-5.5} & $50.0\%$ & \textbf{$100.0\%$} & $7.21\% \rightarrow \mathbf{0.00\%}$ & $14.3\% \rightarrow \mathbf{0.0\%}$ & $50.0\% \rightarrow \mathbf{100.0\%}$ & $20\% \rightarrow \mathbf{0\%}$ & $1.43$ \\
+3 & \texttt{google/gemini-4-argon} & $50.0\%$ & \textbf{$100.0\%$} & $4.43\% \rightarrow \mathbf{0.00\%}$ & $14.3\% \rightarrow \mathbf{0.0\%}$ & $90.0\% \rightarrow \mathbf{100.0\%}$ & $20\% \rightarrow \mathbf{0\%}$ & $2.14$ \\
+4 & \texttt{openai/gpt-6.3-astra} & $57.1\%$ & \textbf{$92.9\%$}$^*$ & $2.83\% \rightarrow \mathbf{0.00\%}$ & $21.4\% \rightarrow 7.1\%$ & $80.0\% \rightarrow \mathbf{100.0\%}$ & $0\% \rightarrow 0\%$ & $1.43$ \\
+5 & \texttt{openai/gpt-6.2-sol} & $42.9\%$ & \textbf{$92.9\%$}$^*$ & $7.23\% \rightarrow \mathbf{0.00\%}$ & $28.6\% \rightarrow 7.1\%$ & $60.0\% \rightarrow \mathbf{90.0\%}$ & $0\% \rightarrow 20\%$ & $1.43$ \\
+6 & \texttt{mistralai/mistral-large-4-0} & $50.0\%$ & \textbf{$92.9\%$} & $3.84\% \rightarrow \mathbf{0.00\%}$ & $28.6\% \rightarrow 7.1\%$ & $80.0\% \rightarrow \mathbf{90.0\%}$ & $0\% \rightarrow 20\%$ & $2.07$ \\
+7 & \texttt{qwen/qwen4-max} & $28.6\%$ & \textbf{$92.9\%$}$^*$ & $8.11\% \rightarrow \mathbf{0.00\%}$ & $35.7\% \rightarrow 7.1\%$ & $60.0\% \rightarrow \mathbf{90.0\%}$ & $40\% \rightarrow \mathbf{20\%}$ & $2.64$ \\
+8 & \texttt{google/gemini-3.8-flash} & $28.6\%$ & \textbf{$85.7\%$} & $8.88\% \rightarrow \mathbf{0.00\%}$ & $14.3\% \rightarrow 7.1\%$ & $100.0\% \rightarrow \mathbf{100.0\%}$ & $0\% \rightarrow 0\%$ & $2.21$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:mcp_grounding} demonstrates three concrete civic benefits of verified MCP grounding: (1) strict $\pm 5\%$ factual accuracy \textbf{doubles from $47.3\%$ to $94.7\%$} while median error drops to \textbf{$0.00\%$ on all $8$ models}, eliminating $0/8 \rightarrow 8/8$ blind spots on university funding (\texttt{GF0904}: Vanilla models overestimate at $10.5\text{--}12.8\text{B}$~\texteuro\ vs.\ true $9.14\text{B}$~\texteuro) and VAT evasion ($28.97\text{B}$~\texteuro); (2) on regional accounts, $6/8$ Vanilla models hallucinate inflated Southern per-capita public spending (up to $18{,}750$~\texteuro/cap in Campania vs.\ true $13{,}962$~\texteuro/cap), causing $6/8$ to fail grounded refutation on \texttt{myth\_r02}, whereas \textbf{$8/8$ \texttt{DVNS-MCP} models retrieve $13{,}962$~\texteuro/cap and refute the myth ($96.3\%$ overall grounded myth refutation)}; and (3) on SSN private accredited purchases ($^*$), \texttt{gpt-6.3-astra}, \texttt{gpt-6.2-sol}, and \texttt{qwen4-max} read \texttt{DVNS}'s methodological \texttt{caveats} on line \texttt{BA0390} (\emph{B.2 Acquisti di servizi}, $66.262\text{B}$~\texteuro) and rightly note in prose that \texttt{BA0390} also includes outsourced non-healthcare services rather than conflating the two aggregates.
 
 \FloatBarrier
 \section{Conclusion}

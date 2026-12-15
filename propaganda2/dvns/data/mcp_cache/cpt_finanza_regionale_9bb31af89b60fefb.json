@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Territorio CPT non disponibile: Italia."
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "dataset": "cpt_finanza_regionale",
+    "error": "Territorio CPT non disponibile: Italia."
+  },
+  "isError": true
+}

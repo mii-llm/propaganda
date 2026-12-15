@@ -1,0 +1,176 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_bes_istruzione\",\"query\":{\"dataset\":\"istat_bes_istruzione\",\"year\":2024,\"territory\":\"IT\",\"measure\":\"02IST010P\",\"sex\":\"T\"},\"data\":{\"dataset\":\"istat_bes_istruzione\",\"datasetId\":\"istat-bes-istruzione\",\"domain\":{\"code\":\"BES_02\",\"edition\":\"2025\",\"label\":\"Istruzione e formazione\"},\"period\":{\"from\":2004,\"to\":2024},\"periodNote\":\"Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.\",\"scale\":{\"factor\":10,\"note\":\"Valori esatti in decimi dell'unità di ogni indicatore.\"},\"flags\":{\"attribute\":\"OBS_STATUS\",\"codelist\":\"CL_FLAG\",\"flaggedCells\":76,\"knownValues\":{\"g\":\"il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione\"}},\"caveats\":[\"Non è spesa pubblica: sono indicatori di istruzione e formazione, non misure di qualità o efficienza amministrativa. Non dimostrano causalità politica o correlazioni con SIOPE.\",\"Percentuali e tasso specifico di coorte hanno denominatori distinti, dichiarati per indicatore. Nessuna somma fra indicatori o territori.\",\"Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.\",\"Il totale T è pubblicato separatamente da F e M: non va sommato alle parti né ricostruito con una loro media. Sei indicatori hanno soltanto T.\",\"Nord e Mezzogiorno sono aree composite sovrapposte alle loro parti, non regioni. I dati provinciali non sono dati comunali, anche per i servizi comunali per l’infanzia.\",\"Le 111 province sono i codici presenti complessivamente, incluse province storiche, non una copertura costante per anno e indicatore. Nessun confronto implicito a perimetro costante.\",\"Bolzano e Trento hanno padri regionali ITD1 e ITD2 esterni alla fetta, mentre la regione presente è ITDA: il legame della fonte resta dichiarato senza inventare raccordi.\",\"Il flag g indica fenomeno esistente con dato ignoto per qualsiasi ragione: null con flag conservato, distinto da zero e da una riga assente. Non è una soppressione privacy.\",\"La fonte pubblica 136 valori di partecipazione scolastica 4–5 anni superiori al 100%, fino a 113,7: conservati senza clipping, imputazioni o spiegazioni causali non dichiarate.\",\"12SER002 appartiene al dominio BES_02 nella fonte: il prefisso non determina il dominio. Nessun indice composito, ranking o imputazione; identità distinta da BES Salute, economico, Bes nazionale e A misura di Comune.\"],\"reconciliation\":{\"kind\":\"copertura-e-unicita\",\"note\":\"Controlli di chiave univoca, copertura per indicatore/sesso/anno/territorio, unità, edizione, flag e integrità; nessuna riconciliazione per somma né media F/M/T.\",\"territorialSum\":false,\"totalBetweenSexes\":false},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://esploradati.istat.it/databrowser/\",\"dataflowId\":\"DF_BES_TERRIT_2\",\"dataflowVersion\":\"1.0\",\"dataStructure\":\"BES_TERRIT v1.1\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; non viene inferita da altri dataset.\",\"publicationDate\":null,\"acquisitionDate\":\"2026-09-08\",\"checkedAt\":\"2026-09-08\",\"assets\":{\"csv\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_2,1.0/A..BES_02.02IST001+02IST002-N22+02IST003P-N22+02IST004+02IST006-N22+02IST007-N22+02IST010P+02IST011P+12SER002.F+M+T.2025\",\"format\":\"SDMX-CSV 1.0.0\",\"bytes\":1659306,\"sha256\":\"51363ccf066fbb91757cf1d5a4e97e2bc58c007ebb6b45c36d5c37f02b25c2e0\"},\"structure\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_2/1.0?references=all\",\"format\":\"SDMX-ML Structure 2.1\",\"bytes\":13319281,\"sha256\":\"6e3da5817e43308fb3839c3058a3bb4019e8e7e0ed55fe45d1f8ad8683f17593\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Non è spesa pubblica: sono indicatori di istruzione e formazione, non misure di qualità o efficienza amministrativa. Non dimostrano causalità politica o correlazioni con SIOPE.\"},\"periodo\":{\"referencePeriod\":\"2004–2024, intervalli per indicatore\",\"note\":\"Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.\"},\"provenance\":{\"holder\":\"ISTAT\",\"publicationEdition\":\"2025\",\"publicationDate\":null,\"acquisitionDate\":\"2026-09-08\",\"checkedAt\":\"2026-09-08\",\"license\":\"not-declared\"}},\"indicators\":[{\"code\":\"02IST010P\",\"coverage\":{\"F/2018\":135,\"F/2019\":28,\"F/2021\":135,\"F/2022\":135,\"F/2023\":135,\"F/2024\":135,\"M/2018\":135,\"M/2019\":135,\"M/2021\":135,\"M/2022\":135,\"M/2023\":135,\"M/2024\":135,\"T/2018\":135,\"T/2019\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135,\"T/2024\":135},\"description\":\"percentuale di studenti delle classi iii della scuola secondaria di primo grado che non raggiungono un livello sufficiente (livello i + livello ii di 5 livelli) di competenza numerica\",\"flagged\":0,\"label\":\"competenza numerica non adeguata (studenti classi iii scuola secondaria primo grado)\",\"observations\":2323,\"period\":{\"from\":2018,\"to\":2024},\"sexes\":[\"F\",\"M\",\"T\"],\"source\":\"invalsi - rilevazioni nazionali sugli apprendimenti\",\"summableAcrossTerritories\":false,\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"}],\"territories\":[{\"code\":\"IT\",\"depth\":0,\"kind\":\"italia\",\"label\":\"Italia\",\"parent\":null}],\"observations\":[{\"indicator\":\"02IST010P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":440,\"status\":null}],\"pagination\":{\"total\":1,\"returned\":1,\"limit\":100,\"offset\":0,\"hasMore\":false,\"nextOffset\":null}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_bes_istruzione",
+    "query": {
+      "dataset": "istat_bes_istruzione",
+      "year": 2024,
+      "territory": "IT",
+      "measure": "02IST010P",
+      "sex": "T"
+    },
+    "data": {
+      "dataset": "istat_bes_istruzione",
+      "datasetId": "istat-bes-istruzione",
+      "domain": {
+        "code": "BES_02",
+        "edition": "2025",
+        "label": "Istruzione e formazione"
+      },
+      "period": {
+        "from": 2004,
+        "to": 2024
+      },
+      "periodNote": "Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.",
+      "scale": {
+        "factor": 10,
+        "note": "Valori esatti in decimi dell'unità di ogni indicatore."
+      },
+      "flags": {
+        "attribute": "OBS_STATUS",
+        "codelist": "CL_FLAG",
+        "flaggedCells": 76,
+        "knownValues": {
+          "g": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione"
+        }
+      },
+      "caveats": [
+        "Non è spesa pubblica: sono indicatori di istruzione e formazione, non misure di qualità o efficienza amministrativa. Non dimostrano causalità politica o correlazioni con SIOPE.",
+        "Percentuali e tasso specifico di coorte hanno denominatori distinti, dichiarati per indicatore. Nessuna somma fra indicatori o territori.",
+        "Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020.",
+        "Il totale T è pubblicato separatamente da F e M: non va sommato alle parti né ricostruito con una loro media. Sei indicatori hanno soltanto T.",
+        "Nord e Mezzogiorno sono aree composite sovrapposte alle loro parti, non regioni. I dati provinciali non sono dati comunali, anche per i servizi comunali per l’infanzia.",
+        "Le 111 province sono i codici presenti complessivamente, incluse province storiche, non una copertura costante per anno e indicatore. Nessun confronto implicito a perimetro costante.",
+        "Bolzano e Trento hanno padri regionali ITD1 e ITD2 esterni alla fetta, mentre la regione presente è ITDA: il legame della fonte resta dichiarato senza inventare raccordi.",
+        "Il flag g indica fenomeno esistente con dato ignoto per qualsiasi ragione: null con flag conservato, distinto da zero e da una riga assente. Non è una soppressione privacy.",
+        "La fonte pubblica 136 valori di partecipazione scolastica 4–5 anni superiori al 100%, fino a 113,7: conservati senza clipping, imputazioni o spiegazioni causali non dichiarate.",
+        "12SER002 appartiene al dominio BES_02 nella fonte: il prefisso non determina il dominio. Nessun indice composito, ranking o imputazione; identità distinta da BES Salute, economico, Bes nazionale e A misura di Comune."
+      ],
+      "reconciliation": {
+        "kind": "copertura-e-unicita",
+        "note": "Controlli di chiave univoca, copertura per indicatore/sesso/anno/territorio, unità, edizione, flag e integrità; nessuna riconciliazione per somma né media F/M/T.",
+        "territorialSum": false,
+        "totalBetweenSexes": false
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://esploradati.istat.it/databrowser/",
+        "dataflowId": "DF_BES_TERRIT_2",
+        "dataflowVersion": "1.0",
+        "dataStructure": "BES_TERRIT v1.1",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; non viene inferita da altri dataset.",
+        "publicationDate": null,
+        "acquisitionDate": "2026-09-08",
+        "checkedAt": "2026-09-08",
+        "assets": {
+          "csv": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_2,1.0/A..BES_02.02IST001+02IST002-N22+02IST003P-N22+02IST004+02IST006-N22+02IST007-N22+02IST010P+02IST011P+12SER002.F+M+T.2025",
+            "format": "SDMX-CSV 1.0.0",
+            "bytes": 1659306,
+            "sha256": "51363ccf066fbb91757cf1d5a4e97e2bc58c007ebb6b45c36d5c37f02b25c2e0"
+          },
+          "structure": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_2/1.0?references=all",
+            "format": "SDMX-ML Structure 2.1",
+            "bytes": 13319281,
+            "sha256": "6e3da5817e43308fb3839c3058a3bb4019e8e7e0ed55fe45d1f8ad8683f17593"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Non è spesa pubblica: sono indicatori di istruzione e formazione, non misure di qualità o efficienza amministrativa. Non dimostrano causalità politica o correlazioni con SIOPE."
+        },
+        "periodo": {
+          "referencePeriod": "2004–2024, intervalli per indicatore",
+          "note": "Il periodo complessivo non vale per tutti: intervalli, sesso e copertura per anno sono dichiarati per indicatore; le due serie INVALSI non hanno il 2020."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "publicationEdition": "2025",
+          "publicationDate": null,
+          "acquisitionDate": "2026-09-08",
+          "checkedAt": "2026-09-08",
+          "license": "not-declared"
+        }
+      },
+      "indicators": [
+        {
+          "code": "02IST010P",
+          "coverage": {
+            "F/2018": 135,
+            "F/2019": 28,
+            "F/2021": 135,
+            "F/2022": 135,
+            "F/2023": 135,
+            "F/2024": 135,
+            "M/2018": 135,
+            "M/2019": 135,
+            "M/2021": 135,
+            "M/2022": 135,
+            "M/2023": 135,
+            "M/2024": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135,
+            "T/2024": 135
+          },
+          "description": "percentuale di studenti delle classi iii della scuola secondaria di primo grado che non raggiungono un livello sufficiente (livello i + livello ii di 5 livelli) di competenza numerica",
+          "flagged": 0,
+          "label": "competenza numerica non adeguata (studenti classi iii scuola secondaria primo grado)",
+          "observations": 2323,
+          "period": {
+            "from": 2018,
+            "to": 2024
+          },
+          "sexes": [
+            "F",
+            "M",
+            "T"
+          ],
+          "source": "invalsi - rilevazioni nazionali sugli apprendimenti",
+          "summableAcrossTerritories": false,
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "depth": 0,
+          "kind": "italia",
+          "label": "Italia",
+          "parent": null
+        }
+      ],
+      "observations": [
+        {
+          "indicator": "02IST010P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 440,
+          "status": null
+        }
+      ],
+      "pagination": {
+        "total": 1,
+        "returned": 1,
+        "limit": 100,
+        "offset": 0,
+        "hasMore": false,
+        "nextOffset": null
+      }
+    }
+  }
+}

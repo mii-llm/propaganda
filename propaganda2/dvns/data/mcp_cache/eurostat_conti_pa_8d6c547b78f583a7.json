@@ -1,0 +1,87 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"eurostat_conti_pa\",\"query\":{\"dataset\":\"eurostat_conti_pa\",\"year\":2025,\"code\":\"D41PAY\"},\"data\":{\"dataset\":\"eurostat_conti_pa\",\"datasetId\":\"eurostat-gov-main\",\"period\":{\"from\":1995,\"to\":2025},\"caveats\":[\"Contabilità nazionale SEC 2010, competenza economica delle Amministrazioni pubbliche (S13): non sono incassi né pagamenti di cassa. Non confrontabile con i pagamenti SIOPE dei Comuni di /entrate e non sommabile a CPT, OpenBDAP o alla spesa per funzione COFOG.\",\"B9 è l'indebitamento (−) o accreditamento (+) netto SEC dell'intero settore S13. Non coincide con i saldi di cassa del bilancio dello Stato spesso citati come «deficit».\",\"I totali TR, TE e B9 sono quelli pubblicati dalla fonte, non ricostruzioni: le identità con le componenti tornano entro il solo arrotondamento, fino a 0,1 milioni di euro e 0,3 punti di PIL sul periodo coperto.\",\"D41PAY, gli interessi passivi, è una voce «di cui» di D4PAY ed è la stessa voce usata per la quota degli interessi su /debito: non è una seconda fonte e non va sommata a D4PAY.\",\"La quota di PIL usa il PIL pubblicato da Eurostat nello stesso rilascio. I conti vengono rivisti: lo snapshot resta bloccato sui byte verificati fino a una nuova acquisizione.\",\"Le voci descrivono la composizione contabile di entrate e uscite: non misurano efficienza, qualità della spesa né responsabilità di chi amministra.\"],\"units\":{\"amountCents\":\"centesimi di euro (la fonte pubblica milioni di euro con un decimale)\",\"shareOfGdpHundredths\":\"centesimi di punto percentuale di PIL\"},\"flags\":{\"p\":\"provvisorio\",\"b\":\"interruzione della serie storica\"},\"items\":[{\"code\":\"D41PAY\",\"label\":\"Interest, expenditure\",\"role\":\"memo-of-D4PAY\"}],\"memoItems\":{\"D41PAY\":\"D4PAY\"},\"observations\":[{\"year\":2025,\"naItem\":\"D41PAY\",\"amountCents\":8714600000000,\"shareOfGdpHundredths\":390}],\"reconciliation\":{\"note\":\"I totali pubblicati non sono ricostruiti: Eurostat arrotonda ogni cella a un decimale in modo indipendente, quindi le identità SEC tornano entro l'arrotondamento. Lo scarto è misurato e limitato, mai corretto.\",\"toleranceCents\":50000000,\"toleranceShareHundredths\":65,\"revenue\":{\"maxGapCents\":10000000,\"maxGapShareHundredths\":20,\"maxGapAt\":\"1995\"},\"expenditure\":{\"maxGapCents\":10000000,\"maxGapShareHundredths\":30,\"maxGapAt\":\"1996\"},\"balance\":{\"maxGapCents\":10000000,\"maxGapShareHundredths\":10,\"maxGapAt\":\"1996\"}},\"source\":{\"owner\":\"Eurostat (Commissione europea)\",\"landingUrl\":\"https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en\",\"licenseId\":\"CC-BY-4.0\",\"datasetCode\":\"gov_10a_main\",\"publicationDate\":\"2026-07-21T11:00:00+0200\",\"coverageNote\":\"Copertura piena e pretesa dal contratto: 744 celle per unità, 24 voci per 31 anni. Le altre 95 voci della risposta restano nei byte bloccati e non sono pubblicate in v1; quelle senza valori sono marcate dalla fonte con flag m (data cannot exist).\"}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "eurostat_conti_pa",
+    "query": {
+      "dataset": "eurostat_conti_pa",
+      "year": 2025,
+      "code": "D41PAY"
+    },
+    "data": {
+      "dataset": "eurostat_conti_pa",
+      "datasetId": "eurostat-gov-main",
+      "period": {
+        "from": 1995,
+        "to": 2025
+      },
+      "caveats": [
+        "Contabilità nazionale SEC 2010, competenza economica delle Amministrazioni pubbliche (S13): non sono incassi né pagamenti di cassa. Non confrontabile con i pagamenti SIOPE dei Comuni di /entrate e non sommabile a CPT, OpenBDAP o alla spesa per funzione COFOG.",
+        "B9 è l'indebitamento (−) o accreditamento (+) netto SEC dell'intero settore S13. Non coincide con i saldi di cassa del bilancio dello Stato spesso citati come «deficit».",
+        "I totali TR, TE e B9 sono quelli pubblicati dalla fonte, non ricostruzioni: le identità con le componenti tornano entro il solo arrotondamento, fino a 0,1 milioni di euro e 0,3 punti di PIL sul periodo coperto.",
+        "D41PAY, gli interessi passivi, è una voce «di cui» di D4PAY ed è la stessa voce usata per la quota degli interessi su /debito: non è una seconda fonte e non va sommata a D4PAY.",
+        "La quota di PIL usa il PIL pubblicato da Eurostat nello stesso rilascio. I conti vengono rivisti: lo snapshot resta bloccato sui byte verificati fino a una nuova acquisizione.",
+        "Le voci descrivono la composizione contabile di entrate e uscite: non misurano efficienza, qualità della spesa né responsabilità di chi amministra."
+      ],
+      "units": {
+        "amountCents": "centesimi di euro (la fonte pubblica milioni di euro con un decimale)",
+        "shareOfGdpHundredths": "centesimi di punto percentuale di PIL"
+      },
+      "flags": {
+        "p": "provvisorio",
+        "b": "interruzione della serie storica"
+      },
+      "items": [
+        {
+          "code": "D41PAY",
+          "label": "Interest, expenditure",
+          "role": "memo-of-D4PAY"
+        }
+      ],
+      "memoItems": {
+        "D41PAY": "D4PAY"
+      },
+      "observations": [
+        {
+          "year": 2025,
+          "naItem": "D41PAY",
+          "amountCents": 8714600000000,
+          "shareOfGdpHundredths": 390
+        }
+      ],
+      "reconciliation": {
+        "note": "I totali pubblicati non sono ricostruiti: Eurostat arrotonda ogni cella a un decimale in modo indipendente, quindi le identità SEC tornano entro l'arrotondamento. Lo scarto è misurato e limitato, mai corretto.",
+        "toleranceCents": 50000000,
+        "toleranceShareHundredths": 65,
+        "revenue": {
+          "maxGapCents": 10000000,
+          "maxGapShareHundredths": 20,
+          "maxGapAt": "1995"
+        },
+        "expenditure": {
+          "maxGapCents": 10000000,
+          "maxGapShareHundredths": 30,
+          "maxGapAt": "1996"
+        },
+        "balance": {
+          "maxGapCents": 10000000,
+          "maxGapShareHundredths": 10,
+          "maxGapAt": "1996"
+        }
+      },
+      "source": {
+        "owner": "Eurostat (Commissione europea)",
+        "landingUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en",
+        "licenseId": "CC-BY-4.0",
+        "datasetCode": "gov_10a_main",
+        "publicationDate": "2026-07-21T11:00:00+0200",
+        "coverageNote": "Copertura piena e pretesa dal contratto: 744 celle per unità, 24 voci per 31 anni. Le altre 95 voci della risposta restano nei byte bloccati e non sono pubblicate in v1; quelle senza valori sono marcate dalla fonte con flag m (data cannot exist)."
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Anno fuori dal periodo coperto (1995-2023)."
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "dataset": "istat_cofog",
+    "error": "Anno fuori dal periodo coperto (1995-2023)."
+  },
+  "isError": true
+}

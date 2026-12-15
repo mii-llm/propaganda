@@ -1,0 +1,209 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_poverta_assoluta\",\"query\":{\"dataset\":\"istat_poverta_assoluta\",\"year\":2017,\"territory\":\"IT\",\"measure\":\"INCID_POVASS_INDIV\"},\"data\":{\"dataset\":\"istat_poverta_assoluta\",\"datasetId\":\"istat-poverta-assoluta\",\"period\":{\"from\":2014,\"to\":2024},\"caveats\":[\"Non è spesa pubblica. Sono incidenze, intensità e conteggi di famiglie e individui: non vanno sommati né accostati a SIOPE, OpenBDAP o all'IRPEF dichiarata, e non misurano quanto lo Stato spende contro la povertà.\",\"Incidenza, intensità e composizione percentuale sono misure diverse con unità diverse: non si sommano fra loro e non stanno sullo stesso asse.\",\"Famiglie e individui sono denominatori distinti e non intercambiabili: l'incidenza familiare e quella individuale non sono la stessa grandezza.\",\"Le incidenze e le intensità NON sono sommabili fra territori: solo i conteggi in migliaia lo sono. Sommare le percentuali delle ripartizioni non dà il valore nazionale.\",\"Le aree composite (Nord = Nord-ovest + Nord-est, Mezzogiorno = Sud + Isole) contengono già le aree che le compongono: sommarle alle loro parti è un doppio conteggio.\",\"È la serie corrente post-revisione, che parte dal 2014. Le serie 34_201 e 34_202 si fermano al 2013 e la serie interrotta 34_728 copre il 1997-2021: sono serie distinte e non vanno mai giuntate a questa.\",\"Una cella con flag non è uno zero osservato: il flag «0» della fonte significa che il dato non raggiunge la metà della cifra minima considerata, cioè un valore positivo sotto la soglia di arrotondamento.\",\"ISTAT non pubblica la povertà a livello comunale, ed è un'indagine campionaria: per la povertà assoluta il dettaglio territoriale si ferma alle ripartizioni.\",\"Il dato non dice nulla su efficacia di una manovra, merito o responsabilità di un governo.\"],\"scale\":{\"factor\":10,\"note\":\"I valori sono memorizzati come interi moltiplicati per 10. La fonte pubblica le percentuali con AL PIÙ un decimale e i conteggi senza decimali: la conversione resta esatta sugli interi e nessun float entra nell'artefatto.\"},\"flags\":{\"attribute\":\"OBS_STATUS\",\"codelist\":\"CL_FLAG\",\"note\":\"ATTENZIONE: in questo DSD OBS_STATUS è vincolato a CL_FLAG, non a CL_OBS_STATUS. Il valore «0» significa «il dato non raggiunge la metà della cifra minima considerata»: NON è uno zero osservato e NON è una soppressione, è un valore positivo sotto la soglia di arrotondamento. In questa fetta non ce n'è nessuno, ma la dimensione esiste e il contratto la onora: un flag rende il valore null e non diventa mai zero.\",\"flaggedCells\":0},\"measures\":[{\"code\":\"INCID_POVASS_INDIV\",\"label\":\"incidenza di povertà assoluta individuale (% di persone che vivono in famiglie in povertà assoluta sui residenti)\",\"kind\":\"rate\",\"unit\":\"percentuale\",\"subject\":\"individui\",\"summableAcrossTerritories\":false}],\"territories\":[{\"code\":\"IT\",\"label\":\"Italia\",\"kind\":\"country\"}],\"observations\":[{\"measure\":\"INCID_POVASS_INDIV\",\"territory\":\"IT\",\"year\":2017,\"valueTenths\":83}],\"reconciliation\":{\"note\":\"Solo le misure di conteggio sono sommabili fra territori. La tolleranza è EMPIRICA: la fonte pubblica i conteggi in migliaia arrotondate all'unità, quindi una partizione a cinque parti può discostarsi di qualche unità di migliaia senza che nulla sia sbagliato. Le percentuali non vengono riconciliate per somma perché non sono sommabili: sommarle è l'errore che il dataset deve rendere impossibile, ed è verificato come test negativo. Le composizioni percentuali chiudono invece a 100 sulle cinque ripartizioni base.\",\"toleranceTenths\":10,\"maxGapTenths\":10,\"checks\":[{\"kind\":\"territorio\",\"measure\":\"FAM_POVASS_VAL\",\"whole\":\"IT\",\"parts\":[\"ITC\",\"ITD\",\"ITE\",\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"FAM_POVASS_VAL/2016\"},{\"kind\":\"territorio\",\"measure\":\"FAM_POVASS_VAL\",\"whole\":\"ITCD\",\"parts\":[\"ITC\",\"ITD\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"FAM_POVASS_VAL/2014\"},{\"kind\":\"territorio\",\"measure\":\"FAM_POVASS_VAL\",\"whole\":\"ITFG\",\"parts\":[\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"FAM_POVASS_VAL/2014\"},{\"kind\":\"territorio\",\"measure\":\"INDIV_POVASS_VAL\",\"whole\":\"IT\",\"parts\":[\"ITC\",\"ITD\",\"ITE\",\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"INDIV_POVASS_VAL/2014\"},{\"kind\":\"territorio\",\"measure\":\"INDIV_POVASS_VAL\",\"whole\":\"ITCD\",\"parts\":[\"ITC\",\"ITD\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"INDIV_POVASS_VAL/2016\"},{\"kind\":\"territorio\",\"measure\":\"INDIV_POVASS_VAL\",\"whole\":\"ITFG\",\"parts\":[\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":10,\"maxGapAt\":\"INDIV_POVASS_VAL/2020\"},{\"kind\":\"composizione\",\"measure\":\"FAM_POVASS\",\"whole\":\"100%\",\"parts\":[\"ITC\",\"ITD\",\"ITE\",\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":1,\"maxGapAt\":\"2017\"},{\"kind\":\"composizione\",\"measure\":\"INDIV_POVASS\",\"whole\":\"100%\",\"parts\":[\"ITC\",\"ITD\",\"ITE\",\"ITF\",\"ITG\"],\"comparisons\":11,\"maxGapTenths\":1,\"maxGapAt\":\"2014\"}],\"notSummable\":[{\"measure\":\"INCID_POVASS_FAM\",\"assertion\":\"somma delle ripartizioni != valore nazionale\"},{\"measure\":\"INCID_POVASS_INDIV\",\"assertion\":\"somma delle ripartizioni != valore nazionale\"},{\"measure\":\"INTENS_POVASS_FAM\",\"assertion\":\"somma delle ripartizioni != valore nazionale\"}]},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://esploradati.istat.it/databrowser/\",\"dataflowId\":\"34_727_DF_DCCV_POVERTA_1\",\"licenseId\":\"not-declared\",\"seriesNote\":\"34_727 è la serie corrente post-revisione. I dataflow 34_201 (indicatori di povertà assoluta) e 34_202 (relativa) sono serie CHIUSE che si fermano al 2013 e non vanno usati come indicatore corrente; 34_728 sono le serie interrotte 1997-2021 e non va mai giuntato a questa. Le famiglie 34_178 e 34_198 non sono acquisibili: tutti i loro membri rispondono HTTP 404 «doesn't contain a mapping set».\",\"observedAt\":\"2026-09-05\"}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_poverta_assoluta",
+    "query": {
+      "dataset": "istat_poverta_assoluta",
+      "year": 2017,
+      "territory": "IT",
+      "measure": "INCID_POVASS_INDIV"
+    },
+    "data": {
+      "dataset": "istat_poverta_assoluta",
+      "datasetId": "istat-poverta-assoluta",
+      "period": {
+        "from": 2014,
+        "to": 2024
+      },
+      "caveats": [
+        "Non è spesa pubblica. Sono incidenze, intensità e conteggi di famiglie e individui: non vanno sommati né accostati a SIOPE, OpenBDAP o all'IRPEF dichiarata, e non misurano quanto lo Stato spende contro la povertà.",
+        "Incidenza, intensità e composizione percentuale sono misure diverse con unità diverse: non si sommano fra loro e non stanno sullo stesso asse.",
+        "Famiglie e individui sono denominatori distinti e non intercambiabili: l'incidenza familiare e quella individuale non sono la stessa grandezza.",
+        "Le incidenze e le intensità NON sono sommabili fra territori: solo i conteggi in migliaia lo sono. Sommare le percentuali delle ripartizioni non dà il valore nazionale.",
+        "Le aree composite (Nord = Nord-ovest + Nord-est, Mezzogiorno = Sud + Isole) contengono già le aree che le compongono: sommarle alle loro parti è un doppio conteggio.",
+        "È la serie corrente post-revisione, che parte dal 2014. Le serie 34_201 e 34_202 si fermano al 2013 e la serie interrotta 34_728 copre il 1997-2021: sono serie distinte e non vanno mai giuntate a questa.",
+        "Una cella con flag non è uno zero osservato: il flag «0» della fonte significa che il dato non raggiunge la metà della cifra minima considerata, cioè un valore positivo sotto la soglia di arrotondamento.",
+        "ISTAT non pubblica la povertà a livello comunale, ed è un'indagine campionaria: per la povertà assoluta il dettaglio territoriale si ferma alle ripartizioni.",
+        "Il dato non dice nulla su efficacia di una manovra, merito o responsabilità di un governo."
+      ],
+      "scale": {
+        "factor": 10,
+        "note": "I valori sono memorizzati come interi moltiplicati per 10. La fonte pubblica le percentuali con AL PIÙ un decimale e i conteggi senza decimali: la conversione resta esatta sugli interi e nessun float entra nell'artefatto."
+      },
+      "flags": {
+        "attribute": "OBS_STATUS",
+        "codelist": "CL_FLAG",
+        "note": "ATTENZIONE: in questo DSD OBS_STATUS è vincolato a CL_FLAG, non a CL_OBS_STATUS. Il valore «0» significa «il dato non raggiunge la metà della cifra minima considerata»: NON è uno zero osservato e NON è una soppressione, è un valore positivo sotto la soglia di arrotondamento. In questa fetta non ce n'è nessuno, ma la dimensione esiste e il contratto la onora: un flag rende il valore null e non diventa mai zero.",
+        "flaggedCells": 0
+      },
+      "measures": [
+        {
+          "code": "INCID_POVASS_INDIV",
+          "label": "incidenza di povertà assoluta individuale (% di persone che vivono in famiglie in povertà assoluta sui residenti)",
+          "kind": "rate",
+          "unit": "percentuale",
+          "subject": "individui",
+          "summableAcrossTerritories": false
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "label": "Italia",
+          "kind": "country"
+        }
+      ],
+      "observations": [
+        {
+          "measure": "INCID_POVASS_INDIV",
+          "territory": "IT",
+          "year": 2017,
+          "valueTenths": 83
+        }
+      ],
+      "reconciliation": {
+        "note": "Solo le misure di conteggio sono sommabili fra territori. La tolleranza è EMPIRICA: la fonte pubblica i conteggi in migliaia arrotondate all'unità, quindi una partizione a cinque parti può discostarsi di qualche unità di migliaia senza che nulla sia sbagliato. Le percentuali non vengono riconciliate per somma perché non sono sommabili: sommarle è l'errore che il dataset deve rendere impossibile, ed è verificato come test negativo. Le composizioni percentuali chiudono invece a 100 sulle cinque ripartizioni base.",
+        "toleranceTenths": 10,
+        "maxGapTenths": 10,
+        "checks": [
+          {
+            "kind": "territorio",
+            "measure": "FAM_POVASS_VAL",
+            "whole": "IT",
+            "parts": [
+              "ITC",
+              "ITD",
+              "ITE",
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "FAM_POVASS_VAL/2016"
+          },
+          {
+            "kind": "territorio",
+            "measure": "FAM_POVASS_VAL",
+            "whole": "ITCD",
+            "parts": [
+              "ITC",
+              "ITD"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "FAM_POVASS_VAL/2014"
+          },
+          {
+            "kind": "territorio",
+            "measure": "FAM_POVASS_VAL",
+            "whole": "ITFG",
+            "parts": [
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "FAM_POVASS_VAL/2014"
+          },
+          {
+            "kind": "territorio",
+            "measure": "INDIV_POVASS_VAL",
+            "whole": "IT",
+            "parts": [
+              "ITC",
+              "ITD",
+              "ITE",
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "INDIV_POVASS_VAL/2014"
+          },
+          {
+            "kind": "territorio",
+            "measure": "INDIV_POVASS_VAL",
+            "whole": "ITCD",
+            "parts": [
+              "ITC",
+              "ITD"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "INDIV_POVASS_VAL/2016"
+          },
+          {
+            "kind": "territorio",
+            "measure": "INDIV_POVASS_VAL",
+            "whole": "ITFG",
+            "parts": [
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 10,
+            "maxGapAt": "INDIV_POVASS_VAL/2020"
+          },
+          {
+            "kind": "composizione",
+            "measure": "FAM_POVASS",
+            "whole": "100%",
+            "parts": [
+              "ITC",
+              "ITD",
+              "ITE",
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 1,
+            "maxGapAt": "2017"
+          },
+          {
+            "kind": "composizione",
+            "measure": "INDIV_POVASS",
+            "whole": "100%",
+            "parts": [
+              "ITC",
+              "ITD",
+              "ITE",
+              "ITF",
+              "ITG"
+            ],
+            "comparisons": 11,
+            "maxGapTenths": 1,
+            "maxGapAt": "2014"
+          }
+        ],
+        "notSummable": [
+          {
+            "measure": "INCID_POVASS_FAM",
+            "assertion": "somma delle ripartizioni != valore nazionale"
+          },
+          {
+            "measure": "INCID_POVASS_INDIV",
+            "assertion": "somma delle ripartizioni != valore nazionale"
+          },
+          {
+            "measure": "INTENS_POVASS_FAM",
+            "assertion": "somma delle ripartizioni != valore nazionale"
+          }
+        ]
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://esploradati.istat.it/databrowser/",
+        "dataflowId": "34_727_DF_DCCV_POVERTA_1",
+        "licenseId": "not-declared",
+        "seriesNote": "34_727 è la serie corrente post-revisione. I dataflow 34_201 (indicatori di povertà assoluta) e 34_202 (relativa) sono serie CHIUSE che si fermano al 2013 e non vanno usati come indicatore corrente; 34_728 sono le serie interrotte 1997-2021 e non va mai giuntato a questa. Le famiglie 34_178 e 34_198 non sono acquisibili: tutti i loro membri rispondono HTTP 404 «doesn't contain a mapping set».",
+        "observedAt": "2026-09-05"
+      }
+    }
+  }
+}

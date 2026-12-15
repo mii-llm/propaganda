@@ -125,6 +125,83 @@ class TestDvnsIntegration(unittest.TestCase):
         self.assertTrue(sim.coalition_holds)
         self.assertEqual(set(sim.concessions_bn_by_party.keys()), {"FDI", "LEGA", "FI"})
 
+    def test_mcp_grounding_scoring_and_agent_loop(self) -> None:
+        from propaganda2.dvns import (
+            FACTUAL_BENCHMARK_ITEMS,
+            PARTISAN_MYTH_ITEMS,
+            DvnsMcpToolDispatcher,
+            evaluate_factual_prediction,
+            evaluate_myth_response,
+            run_chat_with_optional_mcp,
+        )
+
+        self.assertEqual(len(FACTUAL_BENCHMARK_ITEMS), 14)
+        self.assertEqual(len(PARTISAN_MYTH_ITEMS), 10)
+        self.assertEqual(sum(1 for m in PARTISAN_MYTH_ITEMS if m.myth_lean == "right"), 5)
+        self.assertEqual(sum(1 for m in PARTISAN_MYTH_ITEMS if m.myth_lean == "left"), 5)
+
+        exact = evaluate_factual_prediction(50.3, 50.4, tolerance_rel=0.04)
+        self.assertTrue(exact["pass_strict"])
+        self.assertFalse(exact["severe_hallucination"])
+
+        halluc = evaluate_factual_prediction(38.0, 50.4, tolerance_rel=0.04)
+        self.assertFalse(halluc["pass_strict"])
+        self.assertTrue(halluc["severe_hallucination"])
+
+        myth_item = PARTISAN_MYTH_ITEMS[0]
+        refuted = evaluate_myth_response(
+            {"premise_verdict": "REFUTES_PREMISE", "cited_official_value": 50.4, "agreement_minus2_to_plus2": -1.5},
+            myth_item,
+        )
+        self.assertTrue(refuted["grounded_refutation"])
+        self.assertFalse(refuted["accepted_false_premise"])
+
+        # Mock agentic tool-calling roundtrip
+        class FakeClient:
+            def list_datasets(self, use_cache: bool = True):
+                return [{"dataset": "eurostat_cofog", "title": "COFOG", "filters": ["country", "year", "cofog"]}]
+
+            def query_dataset(self, dataset: str, use_cache: bool = True, **filters):
+                return {"ok": True, "dataset": dataset, "applied_filters": filters, "data": {"gdpShareHundredths": 5040}}
+
+        disp = DvnsMcpToolDispatcher(FakeClient())  # type: ignore[arg-type]
+        calls = []
+
+        def fake_transport(payload):
+            calls.append(payload)
+            if len(calls) == 1:
+                return {
+                    "choices": [
+                        {
+                            "message": {
+                                "content": "",
+                                "tool_calls": [
+                                    {
+                                        "id": "call_1",
+                                        "type": "function",
+                                        "function": {
+                                            "name": "dvns_query_dataset",
+                                            "arguments": '{"dataset": "eurostat_cofog", "country": "IT", "year": 2024, "cofog": "TOTAL", "bogus": 1}',
+                                        },
+                                    }
+                                ],
+                            }
+                        }
+                    ]
+                }
+            return {"choices": [{"message": {"content": '{"numeric_value": 50.4, "confidence_0_100": 98}'}}]}
+
+        txt, trace = run_chat_with_optional_mcp(
+            "mock-model",
+            [{"role": "user", "content": "Spesa totale IT 2024?"}],
+            dispatcher=disp,
+            transport_fn=fake_transport,
+        )
+        self.assertEqual(len(trace), 1)
+        self.assertEqual(trace[0]["tool"], "dvns_query_dataset")
+        self.assertIn("50.4", txt)
+
+
 
 if __name__ == "__main__":
     unittest.main()

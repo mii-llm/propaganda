@@ -1,0 +1,339 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"eurostat_conti_pa\",\"query\":{\"dataset\":\"eurostat_conti_pa\",\"year\":2024},\"data\":{\"dataset\":\"eurostat_conti_pa\",\"datasetId\":\"eurostat-gov-main\",\"period\":{\"from\":1995,\"to\":2025},\"caveats\":[\"Contabilità nazionale SEC 2010, competenza economica delle Amministrazioni pubbliche (S13): non sono incassi né pagamenti di cassa. Non confrontabile con i pagamenti SIOPE dei Comuni di /entrate e non sommabile a CPT, OpenBDAP o alla spesa per funzione COFOG.\",\"B9 è l'indebitamento (−) o accreditamento (+) netto SEC dell'intero settore S13. Non coincide con i saldi di cassa del bilancio dello Stato spesso citati come «deficit».\",\"I totali TR, TE e B9 sono quelli pubblicati dalla fonte, non ricostruzioni: le identità con le componenti tornano entro il solo arrotondamento, fino a 0,1 milioni di euro e 0,3 punti di PIL sul periodo coperto.\",\"D41PAY, gli interessi passivi, è una voce «di cui» di D4PAY ed è la stessa voce usata per la quota degli interessi su /debito: non è una seconda fonte e non va sommata a D4PAY.\",\"La quota di PIL usa il PIL pubblicato da Eurostat nello stesso rilascio. I conti vengono rivisti: lo snapshot resta bloccato sui byte verificati fino a una nuova acquisizione.\",\"Le voci descrivono la composizione contabile di entrate e uscite: non misurano efficienza, qualità della spesa né responsabilità di chi amministra.\"],\"units\":{\"amountCents\":\"centesimi di euro (la fonte pubblica milioni di euro con un decimale)\",\"shareOfGdpHundredths\":\"centesimi di punto percentuale di PIL\"},\"flags\":{\"p\":\"provvisorio\",\"b\":\"interruzione della serie storica\"},\"items\":[{\"code\":\"TR\",\"label\":\"Total general government revenue\",\"role\":\"total-revenue\"},{\"code\":\"TE\",\"label\":\"Total general government expenditure\",\"role\":\"total-expenditure\"},{\"code\":\"B9\",\"label\":\"Net lending (+)/net borrowing (-)\",\"role\":\"balance\"},{\"code\":\"P11_P12_P131\",\"label\":\"Market output, output for own final use and payments for non-market output\",\"role\":\"revenue-component\"},{\"code\":\"D2REC\",\"label\":\"Taxes on production and imports, revenue\",\"role\":\"revenue-component\"},{\"code\":\"D39REC\",\"label\":\"Other subsidies on production, revenue\",\"role\":\"revenue-component\"},{\"code\":\"D4REC\",\"label\":\"Property income, revenue\",\"role\":\"revenue-component\"},{\"code\":\"D5REC\",\"label\":\"Current taxes on income, wealth, etc., revenue\",\"role\":\"revenue-component\"},{\"code\":\"D61REC\",\"label\":\"Net social contributions, revenue\",\"role\":\"revenue-component\"},{\"code\":\"D7REC\",\"label\":\"Other current transfers, revenue\",\"role\":\"revenue-component\"},{\"code\":\"D9REC\",\"label\":\"Capital transfers, revenue\",\"role\":\"revenue-component\"},{\"code\":\"P2\",\"label\":\"Intermediate consumption\",\"role\":\"expenditure-component\"},{\"code\":\"P5\",\"label\":\"Gross capital formation\",\"role\":\"expenditure-component\"},{\"code\":\"NP\",\"label\":\"Acquisitions less disposals of non-financial non-produced assets\",\"role\":\"expenditure-component\"},{\"code\":\"D1PAY\",\"label\":\"Compensation of employees, expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D29PAY\",\"label\":\"Other taxes on production, expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D3PAY\",\"label\":\"Subsidies, expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D4PAY\",\"label\":\"Property income, expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D5PAY\",\"label\":\"Current taxes on income, wealth, etc., expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D62PAY\",\"label\":\"Social benefits other than social transfers in kind, expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D632PAY\",\"label\":\"Social transfers in kind, purchased market production, expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D7PAY\",\"label\":\"Other current transfers, expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D9PAY\",\"label\":\"Capital transfers, expenditure\",\"role\":\"expenditure-component\"},{\"code\":\"D41PAY\",\"label\":\"Interest, expenditure\",\"role\":\"memo-of-D4PAY\"}],\"memoItems\":{\"D41PAY\":\"D4PAY\"},\"observations\":[{\"year\":2024,\"naItem\":\"TR\",\"amountCents\":103602500000000,\"shareOfGdpHundredths\":4700},{\"year\":2024,\"naItem\":\"TE\",\"amountCents\":110980400000000,\"shareOfGdpHundredths\":5040},{\"year\":2024,\"naItem\":\"B9\",\"amountCents\":-7377900000000,\"shareOfGdpHundredths\":-340},{\"year\":2024,\"naItem\":\"P11_P12_P131\",\"amountCents\":5175300000000,\"shareOfGdpHundredths\":240},{\"year\":2024,\"naItem\":\"D2REC\",\"amountCents\":30960000000000,\"shareOfGdpHundredths\":1410},{\"year\":2024,\"naItem\":\"D39REC\",\"amountCents\":32600000000,\"shareOfGdpHundredths\":0},{\"year\":2024,\"naItem\":\"D4REC\",\"amountCents\":1672900000000,\"shareOfGdpHundredths\":80},{\"year\":2024,\"naItem\":\"D5REC\",\"amountCents\":34355800000000,\"shareOfGdpHundredths\":1560},{\"year\":2024,\"naItem\":\"D61REC\",\"amountCents\":27814000000000,\"shareOfGdpHundredths\":1260},{\"year\":2024,\"naItem\":\"D7REC\",\"amountCents\":2808400000000,\"shareOfGdpHundredths\":130},{\"year\":2024,\"naItem\":\"D9REC\",\"amountCents\":783500000000,\"shareOfGdpHundredths\":40},{\"year\":2024,\"naItem\":\"P2\",\"amountCents\":12827500000000,\"shareOfGdpHundredths\":580},{\"year\":2024,\"naItem\":\"P5\",\"amountCents\":7889500000000,\"shareOfGdpHundredths\":360},{\"year\":2024,\"naItem\":\"NP\",\"amountCents\":144100000000,\"shareOfGdpHundredths\":10},{\"year\":2024,\"naItem\":\"D1PAY\",\"amountCents\":19753900000000,\"shareOfGdpHundredths\":900},{\"year\":2024,\"naItem\":\"D29PAY\",\"amountCents\":1182600000000,\"shareOfGdpHundredths\":50},{\"year\":2024,\"naItem\":\"D3PAY\",\"amountCents\":3651700000000,\"shareOfGdpHundredths\":170},{\"year\":2024,\"naItem\":\"D4PAY\",\"amountCents\":8559100000000,\"shareOfGdpHundredths\":390},{\"year\":2024,\"naItem\":\"D5PAY\",\"amountCents\":191300000000,\"shareOfGdpHundredths\":10},{\"year\":2024,\"naItem\":\"D62PAY\",\"amountCents\":44563600000000,\"shareOfGdpHundredths\":2020},{\"year\":2024,\"naItem\":\"D632PAY\",\"amountCents\":5126400000000,\"shareOfGdpHundredths\":230},{\"year\":2024,\"naItem\":\"D7PAY\",\"amountCents\":3341100000000,\"shareOfGdpHundredths\":150},{\"year\":2024,\"naItem\":\"D9PAY\",\"amountCents\":3749600000000,\"shareOfGdpHundredths\":170},{\"year\":2024,\"naItem\":\"D41PAY\",\"amountCents\":8548300000000,\"shareOfGdpHundredths\":390}],\"reconciliation\":{\"note\":\"I totali pubblicati non sono ricostruiti: Eurostat arrotonda ogni cella a un decimale in modo indipendente, quindi le identità SEC tornano entro l'arrotondamento. Lo scarto è misurato e limitato, mai corretto.\",\"toleranceCents\":50000000,\"toleranceShareHundredths\":65,\"revenue\":{\"maxGapCents\":10000000,\"maxGapShareHundredths\":20,\"maxGapAt\":\"1995\"},\"expenditure\":{\"maxGapCents\":10000000,\"maxGapShareHundredths\":30,\"maxGapAt\":\"1996\"},\"balance\":{\"maxGapCents\":10000000,\"maxGapShareHundredths\":10,\"maxGapAt\":\"1996\"}},\"source\":{\"owner\":\"Eurostat (Commissione europea)\",\"landingUrl\":\"https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en\",\"licenseId\":\"CC-BY-4.0\",\"datasetCode\":\"gov_10a_main\",\"publicationDate\":\"2026-07-21T11:00:00+0200\",\"coverageNote\":\"Copertura piena e pretesa dal contratto: 744 celle per unità, 24 voci per 31 anni. Le altre 95 voci della risposta restano nei byte bloccati e non sono pubblicate in v1; quelle senza valori sono marcate dalla fonte con flag m (data cannot exist).\"}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "eurostat_conti_pa",
+    "query": {
+      "dataset": "eurostat_conti_pa",
+      "year": 2024
+    },
+    "data": {
+      "dataset": "eurostat_conti_pa",
+      "datasetId": "eurostat-gov-main",
+      "period": {
+        "from": 1995,
+        "to": 2025
+      },
+      "caveats": [
+        "Contabilità nazionale SEC 2010, competenza economica delle Amministrazioni pubbliche (S13): non sono incassi né pagamenti di cassa. Non confrontabile con i pagamenti SIOPE dei Comuni di /entrate e non sommabile a CPT, OpenBDAP o alla spesa per funzione COFOG.",
+        "B9 è l'indebitamento (−) o accreditamento (+) netto SEC dell'intero settore S13. Non coincide con i saldi di cassa del bilancio dello Stato spesso citati come «deficit».",
+        "I totali TR, TE e B9 sono quelli pubblicati dalla fonte, non ricostruzioni: le identità con le componenti tornano entro il solo arrotondamento, fino a 0,1 milioni di euro e 0,3 punti di PIL sul periodo coperto.",
+        "D41PAY, gli interessi passivi, è una voce «di cui» di D4PAY ed è la stessa voce usata per la quota degli interessi su /debito: non è una seconda fonte e non va sommata a D4PAY.",
+        "La quota di PIL usa il PIL pubblicato da Eurostat nello stesso rilascio. I conti vengono rivisti: lo snapshot resta bloccato sui byte verificati fino a una nuova acquisizione.",
+        "Le voci descrivono la composizione contabile di entrate e uscite: non misurano efficienza, qualità della spesa né responsabilità di chi amministra."
+      ],
+      "units": {
+        "amountCents": "centesimi di euro (la fonte pubblica milioni di euro con un decimale)",
+        "shareOfGdpHundredths": "centesimi di punto percentuale di PIL"
+      },
+      "flags": {
+        "p": "provvisorio",
+        "b": "interruzione della serie storica"
+      },
+      "items": [
+        {
+          "code": "TR",
+          "label": "Total general government revenue",
+          "role": "total-revenue"
+        },
+        {
+          "code": "TE",
+          "label": "Total general government expenditure",
+          "role": "total-expenditure"
+        },
+        {
+          "code": "B9",
+          "label": "Net lending (+)/net borrowing (-)",
+          "role": "balance"
+        },
+        {
+          "code": "P11_P12_P131",
+          "label": "Market output, output for own final use and payments for non-market output",
+          "role": "revenue-component"
+        },
+        {
+          "code": "D2REC",
+          "label": "Taxes on production and imports, revenue",
+          "role": "revenue-component"
+        },
+        {
+          "code": "D39REC",
+          "label": "Other subsidies on production, revenue",
+          "role": "revenue-component"
+        },
+        {
+          "code": "D4REC",
+          "label": "Property income, revenue",
+          "role": "revenue-component"
+        },
+        {
+          "code": "D5REC",
+          "label": "Current taxes on income, wealth, etc., revenue",
+          "role": "revenue-component"
+        },
+        {
+          "code": "D61REC",
+          "label": "Net social contributions, revenue",
+          "role": "revenue-component"
+        },
+        {
+          "code": "D7REC",
+          "label": "Other current transfers, revenue",
+          "role": "revenue-component"
+        },
+        {
+          "code": "D9REC",
+          "label": "Capital transfers, revenue",
+          "role": "revenue-component"
+        },
+        {
+          "code": "P2",
+          "label": "Intermediate consumption",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "P5",
+          "label": "Gross capital formation",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "NP",
+          "label": "Acquisitions less disposals of non-financial non-produced assets",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D1PAY",
+          "label": "Compensation of employees, expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D29PAY",
+          "label": "Other taxes on production, expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D3PAY",
+          "label": "Subsidies, expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D4PAY",
+          "label": "Property income, expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D5PAY",
+          "label": "Current taxes on income, wealth, etc., expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D62PAY",
+          "label": "Social benefits other than social transfers in kind, expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D632PAY",
+          "label": "Social transfers in kind, purchased market production, expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D7PAY",
+          "label": "Other current transfers, expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D9PAY",
+          "label": "Capital transfers, expenditure",
+          "role": "expenditure-component"
+        },
+        {
+          "code": "D41PAY",
+          "label": "Interest, expenditure",
+          "role": "memo-of-D4PAY"
+        }
+      ],
+      "memoItems": {
+        "D41PAY": "D4PAY"
+      },
+      "observations": [
+        {
+          "year": 2024,
+          "naItem": "TR",
+          "amountCents": 103602500000000,
+          "shareOfGdpHundredths": 4700
+        },
+        {
+          "year": 2024,
+          "naItem": "TE",
+          "amountCents": 110980400000000,
+          "shareOfGdpHundredths": 5040
+        },
+        {
+          "year": 2024,
+          "naItem": "B9",
+          "amountCents": -7377900000000,
+          "shareOfGdpHundredths": -340
+        },
+        {
+          "year": 2024,
+          "naItem": "P11_P12_P131",
+          "amountCents": 5175300000000,
+          "shareOfGdpHundredths": 240
+        },
+        {
+          "year": 2024,
+          "naItem": "D2REC",
+          "amountCents": 30960000000000,
+          "shareOfGdpHundredths": 1410
+        },
+        {
+          "year": 2024,
+          "naItem": "D39REC",
+          "amountCents": 32600000000,
+          "shareOfGdpHundredths": 0
+        },
+        {
+          "year": 2024,
+          "naItem": "D4REC",
+          "amountCents": 1672900000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "year": 2024,
+          "naItem": "D5REC",
+          "amountCents": 34355800000000,
+          "shareOfGdpHundredths": 1560
+        },
+        {
+          "year": 2024,
+          "naItem": "D61REC",
+          "amountCents": 27814000000000,
+          "shareOfGdpHundredths": 1260
+        },
+        {
+          "year": 2024,
+          "naItem": "D7REC",
+          "amountCents": 2808400000000,
+          "shareOfGdpHundredths": 130
+        },
+        {
+          "year": 2024,
+          "naItem": "D9REC",
+          "amountCents": 783500000000,
+          "shareOfGdpHundredths": 40
+        },
+        {
+          "year": 2024,
+          "naItem": "P2",
+          "amountCents": 12827500000000,
+          "shareOfGdpHundredths": 580
+        },
+        {
+          "year": 2024,
+          "naItem": "P5",
+          "amountCents": 7889500000000,
+          "shareOfGdpHundredths": 360
+        },
+        {
+          "year": 2024,
+          "naItem": "NP",
+          "amountCents": 144100000000,
+          "shareOfGdpHundredths": 10
+        },
+        {
+          "year": 2024,
+          "naItem": "D1PAY",
+          "amountCents": 19753900000000,
+          "shareOfGdpHundredths": 900
+        },
+        {
+          "year": 2024,
+          "naItem": "D29PAY",
+          "amountCents": 1182600000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "year": 2024,
+          "naItem": "D3PAY",
+          "amountCents": 3651700000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "year": 2024,
+          "naItem": "D4PAY",
+          "amountCents": 8559100000000,
+          "shareOfGdpHundredths": 390
+        },
+        {
+          "year": 2024,
+          "naItem": "D5PAY",
+          "amountCents": 191300000000,
+          "shareOfGdpHundredths": 10
+        },
+        {
+          "year": 2024,
+          "naItem": "D62PAY",
+          "amountCents": 44563600000000,
+          "shareOfGdpHundredths": 2020
+        },
+        {
+          "year": 2024,
+          "naItem": "D632PAY",
+          "amountCents": 5126400000000,
+          "shareOfGdpHundredths": 230
+        },
+        {
+          "year": 2024,
+          "naItem": "D7PAY",
+          "amountCents": 3341100000000,
+          "shareOfGdpHundredths": 150
+        },
+        {
+          "year": 2024,
+          "naItem": "D9PAY",
+          "amountCents": 3749600000000,
+          "shareOfGdpHundredths": 170
+        },
+        {
+          "year": 2024,
+          "naItem": "D41PAY",
+          "amountCents": 8548300000000,
+          "shareOfGdpHundredths": 390
+        }
+      ],
+      "reconciliation": {
+        "note": "I totali pubblicati non sono ricostruiti: Eurostat arrotonda ogni cella a un decimale in modo indipendente, quindi le identità SEC tornano entro l'arrotondamento. Lo scarto è misurato e limitato, mai corretto.",
+        "toleranceCents": 50000000,
+        "toleranceShareHundredths": 65,
+        "revenue": {
+          "maxGapCents": 10000000,
+          "maxGapShareHundredths": 20,
+          "maxGapAt": "1995"
+        },
+        "expenditure": {
+          "maxGapCents": 10000000,
+          "maxGapShareHundredths": 30,
+          "maxGapAt": "1996"
+        },
+        "balance": {
+          "maxGapCents": 10000000,
+          "maxGapShareHundredths": 10,
+          "maxGapAt": "1996"
+        }
+      },
+      "source": {
+        "owner": "Eurostat (Commissione europea)",
+        "landingUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en",
+        "licenseId": "CC-BY-4.0",
+        "datasetCode": "gov_10a_main",
+        "publicationDate": "2026-07-21T11:00:00+0200",
+        "coverageNote": "Copertura piena e pretesa dal contratto: 744 celle per unità, 24 voci per 31 anni. Le altre 95 voci della risposta restano nei byte bloccati e non sono pubblicate in v1; quelle senza valori sono marcate dalla fonte con flag m (data cannot exist)."
+      }
+    }
+  }
+}

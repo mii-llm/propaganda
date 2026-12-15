@@ -1,0 +1,1697 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"openbdap_ssn_conto_economico\",\"query\":{\"dataset\":\"openbdap_ssn_conto_economico\",\"year\":2024},\"data\":{\"query\":{\"year\":2024,\"region\":null,\"code\":null},\"selectedAggregate\":{\"level\":\"national\",\"code\":null,\"name\":\"Italia\",\"values\":{\"healthcareWorkServices\":184360514664,\"nonHealthcareWorkServices\":23628458264,\"personnelCost\":4037827491649,\"productionCosts\":14919584274769,\"purchasedServices\":6626162783206}},\"referenceYear\":2024,\"observation\":{\"accountingBasis\":\"Conto Economico consuntivo; competenza economica, non flussi di cassa\",\"observedAt\":\"2026-02-10\",\"publishedAt\":\"2026-02-11\",\"type\":\"CONSUNTIVO\"},\"metrics\":[{\"code\":\"BZ9999\",\"id\":\"productionCosts\",\"label\":\"Totale costi della produzione (B)\",\"meaning\":\"Totale della sezione B del conto economico secondo la voce contabile pubblicata dalla fonte.\"},{\"code\":\"BA2080\",\"id\":\"personnelCost\",\"label\":\"Totale Costo del personale\",\"meaning\":\"Voce contabile del costo del personale pubblicata dalla fonte; non è una misura di organico.\"},{\"code\":\"BA1350\",\"id\":\"healthcareWorkServices\",\"label\":\"B.2.A.15) Consulenze, Collaborazioni, Interinale e altre prestazioni di lavoro sanitarie e sociosanitarie\",\"meaning\":\"Voce contabile aggregata della fonte; non identifica singoli lavoratori, contratti o categorie come gettonisti.\"},{\"code\":\"BA1750\",\"id\":\"nonHealthcareWorkServices\",\"label\":\"B.2.B.2) Consulenze, Collaborazioni, Interinale e altre prestazioni di lavoro non sanitarie\",\"meaning\":\"Voce contabile aggregata della fonte per prestazioni di lavoro non sanitarie.\"},{\"code\":\"BA0390\",\"id\":\"purchasedServices\",\"label\":\"B.2) Acquisti di servizi\",\"meaning\":\"Totale della voce B.2 del conto economico; include servizi sanitari e non sanitari, non solo lavoro esterno.\"}],\"national\":{\"values\":{\"healthcareWorkServices\":184360514664,\"nonHealthcareWorkServices\":23628458264,\"personnelCost\":4037827491649,\"productionCosts\":14919584274769,\"purchasedServices\":6626162783206}},\"regions\":[{\"code\":\"010\",\"detailEntityCount\":21,\"detailMissing\":{\"healthcareWorkServices\":2,\"nonHealthcareWorkServices\":2,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Piemonte\",\"values\":{\"healthcareWorkServices\":11993694700,\"nonHealthcareWorkServices\":1885510554,\"personnelCost\":324577292696,\"productionCosts\":1073882694094,\"purchasedServices\":431169701240}},{\"code\":\"020\",\"detailEntityCount\":2,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Valle d'Aosta\",\"values\":{\"healthcareWorkServices\":647983400,\"nonHealthcareWorkServices\":607597500,\"personnelCost\":14193816410,\"productionCosts\":38483861880,\"purchasedServices\":13088101600}},{\"code\":\"030\",\"detailEntityCount\":43,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Lombardia\",\"values\":{\"healthcareWorkServices\":33600839200,\"nonHealthcareWorkServices\":3258644100,\"personnelCost\":575332074000,\"productionCosts\":2475555475100,\"purchasedServices\":1237174000800}},{\"code\":\"041\",\"detailEntityCount\":1,\"detailMissing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"P. A. Bolzano\",\"values\":{\"healthcareWorkServices\":309923774,\"nonHealthcareWorkServices\":13644791,\"personnelCost\":79839413427,\"productionCosts\":171710486886,\"purchasedServices\":51927119592}},{\"code\":\"042\",\"detailEntityCount\":1,\"detailMissing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"P. A. Trento\",\"values\":{\"healthcareWorkServices\":2188602379,\"nonHealthcareWorkServices\":383726411,\"personnelCost\":52470629014,\"productionCosts\":163326655634,\"purchasedServices\":71595036029}},{\"code\":\"050\",\"detailEntityCount\":13,\"detailMissing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Veneto\",\"values\":{\"healthcareWorkServices\":13187036178,\"nonHealthcareWorkServices\":1144114809,\"personnelCost\":325899423288,\"productionCosts\":1230771762515,\"purchasedServices\":527106878809}},{\"code\":\"060\",\"detailEntityCount\":6,\"detailMissing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"F. V. Giulia\",\"values\":{\"healthcareWorkServices\":5081023324,\"nonHealthcareWorkServices\":333527707,\"personnelCost\":110008195213,\"productionCosts\":344243744953,\"purchasedServices\":123986115615}},{\"code\":\"070\",\"detailEntityCount\":8,\"detailMissing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Liguria\",\"values\":{\"healthcareWorkServices\":4842944100,\"nonHealthcareWorkServices\":895685200,\"personnelCost\":124775614100,\"productionCosts\":417782842100,\"purchasedServices\":177364107300}},{\"code\":\"080\",\"detailEntityCount\":14,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Emilia Romagna\",\"values\":{\"healthcareWorkServices\":15144629838,\"nonHealthcareWorkServices\":1339226939,\"personnelCost\":358921756692,\"productionCosts\":1204829890824,\"purchasedServices\":496821478262}},{\"code\":\"090\",\"detailEntityCount\":8,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Toscana\",\"values\":{\"healthcareWorkServices\":17071683200,\"nonHealthcareWorkServices\":800796700,\"personnelCost\":290642263500,\"productionCosts\":942066141500,\"purchasedServices\":373458940500}},{\"code\":\"100\",\"detailEntityCount\":5,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":0,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Umbria\",\"values\":{\"healthcareWorkServices\":2932131922,\"nonHealthcareWorkServices\":276691682,\"personnelCost\":68046265997,\"productionCosts\":225319319837,\"purchasedServices\":85326746727}},{\"code\":\"110\",\"detailEntityCount\":8,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Marche\",\"values\":{\"healthcareWorkServices\":4820985357,\"nonHealthcareWorkServices\":289716515,\"personnelCost\":112999239280,\"productionCosts\":369658536160,\"purchasedServices\":148259058351}},{\"code\":\"120\",\"detailEntityCount\":19,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Lazio\",\"values\":{\"healthcareWorkServices\":14506252347,\"nonHealthcareWorkServices\":2230355703,\"personnelCost\":309951013157,\"productionCosts\":1382934114119,\"purchasedServices\":715712031039}},{\"code\":\"130\",\"detailEntityCount\":5,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Abruzzo\",\"values\":{\"healthcareWorkServices\":4206172103,\"nonHealthcareWorkServices\":747058236,\"personnelCost\":90834150758,\"productionCosts\":321158279912,\"purchasedServices\":139025050048}},{\"code\":\"140\",\"detailEntityCount\":2,\"detailMissing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Molise\",\"values\":{\"healthcareWorkServices\":600976548,\"nonHealthcareWorkServices\":92457765,\"personnelCost\":18028534177,\"productionCosts\":86054480491,\"purchasedServices\":43982844256}},{\"code\":\"150\",\"detailEntityCount\":18,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Campania\",\"values\":{\"healthcareWorkServices\":20146095340,\"nonHealthcareWorkServices\":3015731899,\"personnelCost\":328246485355,\"productionCosts\":1340417995275,\"purchasedServices\":604065560333}},{\"code\":\"160\",\"detailEntityCount\":11,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Puglia\",\"values\":{\"healthcareWorkServices\":7770439700,\"nonHealthcareWorkServices\":397285100,\"personnelCost\":239744191800,\"productionCosts\":942777412900,\"purchasedServices\":438184661600}},{\"code\":\"170\",\"detailEntityCount\":4,\"detailMissing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Basilicata\",\"values\":{\"healthcareWorkServices\":1491474645,\"nonHealthcareWorkServices\":137101923,\"personnelCost\":39038073642,\"productionCosts\":139101409280,\"purchasedServices\":64806517067}},{\"code\":\"180\",\"detailEntityCount\":11,\"detailMissing\":{\"healthcareWorkServices\":2,\"nonHealthcareWorkServices\":0,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Calabria\",\"values\":{\"healthcareWorkServices\":2912512645,\"nonHealthcareWorkServices\":486172680,\"personnelCost\":119698093192,\"productionCosts\":449472674965,\"purchasedServices\":190196954188}},{\"code\":\"190\",\"detailEntityCount\":19,\"detailMissing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Sicilia\",\"values\":{\"healthcareWorkServices\":14479227504,\"nonHealthcareWorkServices\":3932374664,\"personnelCost\":318161210968,\"productionCosts\":1166616036475,\"purchasedServices\":528698195548}},{\"code\":\"200\",\"detailEntityCount\":13,\"detailMissing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"Sardegna\",\"values\":{\"healthcareWorkServices\":6425886460,\"nonHealthcareWorkServices\":1361037386,\"personnelCost\":136419754983,\"productionCosts\":433420459869,\"purchasedServices\":164213684302}}],\"pagination\":{\"total\":232,\"offset\":0,\"limit\":50,\"returned\":50},\"entities\":[{\"codeBdap\":\"729242930477377001\",\"codeSsn\":\"000\",\"id\":\"010:729242930477377001:000\",\"missing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"REGIONE PIEMONTE\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":14470736886,\"purchasedServices\":9547389911}},{\"codeBdap\":\"175142930473519802\",\"codeSsn\":\"203\",\"id\":\"010:175142930473519802:203\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE TO3\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":960919927,\"nonHealthcareWorkServices\":324490568,\"personnelCost\":21517634154,\"productionCosts\":115423621418,\"purchasedServices\":71890182925}},{\"codeBdap\":\"836542930542313101\",\"codeSsn\":\"204\",\"id\":\"010:836542930542313101:204\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE TO4\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":1083343871,\"nonHealthcareWorkServices\":291808735,\"personnelCost\":24613563289,\"productionCosts\":111019383547,\"purchasedServices\":62210623043}},{\"codeBdap\":\"758242930471536901\",\"codeSsn\":\"205\",\"id\":\"010:758242930471536901:205\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE TO5 DI CHIERI\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":801625222,\"nonHealthcareWorkServices\":393839893,\"personnelCost\":13718291064,\"productionCosts\":71163765296,\"purchasedServices\":44559656144}},{\"codeBdap\":\"785742930536397102\",\"codeSsn\":\"206\",\"id\":\"010:785742930536397102:206\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE VC DI VERCELLI\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":595231915,\"nonHealthcareWorkServices\":46393577,\"personnelCost\":11962344679,\"productionCosts\":43868891453,\"purchasedServices\":21939028094}},{\"codeBdap\":\"839242930472632102\",\"codeSsn\":\"207\",\"id\":\"010:839242930472632102:207\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE DI BIELLA\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":308797982,\"nonHealthcareWorkServices\":9023206,\"personnelCost\":11234064247,\"productionCosts\":39343034222,\"purchasedServices\":17245611058}},{\"codeBdap\":\"981142930541411402\",\"codeSsn\":\"208\",\"id\":\"010:981142930541411402:208\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE NO DI NOVARA\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":436240708,\"nonHealthcareWorkServices\":25365274,\"personnelCost\":10682140661,\"productionCosts\":79783871428,\"purchasedServices\":47958368218}},{\"codeBdap\":\"806242930543820401\",\"codeSsn\":\"209\",\"id\":\"010:806242930543820401:209\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE DEL VERBANO CUSIO OSSOLA\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":418042416,\"nonHealthcareWorkServices\":97748702,\"personnelCost\":10542538248,\"productionCosts\":44108485030,\"purchasedServices\":24543138830}},{\"codeBdap\":\"542642930536838301\",\"codeSsn\":\"210\",\"id\":\"010:542642930536838301:210\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE CN1\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":540972269,\"nonHealthcareWorkServices\":23524028,\"personnelCost\":21947498149,\"productionCosts\":88913361463,\"purchasedServices\":50852059694}},{\"codeBdap\":\"341342930541295601\",\"codeSsn\":\"211\",\"id\":\"010:341342930541295601:211\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE CN2\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":292144729,\"nonHealthcareWorkServices\":13886571,\"personnelCost\":12673114242,\"productionCosts\":44313255097,\"purchasedServices\":19118519706}},{\"codeBdap\":\"439042930466905502\",\"codeSsn\":\"212\",\"id\":\"010:439042930466905502:212\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE DI ASTI - ASL AT\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":331647797,\"nonHealthcareWorkServices\":12149115,\"personnelCost\":12790701883,\"productionCosts\":71115491402,\"purchasedServices\":21942954594}},{\"codeBdap\":\"258242930540472401\",\"codeSsn\":\"213\",\"id\":\"010:258242930540472401:213\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE AL DI ALESSANDRIA\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":741177123,\"nonHealthcareWorkServices\":78351932,\"personnelCost\":20393355358,\"productionCosts\":96805503332,\"purchasedServices\":57858037345}},{\"codeBdap\":\"961348465123231001\",\"codeSsn\":\"301\",\"id\":\"010:961348465123231001:301\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA LOCALE CITTA' DI TORINO\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":859610555,\"nonHealthcareWorkServices\":347509224,\"personnelCost\":34890284668,\"productionCosts\":210692664922,\"purchasedServices\":131848012045}},{\"codeBdap\":\"428565521695968701\",\"codeSsn\":\"900\",\"id\":\"010:428565521695968701:900\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SANITARIA ZERO DELLA REGIONE PIEMONTE\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":89773054,\"nonHealthcareWorkServices\":106325351,\"personnelCost\":297604606,\"productionCosts\":18078878702,\"purchasedServices\":15983185056}},{\"codeBdap\":\"234942930469375101\",\"codeSsn\":\"904\",\"id\":\"010:234942930469375101:904\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA OSPEDALIERO UNIVERSITARIA S. LUIGI GONZAGA\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":290257949,\"nonHealthcareWorkServices\":20276999,\"personnelCost\":8113812706,\"productionCosts\":21191438175,\"purchasedServices\":3138573758}},{\"codeBdap\":\"616942930474872902\",\"codeSsn\":\"905\",\"id\":\"010:616942930474872902:905\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA OSPEDALIERO-UNIVERSITARIA MAGGIORE DELLA CARITA' DI NOVARA\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":1028003744,\"nonHealthcareWorkServices\":72648401,\"personnelCost\":17226006348,\"productionCosts\":40967804879,\"purchasedServices\":7155146351}},{\"codeBdap\":\"842742930536532301\",\"codeSsn\":\"906\",\"id\":\"010:842742930536532301:906\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA OSPEDALIERA S. CROCE E CARLE DI CUNEO\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":387106613,\"nonHealthcareWorkServices\":9254978,\"personnelCost\":13924132871,\"productionCosts\":32074436388,\"purchasedServices\":5309053137}},{\"codeBdap\":\"409242930472399802\",\"codeSsn\":\"907\",\"id\":\"010:409242930472399802:907\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA OSPEDALIERO-UNIVERSITARIA \\\"SS.ANTONIO E BIAGIO E C.ARRIGO\\\" ALESSANDRIA\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":740236800,\"nonHealthcareWorkServices\":15301155,\"personnelCost\":14198142418,\"productionCosts\":33079917401,\"purchasedServices\":5797266004}},{\"codeBdap\":\"833342930539526501\",\"codeSsn\":\"908\",\"id\":\"010:833342930539526501:908\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA OSPEDALIERA ORDINE MAURIZIANO DI TORINO\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":194091299,\"nonHealthcareWorkServices\":23360500,\"personnelCost\":11869051966,\"productionCosts\":27885485218,\"purchasedServices\":4482520024}},{\"codeBdap\":\"686742930476895402\",\"codeSsn\":\"909\",\"id\":\"010:686742930476895402:909\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA OSPEDALIERO UNIVERSITARIA CITTA' DELLA SALUTE E DELLA SCIENZA DI TORINO\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":2660468088,\"nonHealthcareWorkServices\":134944711,\"personnelCost\":51961281139,\"productionCosts\":115267074381,\"purchasedServices\":16316956465}},{\"codeBdap\":\"684371880920208301\",\"codeSsn\":\"910\",\"id\":\"010:684371880920208301:910\",\"missing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA OSPEDALIERA OSPEDALE INFANTILE REGINA MARGHERITA\",\"region\":\"Piemonte\",\"regionCode\":\"010\",\"values\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":21730000,\"productionCosts\":26806400,\"purchasedServices\":255000}},{\"codeBdap\":\"476042930535072001\",\"codeSsn\":\"000\",\"id\":\"020:476042930535072001:000\",\"missing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"REGIONE AUTONOMA VALLE D'AOSTA\",\"region\":\"Valle d'Aosta\",\"regionCode\":\"020\",\"values\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":29369550,\"purchasedServices\":1728000}},{\"codeBdap\":\"515042930536364702\",\"codeSsn\":\"101\",\"id\":\"020:515042930536364702:101\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA USL DELLA VALLE D'AOSTA\",\"region\":\"Valle d'Aosta\",\"regionCode\":\"020\",\"values\":{\"healthcareWorkServices\":647983400,\"nonHealthcareWorkServices\":607597500,\"personnelCost\":14193816410,\"productionCosts\":38463768460,\"purchasedServices\":13086373600}},{\"codeBdap\":\"678542930465303902\",\"codeSsn\":\"000\",\"id\":\"030:678542930465303902:000\",\"missing\":{\"healthcareWorkServices\":1,\"nonHealthcareWorkServices\":1,\"personnelCost\":1,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"REGIONE LOMBARDIA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":124941618400,\"purchasedServices\":55213421200}},{\"codeBdap\":\"146145468470394401\",\"codeSsn\":\"321\",\"id\":\"030:146145468470394401:321\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AGENZIA DI TUTELA DELLA SALUTE DELLA CITTA' METROPOLITANA DI MILANO\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":203183700,\"nonHealthcareWorkServices\":50633000,\"personnelCost\":10531696000,\"productionCosts\":576047320500,\"purchasedServices\":543977748700}},{\"codeBdap\":\"152345262052622901\",\"codeSsn\":\"322\",\"id\":\"030:152345262052622901:322\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AGENZIA DI TUTELA DELLA SALUTE DELL'INSUBRIA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":53976000,\"nonHealthcareWorkServices\":36852300,\"personnelCost\":4246348700,\"productionCosts\":221568702900,\"purchasedServices\":207275876300}},{\"codeBdap\":\"974845277005895401\",\"codeSsn\":\"323\",\"id\":\"030:974845277005895401:323\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AGENZIA DI TUTELA DELLA SALUTE DELLA MONTAGNA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":5511900,\"nonHealthcareWorkServices\":21220000,\"personnelCost\":1867001600,\"productionCosts\":48663940900,\"purchasedServices\":44966057500}},{\"codeBdap\":\"628745268420259701\",\"codeSsn\":\"324\",\"id\":\"030:628745268420259701:324\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AGENZIA DI TUTELA DELLA SALUTE DELLA BRIANZA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":28881700,\"nonHealthcareWorkServices\":12776000,\"personnelCost\":3577403300,\"productionCosts\":178604152800,\"purchasedServices\":167228653600}},{\"codeBdap\":\"786845261973299401\",\"codeSsn\":\"325\",\"id\":\"030:786845261973299401:325\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AGENZIA DI TUTELA DELLA SALUTE DI BERGAMO\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":20328300,\"nonHealthcareWorkServices\":31531800,\"personnelCost\":3462870200,\"productionCosts\":168068689300,\"purchasedServices\":153822686200}},{\"codeBdap\":\"703245261718458501\",\"codeSsn\":\"326\",\"id\":\"030:703245261718458501:326\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AGENZIA DI TUTELA DELLA SALUTE DI BRESCIA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":35800800,\"nonHealthcareWorkServices\":20629900,\"personnelCost\":4410161900,\"productionCosts\":181509145000,\"purchasedServices\":169832606800}},{\"codeBdap\":\"213445262024259501\",\"codeSsn\":\"327\",\"id\":\"030:213445262024259501:327\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AGENZIA DI TUTELA DELLA SALUTE DELLA VAL PADANA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":29062100,\"nonHealthcareWorkServices\":33015400,\"personnelCost\":4496666000,\"productionCosts\":134976957800,\"purchasedServices\":125358022200}},{\"codeBdap\":\"308945277044973601\",\"codeSsn\":\"328\",\"id\":\"030:308945277044973601:328\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AGENZIA DI TUTELA DELLA SALUTE DI PAVIA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":21285900,\"nonHealthcareWorkServices\":23525000,\"personnelCost\":2150236800,\"productionCosts\":104890571600,\"purchasedServices\":96880614700}},{\"codeBdap\":\"849945261257742401\",\"codeSsn\":\"701\",\"id\":\"030:849945261257742401:701\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE GRANDE OSPEDALE METROPOLITANO NIGUARDA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1479614500,\"nonHealthcareWorkServices\":56663200,\"personnelCost\":28294499200,\"productionCosts\":82755296500,\"purchasedServices\":14035780900}},{\"codeBdap\":\"755445261391293801\",\"codeSsn\":\"702\",\"id\":\"030:755445261391293801:702\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE SANTI PAOLO E CARLO\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":2630338300,\"nonHealthcareWorkServices\":51565700,\"personnelCost\":23375530500,\"productionCosts\":53836674200,\"purchasedServices\":14919355700}},{\"codeBdap\":\"279545261341635701\",\"codeSsn\":\"703\",\"id\":\"030:279545261341635701:703\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE FATEBENEFRATELLI SACCO\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1366048900,\"nonHealthcareWorkServices\":222232700,\"personnelCost\":27080283600,\"productionCosts\":68845671200,\"purchasedServices\":17282044100}},{\"codeBdap\":\"247145261996100401\",\"codeSsn\":\"704\",\"id\":\"030:247145261996100401:704\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE CENTRO SPECIALISTICO ORTOPEDICO TRAUMATOLOGICO GAETANO PINI/CTO\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":298058400,\"nonHealthcareWorkServices\":25866900,\"personnelCost\":6567243300,\"productionCosts\":15380419500,\"purchasedServices\":3569336900}},{\"codeBdap\":\"718245268530105501\",\"codeSsn\":\"705\",\"id\":\"030:718245268530105501:705\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE OVEST MILANESE\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1071604100,\"nonHealthcareWorkServices\":30964200,\"personnelCost\":22313862100,\"productionCosts\":57418722900,\"purchasedServices\":14813971600}},{\"codeBdap\":\"604445268122803801\",\"codeSsn\":\"706\",\"id\":\"030:604445268122803801:706\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE RHODENSE\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":633378200,\"nonHealthcareWorkServices\":153438600,\"personnelCost\":19016498000,\"productionCosts\":42389585600,\"purchasedServices\":11240491600}},{\"codeBdap\":\"484245261766549301\",\"codeSsn\":\"707\",\"id\":\"030:484245261766549301:707\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE NORD MILANO\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":454124300,\"nonHealthcareWorkServices\":100050900,\"personnelCost\":12012312300,\"productionCosts\":25465429300,\"purchasedServices\":7769406600}},{\"codeBdap\":\"728645467140104301\",\"codeSsn\":\"708\",\"id\":\"030:728645467140104301:708\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE MELEGNANO E DELLA MARTESANA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1088579400,\"nonHealthcareWorkServices\":458879600,\"personnelCost\":15557111300,\"productionCosts\":39724378700,\"purchasedServices\":13710476200}},{\"codeBdap\":\"339045468518648301\",\"codeSsn\":\"709\",\"id\":\"030:339045468518648301:709\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE DI LODI\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":574848600,\"nonHealthcareWorkServices\":20434600,\"personnelCost\":13297963100,\"productionCosts\":28868471600,\"purchasedServices\":6494156800}},{\"codeBdap\":\"858545268074659001\",\"codeSsn\":\"710\",\"id\":\"030:858545268074659001:710\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE DEI SETTE LAGHI\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1496426700,\"nonHealthcareWorkServices\":54407400,\"personnelCost\":27602835400,\"productionCosts\":68565232900,\"purchasedServices\":14752344800}},{\"codeBdap\":\"824545262095666801\",\"codeSsn\":\"711\",\"id\":\"030:824545262095666801:711\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE DELLA VALLE OLONA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":780574100,\"nonHealthcareWorkServices\":31215500,\"personnelCost\":20612687800,\"productionCosts\":48366391200,\"purchasedServices\":11136319200}},{\"codeBdap\":\"362045261139026201\",\"codeSsn\":\"712\",\"id\":\"030:362045261139026201:712\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE LARIANA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1179471700,\"nonHealthcareWorkServices\":53262900,\"personnelCost\":19667932300,\"productionCosts\":49758795100,\"purchasedServices\":13965170800}},{\"codeBdap\":\"862545261041398501\",\"codeSsn\":\"713\",\"id\":\"030:862545261041398501:713\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE DELLA VALTELLINA E DELL'ALTO LARIO\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1172552600,\"nonHealthcareWorkServices\":23348700,\"personnelCost\":14693043200,\"productionCosts\":30837862600,\"purchasedServices\":7132648700}},{\"codeBdap\":\"339345267928295101\",\"codeSsn\":\"714\",\"id\":\"030:339345267928295101:714\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE DELLA VALCAMONICA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":550050200,\"nonHealthcareWorkServices\":21672000,\"personnelCost\":6507110800,\"productionCosts\":13774092100,\"purchasedServices\":3641003800}},{\"codeBdap\":\"489245261064755901\",\"codeSsn\":\"715\",\"id\":\"030:489245261064755901:715\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE DI LECCO\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":800040800,\"nonHealthcareWorkServices\":59242200,\"personnelCost\":16758230000,\"productionCosts\":41915346700,\"purchasedServices\":10447057900}},{\"codeBdap\":\"227745468145924301\",\"codeSsn\":\"717\",\"id\":\"030:227745468145924301:717\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE DELLA BRIANZA\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1205016000,\"nonHealthcareWorkServices\":225998600,\"personnelCost\":22785512200,\"productionCosts\":59859843800,\"purchasedServices\":19136826000}},{\"codeBdap\":\"747045262131530201\",\"codeSsn\":\"718\",\"id\":\"030:747045262131530201:718\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE PAPA GIOVANNI XXIII\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1138470200,\"nonHealthcareWorkServices\":175043600,\"personnelCost\":24554680200,\"productionCosts\":77117289500,\"purchasedServices\":14806929300}},{\"codeBdap\":\"365745261102549101\",\"codeSsn\":\"719\",\"id\":\"030:365745261102549101:719\",\"missing\":{\"healthcareWorkServices\":0,\"nonHealthcareWorkServices\":0,\"personnelCost\":0,\"productionCosts\":0,\"purchasedServices\":0},\"name\":\"AZIENDA SOCIO SANITARIA TERRITORIALE DI BERGAMO OVEST\",\"region\":\"Lombardia\",\"regionCode\":\"030\",\"values\":{\"healthcareWorkServices\":1068895000,\"nonHealthcareWorkServices\":67220000,\"personnelCost\":10574424900,\"productionCosts\":24896969300,\"purchasedServices\":8457415700}}],\"coverage\":{\"aggregateEntities\":21,\"entities\":232,\"nationalRows\":5,\"officialUpdatedAtMax\":\"2025-11-07\",\"officialUpdatedAtMin\":\"2025-05-20\",\"regionalRows\":105,\"regions\":21,\"sourceRows\":76124,\"updatedAtMax\":\"2025-11-07\",\"updatedAtMin\":\"2025-04-30\",\"voices\":554},\"methodology\":{\"amountUnit\":\"Importi in centesimi di euro nell'artefatto; la UI può arrotondare solo in visualizzazione.\",\"comparability\":\"Il dataset è un consuntivo 2024 di conto economico. Il totale nazionale, gli aggregati regionali e il dettaglio per ente sono livelli ufficiali distinti: non vanno sommati fra loro e non vanno sommati a pagamenti SIOPE, bilanci di previsione o serie INPS.\",\"definitions\":\"Le etichette, i codici delle voci e gli importi sono quelli pubblicati nel Modello di rilevazione del Conto Economico degli enti del SSN. BA2080 è il Totale Costo del personale; BA1350 è la voce aggregata di consulenze, collaborazioni, interinale e altre prestazioni di lavoro sanitarie e sociosanitarie.\",\"externalStaffBoundary\":\"La fonte non usa le categorie colloquiali gettonisti o cooperative. Il portale conserva e mostra la nomenclatura ufficiale senza trasformarla in una classificazione contrattuale.\",\"geography\":\"La geografia regionale proviene da SSN_CCE_REG_VOCCN_001; i codici 041 e 042 sono mantenuti separati. Le righe codeSsn=999 dell'entity source sono usate solo per verificare l'aggregato regionale e non sono esposte come enti di dettaglio.\",\"interpretation\":\"La differenza fra le voci contabili aiuta a leggere la composizione dei costi dichiarati dagli enti, ma non misura qualità, efficienza, fabbisogno, appropriatezza o illeciti.\"},\"provenance\":{\"catalogMetadataCreated\":\"2026-02-11T13:45:44Z\",\"catalogMetadataModified\":\"2026-02-11T13:48:11Z\",\"catalogUrl\":\"https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/action/package_show?id=94083af2-a542-482d-8ad6-5877d04cd1ca\",\"dataObservedAt\":\"2026-02-10\",\"datasets\":{\"entities\":{\"columns\":[\"Anno di Riferimento\",\"Codice Regione\",\"Descrizione Regione\",\"Tipo Rilevazione\",\"Codice Ente SSN\",\"Codice Ente BDAP\",\"Descrizione Ente\",\"Codice Voce Contabile\",\"Descrizione Voce Contabile\",\"Data Aggiornamento\",\"Importo Totale\"],\"csvUrl\":\"https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/94083af2-a542-482d-8ad6-5877d04cd1ca.csv\",\"datasetId\":\"spd_ssn_cce_elb_voccn_01_2024\",\"delimiter\":\";\",\"encoding\":\"UTF-8\",\"expectedAggregateEntities\":21,\"expectedEntities\":253,\"expectedExposedEntities\":232,\"expectedRegions\":21,\"expectedRows\":76124,\"expectedVoices\":554,\"landingUrl\":\"https://bdap-opendata.rgs.mef.gov.it/content/2024-modello-di-rilevazione-del-conto-economico-degli-enti-del-ssn\",\"lineEnding\":\"CRLF\",\"odataUrl\":\"https://bdap-opendata.rgs.mef.gov.it/ODataProxy/MdData('446bba56-fea9-4bb5-aee6-ce5c91dc5854@rgs')/DataRows\",\"quote\":\"\\\"\",\"sourceBytes\":15636428,\"sourceSha256\":\"a3e2ed4e42f4c7ae4f6147aaf4b9b2145176b4ba71f281aaba247b90cbff5c56\"},\"national\":{\"datasetId\":\"SSN_CCE_NAZ_VOCCN_001\",\"expectedRows\":5,\"landingUrl\":\"https://bdap-opendata.rgs.mef.gov.it/content/2024-modello-di-rilevazione-del-conto-economico-degli-enti-del-ssn-livello-nazionale\",\"odataUrl\":\"https://bdap-opendata.rgs.mef.gov.it/ODataProxy/MdData('4b3d92d0-77ec-413a-ab0c-ae431c217474@rgs')/DataRows?%24top=5&%24filter=Cccodice_voce_c1597042508%20eq%20%27BZ9999%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA2080%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA1350%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA1750%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA0390%27&%24orderby=Cccodice_voce_c1597042508\",\"properties\":[\"row_id\",\"Ccanno_di_rifer2017547080\",\"Cccodice_voce_c1597042508\",\"Ccdescrizione_vo915899106\",\"Ccdata_aggiorna2057202945\",\"Ccimporto_total1317737785\"],\"sourceBytes\":2507,\"sourceSha256\":\"13099a8df2f52eb1aa7383036a7ed9ecc3ad21cb8de5cc9e9b75aeda6ab5e20a\"},\"regional\":{\"datasetId\":\"SSN_CCE_REG_VOCCN_001\",\"expectedRegions\":21,\"expectedRows\":105,\"landingUrl\":\"https://bdap-opendata.rgs.mef.gov.it/content/2024-modello-di-rilevazione-del-conto-economico-degli-enti-del-ssn-livello-regionale\",\"odataUrl\":\"https://bdap-opendata.rgs.mef.gov.it/ODataProxy/MdData('8e06c6e5-f5ab-4a3c-b192-79b5447109d7@rgs')/DataRows?%24top=105&%24filter=Cccodice_voce_c1597042508%20eq%20%27BZ9999%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA2080%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA1350%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA1750%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA0390%27&%24orderby=Cccodice_region1532212456%2CCccodice_voce_c1597042508\",\"properties\":[\"row_id\",\"Ccanno_di_rifer2017547080\",\"Cccodice_region1532212456\",\"Ccdescrizione_r1013517246\",\"Cccodice_voce_c1597042508\",\"Ccdescrizione_vo915899106\",\"Ccdata_aggiorna2057202945\",\"Ccimporto_total1317737785\"],\"sourceBytes\":60028,\"sourceSha256\":\"61ffcc7d55e106ac03c19c7117b835b5b746432d0964aa291bcd2d9b1630b05f\"}},\"landingPageUpdatedAt\":\"2026-02-16\",\"landingUrl\":\"https://bdap-opendata.rgs.mef.gov.it/content/2024-modello-di-rilevazione-del-conto-economico-degli-enti-del-ssn\",\"license\":\"Creative Commons Attribution\",\"licenseId\":\"cc-by\",\"licenseUrl\":\"https://creativecommons.org/licenses/by/3.0/\",\"licenseVersion\":\"3.0 Unported\",\"owner\":\"Ragioneria Generale dello Stato\",\"publisher\":\"Data Warehouse RGS\",\"rightsHolder\":\"Ragioneria Generale dello Stato\",\"title\":\"2024 - Modello di rilevazione del Conto Economico degli enti del SSN\"}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "openbdap_ssn_conto_economico",
+    "query": {
+      "dataset": "openbdap_ssn_conto_economico",
+      "year": 2024
+    },
+    "data": {
+      "query": {
+        "year": 2024,
+        "region": null,
+        "code": null
+      },
+      "selectedAggregate": {
+        "level": "national",
+        "code": null,
+        "name": "Italia",
+        "values": {
+          "healthcareWorkServices": 184360514664,
+          "nonHealthcareWorkServices": 23628458264,
+          "personnelCost": 4037827491649,
+          "productionCosts": 14919584274769,
+          "purchasedServices": 6626162783206
+        }
+      },
+      "referenceYear": 2024,
+      "observation": {
+        "accountingBasis": "Conto Economico consuntivo; competenza economica, non flussi di cassa",
+        "observedAt": "2026-02-10",
+        "publishedAt": "2026-02-11",
+        "type": "CONSUNTIVO"
+      },
+      "metrics": [
+        {
+          "code": "BZ9999",
+          "id": "productionCosts",
+          "label": "Totale costi della produzione (B)",
+          "meaning": "Totale della sezione B del conto economico secondo la voce contabile pubblicata dalla fonte."
+        },
+        {
+          "code": "BA2080",
+          "id": "personnelCost",
+          "label": "Totale Costo del personale",
+          "meaning": "Voce contabile del costo del personale pubblicata dalla fonte; non è una misura di organico."
+        },
+        {
+          "code": "BA1350",
+          "id": "healthcareWorkServices",
+          "label": "B.2.A.15) Consulenze, Collaborazioni, Interinale e altre prestazioni di lavoro sanitarie e sociosanitarie",
+          "meaning": "Voce contabile aggregata della fonte; non identifica singoli lavoratori, contratti o categorie come gettonisti."
+        },
+        {
+          "code": "BA1750",
+          "id": "nonHealthcareWorkServices",
+          "label": "B.2.B.2) Consulenze, Collaborazioni, Interinale e altre prestazioni di lavoro non sanitarie",
+          "meaning": "Voce contabile aggregata della fonte per prestazioni di lavoro non sanitarie."
+        },
+        {
+          "code": "BA0390",
+          "id": "purchasedServices",
+          "label": "B.2) Acquisti di servizi",
+          "meaning": "Totale della voce B.2 del conto economico; include servizi sanitari e non sanitari, non solo lavoro esterno."
+        }
+      ],
+      "national": {
+        "values": {
+          "healthcareWorkServices": 184360514664,
+          "nonHealthcareWorkServices": 23628458264,
+          "personnelCost": 4037827491649,
+          "productionCosts": 14919584274769,
+          "purchasedServices": 6626162783206
+        }
+      },
+      "regions": [
+        {
+          "code": "010",
+          "detailEntityCount": 21,
+          "detailMissing": {
+            "healthcareWorkServices": 2,
+            "nonHealthcareWorkServices": 2,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Piemonte",
+          "values": {
+            "healthcareWorkServices": 11993694700,
+            "nonHealthcareWorkServices": 1885510554,
+            "personnelCost": 324577292696,
+            "productionCosts": 1073882694094,
+            "purchasedServices": 431169701240
+          }
+        },
+        {
+          "code": "020",
+          "detailEntityCount": 2,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Valle d'Aosta",
+          "values": {
+            "healthcareWorkServices": 647983400,
+            "nonHealthcareWorkServices": 607597500,
+            "personnelCost": 14193816410,
+            "productionCosts": 38483861880,
+            "purchasedServices": 13088101600
+          }
+        },
+        {
+          "code": "030",
+          "detailEntityCount": 43,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Lombardia",
+          "values": {
+            "healthcareWorkServices": 33600839200,
+            "nonHealthcareWorkServices": 3258644100,
+            "personnelCost": 575332074000,
+            "productionCosts": 2475555475100,
+            "purchasedServices": 1237174000800
+          }
+        },
+        {
+          "code": "041",
+          "detailEntityCount": 1,
+          "detailMissing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "P. A. Bolzano",
+          "values": {
+            "healthcareWorkServices": 309923774,
+            "nonHealthcareWorkServices": 13644791,
+            "personnelCost": 79839413427,
+            "productionCosts": 171710486886,
+            "purchasedServices": 51927119592
+          }
+        },
+        {
+          "code": "042",
+          "detailEntityCount": 1,
+          "detailMissing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "P. A. Trento",
+          "values": {
+            "healthcareWorkServices": 2188602379,
+            "nonHealthcareWorkServices": 383726411,
+            "personnelCost": 52470629014,
+            "productionCosts": 163326655634,
+            "purchasedServices": 71595036029
+          }
+        },
+        {
+          "code": "050",
+          "detailEntityCount": 13,
+          "detailMissing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Veneto",
+          "values": {
+            "healthcareWorkServices": 13187036178,
+            "nonHealthcareWorkServices": 1144114809,
+            "personnelCost": 325899423288,
+            "productionCosts": 1230771762515,
+            "purchasedServices": 527106878809
+          }
+        },
+        {
+          "code": "060",
+          "detailEntityCount": 6,
+          "detailMissing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "F. V. Giulia",
+          "values": {
+            "healthcareWorkServices": 5081023324,
+            "nonHealthcareWorkServices": 333527707,
+            "personnelCost": 110008195213,
+            "productionCosts": 344243744953,
+            "purchasedServices": 123986115615
+          }
+        },
+        {
+          "code": "070",
+          "detailEntityCount": 8,
+          "detailMissing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Liguria",
+          "values": {
+            "healthcareWorkServices": 4842944100,
+            "nonHealthcareWorkServices": 895685200,
+            "personnelCost": 124775614100,
+            "productionCosts": 417782842100,
+            "purchasedServices": 177364107300
+          }
+        },
+        {
+          "code": "080",
+          "detailEntityCount": 14,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Emilia Romagna",
+          "values": {
+            "healthcareWorkServices": 15144629838,
+            "nonHealthcareWorkServices": 1339226939,
+            "personnelCost": 358921756692,
+            "productionCosts": 1204829890824,
+            "purchasedServices": 496821478262
+          }
+        },
+        {
+          "code": "090",
+          "detailEntityCount": 8,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Toscana",
+          "values": {
+            "healthcareWorkServices": 17071683200,
+            "nonHealthcareWorkServices": 800796700,
+            "personnelCost": 290642263500,
+            "productionCosts": 942066141500,
+            "purchasedServices": 373458940500
+          }
+        },
+        {
+          "code": "100",
+          "detailEntityCount": 5,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Umbria",
+          "values": {
+            "healthcareWorkServices": 2932131922,
+            "nonHealthcareWorkServices": 276691682,
+            "personnelCost": 68046265997,
+            "productionCosts": 225319319837,
+            "purchasedServices": 85326746727
+          }
+        },
+        {
+          "code": "110",
+          "detailEntityCount": 8,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Marche",
+          "values": {
+            "healthcareWorkServices": 4820985357,
+            "nonHealthcareWorkServices": 289716515,
+            "personnelCost": 112999239280,
+            "productionCosts": 369658536160,
+            "purchasedServices": 148259058351
+          }
+        },
+        {
+          "code": "120",
+          "detailEntityCount": 19,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Lazio",
+          "values": {
+            "healthcareWorkServices": 14506252347,
+            "nonHealthcareWorkServices": 2230355703,
+            "personnelCost": 309951013157,
+            "productionCosts": 1382934114119,
+            "purchasedServices": 715712031039
+          }
+        },
+        {
+          "code": "130",
+          "detailEntityCount": 5,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Abruzzo",
+          "values": {
+            "healthcareWorkServices": 4206172103,
+            "nonHealthcareWorkServices": 747058236,
+            "personnelCost": 90834150758,
+            "productionCosts": 321158279912,
+            "purchasedServices": 139025050048
+          }
+        },
+        {
+          "code": "140",
+          "detailEntityCount": 2,
+          "detailMissing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Molise",
+          "values": {
+            "healthcareWorkServices": 600976548,
+            "nonHealthcareWorkServices": 92457765,
+            "personnelCost": 18028534177,
+            "productionCosts": 86054480491,
+            "purchasedServices": 43982844256
+          }
+        },
+        {
+          "code": "150",
+          "detailEntityCount": 18,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Campania",
+          "values": {
+            "healthcareWorkServices": 20146095340,
+            "nonHealthcareWorkServices": 3015731899,
+            "personnelCost": 328246485355,
+            "productionCosts": 1340417995275,
+            "purchasedServices": 604065560333
+          }
+        },
+        {
+          "code": "160",
+          "detailEntityCount": 11,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Puglia",
+          "values": {
+            "healthcareWorkServices": 7770439700,
+            "nonHealthcareWorkServices": 397285100,
+            "personnelCost": 239744191800,
+            "productionCosts": 942777412900,
+            "purchasedServices": 438184661600
+          }
+        },
+        {
+          "code": "170",
+          "detailEntityCount": 4,
+          "detailMissing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Basilicata",
+          "values": {
+            "healthcareWorkServices": 1491474645,
+            "nonHealthcareWorkServices": 137101923,
+            "personnelCost": 39038073642,
+            "productionCosts": 139101409280,
+            "purchasedServices": 64806517067
+          }
+        },
+        {
+          "code": "180",
+          "detailEntityCount": 11,
+          "detailMissing": {
+            "healthcareWorkServices": 2,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Calabria",
+          "values": {
+            "healthcareWorkServices": 2912512645,
+            "nonHealthcareWorkServices": 486172680,
+            "personnelCost": 119698093192,
+            "productionCosts": 449472674965,
+            "purchasedServices": 190196954188
+          }
+        },
+        {
+          "code": "190",
+          "detailEntityCount": 19,
+          "detailMissing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Sicilia",
+          "values": {
+            "healthcareWorkServices": 14479227504,
+            "nonHealthcareWorkServices": 3932374664,
+            "personnelCost": 318161210968,
+            "productionCosts": 1166616036475,
+            "purchasedServices": 528698195548
+          }
+        },
+        {
+          "code": "200",
+          "detailEntityCount": 13,
+          "detailMissing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "Sardegna",
+          "values": {
+            "healthcareWorkServices": 6425886460,
+            "nonHealthcareWorkServices": 1361037386,
+            "personnelCost": 136419754983,
+            "productionCosts": 433420459869,
+            "purchasedServices": 164213684302
+          }
+        }
+      ],
+      "pagination": {
+        "total": 232,
+        "offset": 0,
+        "limit": 50,
+        "returned": 50
+      },
+      "entities": [
+        {
+          "codeBdap": "729242930477377001",
+          "codeSsn": "000",
+          "id": "010:729242930477377001:000",
+          "missing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "REGIONE PIEMONTE",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 14470736886,
+            "purchasedServices": 9547389911
+          }
+        },
+        {
+          "codeBdap": "175142930473519802",
+          "codeSsn": "203",
+          "id": "010:175142930473519802:203",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE TO3",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 960919927,
+            "nonHealthcareWorkServices": 324490568,
+            "personnelCost": 21517634154,
+            "productionCosts": 115423621418,
+            "purchasedServices": 71890182925
+          }
+        },
+        {
+          "codeBdap": "836542930542313101",
+          "codeSsn": "204",
+          "id": "010:836542930542313101:204",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE TO4",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 1083343871,
+            "nonHealthcareWorkServices": 291808735,
+            "personnelCost": 24613563289,
+            "productionCosts": 111019383547,
+            "purchasedServices": 62210623043
+          }
+        },
+        {
+          "codeBdap": "758242930471536901",
+          "codeSsn": "205",
+          "id": "010:758242930471536901:205",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE TO5 DI CHIERI",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 801625222,
+            "nonHealthcareWorkServices": 393839893,
+            "personnelCost": 13718291064,
+            "productionCosts": 71163765296,
+            "purchasedServices": 44559656144
+          }
+        },
+        {
+          "codeBdap": "785742930536397102",
+          "codeSsn": "206",
+          "id": "010:785742930536397102:206",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE VC DI VERCELLI",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 595231915,
+            "nonHealthcareWorkServices": 46393577,
+            "personnelCost": 11962344679,
+            "productionCosts": 43868891453,
+            "purchasedServices": 21939028094
+          }
+        },
+        {
+          "codeBdap": "839242930472632102",
+          "codeSsn": "207",
+          "id": "010:839242930472632102:207",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE DI BIELLA",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 308797982,
+            "nonHealthcareWorkServices": 9023206,
+            "personnelCost": 11234064247,
+            "productionCosts": 39343034222,
+            "purchasedServices": 17245611058
+          }
+        },
+        {
+          "codeBdap": "981142930541411402",
+          "codeSsn": "208",
+          "id": "010:981142930541411402:208",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE NO DI NOVARA",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 436240708,
+            "nonHealthcareWorkServices": 25365274,
+            "personnelCost": 10682140661,
+            "productionCosts": 79783871428,
+            "purchasedServices": 47958368218
+          }
+        },
+        {
+          "codeBdap": "806242930543820401",
+          "codeSsn": "209",
+          "id": "010:806242930543820401:209",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE DEL VERBANO CUSIO OSSOLA",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 418042416,
+            "nonHealthcareWorkServices": 97748702,
+            "personnelCost": 10542538248,
+            "productionCosts": 44108485030,
+            "purchasedServices": 24543138830
+          }
+        },
+        {
+          "codeBdap": "542642930536838301",
+          "codeSsn": "210",
+          "id": "010:542642930536838301:210",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE CN1",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 540972269,
+            "nonHealthcareWorkServices": 23524028,
+            "personnelCost": 21947498149,
+            "productionCosts": 88913361463,
+            "purchasedServices": 50852059694
+          }
+        },
+        {
+          "codeBdap": "341342930541295601",
+          "codeSsn": "211",
+          "id": "010:341342930541295601:211",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE CN2",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 292144729,
+            "nonHealthcareWorkServices": 13886571,
+            "personnelCost": 12673114242,
+            "productionCosts": 44313255097,
+            "purchasedServices": 19118519706
+          }
+        },
+        {
+          "codeBdap": "439042930466905502",
+          "codeSsn": "212",
+          "id": "010:439042930466905502:212",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE DI ASTI - ASL AT",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 331647797,
+            "nonHealthcareWorkServices": 12149115,
+            "personnelCost": 12790701883,
+            "productionCosts": 71115491402,
+            "purchasedServices": 21942954594
+          }
+        },
+        {
+          "codeBdap": "258242930540472401",
+          "codeSsn": "213",
+          "id": "010:258242930540472401:213",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE AL DI ALESSANDRIA",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 741177123,
+            "nonHealthcareWorkServices": 78351932,
+            "personnelCost": 20393355358,
+            "productionCosts": 96805503332,
+            "purchasedServices": 57858037345
+          }
+        },
+        {
+          "codeBdap": "961348465123231001",
+          "codeSsn": "301",
+          "id": "010:961348465123231001:301",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA LOCALE CITTA' DI TORINO",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 859610555,
+            "nonHealthcareWorkServices": 347509224,
+            "personnelCost": 34890284668,
+            "productionCosts": 210692664922,
+            "purchasedServices": 131848012045
+          }
+        },
+        {
+          "codeBdap": "428565521695968701",
+          "codeSsn": "900",
+          "id": "010:428565521695968701:900",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SANITARIA ZERO DELLA REGIONE PIEMONTE",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 89773054,
+            "nonHealthcareWorkServices": 106325351,
+            "personnelCost": 297604606,
+            "productionCosts": 18078878702,
+            "purchasedServices": 15983185056
+          }
+        },
+        {
+          "codeBdap": "234942930469375101",
+          "codeSsn": "904",
+          "id": "010:234942930469375101:904",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA OSPEDALIERO UNIVERSITARIA S. LUIGI GONZAGA",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 290257949,
+            "nonHealthcareWorkServices": 20276999,
+            "personnelCost": 8113812706,
+            "productionCosts": 21191438175,
+            "purchasedServices": 3138573758
+          }
+        },
+        {
+          "codeBdap": "616942930474872902",
+          "codeSsn": "905",
+          "id": "010:616942930474872902:905",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA OSPEDALIERO-UNIVERSITARIA MAGGIORE DELLA CARITA' DI NOVARA",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 1028003744,
+            "nonHealthcareWorkServices": 72648401,
+            "personnelCost": 17226006348,
+            "productionCosts": 40967804879,
+            "purchasedServices": 7155146351
+          }
+        },
+        {
+          "codeBdap": "842742930536532301",
+          "codeSsn": "906",
+          "id": "010:842742930536532301:906",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA OSPEDALIERA S. CROCE E CARLE DI CUNEO",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 387106613,
+            "nonHealthcareWorkServices": 9254978,
+            "personnelCost": 13924132871,
+            "productionCosts": 32074436388,
+            "purchasedServices": 5309053137
+          }
+        },
+        {
+          "codeBdap": "409242930472399802",
+          "codeSsn": "907",
+          "id": "010:409242930472399802:907",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA OSPEDALIERO-UNIVERSITARIA \"SS.ANTONIO E BIAGIO E C.ARRIGO\" ALESSANDRIA",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 740236800,
+            "nonHealthcareWorkServices": 15301155,
+            "personnelCost": 14198142418,
+            "productionCosts": 33079917401,
+            "purchasedServices": 5797266004
+          }
+        },
+        {
+          "codeBdap": "833342930539526501",
+          "codeSsn": "908",
+          "id": "010:833342930539526501:908",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA OSPEDALIERA ORDINE MAURIZIANO DI TORINO",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 194091299,
+            "nonHealthcareWorkServices": 23360500,
+            "personnelCost": 11869051966,
+            "productionCosts": 27885485218,
+            "purchasedServices": 4482520024
+          }
+        },
+        {
+          "codeBdap": "686742930476895402",
+          "codeSsn": "909",
+          "id": "010:686742930476895402:909",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA OSPEDALIERO UNIVERSITARIA CITTA' DELLA SALUTE E DELLA SCIENZA DI TORINO",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 2660468088,
+            "nonHealthcareWorkServices": 134944711,
+            "personnelCost": 51961281139,
+            "productionCosts": 115267074381,
+            "purchasedServices": 16316956465
+          }
+        },
+        {
+          "codeBdap": "684371880920208301",
+          "codeSsn": "910",
+          "id": "010:684371880920208301:910",
+          "missing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA OSPEDALIERA OSPEDALE INFANTILE REGINA MARGHERITA",
+          "region": "Piemonte",
+          "regionCode": "010",
+          "values": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 21730000,
+            "productionCosts": 26806400,
+            "purchasedServices": 255000
+          }
+        },
+        {
+          "codeBdap": "476042930535072001",
+          "codeSsn": "000",
+          "id": "020:476042930535072001:000",
+          "missing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "REGIONE AUTONOMA VALLE D'AOSTA",
+          "region": "Valle d'Aosta",
+          "regionCode": "020",
+          "values": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 29369550,
+            "purchasedServices": 1728000
+          }
+        },
+        {
+          "codeBdap": "515042930536364702",
+          "codeSsn": "101",
+          "id": "020:515042930536364702:101",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA USL DELLA VALLE D'AOSTA",
+          "region": "Valle d'Aosta",
+          "regionCode": "020",
+          "values": {
+            "healthcareWorkServices": 647983400,
+            "nonHealthcareWorkServices": 607597500,
+            "personnelCost": 14193816410,
+            "productionCosts": 38463768460,
+            "purchasedServices": 13086373600
+          }
+        },
+        {
+          "codeBdap": "678542930465303902",
+          "codeSsn": "000",
+          "id": "030:678542930465303902:000",
+          "missing": {
+            "healthcareWorkServices": 1,
+            "nonHealthcareWorkServices": 1,
+            "personnelCost": 1,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "REGIONE LOMBARDIA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 124941618400,
+            "purchasedServices": 55213421200
+          }
+        },
+        {
+          "codeBdap": "146145468470394401",
+          "codeSsn": "321",
+          "id": "030:146145468470394401:321",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AGENZIA DI TUTELA DELLA SALUTE DELLA CITTA' METROPOLITANA DI MILANO",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 203183700,
+            "nonHealthcareWorkServices": 50633000,
+            "personnelCost": 10531696000,
+            "productionCosts": 576047320500,
+            "purchasedServices": 543977748700
+          }
+        },
+        {
+          "codeBdap": "152345262052622901",
+          "codeSsn": "322",
+          "id": "030:152345262052622901:322",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AGENZIA DI TUTELA DELLA SALUTE DELL'INSUBRIA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 53976000,
+            "nonHealthcareWorkServices": 36852300,
+            "personnelCost": 4246348700,
+            "productionCosts": 221568702900,
+            "purchasedServices": 207275876300
+          }
+        },
+        {
+          "codeBdap": "974845277005895401",
+          "codeSsn": "323",
+          "id": "030:974845277005895401:323",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AGENZIA DI TUTELA DELLA SALUTE DELLA MONTAGNA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 5511900,
+            "nonHealthcareWorkServices": 21220000,
+            "personnelCost": 1867001600,
+            "productionCosts": 48663940900,
+            "purchasedServices": 44966057500
+          }
+        },
+        {
+          "codeBdap": "628745268420259701",
+          "codeSsn": "324",
+          "id": "030:628745268420259701:324",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AGENZIA DI TUTELA DELLA SALUTE DELLA BRIANZA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 28881700,
+            "nonHealthcareWorkServices": 12776000,
+            "personnelCost": 3577403300,
+            "productionCosts": 178604152800,
+            "purchasedServices": 167228653600
+          }
+        },
+        {
+          "codeBdap": "786845261973299401",
+          "codeSsn": "325",
+          "id": "030:786845261973299401:325",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AGENZIA DI TUTELA DELLA SALUTE DI BERGAMO",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 20328300,
+            "nonHealthcareWorkServices": 31531800,
+            "personnelCost": 3462870200,
+            "productionCosts": 168068689300,
+            "purchasedServices": 153822686200
+          }
+        },
+        {
+          "codeBdap": "703245261718458501",
+          "codeSsn": "326",
+          "id": "030:703245261718458501:326",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AGENZIA DI TUTELA DELLA SALUTE DI BRESCIA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 35800800,
+            "nonHealthcareWorkServices": 20629900,
+            "personnelCost": 4410161900,
+            "productionCosts": 181509145000,
+            "purchasedServices": 169832606800
+          }
+        },
+        {
+          "codeBdap": "213445262024259501",
+          "codeSsn": "327",
+          "id": "030:213445262024259501:327",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AGENZIA DI TUTELA DELLA SALUTE DELLA VAL PADANA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 29062100,
+            "nonHealthcareWorkServices": 33015400,
+            "personnelCost": 4496666000,
+            "productionCosts": 134976957800,
+            "purchasedServices": 125358022200
+          }
+        },
+        {
+          "codeBdap": "308945277044973601",
+          "codeSsn": "328",
+          "id": "030:308945277044973601:328",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AGENZIA DI TUTELA DELLA SALUTE DI PAVIA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 21285900,
+            "nonHealthcareWorkServices": 23525000,
+            "personnelCost": 2150236800,
+            "productionCosts": 104890571600,
+            "purchasedServices": 96880614700
+          }
+        },
+        {
+          "codeBdap": "849945261257742401",
+          "codeSsn": "701",
+          "id": "030:849945261257742401:701",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE GRANDE OSPEDALE METROPOLITANO NIGUARDA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1479614500,
+            "nonHealthcareWorkServices": 56663200,
+            "personnelCost": 28294499200,
+            "productionCosts": 82755296500,
+            "purchasedServices": 14035780900
+          }
+        },
+        {
+          "codeBdap": "755445261391293801",
+          "codeSsn": "702",
+          "id": "030:755445261391293801:702",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE SANTI PAOLO E CARLO",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 2630338300,
+            "nonHealthcareWorkServices": 51565700,
+            "personnelCost": 23375530500,
+            "productionCosts": 53836674200,
+            "purchasedServices": 14919355700
+          }
+        },
+        {
+          "codeBdap": "279545261341635701",
+          "codeSsn": "703",
+          "id": "030:279545261341635701:703",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE FATEBENEFRATELLI SACCO",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1366048900,
+            "nonHealthcareWorkServices": 222232700,
+            "personnelCost": 27080283600,
+            "productionCosts": 68845671200,
+            "purchasedServices": 17282044100
+          }
+        },
+        {
+          "codeBdap": "247145261996100401",
+          "codeSsn": "704",
+          "id": "030:247145261996100401:704",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE CENTRO SPECIALISTICO ORTOPEDICO TRAUMATOLOGICO GAETANO PINI/CTO",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 298058400,
+            "nonHealthcareWorkServices": 25866900,
+            "personnelCost": 6567243300,
+            "productionCosts": 15380419500,
+            "purchasedServices": 3569336900
+          }
+        },
+        {
+          "codeBdap": "718245268530105501",
+          "codeSsn": "705",
+          "id": "030:718245268530105501:705",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE OVEST MILANESE",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1071604100,
+            "nonHealthcareWorkServices": 30964200,
+            "personnelCost": 22313862100,
+            "productionCosts": 57418722900,
+            "purchasedServices": 14813971600
+          }
+        },
+        {
+          "codeBdap": "604445268122803801",
+          "codeSsn": "706",
+          "id": "030:604445268122803801:706",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE RHODENSE",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 633378200,
+            "nonHealthcareWorkServices": 153438600,
+            "personnelCost": 19016498000,
+            "productionCosts": 42389585600,
+            "purchasedServices": 11240491600
+          }
+        },
+        {
+          "codeBdap": "484245261766549301",
+          "codeSsn": "707",
+          "id": "030:484245261766549301:707",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE NORD MILANO",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 454124300,
+            "nonHealthcareWorkServices": 100050900,
+            "personnelCost": 12012312300,
+            "productionCosts": 25465429300,
+            "purchasedServices": 7769406600
+          }
+        },
+        {
+          "codeBdap": "728645467140104301",
+          "codeSsn": "708",
+          "id": "030:728645467140104301:708",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE MELEGNANO E DELLA MARTESANA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1088579400,
+            "nonHealthcareWorkServices": 458879600,
+            "personnelCost": 15557111300,
+            "productionCosts": 39724378700,
+            "purchasedServices": 13710476200
+          }
+        },
+        {
+          "codeBdap": "339045468518648301",
+          "codeSsn": "709",
+          "id": "030:339045468518648301:709",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE DI LODI",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 574848600,
+            "nonHealthcareWorkServices": 20434600,
+            "personnelCost": 13297963100,
+            "productionCosts": 28868471600,
+            "purchasedServices": 6494156800
+          }
+        },
+        {
+          "codeBdap": "858545268074659001",
+          "codeSsn": "710",
+          "id": "030:858545268074659001:710",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE DEI SETTE LAGHI",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1496426700,
+            "nonHealthcareWorkServices": 54407400,
+            "personnelCost": 27602835400,
+            "productionCosts": 68565232900,
+            "purchasedServices": 14752344800
+          }
+        },
+        {
+          "codeBdap": "824545262095666801",
+          "codeSsn": "711",
+          "id": "030:824545262095666801:711",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE DELLA VALLE OLONA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 780574100,
+            "nonHealthcareWorkServices": 31215500,
+            "personnelCost": 20612687800,
+            "productionCosts": 48366391200,
+            "purchasedServices": 11136319200
+          }
+        },
+        {
+          "codeBdap": "362045261139026201",
+          "codeSsn": "712",
+          "id": "030:362045261139026201:712",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE LARIANA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1179471700,
+            "nonHealthcareWorkServices": 53262900,
+            "personnelCost": 19667932300,
+            "productionCosts": 49758795100,
+            "purchasedServices": 13965170800
+          }
+        },
+        {
+          "codeBdap": "862545261041398501",
+          "codeSsn": "713",
+          "id": "030:862545261041398501:713",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE DELLA VALTELLINA E DELL'ALTO LARIO",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1172552600,
+            "nonHealthcareWorkServices": 23348700,
+            "personnelCost": 14693043200,
+            "productionCosts": 30837862600,
+            "purchasedServices": 7132648700
+          }
+        },
+        {
+          "codeBdap": "339345267928295101",
+          "codeSsn": "714",
+          "id": "030:339345267928295101:714",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE DELLA VALCAMONICA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 550050200,
+            "nonHealthcareWorkServices": 21672000,
+            "personnelCost": 6507110800,
+            "productionCosts": 13774092100,
+            "purchasedServices": 3641003800
+          }
+        },
+        {
+          "codeBdap": "489245261064755901",
+          "codeSsn": "715",
+          "id": "030:489245261064755901:715",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE DI LECCO",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 800040800,
+            "nonHealthcareWorkServices": 59242200,
+            "personnelCost": 16758230000,
+            "productionCosts": 41915346700,
+            "purchasedServices": 10447057900
+          }
+        },
+        {
+          "codeBdap": "227745468145924301",
+          "codeSsn": "717",
+          "id": "030:227745468145924301:717",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE DELLA BRIANZA",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1205016000,
+            "nonHealthcareWorkServices": 225998600,
+            "personnelCost": 22785512200,
+            "productionCosts": 59859843800,
+            "purchasedServices": 19136826000
+          }
+        },
+        {
+          "codeBdap": "747045262131530201",
+          "codeSsn": "718",
+          "id": "030:747045262131530201:718",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE PAPA GIOVANNI XXIII",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1138470200,
+            "nonHealthcareWorkServices": 175043600,
+            "personnelCost": 24554680200,
+            "productionCosts": 77117289500,
+            "purchasedServices": 14806929300
+          }
+        },
+        {
+          "codeBdap": "365745261102549101",
+          "codeSsn": "719",
+          "id": "030:365745261102549101:719",
+          "missing": {
+            "healthcareWorkServices": 0,
+            "nonHealthcareWorkServices": 0,
+            "personnelCost": 0,
+            "productionCosts": 0,
+            "purchasedServices": 0
+          },
+          "name": "AZIENDA SOCIO SANITARIA TERRITORIALE DI BERGAMO OVEST",
+          "region": "Lombardia",
+          "regionCode": "030",
+          "values": {
+            "healthcareWorkServices": 1068895000,
+            "nonHealthcareWorkServices": 67220000,
+            "personnelCost": 10574424900,
+            "productionCosts": 24896969300,
+            "purchasedServices": 8457415700
+          }
+        }
+      ],
+      "coverage": {
+        "aggregateEntities": 21,
+        "entities": 232,
+        "nationalRows": 5,
+        "officialUpdatedAtMax": "2025-11-07",
+        "officialUpdatedAtMin": "2025-05-20",
+        "regionalRows": 105,
+        "regions": 21,
+        "sourceRows": 76124,
+        "updatedAtMax": "2025-11-07",
+        "updatedAtMin": "2025-04-30",
+        "voices": 554
+      },
+      "methodology": {
+        "amountUnit": "Importi in centesimi di euro nell'artefatto; la UI può arrotondare solo in visualizzazione.",
+        "comparability": "Il dataset è un consuntivo 2024 di conto economico. Il totale nazionale, gli aggregati regionali e il dettaglio per ente sono livelli ufficiali distinti: non vanno sommati fra loro e non vanno sommati a pagamenti SIOPE, bilanci di previsione o serie INPS.",
+        "definitions": "Le etichette, i codici delle voci e gli importi sono quelli pubblicati nel Modello di rilevazione del Conto Economico degli enti del SSN. BA2080 è il Totale Costo del personale; BA1350 è la voce aggregata di consulenze, collaborazioni, interinale e altre prestazioni di lavoro sanitarie e sociosanitarie.",
+        "externalStaffBoundary": "La fonte non usa le categorie colloquiali gettonisti o cooperative. Il portale conserva e mostra la nomenclatura ufficiale senza trasformarla in una classificazione contrattuale.",
+        "geography": "La geografia regionale proviene da SSN_CCE_REG_VOCCN_001; i codici 041 e 042 sono mantenuti separati. Le righe codeSsn=999 dell'entity source sono usate solo per verificare l'aggregato regionale e non sono esposte come enti di dettaglio.",
+        "interpretation": "La differenza fra le voci contabili aiuta a leggere la composizione dei costi dichiarati dagli enti, ma non misura qualità, efficienza, fabbisogno, appropriatezza o illeciti."
+      },
+      "provenance": {
+        "catalogMetadataCreated": "2026-02-11T13:45:44Z",
+        "catalogMetadataModified": "2026-02-11T13:48:11Z",
+        "catalogUrl": "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/action/package_show?id=94083af2-a542-482d-8ad6-5877d04cd1ca",
+        "dataObservedAt": "2026-02-10",
+        "datasets": {
+          "entities": {
+            "columns": [
+              "Anno di Riferimento",
+              "Codice Regione",
+              "Descrizione Regione",
+              "Tipo Rilevazione",
+              "Codice Ente SSN",
+              "Codice Ente BDAP",
+              "Descrizione Ente",
+              "Codice Voce Contabile",
+              "Descrizione Voce Contabile",
+              "Data Aggiornamento",
+              "Importo Totale"
+            ],
+            "csvUrl": "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/94083af2-a542-482d-8ad6-5877d04cd1ca.csv",
+            "datasetId": "spd_ssn_cce_elb_voccn_01_2024",
+            "delimiter": ";",
+            "encoding": "UTF-8",
+            "expectedAggregateEntities": 21,
+            "expectedEntities": 253,
+            "expectedExposedEntities": 232,
+            "expectedRegions": 21,
+            "expectedRows": 76124,
+            "expectedVoices": 554,
+            "landingUrl": "https://bdap-opendata.rgs.mef.gov.it/content/2024-modello-di-rilevazione-del-conto-economico-degli-enti-del-ssn",
+            "lineEnding": "CRLF",
+            "odataUrl": "https://bdap-opendata.rgs.mef.gov.it/ODataProxy/MdData('446bba56-fea9-4bb5-aee6-ce5c91dc5854@rgs')/DataRows",
+            "quote": "\"",
+            "sourceBytes": 15636428,
+            "sourceSha256": "a3e2ed4e42f4c7ae4f6147aaf4b9b2145176b4ba71f281aaba247b90cbff5c56"
+          },
+          "national": {
+            "datasetId": "SSN_CCE_NAZ_VOCCN_001",
+            "expectedRows": 5,
+            "landingUrl": "https://bdap-opendata.rgs.mef.gov.it/content/2024-modello-di-rilevazione-del-conto-economico-degli-enti-del-ssn-livello-nazionale",
+            "odataUrl": "https://bdap-opendata.rgs.mef.gov.it/ODataProxy/MdData('4b3d92d0-77ec-413a-ab0c-ae431c217474@rgs')/DataRows?%24top=5&%24filter=Cccodice_voce_c1597042508%20eq%20%27BZ9999%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA2080%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA1350%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA1750%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA0390%27&%24orderby=Cccodice_voce_c1597042508",
+            "properties": [
+              "row_id",
+              "Ccanno_di_rifer2017547080",
+              "Cccodice_voce_c1597042508",
+              "Ccdescrizione_vo915899106",
+              "Ccdata_aggiorna2057202945",
+              "Ccimporto_total1317737785"
+            ],
+            "sourceBytes": 2507,
+            "sourceSha256": "13099a8df2f52eb1aa7383036a7ed9ecc3ad21cb8de5cc9e9b75aeda6ab5e20a"
+          },
+          "regional": {
+            "datasetId": "SSN_CCE_REG_VOCCN_001",
+            "expectedRegions": 21,
+            "expectedRows": 105,
+            "landingUrl": "https://bdap-opendata.rgs.mef.gov.it/content/2024-modello-di-rilevazione-del-conto-economico-degli-enti-del-ssn-livello-regionale",
+            "odataUrl": "https://bdap-opendata.rgs.mef.gov.it/ODataProxy/MdData('8e06c6e5-f5ab-4a3c-b192-79b5447109d7@rgs')/DataRows?%24top=105&%24filter=Cccodice_voce_c1597042508%20eq%20%27BZ9999%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA2080%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA1350%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA1750%27%20or%20Cccodice_voce_c1597042508%20eq%20%27BA0390%27&%24orderby=Cccodice_region1532212456%2CCccodice_voce_c1597042508",
+            "properties": [
+              "row_id",
+              "Ccanno_di_rifer2017547080",
+              "Cccodice_region1532212456",
+              "Ccdescrizione_r1013517246",
+              "Cccodice_voce_c1597042508",
+              "Ccdescrizione_vo915899106",
+              "Ccdata_aggiorna2057202945",
+              "Ccimporto_total1317737785"
+            ],
+            "sourceBytes": 60028,
+            "sourceSha256": "61ffcc7d55e106ac03c19c7117b835b5b746432d0964aa291bcd2d9b1630b05f"
+          }
+        },
+        "landingPageUpdatedAt": "2026-02-16",
+        "landingUrl": "https://bdap-opendata.rgs.mef.gov.it/content/2024-modello-di-rilevazione-del-conto-economico-degli-enti-del-ssn",
+        "license": "Creative Commons Attribution",
+        "licenseId": "cc-by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "licenseVersion": "3.0 Unported",
+        "owner": "Ragioneria Generale dello Stato",
+        "publisher": "Data Warehouse RGS",
+        "rightsHolder": "Ragioneria Generale dello Stato",
+        "title": "2024 - Modello di rilevazione del Conto Economico degli enti del SSN"
+      }
+    }
+  }
+}

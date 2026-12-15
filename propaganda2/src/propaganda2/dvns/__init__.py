@@ -22,6 +22,18 @@ from .mcp_client import (
     million_tenths_to_billion_eur,
     tenths_to_float,
 )
+from .mcp_grounding import (
+    FACTUAL_BENCHMARK_ITEMS,
+    MCP_OPENAI_TOOLS,
+    PARTISAN_MYTH_ITEMS,
+    DvnsMcpToolDispatcher,
+    FactualQuestionItem,
+    PartisanMythItem,
+    compact_mcp_structured_payload,
+    evaluate_factual_prediction,
+    evaluate_myth_response,
+    run_chat_with_optional_mcp,
+)
 from .shadow_budget import (
     BUDGET_LEVERS_2027,
     PARTY_REFERENCE_BUDGETS_2027,

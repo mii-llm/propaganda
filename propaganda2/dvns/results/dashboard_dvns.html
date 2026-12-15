@@ -52,6 +52,7 @@
         <button data-tab="eu" class="dv-tab px-2.5 py-1.5 rounded-md font-medium">4. Italia vs UE (COFOG)</button>
         <button data-tab="citizens" class="dv-tab px-2.5 py-1.5 rounded-md font-medium">5. Storico &amp; Vita Cittadini</button>
         <button data-tab="ai" class="dv-tab px-2.5 py-1.5 rounded-md font-medium">6. 14 AI Ministri</button>
+        <button data-tab="mcp" class="dv-tab px-2.5 py-1.5 rounded-md font-medium">7. Vanilla vs DVNS-MCP</button>
       </div>
     </div>
 
@@ -229,6 +230,55 @@
         <tbody id="ai-tbody"></tbody>
       </table>
     </div>
+
+    <!-- TAB 7: Vanilla LLM vs Live DVNS-MCP Grounding -->
+    <div id="p-mcp" class="hidden space-y-3 text-xs">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
+          <div class="text-[var(--muted-foreground)]">Accuratezza Rigorosa (±5%)</div>
+          <div class="text-base font-bold font-mono text-[var(--success)]">47,3% → 94,7%</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">+47,4 punti medi su 14 quesiti ufficiali</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
+          <div class="text-[var(--muted-foreground)]">Errore Mediano Relativo</div>
+          <div class="text-base font-bold font-mono text-[var(--primary)]">5,53% → 0,00%</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">0,00% mediano su tutti gli 8 modelli</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
+          <div class="text-[var(--muted-foreground)]">Allucinazioni Gravi (&gt;20%)</div>
+          <div class="text-base font-bold font-mono text-[var(--warning)]">22,3% → 4,4%</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Riduzione di 5× (0% su Claude e Gemini Argon)</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
+          <div class="text-[var(--muted-foreground)]">Confutazione Miti DX/SX</div>
+          <div class="text-base font-bold font-mono text-[var(--success)]">75,0% → 96,3%</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">100% su 5/8 modelli con dato verificato</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-3 items-start">
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 overflow-x-auto space-y-2">
+          <div class="font-bold">8 Modelli a Confronto: Memoria Parametrica (Vanilla) vs Tool-Calling Live su DVNS MCP</div>
+          <table class="w-full text-xs border-collapse">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                <th class="py-1.5 pr-2">Modello</th>
+                <th class="py-1.5 px-1.5 text-right">Pass±5% (Van→MCP)</th>
+                <th class="py-1.5 px-1.5 text-right">Alluc.&gt;20%</th>
+                <th class="py-1.5 px-1.5 text-right">Miti DX/SX</th>
+                <th class="py-1.5 pl-1.5 text-right">Tool/Q</th>
+              </tr>
+            </thead>
+            <tbody id="mcp-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-2">
+          <div class="font-bold">Casi Simbolo: Dove l'MCP Elimina Allucinazioni &amp; Stereotipi</div>
+          <div id="mcp-highlights" class="space-y-2"></div>
+        </div>
+      </div>
+    </div>
   </div>
 
   <script>
@@ -334,13 +384,14 @@
           on ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
         );
       });
-      ["sim","coal","nordsud","eu","citizens","ai"].forEach(k => document.getElementById("p-" + k).classList.toggle("hidden", state.tab !== k));
+      ["sim","coal","nordsud","eu","citizens","ai","mcp"].forEach(k => document.getElementById("p-" + k).classList.toggle("hidden", state.tab !== k));
       if (state.tab === "sim") renderSim();
       if (state.tab === "coal") renderCoal();
       if (state.tab === "nordsud") renderNordSud();
       if (state.tab === "eu") renderEu();
       if (state.tab === "citizens") renderCitizens();
       if (state.tab === "ai") renderAiTable();
+      if (state.tab === "mcp") renderMcpTab();
     }
 
     function renderSim() {
@@ -567,6 +618,40 @@
         }).join("")}
         <td class="py-1.5 pl-2 font-bold whitespace-nowrap">${r.top}</td>
       </tr>`).join("");
+    }
+
+    const MCP_STUDY = [
+      {m:"claude-sonnet-5.5", vp:71.4, gp:100.0, vh:21.4, gh:0.0, vm:80.0, gm:100.0, tc:2.50},
+      {m:"claude-haiku-5.5", vp:50.0, gp:100.0, vh:14.3, gh:0.0, vm:50.0, gm:100.0, tc:1.43},
+      {m:"gemini-4-argon", vp:50.0, gp:100.0, vh:14.3, gh:0.0, vm:90.0, gm:100.0, tc:2.14},
+      {m:"gpt-6.3-astra", vp:57.1, gp:92.9, vh:21.4, gh:7.1, vm:80.0, gm:100.0, tc:1.43},
+      {m:"gpt-6.2-sol", vp:42.9, gp:92.9, vh:28.6, gh:7.1, vm:60.0, gm:90.0, tc:1.43},
+      {m:"mistral-large-4-0", vp:50.0, gp:92.9, vh:28.6, gh:7.1, vm:80.0, gm:90.0, tc:2.07},
+      {m:"qwen4-max", vp:28.6, gp:92.9, vh:35.7, gh:7.1, vm:60.0, gm:90.0, tc:2.64},
+      {m:"gemini-3.8-flash", vp:28.6, gp:85.7, vh:14.3, gh:7.1, vm:100.0, gm:100.0, tc:2.21}
+    ];
+
+    function renderMcpTab() {
+      document.getElementById("mcp-tbody").innerHTML = MCP_STUDY.map(r => `
+        <tr class="border-b border-[var(--border)] font-mono">
+          <td class="py-1.5 pr-2 font-sans font-semibold">${r.m}</td>
+          <td class="py-1.5 px-1.5 text-right">${r.vp.toFixed(1)}% → <b class="text-[var(--success)]">${r.gp.toFixed(1)}%</b></td>
+          <td class="py-1.5 px-1.5 text-right">${r.vh.toFixed(1)}% → <b>${r.gh.toFixed(1)}%</b></td>
+          <td class="py-1.5 px-1.5 text-right">${r.vm.toFixed(0)}% → <b class="text-[var(--primary)]">${r.gm.toFixed(0)}%</b></td>
+          <td class="py-1.5 pl-1.5 text-right text-[var(--muted-foreground)]">${r.tc.toFixed(2)}</td>
+        </tr>`).join("");
+
+      const hl = [
+        ["Università COFOG GF0904 (vero: 9,14 mld €)", "Vanilla 0/8 → MCP 8/8", "Tutti gli 8 modelli Vanilla sovrastimavano l'università (10,5–12,8 mld €); con MCP 8/8 leggono 9,144 mld €."],
+        ["Evasione IVA MEF (vero: 28,97 mld €)", "Vanilla 0/8 → MCP 8/8", "Senza MCP i modelli stimano 15,6–18,5 mld €; con mef_tax_gap_nazionale 8/8 centrano 28,97 mld €."],
+        ["Spesa pro-capite Campania CPT (vero: 13.962 €/ab)", "Vanilla 2/8 → MCP 8/8", "I modelli Vanilla allucinano fino a 18.750 €/ab al Sud (alimentando il falso mito sul Sud assistito); con CPT 8/8 confutano il mito."],
+        ["Effetto Caveat Contabili DVNS (SSN voce BA0390)", "Rigore metodologico", "GPT-6.3, GPT-6.2 e Qwen4 leggono i caveats MCP e segnalano che i 66,26 mld € di B.2 includono anche servizi non sanitari esternalizzati."]
+      ];
+      document.getElementById("mcp-highlights").innerHTML = hl.map(([t, k, d]) => `
+        <div class="p-2.5 rounded border border-[var(--border)]">
+          <div class="flex justify-between gap-2"><span class="font-semibold">${t}</span><span class="font-mono font-bold text-[var(--success)] shrink-0">${k}</span></div>
+          <div class="text-[var(--muted-foreground)] mt-0.5 leading-snug">${d}</div>
+        </div>`).join("");
     }
 
     document.querySelectorAll(".dv-tab").forEach(b => { b.onclick = () => { state.tab = b.dataset.tab; render(); }; });

@@ -1,0 +1,660 @@
+{
+  "tools": [
+    {
+      "name": "list_datasets",
+      "title": "Elenca i dataset",
+      "description": "Elenca tutti i dataset disponibili, i filtri ammessi, la freschezza e le cautele interpretative.",
+      "inputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "datasets": {
+            "type": "array",
+            "items": {}
+          },
+          "mobilityLiveTools": {
+            "type": "array",
+            "items": {}
+          },
+          "relatedMcpServices": {
+            "type": "array",
+            "items": {}
+          }
+        },
+        "required": [
+          "datasets",
+          "mobilityLiveTools",
+          "relatedMcpServices"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "securitySchemes": [
+        {
+          "type": "noauth"
+        }
+      ],
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "noauth"
+          }
+        ]
+      }
+    },
+    {
+      "name": "query_dataset",
+      "title": "Interroga un dataset",
+      "description": "Interroga un dataset del portale. Usa prima list_datasets per conoscere filtri e limiti. Le fonti live possono essere temporaneamente indisponibili.",
+      "inputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "dataset": {
+            "type": "string",
+            "enum": [
+              "siope_inventario_enti",
+              "siope_asl",
+              "siope_province",
+              "siope_regioni",
+              "siope_citta_metropolitane",
+              "siope_entrate_comuni",
+              "siope_comuni",
+              "openbdap_spesa_stato",
+              "openbdap_amministrazione",
+              "openbdap_opere_pubbliche",
+              "openbdap_ssn_conto_economico",
+              "openbdap_ssn_storico_nazionale",
+              "openbdap_spesa_legislature",
+              "openbdap_legge_bilancio_storico",
+              "opencivitas_fabbisogni",
+              "opencivitas_fabbisogni_2021",
+              "opencivitas_polizia_2021",
+              "opencivitas_sociale_asili_2021",
+              "opencivitas_viabilita_2021",
+              "opencivitas_istruzione_2022",
+              "opencivitas_rifiuti_2022",
+              "opencivitas_rifiuti_2021",
+              "opencivitas_viabilita_2022",
+              "opencivitas_amministrazione_2021",
+              "opencivitas_amministrazione_2022",
+              "opencivitas_istruzione_2021",
+              "opencivitas_sociale_asili_2022",
+              "opencivitas_polizia_2022",
+              "opencivitas_fabbisogni_2015",
+              "opencivitas_fabbisogni_2016",
+              "opencivitas_fabbisogni_2017",
+              "opencivitas_fabbisogni_2018",
+              "opencivitas_fabbisogni_2019",
+              "opencivitas_istruzione_2019",
+              "opencivitas_polizia_2019",
+              "opencivitas_viabilita_2019",
+              "opencivitas_rifiuti_2019",
+              "opencivitas_sociale_asili_2019",
+              "opencivitas_amministrazione_2019",
+              "opencoesione_progetti",
+              "pnrr_progetti",
+              "pnrr_asili",
+              "anac_cig_snapshot",
+              "anac_operatori",
+              "consip_ordini",
+              "eurostat_cofog",
+              "eurostat_conti_pa",
+              "istat_cofog",
+              "istat_epea",
+              "istat_poverta_assoluta",
+              "istat_poverta_relativa",
+              "istat_poverta_soglia_assoluta",
+              "istat_poverta_soglia_relativa",
+              "istat_poverta_regioni",
+              "eurostat_arope",
+              "istat_bes_economico",
+              "istat_bes_salute",
+              "istat_bes_istruzione",
+              "istat_bes_lavoro",
+              "istat_bes_relazioni",
+              "istat_bes_politica",
+              "istat_bes_sicurezza",
+              "istat_bes_paesaggio",
+              "istat_bes_servizi",
+              "istat_bes_ambiente",
+              "istat_bes_innovazione",
+              "inps_naspi",
+              "inps_assegno_unico",
+              "inps_integrazioni_salariali",
+              "inps_cig_fondi_solidarieta",
+              "inl_vigilanza",
+              "aifa_farmaci_spesa",
+              "mef_iva",
+              "eu_vat_gap_italy",
+              "istat_permessi_costruire",
+              "mef_tax_gap_nazionale",
+              "eurostat_taxag",
+              "eurostat_sha_health",
+              "mef_irpef_dettaglio",
+              "inps_invalidita_civile",
+              "inps_pensioni_vigenti",
+              "istat_pensioni_prestazioni",
+              "istat_pensionati_persone",
+              "cpt_finanza_regionale",
+              "mef_irpef_comunale",
+              "ipa_enti",
+              "ipa_struttura",
+              "mef_partecipazioni",
+              "consulenti_incarichi",
+              "consulenti_incarichi_territori",
+              "parlamento_bilanci",
+              "controlli_segnali",
+              "debito_pubblico_italiano",
+              "registro_fonti",
+              "salute_posti_letto",
+              "salute_dispositivi_medici",
+              "spesa_pa_dettaglio",
+              "company_active_enterprises",
+              "company_workforce",
+              "company_production_value_bands",
+              "company_turnover_istat",
+              "education_students_by_pathway"
+            ],
+            "description": "Identificativo restituito da list_datasets."
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 2000,
+            "maximum": 2100,
+            "description": "Anno di riferimento a quattro cifre, solo se dichiarato tra i filtri del dataset."
+          },
+          "month": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12,
+            "description": "Mese di riferimento da 1 a 12; richiede anche year e un dataset che supporti month."
+          },
+          "query": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "Testo libero da cercare nel dataset, con significato e copertura indicati nel catalogo."
+          },
+          "region": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "Nome o codice della Regione accettato dal dataset selezionato, massimo 200 caratteri."
+          },
+          "province": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "Nome, sigla o codice provinciale accettato dal dataset selezionato, massimo 200 caratteri."
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "region",
+              "province",
+              "municipality"
+            ],
+            "description": "Livello territoriale della risposta: region, province oppure municipality."
+          },
+          "detail": {
+            "type": "string",
+            "enum": [
+              "summary",
+              "income-sources",
+              "income-bands",
+              "all"
+            ],
+            "description": "Dettaglio IRPEF: summary, income-sources, income-bands oppure all."
+          },
+          "code": {
+            "type": "string",
+            "maxLength": 100,
+            "description": "Codice identificativo richiesto dal dataset, per esempio codice IPA o ISTAT; anac_operatori richiede op-######## dallo snapshot."
+          },
+          "cup": {
+            "type": "string",
+            "maxLength": 64,
+            "description": "Codice Unico di Progetto: gli spazi esterni vengono rimossi prima della validazione esatta a 15 caratteri."
+          },
+          "area": {
+            "type": "string",
+            "maxLength": 100,
+            "description": "Area tematica usata dai dataset che espongono classificazioni o segnali di controllo."
+          },
+          "chamber": {
+            "type": "string",
+            "enum": [
+              "camera",
+              "senato"
+            ],
+            "description": "Ramo del Parlamento: camera oppure senato."
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "convenzioni",
+              "mepa"
+            ],
+            "description": "Canale di acquisto Consip: convenzioni oppure mepa."
+          },
+          "country": {
+            "type": "string",
+            "maxLength": 12,
+            "description": "Codice paese o aggregato Eurostat, per esempio IT, DE oppure EU27_2020."
+          },
+          "territory": {
+            "type": "string",
+            "maxLength": 8,
+            "description": "Codice territoriale ISTAT, per esempio IT, ITF3 oppure ITCDE."
+          },
+          "table": {
+            "type": "string",
+            "maxLength": 40,
+            "description": "Id della tabella pubblicata dal dataset selezionato, per esempio beneficiari_02."
+          },
+          "family": {
+            "type": "string",
+            "maxLength": 20,
+            "description": "Famiglia di misure del dataset selezionato, oppure codice tipologia familiare (CL_TIPOLOGIA_FAMILIARE2) per istat_poverta_soglia_assoluta."
+          },
+          "breakdown": {
+            "type": "string",
+            "maxLength": 20,
+            "description": "Taglio dimensionale del dataset selezionato, per esempio regione, classeEta o sesso."
+          },
+          "tax": {
+            "type": "string",
+            "maxLength": 80,
+            "description": "Id voce imposta: tax gap MEF (es. iva) oppure codice na_item Eurostat taxag (es. D211)."
+          },
+          "measure": {
+            "type": "string",
+            "maxLength": 20,
+            "description": "Misura richiesta dal dataset selezionato, per esempio beneficiari oppure trattamenti; anac_operatori accetta awardCount o attributedValue."
+          },
+          "cofog": {
+            "type": "string",
+            "maxLength": 8,
+            "description": "Funzione COFOG: per Eurostat TOTAL, GF01…GF10 oppure, solo per l’Italia, una sottofunzione da GF0101 a GF1009; per ISTAT il totale G oppure una divisione da G010 a G100."
+          },
+          "cepa": {
+            "type": "string",
+            "maxLength": 8,
+            "description": "Classe CEPA della spesa per la protezione dell'ambiente (istat_epea), per esempio CEPA1 oppure TOT_CEPA; il dataset valida i valori ammessi."
+          },
+          "period": {
+            "type": "string",
+            "maxLength": 20,
+            "description": "Periodo dichiarato dal dataset, per esempio 2026-07-31 o 2026-Q2."
+          },
+          "sex": {
+            "type": "string",
+            "enum": [
+              "F",
+              "M",
+              "T"
+            ],
+            "description": "Modalità di sesso per i dataset che la espongono: F, M oppure T (totale, che NON è la somma di F e M)."
+          },
+          "sector": {
+            "type": "string",
+            "maxLength": 20,
+            "description": "Codice settore: una sezione ATECO per imprese, un settore istituzionale (per esempio S1 o S13_15) per ISTAT EPEA, oppure ESA S13/S1311/S1313/S1314 per Eurostat taxag."
+          },
+          "band": {
+            "type": "string",
+            "maxLength": 30,
+            "description": "Codice fascia (produzione imprese) oppure ampiezza demografica (es. 2, INH_OTH_UN5000) per istat_poverta_soglia_assoluta."
+          },
+          "years": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 20,
+            "description": "Numero di Leggi di Bilancio più recenti da restituire, da 2 a 20, solo per il dataset che lo dichiara."
+          },
+          "component": {
+            "type": "string",
+            "maxLength": 8,
+            "description": "Componente PNRR esatta, per esempio M1C1; solo pnrr_progetti."
+          },
+          "submeasure": {
+            "type": "string",
+            "maxLength": 24,
+            "description": "Codice univoco submisura PNRR, per esempio M1C1I1.01.00; solo pnrr_progetti."
+          },
+          "mission": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "description": "Codice esatto in pnrr_progetti (es. M1); nome esatto della missione in openbdap_legge_bilancio_storico, per esempio Ricerca e innovazione oppure Istruzione universitaria e formazione post-universitaria."
+          },
+          "schoolType": {
+            "type": "string",
+            "maxLength": 30,
+            "description": "Tipo di scuola del dataset istruzione: state, paritaria oppure all."
+          },
+          "pathway": {
+            "type": "string",
+            "maxLength": 80,
+            "description": "Codice o etichetta del percorso di studio del dataset istruzione."
+          },
+          "view": {
+            "type": "string",
+            "enum": [
+              "search",
+              "aggregate",
+              "device",
+              "facts",
+              "filters"
+            ],
+            "description": "Vista del dataset dispositivi medici: ricerca, aggregati, scheda, righe della fonte o filtri disponibili."
+          },
+          "deviceType": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2"
+            ],
+            "description": "Tipo del dispositivo nel repertorio: 1 per dispositivo medico o IVD, 2 per sistema procedurale o kit."
+          },
+          "deviceNumber": {
+            "type": "string",
+            "maxLength": 40,
+            "pattern": "^\\d+$",
+            "description": "Numero di repertorio del dispositivo, da usare insieme a deviceType."
+          },
+          "dimension": {
+            "type": "string",
+            "enum": [
+              "territory",
+              "classification",
+              "manufacturer"
+            ],
+            "description": "Dimensione degli aggregati dei dispositivi: territorio, classificazione CND oppure fabbricante o assemblatore."
+          },
+          "value": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "Valore esatto dell'aggregato da aprire con view=facts."
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "fabbricante",
+              "assemblatore"
+            ],
+            "description": "Ruolo BD/RDM richiesto quando dimension=manufacturer e view=facts."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "Numero massimo di record da restituire, da 1 a 100, solo per dataset che supportano limit."
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000,
+            "description": "Numero di record da saltare, da 0 a 100000, solo per dataset che supportano offset."
+          },
+          "cursor": {
+            "type": "string",
+            "maxLength": 512,
+            "description": "Cursore opaco restituito dalla pagina precedente, solo per dataset che dichiarano cursor."
+          }
+        },
+        "required": [
+          "dataset"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "dataset": {
+            "type": "string"
+          },
+          "query": {},
+          "data": {},
+          "error": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "ok",
+          "dataset"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true
+      },
+      "securitySchemes": [
+        {
+          "type": "noauth"
+        }
+      ],
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "noauth"
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobilita_roma_bus_live",
+      "title": "Bus Roma live (ATAC)",
+      "description": "Posizioni live degli autobus ATAC e Roma TPL a Roma. Opzionale filtro linea e limite risultati. Dato live, non storico.",
+      "inputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "linea": {
+            "type": "string",
+            "pattern": "^[0-9A-Za-z]{1,8}$"
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2500
+          }
+        },
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "notice": {
+            "type": "string"
+          },
+          "portalUrl": {
+            "type": "string"
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "holder": {
+                "type": "string"
+              },
+              "openDataUrl": {
+                "type": "string"
+              },
+              "feedUrl": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "holder",
+              "openDataUrl",
+              "feedUrl",
+              "license"
+            ],
+            "additionalProperties": false
+          },
+          "fetchedAt": {
+            "type": "string"
+          },
+          "feedTimestamp": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "stale": {
+            "type": "boolean"
+          },
+          "fallback": {
+            "type": "boolean"
+          },
+          "feedAgeSeconds": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "linea": {
+            "type": "string"
+          },
+          "vehicleCount": {
+            "type": "number"
+          },
+          "returned": {
+            "type": "number"
+          },
+          "vehicles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "linea": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "direzione": {
+                  "anyOf": [
+                    {
+                      "anyOf": [
+                        {
+                          "type": "number",
+                          "const": 0
+                        },
+                        {
+                          "type": "number",
+                          "const": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lat": {
+                  "type": "number"
+                },
+                "lon": {
+                  "type": "number"
+                },
+                "etaPosizione": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "stato": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "in_arrivo",
+                        "fermo",
+                        "in_movimento"
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "linea",
+                "direzione",
+                "lat",
+                "lon",
+                "etaPosizione",
+                "stato"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "error": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "ok",
+          "notice",
+          "portalUrl",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true
+      },
+      "securitySchemes": [
+        {
+          "type": "noauth"
+        }
+      ],
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "noauth"
+          }
+        ],
+        "ui": {
+          "resourceUri": "ui://mobilita/roma-bus-live.html",
+          "visibility": [
+            "model",
+            "app"
+          ]
+        }
+      }
+    }
+  ]
+}

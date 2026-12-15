@@ -1,0 +1,193 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"eurostat_cofog\",\"query\":{\"dataset\":\"eurostat_cofog\",\"country\":\"DE\",\"cofog\":\"TOTAL\"},\"data\":{\"dataset\":\"eurostat_cofog\",\"datasetId\":\"eurostat-cofog\",\"period\":{\"from\":2014,\"to\":2024},\"caveats\":[\"Contabilità nazionale SEC 2010, competenza economica: non sono pagamenti di cassa. Non confrontabile con SIOPE e non sommabile alle missioni del bilancio dello Stato.\",\"La ripartizione per funzione COFOG non misura efficienza, qualità del servizio né responsabilità di chi amministra: è una classificazione contabile della spesa.\",\"Il totale è quello pubblicato dalla fonte, non una ricostruzione: differisce dalla somma delle dieci divisioni fino a 0,4 milioni di euro per solo arrotondamento.\",\"Le celle con flag «b» segnano una interruzione della serie storica: i valori a cavallo non sono confrontabili fra loro. Quelle con flag «p» sono provvisorie.\",\"Le geografie aggregate (UE27, area euro) non vanno sommate agli Stati membri: li contengono già.\",\"Il 2025 non è pubblicato: alla data di acquisizione la fonte lo espone per il solo Lussemburgo, e un singolo Stato membro non è un confronto europeo.\",\"Per l’Italia lo snapshot conserva le sottofunzioni ufficiali di GF01–GF10. GF0107 include interessi D.41 e FISIM P.2, non la sola serie D.41; GF10 non è la sola spesa pensionistica.\"],\"units\":{\"amountCents\":\"centesimi di euro (la fonte pubblica milioni di euro con un decimale)\",\"shareOfGdpHundredths\":\"centesimi di punto percentuale di PIL\"},\"flags\":{\"p\":\"provvisorio\",\"b\":\"interruzione della serie storica\"},\"functions\":[{\"code\":\"TOTAL\",\"label\":\"Total\"},{\"code\":\"GF01\",\"label\":\"General public services\"},{\"code\":\"GF02\",\"label\":\"Defence\"},{\"code\":\"GF03\",\"label\":\"Public order and safety\"},{\"code\":\"GF04\",\"label\":\"Economic affairs\"},{\"code\":\"GF05\",\"label\":\"Environmental protection\"},{\"code\":\"GF06\",\"label\":\"Housing and community amenities\"},{\"code\":\"GF07\",\"label\":\"Health\"},{\"code\":\"GF08\",\"label\":\"Recreation, culture and religion\"},{\"code\":\"GF09\",\"label\":\"Education\"},{\"code\":\"GF10\",\"label\":\"Social protection\"}],\"geographies\":[{\"code\":\"DE\",\"label\":\"Germany\",\"kind\":\"country\"}],\"observations\":[{\"geo\":\"DE\",\"year\":2014,\"function\":\"TOTAL\",\"amountCents\":132833200000000,\"shareOfGdpHundredths\":4450},{\"geo\":\"DE\",\"year\":2015,\"function\":\"TOTAL\",\"amountCents\":137329300000000,\"shareOfGdpHundredths\":4450},{\"geo\":\"DE\",\"year\":2016,\"function\":\"TOTAL\",\"amountCents\":142925600000000,\"shareOfGdpHundredths\":4470},{\"geo\":\"DE\",\"year\":2017,\"function\":\"TOTAL\",\"amountCents\":148455200000000,\"shareOfGdpHundredths\":4450},{\"geo\":\"DE\",\"year\":2018,\"function\":\"TOTAL\",\"amountCents\":153332800000000,\"shareOfGdpHundredths\":4470},{\"geo\":\"DE\",\"year\":2019,\"function\":\"TOTAL\",\"amountCents\":161061500000000,\"shareOfGdpHundredths\":4550},{\"geo\":\"DE\",\"year\":2020,\"function\":\"TOTAL\",\"amountCents\":176378400000000,\"shareOfGdpHundredths\":5110},{\"geo\":\"DE\",\"year\":2021,\"function\":\"TOTAL\",\"amountCents\":186581900000000,\"shareOfGdpHundredths\":5070},{\"geo\":\"DE\",\"year\":2022,\"function\":\"TOTAL\",\"amountCents\":193920800000000,\"shareOfGdpHundredths\":4860,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2023,\"function\":\"TOTAL\",\"amountCents\":203143300000000,\"shareOfGdpHundredths\":4810,\"flag\":\"p\"},{\"geo\":\"DE\",\"year\":2024,\"function\":\"TOTAL\",\"amountCents\":213971700000000,\"shareOfGdpHundredths\":4940,\"flag\":\"p\"}],\"reconciliation\":{\"note\":\"Il totale pubblicato non è la somma delle divisioni: Eurostat arrotonda ogni cella a un decimale in modo indipendente. Lo scarto è misurato e limitato, mai corretto.\",\"toleranceCents\":60000000,\"toleranceShareHundredths\":60,\"maxGapCents\":40000000,\"maxGapShareHundredths\":30,\"maxGapAt\":\"EA19/2024\"},\"source\":{\"owner\":\"Eurostat (Commissione europea)\",\"landingUrl\":\"https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en\",\"licenseId\":\"CC-BY-4.0\",\"datasetCode\":\"gov_10a_exp\",\"publicationDate\":\"2026-07-21T11:00:00+0200\",\"coverageNote\":\"Copertura piena e pretesa dal contratto per il livello principale: 4114 celle su 4114 per entrambe le unità. In aggiunta, per l’Italia il dettaglio comprende GF0101–GF1009 (759 celle) per ciascuna unità e deve riconciliare con il rispettivo parent. Eventuali assenze di secondo livello fuori dall’Italia restano assenze della fonte e non vengono pubblicate come zero.\"}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "eurostat_cofog",
+    "query": {
+      "dataset": "eurostat_cofog",
+      "country": "DE",
+      "cofog": "TOTAL"
+    },
+    "data": {
+      "dataset": "eurostat_cofog",
+      "datasetId": "eurostat-cofog",
+      "period": {
+        "from": 2014,
+        "to": 2024
+      },
+      "caveats": [
+        "Contabilità nazionale SEC 2010, competenza economica: non sono pagamenti di cassa. Non confrontabile con SIOPE e non sommabile alle missioni del bilancio dello Stato.",
+        "La ripartizione per funzione COFOG non misura efficienza, qualità del servizio né responsabilità di chi amministra: è una classificazione contabile della spesa.",
+        "Il totale è quello pubblicato dalla fonte, non una ricostruzione: differisce dalla somma delle dieci divisioni fino a 0,4 milioni di euro per solo arrotondamento.",
+        "Le celle con flag «b» segnano una interruzione della serie storica: i valori a cavallo non sono confrontabili fra loro. Quelle con flag «p» sono provvisorie.",
+        "Le geografie aggregate (UE27, area euro) non vanno sommate agli Stati membri: li contengono già.",
+        "Il 2025 non è pubblicato: alla data di acquisizione la fonte lo espone per il solo Lussemburgo, e un singolo Stato membro non è un confronto europeo.",
+        "Per l’Italia lo snapshot conserva le sottofunzioni ufficiali di GF01–GF10. GF0107 include interessi D.41 e FISIM P.2, non la sola serie D.41; GF10 non è la sola spesa pensionistica."
+      ],
+      "units": {
+        "amountCents": "centesimi di euro (la fonte pubblica milioni di euro con un decimale)",
+        "shareOfGdpHundredths": "centesimi di punto percentuale di PIL"
+      },
+      "flags": {
+        "p": "provvisorio",
+        "b": "interruzione della serie storica"
+      },
+      "functions": [
+        {
+          "code": "TOTAL",
+          "label": "Total"
+        },
+        {
+          "code": "GF01",
+          "label": "General public services"
+        },
+        {
+          "code": "GF02",
+          "label": "Defence"
+        },
+        {
+          "code": "GF03",
+          "label": "Public order and safety"
+        },
+        {
+          "code": "GF04",
+          "label": "Economic affairs"
+        },
+        {
+          "code": "GF05",
+          "label": "Environmental protection"
+        },
+        {
+          "code": "GF06",
+          "label": "Housing and community amenities"
+        },
+        {
+          "code": "GF07",
+          "label": "Health"
+        },
+        {
+          "code": "GF08",
+          "label": "Recreation, culture and religion"
+        },
+        {
+          "code": "GF09",
+          "label": "Education"
+        },
+        {
+          "code": "GF10",
+          "label": "Social protection"
+        }
+      ],
+      "geographies": [
+        {
+          "code": "DE",
+          "label": "Germany",
+          "kind": "country"
+        }
+      ],
+      "observations": [
+        {
+          "geo": "DE",
+          "year": 2014,
+          "function": "TOTAL",
+          "amountCents": 132833200000000,
+          "shareOfGdpHundredths": 4450
+        },
+        {
+          "geo": "DE",
+          "year": 2015,
+          "function": "TOTAL",
+          "amountCents": 137329300000000,
+          "shareOfGdpHundredths": 4450
+        },
+        {
+          "geo": "DE",
+          "year": 2016,
+          "function": "TOTAL",
+          "amountCents": 142925600000000,
+          "shareOfGdpHundredths": 4470
+        },
+        {
+          "geo": "DE",
+          "year": 2017,
+          "function": "TOTAL",
+          "amountCents": 148455200000000,
+          "shareOfGdpHundredths": 4450
+        },
+        {
+          "geo": "DE",
+          "year": 2018,
+          "function": "TOTAL",
+          "amountCents": 153332800000000,
+          "shareOfGdpHundredths": 4470
+        },
+        {
+          "geo": "DE",
+          "year": 2019,
+          "function": "TOTAL",
+          "amountCents": 161061500000000,
+          "shareOfGdpHundredths": 4550
+        },
+        {
+          "geo": "DE",
+          "year": 2020,
+          "function": "TOTAL",
+          "amountCents": 176378400000000,
+          "shareOfGdpHundredths": 5110
+        },
+        {
+          "geo": "DE",
+          "year": 2021,
+          "function": "TOTAL",
+          "amountCents": 186581900000000,
+          "shareOfGdpHundredths": 5070
+        },
+        {
+          "geo": "DE",
+          "year": 2022,
+          "function": "TOTAL",
+          "amountCents": 193920800000000,
+          "shareOfGdpHundredths": 4860,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2023,
+          "function": "TOTAL",
+          "amountCents": 203143300000000,
+          "shareOfGdpHundredths": 4810,
+          "flag": "p"
+        },
+        {
+          "geo": "DE",
+          "year": 2024,
+          "function": "TOTAL",
+          "amountCents": 213971700000000,
+          "shareOfGdpHundredths": 4940,
+          "flag": "p"
+        }
+      ],
+      "reconciliation": {
+        "note": "Il totale pubblicato non è la somma delle divisioni: Eurostat arrotonda ogni cella a un decimale in modo indipendente. Lo scarto è misurato e limitato, mai corretto.",
+        "toleranceCents": 60000000,
+        "toleranceShareHundredths": 60,
+        "maxGapCents": 40000000,
+        "maxGapShareHundredths": 30,
+        "maxGapAt": "EA19/2024"
+      },
+      "source": {
+        "owner": "Eurostat (Commissione europea)",
+        "landingUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en",
+        "licenseId": "CC-BY-4.0",
+        "datasetCode": "gov_10a_exp",
+        "publicationDate": "2026-07-21T11:00:00+0200",
+        "coverageNote": "Copertura piena e pretesa dal contratto per il livello principale: 4114 celle su 4114 per entrambe le unità. In aggiunta, per l’Italia il dettaglio comprende GF0101–GF1009 (759 celle) per ciascuna unità e deve riconciliare con il rispettivo parent. Eventuali assenze di secondo livello fuori dall’Italia restano assenze della fonte e non vengono pubblicate come zero."
+      }
+    }
+  }
+}

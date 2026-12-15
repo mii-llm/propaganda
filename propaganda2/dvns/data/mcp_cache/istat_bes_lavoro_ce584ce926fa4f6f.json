@@ -1,0 +1,497 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_bes_lavoro\",\"query\":{\"dataset\":\"istat_bes_lavoro\",\"year\":2024,\"territory\":\"IT\"},\"data\":{\"dataset\":\"istat_bes_lavoro\",\"datasetId\":\"istat-bes-lavoro\",\"domain\":{\"code\":\"BES_03\",\"edition\":\"2025\",\"label\":\"Lavoro e conciliazione dei tempi di vita\"},\"period\":{\"from\":2008,\"to\":2024},\"periodNote\":\"Il periodo complessivo non vale per tutti: gli indicatori del mercato del lavoro coprono il 2018–2024, le giornate retribuite il 2008–2023 e gli infortuni il 2018–2022; copertura territoriale e per sesso sono dichiarate per ogni anno.\",\"scale\":{\"factor\":10,\"note\":\"Valori esatti in decimi dell'unità dichiarata per ogni indicatore.\"},\"flags\":{\"attribute\":\"OBS_STATUS\",\"codelist\":\"CL_FLAG\",\"flaggedCells\":122,\"knownValues\":{\"g\":\"il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione\"}},\"caveats\":[\"Non è spesa pubblica: sono tassi del lavoro con denominatori distinti, non importi, qualità o efficienza amministrativa. Nessuna correlazione causale con SIOPE.\",\"Percentuali di occupazione, mancata partecipazione, giornate retribuite e infortuni per 10.000 occupati hanno denominatori diversi: non si sommano né formano un indice composito.\",\"Il periodo complessivo 2008–2024 non vale per tutti; nessun anno mancante viene riempito o concatenato con serie precedenti.\",\"F, M e T sono serie pubblicate separatamente: T non è la somma né una media ricostruita di F e M.\",\"Il flag g conserva un dato ignoto, distinto da zero osservato e da una riga assente; nessuna imputazione.\",\"Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante.\",\"Gli infortuni includono eventi mortali o con inabilità permanente sul totale occupati escluso forze armate: non misurano la sicurezza di una singola impresa.\",\"Le giornate retribuite confrontano giornate medie INPS con 312 giornate teoriche: non sono durata contrattuale, reddito o numero di occupati.\",\"Nessun ranking, giudizio di regolarità, causalità politica o confronto implicito a perimetro costante.\"],\"reconciliation\":{\"kind\":\"copertura-e-unicita\",\"note\":\"Chiavi, copertura per indicatore/sesso/anno, unità, edizione, flag e integrità; nessuna somma geografica o media F/M/T.\",\"territorialSum\":false,\"totalBetweenSexes\":false},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://www.istat.it/notizia/bes-dei-territori-edizione-2025/\",\"dataflowId\":\"DF_BES_TERRIT_3\",\"dataflowVersion\":\"1.0\",\"dataStructure\":\"BES_TERRIT v1.1\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.\",\"reuseTermsEvidence\":[\"https://www.istat.it/dati/open-data/\",\"https://www.istat.it/note-legali/\"],\"publicationDate\":\"2025-07-01\",\"acquisitionDate\":\"2026-09-12\",\"checkedAt\":\"2026-09-12\",\"assets\":{\"csv\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_3,1.0/A..BES_03.03LAV001-N22+03LAV002-N22+03LAV003P-N22+03LAV004P+03LAV006P-N22+03LAV007.F+M+T.2025\",\"requestHeaders\":{\"Accept\":\"text/csv\"},\"format\":\"SDMX-CSV 1.0.0\",\"bytes\":2194924,\"sha256\":\"b44db9455f6b49b6b27856e2cfc4e68fbaccfcc5d94e29875f7a02e3da151c0f\"},\"structure\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_3/1.0?references=all\",\"format\":\"SDMX-ML Structure 2.1\",\"bytes\":13319297,\"sha256\":\"0496adb473f213a11560da1d4f707729319bcfc1eace7ea68e06b0afb243a5da\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Non è spesa pubblica: sono tassi del lavoro con denominatori distinti, non importi, qualità o efficienza amministrativa.\"},\"periodo\":{\"referencePeriod\":\"2008–2024, intervalli per indicatore\",\"note\":\"Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte.\"},\"provenance\":{\"holder\":\"ISTAT\",\"publicationEdition\":\"2025\",\"publicationDate\":\"2025-07-01\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"acquisitionDate\":\"2026-09-12\",\"checkedAt\":\"2026-09-12\",\"license\":\"not-declared\"}},\"indicators\":[{\"code\":\"03LAV001-N22\",\"coverage\":{\"F/2018\":135,\"F/2019\":135,\"F/2020\":135,\"F/2021\":135,\"F/2022\":134,\"F/2023\":28,\"F/2024\":80,\"M/2018\":135,\"M/2019\":135,\"M/2020\":135,\"M/2021\":135,\"M/2022\":135,\"M/2023\":28,\"M/2024\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":28,\"T/2023\":135,\"T/2024\":135},\"description\":\"percentuale di occupati di 20-64 anni sulla popolazione di 20-64 anni.\",\"label\":\"tasso di occupazione (20-64 anni)\",\"observations\":2458,\"period\":{\"from\":2018,\"to\":2024},\"sexes\":[\"F\",\"M\",\"T\"],\"sourceLabel\":\"istat - rilevazione sulle forze di lavoro\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"03LAV002-N22\",\"coverage\":{\"F/2018\":135,\"F/2019\":135,\"F/2020\":135,\"F/2021\":135,\"F/2022\":135,\"F/2023\":135,\"F/2024\":135,\"M/2018\":135,\"M/2019\":135,\"M/2020\":135,\"M/2021\":135,\"M/2022\":135,\"M/2023\":129,\"M/2024\":135,\"T/2018\":135,\"T/2019\":134,\"T/2020\":133,\"T/2021\":135,\"T/2022\":135,\"T/2023\":76,\"T/2024\":135},\"description\":\"rapporto tra la somma di disoccupati e inattivi \\\"disponibili\\\" (persone che non hanno cercato lavoro nelle ultime 4 settimane ma sono disponibili a lavorare), e la somma di forze lavoro (insieme di occupati e disoccupati) e inattivi \\\"disponibili\\\", riferito alla popolazione tra 15 e 74 anni.\",\"label\":\"tasso di mancata partecipazione al lavoro\",\"observations\":2767,\"period\":{\"from\":2018,\"to\":2024},\"sexes\":[\"F\",\"M\",\"T\"],\"sourceLabel\":\"istat - rilevazione sulle forze di lavoro\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"03LAV003P-N22\",\"coverage\":{\"F/2018\":135,\"F/2019\":135,\"F/2020\":135,\"F/2021\":135,\"F/2022\":135,\"F/2023\":135,\"F/2024\":83,\"M/2018\":135,\"M/2019\":135,\"M/2020\":135,\"M/2021\":135,\"M/2022\":135,\"M/2023\":135,\"M/2024\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":126,\"T/2023\":128,\"T/2024\":135},\"description\":\"percentuale di occupati di 15-29 anni sulla popolazione di 15-29 anni.\",\"label\":\"tasso di occupazione giovanile (15-29 anni)\",\"observations\":2767,\"period\":{\"from\":2018,\"to\":2024},\"sexes\":[\"F\",\"M\",\"T\"],\"sourceLabel\":\"istat - rilevazione sulle forze di lavoro\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"03LAV004P\",\"coverage\":{\"F/2008\":131,\"F/2009\":131,\"F/2010\":134,\"F/2011\":134,\"F/2012\":134,\"F/2013\":134,\"F/2014\":134,\"F/2015\":134,\"F/2016\":134,\"F/2017\":135,\"F/2018\":135,\"F/2019\":135,\"F/2020\":135,\"F/2021\":135,\"F/2022\":135,\"F/2023\":85,\"M/2008\":131,\"M/2009\":131,\"M/2010\":134,\"M/2011\":88,\"M/2012\":134,\"M/2013\":134,\"M/2014\":134,\"M/2015\":134,\"M/2016\":134,\"M/2017\":135,\"M/2018\":135,\"M/2019\":135,\"M/2020\":135,\"M/2021\":135,\"M/2022\":135,\"M/2023\":135,\"T/2008\":131,\"T/2009\":131,\"T/2010\":134,\"T/2011\":134,\"T/2012\":134,\"T/2013\":134,\"T/2014\":134,\"T/2015\":134,\"T/2016\":134,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135},\"description\":\"rapporto percentuale tra il numero medio di giornate di lavoro effettivamente retribuite nell'anno a un lavoratore dipendente assicurato inps ed il numero teorico delle giornate retribuite in un anno a un lavoratore dipendente occupato a tempo pieno (312 giorni).\",\"label\":\"giornate retribuite nell'anno (lavoratori dipendenti)\",\"observations\":6339,\"period\":{\"from\":2008,\"to\":2023},\"sexes\":[\"F\",\"M\",\"T\"],\"sourceLabel\":\"istat - elaborazioni su dati inps - osservatorio sui lavoratori dipendenti\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"03LAV006P-N22\",\"coverage\":{\"F/2018\":135,\"F/2019\":135,\"F/2020\":135,\"F/2021\":121,\"F/2022\":135,\"F/2023\":135,\"F/2024\":135,\"M/2018\":135,\"M/2019\":135,\"M/2020\":135,\"M/2021\":135,\"M/2022\":135,\"M/2023\":79,\"M/2024\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135,\"T/2024\":135},\"description\":\"percentuale di disoccupati di 15-29 anni + forze di lavoro potenziali di 15-29 anni che non cercano lavoro nelle 4 settimane ma sono disponibili a lavorare sul totale delle forze di lavoro 15-29 anni + forze di lavoro potenziali 15-29 anni che non cercano lavoro nelle 4 settimane ma sono disponibili a lavorare.\",\"label\":\"tasso di mancata partecipazione al lavoro giovanile (15-29 anni)\",\"observations\":2765,\"period\":{\"from\":2018,\"to\":2024},\"sexes\":[\"F\",\"M\",\"T\"],\"sourceLabel\":\"istat - rilevazione sulle forze di lavoro\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"03LAV007\",\"coverage\":{\"F/2018\":135,\"F/2019\":135,\"F/2020\":135,\"F/2021\":135,\"F/2022\":135,\"M/2018\":134,\"M/2019\":135,\"M/2020\":135,\"M/2021\":135,\"M/2022\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135},\"description\":\"numero di infortuni sul lavoro mortali e con inabilità permanente sul totale degli occupati (al netto delle forze armate) per 10.000.\",\"label\":\"tasso di infortuni sul lavoro mortali e con inabilità permanente\",\"observations\":2024,\"period\":{\"from\":2018,\"to\":2022},\"sexes\":[\"F\",\"M\",\"T\"],\"sourceLabel\":\"inail\",\"unit\":\"PER_10THOU_EMPL\",\"unitLabel\":\"Per 10.000 occupati\"}],\"territories\":[{\"code\":\"IT\",\"depth\":0,\"kind\":\"italia\",\"label\":\"Italia\",\"parent\":null}],\"observations\":[{\"indicator\":\"03LAV001-N22\",\"territory\":\"IT\",\"sex\":\"F\",\"year\":2024,\"valueTenths\":574,\"status\":null},{\"indicator\":\"03LAV001-N22\",\"territory\":\"IT\",\"sex\":\"M\",\"year\":2024,\"valueTenths\":768,\"status\":null},{\"indicator\":\"03LAV001-N22\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":671,\"status\":null},{\"indicator\":\"03LAV002-N22\",\"territory\":\"IT\",\"sex\":\"F\",\"year\":2024,\"valueTenths\":159,\"status\":null},{\"indicator\":\"03LAV002-N22\",\"territory\":\"IT\",\"sex\":\"M\",\"year\":2024,\"valueTenths\":113,\"status\":null},{\"indicator\":\"03LAV002-N22\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":133,\"status\":null},{\"indicator\":\"03LAV003P-N22\",\"territory\":\"IT\",\"sex\":\"F\",\"year\":2024,\"valueTenths\":291,\"status\":null},{\"indicator\":\"03LAV003P-N22\",\"territory\":\"IT\",\"sex\":\"M\",\"year\":2024,\"valueTenths\":394,\"status\":null},{\"indicator\":\"03LAV003P-N22\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":344,\"status\":null},{\"indicator\":\"03LAV006P-N22\",\"territory\":\"IT\",\"sex\":\"F\",\"year\":2024,\"valueTenths\":284,\"status\":null},{\"indicator\":\"03LAV006P-N22\",\"territory\":\"IT\",\"sex\":\"M\",\"year\":2024,\"valueTenths\":237,\"status\":null},{\"indicator\":\"03LAV006P-N22\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":257,\"status\":null}],\"pagination\":{\"total\":12,\"returned\":12,\"limit\":100,\"offset\":0,\"hasMore\":false,\"nextOffset\":null}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_bes_lavoro",
+    "query": {
+      "dataset": "istat_bes_lavoro",
+      "year": 2024,
+      "territory": "IT"
+    },
+    "data": {
+      "dataset": "istat_bes_lavoro",
+      "datasetId": "istat-bes-lavoro",
+      "domain": {
+        "code": "BES_03",
+        "edition": "2025",
+        "label": "Lavoro e conciliazione dei tempi di vita"
+      },
+      "period": {
+        "from": 2008,
+        "to": 2024
+      },
+      "periodNote": "Il periodo complessivo non vale per tutti: gli indicatori del mercato del lavoro coprono il 2018–2024, le giornate retribuite il 2008–2023 e gli infortuni il 2018–2022; copertura territoriale e per sesso sono dichiarate per ogni anno.",
+      "scale": {
+        "factor": 10,
+        "note": "Valori esatti in decimi dell'unità dichiarata per ogni indicatore."
+      },
+      "flags": {
+        "attribute": "OBS_STATUS",
+        "codelist": "CL_FLAG",
+        "flaggedCells": 122,
+        "knownValues": {
+          "g": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione"
+        }
+      },
+      "caveats": [
+        "Non è spesa pubblica: sono tassi del lavoro con denominatori distinti, non importi, qualità o efficienza amministrativa. Nessuna correlazione causale con SIOPE.",
+        "Percentuali di occupazione, mancata partecipazione, giornate retribuite e infortuni per 10.000 occupati hanno denominatori diversi: non si sommano né formano un indice composito.",
+        "Il periodo complessivo 2008–2024 non vale per tutti; nessun anno mancante viene riempito o concatenato con serie precedenti.",
+        "F, M e T sono serie pubblicate separatamente: T non è la somma né una media ricostruita di F e M.",
+        "Il flag g conserva un dato ignoto, distinto da zero osservato e da una riga assente; nessuna imputazione.",
+        "Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante.",
+        "Gli infortuni includono eventi mortali o con inabilità permanente sul totale occupati escluso forze armate: non misurano la sicurezza di una singola impresa.",
+        "Le giornate retribuite confrontano giornate medie INPS con 312 giornate teoriche: non sono durata contrattuale, reddito o numero di occupati.",
+        "Nessun ranking, giudizio di regolarità, causalità politica o confronto implicito a perimetro costante."
+      ],
+      "reconciliation": {
+        "kind": "copertura-e-unicita",
+        "note": "Chiavi, copertura per indicatore/sesso/anno, unità, edizione, flag e integrità; nessuna somma geografica o media F/M/T.",
+        "territorialSum": false,
+        "totalBetweenSexes": false
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://www.istat.it/notizia/bes-dei-territori-edizione-2025/",
+        "dataflowId": "DF_BES_TERRIT_3",
+        "dataflowVersion": "1.0",
+        "dataStructure": "BES_TERRIT v1.1",
+        "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.",
+        "reuseTermsEvidence": [
+          "https://www.istat.it/dati/open-data/",
+          "https://www.istat.it/note-legali/"
+        ],
+        "publicationDate": "2025-07-01",
+        "acquisitionDate": "2026-09-12",
+        "checkedAt": "2026-09-12",
+        "assets": {
+          "csv": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_3,1.0/A..BES_03.03LAV001-N22+03LAV002-N22+03LAV003P-N22+03LAV004P+03LAV006P-N22+03LAV007.F+M+T.2025",
+            "requestHeaders": {
+              "Accept": "text/csv"
+            },
+            "format": "SDMX-CSV 1.0.0",
+            "bytes": 2194924,
+            "sha256": "b44db9455f6b49b6b27856e2cfc4e68fbaccfcc5d94e29875f7a02e3da151c0f"
+          },
+          "structure": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_3/1.0?references=all",
+            "format": "SDMX-ML Structure 2.1",
+            "bytes": 13319297,
+            "sha256": "0496adb473f213a11560da1d4f707729319bcfc1eace7ea68e06b0afb243a5da"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Non è spesa pubblica: sono tassi del lavoro con denominatori distinti, non importi, qualità o efficienza amministrativa."
+        },
+        "periodo": {
+          "referencePeriod": "2008–2024, intervalli per indicatore",
+          "note": "Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "publicationEdition": "2025",
+          "publicationDate": "2025-07-01",
+          "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+          "acquisitionDate": "2026-09-12",
+          "checkedAt": "2026-09-12",
+          "license": "not-declared"
+        }
+      },
+      "indicators": [
+        {
+          "code": "03LAV001-N22",
+          "coverage": {
+            "F/2018": 135,
+            "F/2019": 135,
+            "F/2020": 135,
+            "F/2021": 135,
+            "F/2022": 134,
+            "F/2023": 28,
+            "F/2024": 80,
+            "M/2018": 135,
+            "M/2019": 135,
+            "M/2020": 135,
+            "M/2021": 135,
+            "M/2022": 135,
+            "M/2023": 28,
+            "M/2024": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 28,
+            "T/2023": 135,
+            "T/2024": 135
+          },
+          "description": "percentuale di occupati di 20-64 anni sulla popolazione di 20-64 anni.",
+          "label": "tasso di occupazione (20-64 anni)",
+          "observations": 2458,
+          "period": {
+            "from": 2018,
+            "to": 2024
+          },
+          "sexes": [
+            "F",
+            "M",
+            "T"
+          ],
+          "sourceLabel": "istat - rilevazione sulle forze di lavoro",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "03LAV002-N22",
+          "coverage": {
+            "F/2018": 135,
+            "F/2019": 135,
+            "F/2020": 135,
+            "F/2021": 135,
+            "F/2022": 135,
+            "F/2023": 135,
+            "F/2024": 135,
+            "M/2018": 135,
+            "M/2019": 135,
+            "M/2020": 135,
+            "M/2021": 135,
+            "M/2022": 135,
+            "M/2023": 129,
+            "M/2024": 135,
+            "T/2018": 135,
+            "T/2019": 134,
+            "T/2020": 133,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 76,
+            "T/2024": 135
+          },
+          "description": "rapporto tra la somma di disoccupati e inattivi \"disponibili\" (persone che non hanno cercato lavoro nelle ultime 4 settimane ma sono disponibili a lavorare), e la somma di forze lavoro (insieme di occupati e disoccupati) e inattivi \"disponibili\", riferito alla popolazione tra 15 e 74 anni.",
+          "label": "tasso di mancata partecipazione al lavoro",
+          "observations": 2767,
+          "period": {
+            "from": 2018,
+            "to": 2024
+          },
+          "sexes": [
+            "F",
+            "M",
+            "T"
+          ],
+          "sourceLabel": "istat - rilevazione sulle forze di lavoro",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "03LAV003P-N22",
+          "coverage": {
+            "F/2018": 135,
+            "F/2019": 135,
+            "F/2020": 135,
+            "F/2021": 135,
+            "F/2022": 135,
+            "F/2023": 135,
+            "F/2024": 83,
+            "M/2018": 135,
+            "M/2019": 135,
+            "M/2020": 135,
+            "M/2021": 135,
+            "M/2022": 135,
+            "M/2023": 135,
+            "M/2024": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 126,
+            "T/2023": 128,
+            "T/2024": 135
+          },
+          "description": "percentuale di occupati di 15-29 anni sulla popolazione di 15-29 anni.",
+          "label": "tasso di occupazione giovanile (15-29 anni)",
+          "observations": 2767,
+          "period": {
+            "from": 2018,
+            "to": 2024
+          },
+          "sexes": [
+            "F",
+            "M",
+            "T"
+          ],
+          "sourceLabel": "istat - rilevazione sulle forze di lavoro",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "03LAV004P",
+          "coverage": {
+            "F/2008": 131,
+            "F/2009": 131,
+            "F/2010": 134,
+            "F/2011": 134,
+            "F/2012": 134,
+            "F/2013": 134,
+            "F/2014": 134,
+            "F/2015": 134,
+            "F/2016": 134,
+            "F/2017": 135,
+            "F/2018": 135,
+            "F/2019": 135,
+            "F/2020": 135,
+            "F/2021": 135,
+            "F/2022": 135,
+            "F/2023": 85,
+            "M/2008": 131,
+            "M/2009": 131,
+            "M/2010": 134,
+            "M/2011": 88,
+            "M/2012": 134,
+            "M/2013": 134,
+            "M/2014": 134,
+            "M/2015": 134,
+            "M/2016": 134,
+            "M/2017": 135,
+            "M/2018": 135,
+            "M/2019": 135,
+            "M/2020": 135,
+            "M/2021": 135,
+            "M/2022": 135,
+            "M/2023": 135,
+            "T/2008": 131,
+            "T/2009": 131,
+            "T/2010": 134,
+            "T/2011": 134,
+            "T/2012": 134,
+            "T/2013": 134,
+            "T/2014": 134,
+            "T/2015": 134,
+            "T/2016": 134,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135
+          },
+          "description": "rapporto percentuale tra il numero medio di giornate di lavoro effettivamente retribuite nell'anno a un lavoratore dipendente assicurato inps ed il numero teorico delle giornate retribuite in un anno a un lavoratore dipendente occupato a tempo pieno (312 giorni).",
+          "label": "giornate retribuite nell'anno (lavoratori dipendenti)",
+          "observations": 6339,
+          "period": {
+            "from": 2008,
+            "to": 2023
+          },
+          "sexes": [
+            "F",
+            "M",
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazioni su dati inps - osservatorio sui lavoratori dipendenti",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "03LAV006P-N22",
+          "coverage": {
+            "F/2018": 135,
+            "F/2019": 135,
+            "F/2020": 135,
+            "F/2021": 121,
+            "F/2022": 135,
+            "F/2023": 135,
+            "F/2024": 135,
+            "M/2018": 135,
+            "M/2019": 135,
+            "M/2020": 135,
+            "M/2021": 135,
+            "M/2022": 135,
+            "M/2023": 79,
+            "M/2024": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135,
+            "T/2024": 135
+          },
+          "description": "percentuale di disoccupati di 15-29 anni + forze di lavoro potenziali di 15-29 anni che non cercano lavoro nelle 4 settimane ma sono disponibili a lavorare sul totale delle forze di lavoro 15-29 anni + forze di lavoro potenziali 15-29 anni che non cercano lavoro nelle 4 settimane ma sono disponibili a lavorare.",
+          "label": "tasso di mancata partecipazione al lavoro giovanile (15-29 anni)",
+          "observations": 2765,
+          "period": {
+            "from": 2018,
+            "to": 2024
+          },
+          "sexes": [
+            "F",
+            "M",
+            "T"
+          ],
+          "sourceLabel": "istat - rilevazione sulle forze di lavoro",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "03LAV007",
+          "coverage": {
+            "F/2018": 135,
+            "F/2019": 135,
+            "F/2020": 135,
+            "F/2021": 135,
+            "F/2022": 135,
+            "M/2018": 134,
+            "M/2019": 135,
+            "M/2020": 135,
+            "M/2021": 135,
+            "M/2022": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135
+          },
+          "description": "numero di infortuni sul lavoro mortali e con inabilità permanente sul totale degli occupati (al netto delle forze armate) per 10.000.",
+          "label": "tasso di infortuni sul lavoro mortali e con inabilità permanente",
+          "observations": 2024,
+          "period": {
+            "from": 2018,
+            "to": 2022
+          },
+          "sexes": [
+            "F",
+            "M",
+            "T"
+          ],
+          "sourceLabel": "inail",
+          "unit": "PER_10THOU_EMPL",
+          "unitLabel": "Per 10.000 occupati"
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "depth": 0,
+          "kind": "italia",
+          "label": "Italia",
+          "parent": null
+        }
+      ],
+      "observations": [
+        {
+          "indicator": "03LAV001-N22",
+          "territory": "IT",
+          "sex": "F",
+          "year": 2024,
+          "valueTenths": 574,
+          "status": null
+        },
+        {
+          "indicator": "03LAV001-N22",
+          "territory": "IT",
+          "sex": "M",
+          "year": 2024,
+          "valueTenths": 768,
+          "status": null
+        },
+        {
+          "indicator": "03LAV001-N22",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 671,
+          "status": null
+        },
+        {
+          "indicator": "03LAV002-N22",
+          "territory": "IT",
+          "sex": "F",
+          "year": 2024,
+          "valueTenths": 159,
+          "status": null
+        },
+        {
+          "indicator": "03LAV002-N22",
+          "territory": "IT",
+          "sex": "M",
+          "year": 2024,
+          "valueTenths": 113,
+          "status": null
+        },
+        {
+          "indicator": "03LAV002-N22",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 133,
+          "status": null
+        },
+        {
+          "indicator": "03LAV003P-N22",
+          "territory": "IT",
+          "sex": "F",
+          "year": 2024,
+          "valueTenths": 291,
+          "status": null
+        },
+        {
+          "indicator": "03LAV003P-N22",
+          "territory": "IT",
+          "sex": "M",
+          "year": 2024,
+          "valueTenths": 394,
+          "status": null
+        },
+        {
+          "indicator": "03LAV003P-N22",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 344,
+          "status": null
+        },
+        {
+          "indicator": "03LAV006P-N22",
+          "territory": "IT",
+          "sex": "F",
+          "year": 2024,
+          "valueTenths": 284,
+          "status": null
+        },
+        {
+          "indicator": "03LAV006P-N22",
+          "territory": "IT",
+          "sex": "M",
+          "year": 2024,
+          "valueTenths": 237,
+          "status": null
+        },
+        {
+          "indicator": "03LAV006P-N22",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 257,
+          "status": null
+        }
+      ],
+      "pagination": {
+        "total": 12,
+        "returned": 12,
+        "limit": 100,
+        "offset": 0,
+        "hasMore": false,
+        "nextOffset": null
+      }
+    }
+  }
+}

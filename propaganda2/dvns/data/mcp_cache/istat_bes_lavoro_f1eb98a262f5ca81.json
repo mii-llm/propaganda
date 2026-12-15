@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Indicatore non riconosciuto: usare un codice del dominio Lavoro, per esempio 03LAV001-N22."
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "dataset": "istat_bes_lavoro",
+    "error": "Indicatore non riconosciuto: usare un codice del dominio Lavoro, per esempio 03LAV001-N22."
+  },
+  "isError": true
+}

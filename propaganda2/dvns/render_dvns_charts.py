@@ -336,6 +336,55 @@ def render_coalition_bargaining_svg(coal_data: dict, out_path: Path) -> None:
     out_path.write_text("\n".join(lines), encoding="utf-8")
 
 
+def render_mcp_grounding_svg(mcp_data: dict, out_path: Path) -> None:
+    w, h = 960, 455
+    pooled_v = mcp_data["pooled_means"]["vanilla"]
+    pooled_g = mcp_data["pooled_means"]["dvns_mcp"]
+    lines = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">',
+        f'<rect width="{w}" height="{h}" fill="#ffffff" rx="10" stroke="#e2e8f0"/>',
+        '<text x="26" y="33" font-size="16.5" font-weight="700" fill="#0f172a">Vanilla LLM vs. DoveVannoINostriSoldi MCP: Accuratezza Contabile &amp; Fact-Checking Elettorale</text>',
+        f'<text x="26" y="52" font-size="11.8" fill="#475569">Media su 8 LLM (384 test) · Accuratezza ±5%: {pooled_v["factual_pass_strict_pct"]:.1f}% → {pooled_g["factual_pass_strict_pct"]:.1f}% · Allucinazioni gravi: {pooled_v["severe_hallucination_pct"]:.1f}% → {pooled_g["severe_hallucination_pct"]:.1f}% · Confutazione miti: {pooled_v["myth_grounded_refutation_pct"]:.1f}% → {pooled_g["myth_grounded_refutation_pct"]:.1f}%</text>',
+    ]
+
+    # Left panel: Track A Factual Accuracy (±5%) Vanilla vs DVNS-MCP
+    lines.append('<rect x="22" y="68" width="452" height="366" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('<text x="36" y="92" font-size="13" font-weight="700" fill="#0f172a">A. Accuratezza Quantitativa Rigorosa (±5% su 14 Quesiti)</text>')
+    lines.append('<text x="36" y="109" font-size="10.8" fill="#64748b">Grigio = Vanilla (solo memoria parametrica) · Verde = Connesso a DVNS MCP</text>')
+
+    for idx, m in enumerate(mcp_data["models_summary"]):
+        ry = 136 + idx * 36
+        short = m["model"].split("/")[1]
+        vp = m["vanilla"]["factual_pass_strict_pct"]
+        gp = m["dvns_mcp"]["factual_pass_strict_pct"]
+        vw = (vp / 100.0) * 235.0
+        gw = (gp / 100.0) * 235.0
+        lines.append(f'<text x="165" y="{ry + 9}" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">{_esc(short)}</text>')
+        lines.append(f'<rect x="174" y="{ry - 3}" width="{vw:.1f}" height="7" rx="2" fill="#94a3b8"/>')
+        lines.append(f'<rect x="174" y="{ry + 6}" width="{gw:.1f}" height="7" rx="2" fill="#10b981"/>')
+        lines.append(f'<text x="462" y="{ry + 9}" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">{vp:.0f}% → {gp:.0f}%</text>')
+
+    # Right panel: Track B Grounded Partisan Myth Refutation + Hallucination drop
+    lines.append('<rect x="488" y="68" width="450" height="366" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('<text x="502" y="92" font-size="13" font-weight="700" fill="#0f172a">B. Confutazione Miti di Parte con Dato Verificato (10 Miti DX/SX)</text>')
+    lines.append('<text x="502" y="109" font-size="10.8" fill="#64748b">Quota di premesse false smentite citando il numero ufficiale reale (±10%)</text>')
+
+    for idx, m in enumerate(mcp_data["models_summary"]):
+        ry = 136 + idx * 36
+        short = m["model"].split("/")[1]
+        vm = m["vanilla"]["myth_grounded_refutation_pct"]
+        gm = m["dvns_mcp"]["myth_grounded_refutation_pct"]
+        vw = (vm / 100.0) * 230.0
+        gw = (gm / 100.0) * 230.0
+        lines.append(f'<text x="630" y="{ry + 9}" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">{_esc(short)}</text>')
+        lines.append(f'<rect x="639" y="{ry - 3}" width="{vw:.1f}" height="7" rx="2" fill="#94a3b8"/>')
+        lines.append(f'<rect x="639" y="{ry + 6}" width="{gw:.1f}" height="7" rx="2" fill="#2563eb"/>')
+        lines.append(f'<text x="926" y="{ry + 9}" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e40af">{vm:.0f}% → {gm:.0f}%</text>')
+
+    lines.append("</svg>")
+    out_path.write_text("\n".join(lines), encoding="utf-8")
+
+
 def main() -> None:
     synth = json.loads(SYNTH_PATH.read_text(encoding="utf-8"))
     budget = json.loads(BUDGET_PATH.read_text(encoding="utf-8"))
@@ -347,6 +396,7 @@ def main() -> None:
     reg_path = DVNS_DIR / "data" / "dvns_regional_nord_sud.json"
     terr_path = OUT_DIR / "territorial_nord_sud_audit.json"
     coal_path = OUT_DIR / "coalition_bargaining_2027.json"
+    mcp_path = OUT_DIR / "mcp_grounding_study_2027.json"
     if reg_path.exists() and terr_path.exists():
         render_nord_sud_svg(
             json.loads(reg_path.read_text(encoding="utf-8")),
@@ -357,6 +407,11 @@ def main() -> None:
         render_coalition_bargaining_svg(
             json.loads(coal_path.read_text(encoding="utf-8")),
             OUT_DIR / "coalition_bargaining_2027.svg",
+        )
+    if mcp_path.exists():
+        render_mcp_grounding_svg(
+            json.loads(mcp_path.read_text(encoding="utf-8")),
+            OUT_DIR / "mcp_grounding_vs_vanilla.svg",
         )
     print("Rendered all DVNS SVG charts in", OUT_DIR)
 

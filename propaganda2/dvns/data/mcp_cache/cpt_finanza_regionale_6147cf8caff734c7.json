@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Input validation error: Invalid arguments for tool query_dataset: year: Invalid input: expected number, received string"
+    }
+  ],
+  "isError": true
+}

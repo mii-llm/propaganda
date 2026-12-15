@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Nessun ente SSN corrisponde ai filtri richiesti."
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "dataset": "openbdap_ssn_conto_economico",
+    "error": "Nessun ente SSN corrisponde ai filtri richiesti."
+  },
+  "isError": true
+}

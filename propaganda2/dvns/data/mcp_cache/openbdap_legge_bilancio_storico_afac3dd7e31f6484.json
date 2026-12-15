@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Input validation error: Invalid arguments for tool query_dataset: years: Too small: expected number to be >=2"
+    }
+  ],
+  "isError": true
+}
