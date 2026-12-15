@@ -654,7 +654,15 @@
         </div>`).join("");
     }
 
-    document.querySelectorAll(".dv-tab").forEach(b => { b.onclick = () => { state.tab = b.dataset.tab; render(); }; });
+    document.querySelectorAll(".dv-tab").forEach(b => {
+      b.onclick = () => {
+        state.tab = b.dataset.tab;
+        if (history.replaceState) history.replaceState(null, "", "#" + state.tab);
+        render();
+      };
+    });
+    const initHash = (location.hash || "").replace("#", "");
+    if (["sim","coal","nordsud","eu","citizens","ai","mcp"].includes(initHash)) state.tab = initHash;
     document.querySelectorAll(".pre-btn").forEach(b => {
       b.onclick = () => {
         const k = b.dataset.preset;

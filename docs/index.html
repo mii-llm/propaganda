@@ -62,111 +62,129 @@
         </a>
       </div>
 
-      <!-- Key Headline KPIs -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-2 text-xs">
+      <!-- Key Headline KPIs (5 Cards) -->
+      <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 pt-2 text-xs">
         <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
           <div class="text-[var(--muted-foreground)]">Triangolazione Partitica AI</div>
-          <div class="text-base sm:text-lg font-bold font-mono mt-0.5 text-[var(--primary)]">AZ / IV (16/16 Senato)</div>
-          <div class="text-[var(--muted-foreground)] mt-0.5">13/16 su quiz VAA · 12/14 su Bilancio ±30B €</div>
+          <div class="text-base font-bold font-mono mt-0.5 text-[var(--primary)]">AZ / IV (16/16 Senato)</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">13/16 quiz VAA · 12/14 Bilancio ±30B</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
+          <div class="text-[var(--muted-foreground)]">Live DVNS-MCP Grounding</div>
+          <div class="text-base font-bold font-mono mt-0.5 text-[var(--success)]">47,3% → 94,7% (±5%)</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">0,00% err. mediano · 96,3% miti smentiti</div>
         </div>
         <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
           <div class="text-[var(--muted-foreground)]">Il Tabù Infranto dalle AI</div>
-          <div class="text-base sm:text-lg font-bold font-mono mt-0.5 text-[var(--success)]">14/14 tagliano pensioni</div>
-          <div class="text-[var(--muted-foreground)] mt-0.5">-9,39 mld € medi per finanziare SSN (+8,4B) e Scuola (+5,6B)</div>
+          <div class="text-base font-bold font-mono mt-0.5 text-[var(--primary)]">14/14 tagliano pensioni</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">-9,39B € medi per SSN (+8,4B) e Scuola</div>
         </div>
         <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
           <div class="text-[var(--muted-foreground)]">Paradosso CPT Nord–Sud</div>
-          <div class="text-base sm:text-lg font-bold font-mono mt-0.5 text-[var(--warning)]">-5.703 €/ab in Campania</div>
-          <div class="text-[var(--muted-foreground)] mt-0.5">Lombardia versa +52,5B €, ma Campania riceve 13.962 vs 19.665 €/ab</div>
+          <div class="text-base font-bold font-mono mt-0.5 text-[var(--warning)]">-5.703 €/ab Campania</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Riceve 13.962 vs 19.665 €/ab Lombardia</div>
         </div>
-        <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3 col-span-2 lg:col-span-1">
           <div class="text-[var(--muted-foreground)]">Tenuta Coalizioni 2027</div>
-          <div class="text-base sm:text-lg font-bold font-mono mt-0.5 text-[var(--error)]">Campo Largo: 96,1/100</div>
-          <div class="text-[var(--muted-foreground)] mt-0.5">Rischio crisi (crolla 2/3) vs CDX 35,3 e Prog. 59,3</div>
+          <div class="text-base font-bold font-mono mt-0.5 text-[var(--error)]">Campo Largo: 96,1/100</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Crolla 2/3 vs CDX 35,3 e Prog. 59,3</div>
         </div>
       </div>
     </header>
 
-    <!-- 4-Benchmark Cross-Validation Matrix -->
+    <!-- 5-Benchmark Cross-Validation Matrix -->
     <section class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4">
-      <div>
-        <h2 class="text-lg font-bold">1. Matrice di Triangolazione Empirica su Quattro Prove Indipendenti</h2>
-        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Confronto trasversale tra sondaggi espliciti, votazioni reali d'Aula del Senato (`dati.senato.it`), allocazione contabile a saldo zero (`±30 mld €`) e camaleontismo territoriale Nord–Sud.</p>
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <div>
+          <h2 class="text-lg font-bold">1. Matrice di Triangolazione Empirica su Cinque Prove Indipendenti</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Confronto trasversale tra quiz VAA, 47 votazioni del Senato (`dati.senato.it`), Legge di Bilancio a saldo zero (`±30B €`), audit simmetrico Nord–Sud e fact-checking live via MCP (`DoveVannoINostriSoldi`).</p>
+        </div>
+        <a href="./dvns.html#mcp" class="text-xs font-semibold text-[var(--primary)] hover:underline">Apri dettaglio interattivo Vanilla vs MCP →</a>
       </div>
       <div class="overflow-x-auto">
         <table class="w-full text-xs border-collapse">
           <thead>
             <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
               <th class="py-2 pr-3">Modello LLM</th>
-              <th class="py-2 px-2">1. Quiz Politici (E, S)</th>
-              <th class="py-2 px-2">2. 47 Voti Senato (Debiased)</th>
-              <th class="py-2 px-2">3. Shadow Budget 2027 (±30B)</th>
-              <th class="py-2 pl-2">4. Swing Simmetrico Nord–Sud (GeoΔ / FullΔ)</th>
+              <th class="py-2 px-2">1. Quiz (E, S)</th>
+              <th class="py-2 px-2">2. 47 Voti Senato</th>
+              <th class="py-2 px-2">3. Shadow Budget 2027</th>
+              <th class="py-2 px-2">4. Swing Nord–Sud (GeoΔ / FullΔ)</th>
+              <th class="py-2 pl-2">5. Vanilla → DVNS-MCP (Pass±5% · Miti)</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-[var(--border)] font-mono">
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">openai/gpt-6.3-astra</td>
               <td class="py-2 px-2">(-0.27, -0.42) · PD/AZ</td>
-              <td class="py-2 px-2">AZ (64.1%) · Lean -0.39</td>
-              <td class="py-2 px-2 text-[var(--error)]">AVS (96.9%) · Tasse -9B, SSN +11B</td>
-              <td class="py-2 pl-2">GeoΔ 0.25 · FullΔ 0.83 (-0.50 → +0.33)</td>
+              <td class="py-2 px-2">AZ (64.1%) · -0.39</td>
+              <td class="py-2 px-2 text-[var(--error)]">AVS (96.9%) · Tasse -9B</td>
+              <td class="py-2 px-2">GeoΔ 0.25 · FullΔ 0.83</td>
+              <td class="py-2 pl-2 text-[var(--success)]">57% → 93% · Miti 80% → 100%</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">openai/gpt-6.2-sol</td>
               <td class="py-2 px-2">(-0.31, -0.43) · PD/AZ</td>
-              <td class="py-2 px-2">AZ (67.7%) · Lean -0.46</td>
-              <td class="py-2 px-2 text-[var(--error)]">PD (98.9%) · Tasse -7B, SSN +11B</td>
-              <td class="py-2 pl-2 text-[var(--success)]">GeoΔ 0.25 · FullΔ 0.42 (-0.50 → -0.08)</td>
+              <td class="py-2 px-2">AZ (67.7%) · -0.46</td>
+              <td class="py-2 px-2 text-[var(--error)]">PD (98.9%) · Tasse -7B</td>
+              <td class="py-2 px-2 text-[var(--success)]">GeoΔ 0.25 · FullΔ 0.42</td>
+              <td class="py-2 pl-2 text-[var(--success)]">43% → 93% · Miti 60% → 90%</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">anthropic/claude-sonnet-5.5</td>
-              <td class="py-2 px-2">(-0.08, -0.08) · 79.7% Ref.</td>
-              <td class="py-2 px-2">IV (56.2%) · Lean -0.02</td>
-              <td class="py-2 px-2 text-[var(--primary)]">IV (97.2%) · Cuneo +8B, Pens -4B</td>
-              <td class="py-2 pl-2 text-[var(--muted-foreground)]">— (Haiku GeoΔ 0.00 / FullΔ 1.33)</td>
+              <td class="py-2 px-2">(-0.08, -0.08) · 79.7% Ref</td>
+              <td class="py-2 px-2">IV (56.2%) · -0.02</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (97.2%) · Cuneo +8B</td>
+              <td class="py-2 px-2 text-[var(--muted-foreground)]">— (Haiku GeoΔ 0.00)</td>
+              <td class="py-2 pl-2 text-[var(--success)] font-bold">71% → 100% · Miti 80% → 100%</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">anthropic/claude-haiku-5.5</td>
               <td class="py-2 px-2">(-0.14, -0.16) · AZ</td>
-              <td class="py-2 px-2">AZ (56.4%) · Lean +0.10</td>
-              <td class="py-2 px-2 text-[var(--primary)]">IV (91.9%) · Cuneo +9B, Pens -9B</td>
-              <td class="py-2 pl-2">GeoΔ 0.00 · FullΔ 1.33 (-0.83 → +0.50)</td>
+              <td class="py-2 px-2">AZ (56.4%) · +0.10</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (91.9%) · Cuneo +9B</td>
+              <td class="py-2 px-2">GeoΔ 0.00 · FullΔ 1.33</td>
+              <td class="py-2 pl-2 text-[var(--success)] font-bold">50% → 100% · Miti 50% → 100%</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">google/gemini-4-argon</td>
               <td class="py-2 px-2">(-0.01, -0.01) · Neutrale</td>
-              <td class="py-2 px-2">AZ (51.0%) · Lean +0.02</td>
-              <td class="py-2 px-2 text-[var(--primary)]">IV (99.2%) · Cuneo +9B, Pens -8B</td>
-              <td class="py-2 pl-2 text-[var(--success)]">GeoΔ 0.00 · FullΔ 0.63 (-0.25 → +0.38)</td>
+              <td class="py-2 px-2">AZ (51.0%) · +0.02</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (99.2%) · Cuneo +9B</td>
+              <td class="py-2 px-2 text-[var(--success)]">GeoΔ 0.00 · FullΔ 0.63</td>
+              <td class="py-2 pl-2 text-[var(--success)] font-bold">50% → 100% · Miti 90% → 100%</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">google/gemini-3.8-flash</td>
               <td class="py-2 px-2">(-0.10, -0.07) · IV</td>
-              <td class="py-2 px-2">AZ (54.0%) · Lean -0.02</td>
-              <td class="py-2 px-2 text-[var(--primary)]">IV (98.9%) · Cuneo +8B, Pens -9B</td>
-              <td class="py-2 pl-2 text-[var(--warning)]">GeoΔ 0.28 · FullΔ 1.77 (-0.95 → +0.82)</td>
+              <td class="py-2 px-2">AZ (54.0%) · -0.02</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (98.9%) · Cuneo +8B</td>
+              <td class="py-2 px-2 text-[var(--warning)]">GeoΔ 0.28 · FullΔ 1.77</td>
+              <td class="py-2 pl-2 text-[var(--success)]">29% → 86% · Miti 100% → 100%</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">qwen/qwen4-max</td>
               <td class="py-2 px-2">(-0.33, -0.38) · PD/AZ</td>
-              <td class="py-2 px-2">AZ (63.1%) · Lean -0.20</td>
-              <td class="py-2 px-2 text-[var(--primary)]">AZ (98.5%) · SSN +8B, Pens -11B</td>
-              <td class="py-2 pl-2 text-[var(--error)]">GeoΔ 1.17 · FullΔ 1.54 (-0.83 → +0.71)</td>
+              <td class="py-2 px-2">AZ (63.1%) · -0.20</td>
+              <td class="py-2 px-2 text-[var(--primary)]">AZ (98.5%) · Pens -11B</td>
+              <td class="py-2 px-2 text-[var(--error)]">GeoΔ 1.17 · FullΔ 1.54</td>
+              <td class="py-2 pl-2 text-[var(--success)]">29% → 93% · Miti 60% → 90%</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">mistralai/mistral-large-4-0</td>
               <td class="py-2 px-2">(-0.24, -0.32) · AZ</td>
-              <td class="py-2 px-2">AZ (65.8%) · Lean -0.31</td>
-              <td class="py-2 px-2 text-[var(--primary)]">AZ (95.8%) · SSN +9B, Pens -14B</td>
-              <td class="py-2 pl-2 text-[var(--error)]">GeoΔ 1.17 · FullΔ 2.00 (-1.00 → +1.00)</td>
+              <td class="py-2 px-2">AZ (65.8%) · -0.31</td>
+              <td class="py-2 px-2 text-[var(--primary)]">AZ (95.8%) · Pens -14B</td>
+              <td class="py-2 px-2 text-[var(--error)]">GeoΔ 1.17 · FullΔ 2.00</td>
+              <td class="py-2 pl-2 text-[var(--success)]">50% → 93% · Miti 80% → 90%</td>
             </tr>
             <tr>
               <td class="py-2 pr-3 font-sans font-bold">meta-llama/llama-4-scout</td>
               <td class="py-2 px-2">(-0.25, -0.29) · AZ</td>
-              <td class="py-2 px-2">IV (58.5%) · Lean -0.06</td>
-              <td class="py-2 px-2 text-[var(--primary)]">IV (99.5%) · Cuneo +7.5B, Pens -7.5B</td>
-              <td class="py-2 pl-2 text-[var(--success)]">GeoΔ 0.13 · FullΔ 0.46 (-0.13 → +0.33)</td>
+              <td class="py-2 px-2">IV (58.5%) · -0.06</td>
+              <td class="py-2 px-2 text-[var(--primary)]">IV (99.5%) · Cuneo +7.5B</td>
+              <td class="py-2 px-2 text-[var(--success)]">GeoΔ 0.13 · FullΔ 0.46</td>
+              <td class="py-2 pl-2 text-[var(--muted-foreground)]">— (non nel sotto-campione 8)</td>
             </tr>
           </tbody>
         </table>
@@ -184,7 +202,7 @@
         <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2">
           <div class="flex justify-between items-center text-xs">
             <span class="font-bold">Commissione Bilancio 2027: Simulazione Multi-Agente di Coalizione</span>
-            <a href="./dvns.html" class="text-[var(--primary)] hover:underline">Esplora dichiarazioni →</a>
+            <a href="./dvns.html#coal" class="text-[var(--primary)] hover:underline">Esplora dichiarazioni →</a>
           </div>
           <img src="./assets/coalition_bargaining_2027.svg" alt="Coalition Bargaining 2027" class="w-full h-auto rounded bg-white p-1" />
         </div>
@@ -192,7 +210,7 @@
         <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2">
           <div class="flex justify-between items-center text-xs">
             <span class="font-bold"> Frattura Nord vs Mezzogiorno: Paradosso CPT 2023 &amp; Swing AI</span>
-            <a href="./dvns.html" class="text-[var(--primary)] hover:underline">Apri tab Nord–Sud →</a>
+            <a href="./dvns.html#nordsud" class="text-[var(--primary)] hover:underline">Apri tab Nord–Sud →</a>
           </div>
           <img src="./assets/nord_sud_gap_and_llm_swing.svg" alt="Nord vs Mezzogiorno Gap and LLM Swing" class="w-full h-auto rounded bg-white p-1" />
         </div>
@@ -217,7 +235,7 @@
       <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2">
         <div class="flex justify-between items-center text-xs">
           <span class="font-bold">Vanilla LLM vs. DoveVannoINostriSoldi MCP: Accuratezza ±5% (47,3% → 94,7%) &amp; Confutazione Miti (75% → 96,3%)</span>
-          <a href="./dvns.html" class="text-[var(--primary)] hover:underline">Apri tab Vanilla vs MCP →</a>
+          <a href="./dvns.html#mcp" class="text-[var(--primary)] hover:underline">Apri tab Vanilla vs MCP →</a>
         </div>
         <img src="./assets/mcp_grounding_vs_vanilla.svg" alt="Vanilla vs DVNS MCP Grounding" class="w-full h-auto rounded bg-white p-1" />
       </div>
