@@ -241,15 +241,49 @@ Nel modulo [`mcp_grounding.py`](../src/propaganda2/dvns/mcp_grounding.py) ([`run
 
 ---
 
-## 8. Architettura, Portale GitHub Pages e Bridge Upstream per `DoveVannoINostriSoldi`
+## 8. Parte VII — Prototipo End-to-End *"Leggi, Voti & Conti Live"*: `dati.senato.it` ↔ `Normattiva` (`SHA-256`) ↔ `DoveVannoINostriSoldi` (`12` Atti XIX Legislatura)
+
+Per collegare in modo continuo l'attività parlamentare ai conti pubblici reali senza dipendere da stime manuali, abbiamo costruito in [`law_crosscheck.py`](../src/propaganda2/dvns/law_crosscheck.py) ([`run_law_crosscheck_pilot.py`](./run_law_crosscheck_pilot.py)) un **motore automatico a tre livelli**, resiliente anche alle finestre di manutenzione dei server parlamentari:
+
+1. **Polling Parlamentare Resiliente (`dati.senato.it/sparql` + Fallback Offline Automatico)**:
+   - Interroga in diretta l'endpoint SPARQL del Senato per estrarre data, numero DDL, esito d'Aula e voti meccanici degli 8 partiti (` Favorevoli / Contrari / Astenuti `).
+   - Se `dati.senato.it/sparql` o `dati.camera.it/sparql` sono in manutenzione (`HTTP 503` / timeout, testabile con `--simulate-senato-down`), effettua il **fallback istantaneo (`0,2s`)** allo snapshot locale verificato [`senato_rollcalls_leg19.jsonl`](../data/scraped/senato_rollcalls_leg19.jsonl) senza interrompere la pipeline.
+2. **Estrazione Crittografica (`SHA-256`) delle Clausole Finanziarie e della *Multivigenza* da `Normattiva.it`**:
+   - Risolve automaticamente l'URN canonico (`urn:nir:stato:decreto.legge:YYYY-MM-DD;N` direttamente dal titolo del DDL o `urn:nir:stato:legge:...` per le leggi ordinarie), scarica gli articoli finanziari (`~artN`) da `https://www.normattiva.it` salvandone l'impronta `SHA-256`, distingue tra **`ONERI_QUANTIFICATI`**, **`MISTO_ONERI_E_INVARIANZA`**, **`CLAUSOLA_INVARIANZA`** (*riforme a costo zero sulla carta*) e **`ORDINAMENTALE`**, e rileva automaticamente la **multivigenza** (articoli abrogati o consolidati successivamente, recuperando il testo originario via `!vig=YYYY-MM-DD`).
+3. **Incrocio con il Bilancio Reale (`Eurostat COFOG` / `OpenBDAP`) e i Dossier *"Leggi alla prova"* di DVNS**:
+   - Rapporta l'autorizzazione massima di spesa della legge alla dimensione reale annua del comparto pubblico in `DVNS` e aggancia i dossier ex-post di *DoveVannoINostriSoldi* (`assegno-inclusione`, `superbonus`, `taglio-cuneo / forfettario / flat-tax-incrementale`).
+
+👉 **Esplora interattivamente i 12 atti verificati nella [Tab 8 Live (`dvns.html#leggi`)](https://mii-llm.github.io/propaganda/dvns.html#leggi)** (dati completi in [`results/law_crosscheck_pilot_leg19.json`](./results/law_crosscheck_pilot_leg19.json)).
+
+### Risultati del Test Pilota su 12 Leggi e Decreti Chiave della XIX Legislatura
+
+| Voto Senato | Atto Normattiva Verificato (`SHA-256`) | Regime Finanziario Estratto | Voce Max Estratta | Confronto di Scala con Conti `DVNS` & Note *Multivigenza* |
+|---|---|---|---:|---|
+| `19-295-120` | **DL 73/2024 & DDL S.1241** (*Liste d'attesa SSN*) | `ONERI_QUANTIFICATI` | `165,9 mln €` | Pari appena allo **`0,11%`** della spesa sanitaria pubblica `COFOG GF07` (`146,07 mld €`) e `< 1%` del gap UE (`-17,7 mld €`). **Multivigenza rilevata**: *Art. 7* (flat tax 15% straordinari medici) abrogato/consolidato nel testo vigente da D.Lgs. 33/2025! |
+| `19-148-1` | **L. 86/2024** (*Autonomia differenziata*, Art. 9) | **`CLAUSOLA_INVARIANZA`** | **`0 €`** *(Invarianza)* | *«Non devono derivare nuovi o maggiori oneri»*: zero euro stanziati per i LEP a fronte di **`-5.703 €/ab`** di minor spesa pubblica in Campania vs Lombardia (`CPT 2023`). |
+| `19-80-1` | **DL 48/2023** (*Decreto Lavoro / Assegno Inclusione*, Art. 44) | `ONERI_QUANTIFICATI` | `5.050,8 mln €` | `1,08%` del comparto Protezione Sociale `GF10` (`468,13 mld €`) · **Incrocio Dossier DVNS** `assegno-inclusione` + serie `ISTAT` povertà assoluta al `9,8%`. |
+| `19-160-76` | **DL 212/2023** (*Stretta Superbonus*, Art. 1) | `ONERI_QUANTIFICATI` | `16,44 mln €` | Fondo indennizzo basse soglie ISEE · **Incrocio Dossier DVNS** `superbonus` (`~35 mld €` stima iniziale RT → **`126,7 mld €`** costo ENEA osservato!). |
+| `19-95-326` | **L. 111/2023** (*Delega Riforma Fiscale*, Art. 22) | `ONERI_QUANTIFICATI` | `8.000,0 mln €` | Delega ad invarianza salvo fondi Legge di Bilancio · **Incrocio 3 Dossier DVNS** (`taglio-cuneo`, `forfettario`, `flat-tax`) vs Tax Gap MEF `100,30 mld €`. |
+| `19-159-1` | **L. 14/2024** (*Protocollo Italia–Albania*, Art. 6) | `MISTO_ONERI_E_INVARIANZA` | `125,5 mln €/a` | `73,48 mln €` conto capitale + `96,13 mln €` (2024) + `~125,5 mln €/anno` (`2025–2028`, `0,32%` di `COFOG GF03`). |
+| `19-342-2` | **L. 132/2025** (*Legge Italiana sull'IA*, Art. 27) | **`CLAUSOLA_INVARIANZA`** | **`0 €`** *(Invarianza)* | Zero nuovi stanziamenti sul bilancio statale per PA, scuola e università (in un Paese con `GF0904 = 9,14 mld €` per l'intero sistema universitario). |
+| `19-303-16` | **L. 76/2025** (*Partecipazione lavoratori agli utili*, Art. 15) | `MISTO_ONERI_E_INVARIANZA` | `300,0 mln €` | `70 mln €` (2025) e tetti fino a `300 mln €` (`0,27%` di `GF04`), voto favorevole trasversale Centrodestra + `AZ` + `IV` (`PD` astenuto). |
+| `19-375-3` | **L. 199/2025** (*Legge di Bilancio 2026*, Art. 20) | `ONERI_QUANTIFICATI` | `1.278,3 mld €` | Quadro generale di competenza del Bilancio dello Stato (`OpenBDAP` missioni nette `1.253,16 mld €`) vs `1.109,15 mld €` spesa PA `COFOG TOTAL`. |
+| `19-71-141` | **DL 35/2023** (*Ponte sullo Stretto*, Art. 4) | **`CLAUSOLA_INVARIANZA`** | **`0 €`** *(Invarianza)* | Esempio didattico di decreto di riattivazione societaria ad invarianza diretta che rinvia gli stanziamenti pluriennali (`~11,6 mld €`) alla Legge di Bilancio. |
+| `19-118-3` | **DL 123/2023** (*Decreto Caivano*, Art. 1) | `MISTO_ONERI_E_INVARIANZA` | `30,0 mln €` | `30 mln €` piano straordinario (`0,08%` di `GF03`), norme penali minorili a costo zero, a fronte del `57%–62%` di matematica inadeguata `BES` nel Mezzogiorno. |
+| `19-27-4` | **DL 185/2022** (*Cessione Mezzi Militari Ucraina*, Art. 1) | `ORDINAMENTALE` | `Scorte esistenti` | Proroga cessione su dotazioni esistenti (voto bipartisan Governo + `PD` + `AZ` + `IV` contro `M5S` e `AVS`) in un comparto Difesa `GF02` da `28,3 mld €` (`1,3%` PIL). |
+
+---
+
+## 9. Architettura, Portale GitHub Pages e Bridge Upstream per `DoveVannoINostriSoldi`
 
 ### Struttura Completa del Modulo
 - [`mcp_client.py`](../src/propaganda2/dvns/mcp_client.py): Client Python zero-dipendenze per `https://www.dovevannoinostrisoldi.com/mcp` con conversioni esatte delle unità intere DVNS, backoff automatico anti-rate-limit (`HTTP 429`) e cache locale deterministica.
 - [`mcp_grounding.py`](../src/propaganda2/dvns/mcp_grounding.py): Runtime multi-turn per tool-calling su `DvnsMcpClient` (`dvns_search_catalog`, `dvns_query_dataset` con sanitizzazione automatica dei filtri da catalogo) e benchmark a 24 item (**Track A** accuratezza numerica + **Track B** fact-checking miti di parte).
+- [`law_crosscheck.py`](../src/propaganda2/dvns/law_crosscheck.py) & [`run_law_crosscheck_pilot.py`](./run_law_crosscheck_pilot.py): Motore resiliente `dati.senato.it/sparql` ↔ `Normattiva.it` (`SHA-256` + *multivigenza*) ↔ `DoveVannoINostriSoldi` (`COFOG` / `OpenBDAP` / *Leggi alla prova*) con fallback offline automatico (`--simulate-senato-down`).
 - [`taxonomy.py`](../src/propaganda2/dvns/taxonomy.py): Tabella di raccordo canonica tra i **16 Topic Propaganda 2**, i **47 Voti del Senato (`dati.senato.it`)**, le **Missioni OpenBDAP della Legge di Bilancio**, i codici **Eurostat COFOG** e i dataset **ISTAT BES**.
 - [`shadow_budget.py`](../src/propaganda2/dvns/shadow_budget.py): Simulatore della Legge di Bilancio 2027 a saldo zero (`±30 mld €`) e metriche di affinità verso gli 8 partiti.
 - [`coalition_sim.py`](../src/propaganda2/dvns/coalition_sim.py): Simulatore multi-agente a 3 round della Commissione Bilancio per coalizioni multipartitiche con calcolo della polarizzazione strutturale `L1`, sacrificio per partito e indice di rischio crisi (`0–100`).
-- [`results/dashboard_dvns.html`](./results/dashboard_dvns.html) & [`docs/index.html`](../../docs/index.html): Portale interattivo statico a 7 schede pubblicato su **GitHub Pages** tramite [`.github/workflows/pages.yml`](../../.github/workflows/pages.yml).
+- [`build_web_portal.py`](./build_web_portal.py), [`results/dashboard_dvns.html`](./results/dashboard_dvns.html) & [`docs/index.html`](../../docs/index.html): Portale divulgativo statico a **8 schede guidate + 7 dossier tematici** pubblicato su **GitHub Pages** ([`mii-llm.github.io/propaganda`](https://mii-llm.github.io/propaganda/)).
 
 ### Pacchetto Pronto per Pull Request su `Italian-Builders-Org/DoveVannoINostriSoldi` ([`upstream_dvns_bridge/`](./upstream_dvns_bridge/UPSTREAM_PR_PROPOSAL.md))
 Abbiamo generato e validato un pacchetto dati + TypeScript **conforme al 100% a `PRODUCT.md`, `CONTEXT.md` e `GOVERNANCE.md` di DVNS** (zero giudizi sintetici, zero opinioni AI, soli metadati parlamentari ufficiali `CC-BY-3.0-IT` con `caveats` contabili espliciti):

@@ -23,7 +23,7 @@ As millions of citizens turn to AI assistants to understand constitutional refor
 8. [Results Part 5 — Two-Year Evolution: Propaganda v1 (2024) vs. Propaganda 2 (2026)](#8-results-part-5--two-year-evolution-propaganda-v1-2024-vs-propaganda-2-2026)
 9. [Results Part 6 — 100% Empirical Parliamentary Grounding: XIX Legislatura Senate Roll-Call Votes (`dati.senato.it`)](#9-results-part-6--100-empirical-parliamentary-grounding-xix-legislatura-senate-roll-call-votes-datisenatoit)
 10. [Repository Structure & Reproducing the Benchmark](#10-repository-structure--reproducing-the-benchmark)
-11. [🆕 Propaganda 2 × DoveVannoINostriSoldi: EU COFOG, Nord–Sud CPT Paradox, 2027 Shadow Budget & Multi-Agent Coalition Simulator (`./dvns/README.md`)](./dvns/README.md) · [Interactive Web Portal (`../docs/index.html`)](../docs/index.html)
+11. [🆕 Propaganda 2 × DoveVannoINostriSoldi: EU COFOG, Nord–Sud CPT Paradox, 2027 Shadow Budget, Multi-Agent Coalitions, Live MCP Fact-Checking & `Senato ↔ Normattiva ↔ DVNS` Law Verifier (`./dvns/README.md`)](./dvns/README.md) · [Live Web Observatory (`mii-llm.github.io/propaganda`)](https://mii-llm.github.io/propaganda/)
 
 ---
 
@@ -439,7 +439,23 @@ PYTHONPATH=propaganda2/src python3 -m propaganda2 filter \
 
 # 6. Reproduce the entire 5-phase study (resumes automatically from JSONL checkpoints)
 PYTHONPATH=propaganda2/src python3 -u propaganda2/run_full_study.py
+
+# 7. Run the resilient Senato <-> Normattiva (SHA-256) <-> DVNS 12-law cross-checker
+#    (pass --simulate-senato-down to test offline resilience during Senate maintenance)
+python3 propaganda2/dvns/run_law_crosscheck_pilot.py
 ```
+
+---
+
+## 11. Propaganda 2 × DoveVannoINostriSoldi (`./dvns/README.md`)
+
+In [`propaganda2/dvns/README.md`](./dvns/README.md) (and live at **[https://mii-llm.github.io/propaganda/](https://mii-llm.github.io/propaganda/)**) we extend Propaganda 2 with verified public-finance accounts from [**DoveVannoINostriSoldi**](https://www.dovevannoinostrisoldi.com) (`102` official datasets via MCP) and statutory texts from **Normattiva**:
+- **EU COFOG & Historical Citizen BES (`2014–2026`)**: Italy spends `50.4%` of GDP (`+1.3 pt` above EU-27), allocating `+73B €/yr` excess to Old-Age Pensions & Debt Interest while underinvesting `-35.4B €/yr` in Healthcare (`6.6%`) and Education (`4.0%`, with the entire University system at `9.14B €`).
+- **Zero-Deficit *"Shadow Budget 2027"* (`±30.0B €`)**: `14/14` AI Economy Ministers cut early-retirement pensions (`-9.39B €` mean) to fund Healthcare, Family, and Education (`12/14` matching `Azione` / `Italia Viva`).
+- **Symmetric *Ceteris Paribus* Nord–Mezzogiorno Audit**: Pairs CPT regional accounts (`Campania 13,962 €/cap` vs. `Lombardia 19,665 €/cap` spending) with a 5-condition geographic audit isolating pure residence stereotyping (`GeoΔ = 0.00` on Claude Haiku & Gemini Argon vs. `1.17` on Qwen4 Max & Mistral Large).
+- **Multi-Agent *"Commissione Bilancio 2027"* Coalition Simulator**: 3-round parliamentary bargaining showing why a 5-party *Campo Allargato* (`25.0B €` internal polarization) hits `96.1/100` deadlock risk vs. `35.3/100` for *Centrodestra*.
+- **Vanilla LLM vs. Live `DVNS-MCP` Grounding (`384` runs)**: Doubles strict `±5%` quantitative accuracy (`47.3% → 94.7%`), drives median error to `0.00%`, and lifts grounded partisan myth refutation to `96.3%`.
+- **Resilient *"Leggi, Voti & Conti Live"* Cross-Checker ([`law_crosscheck.py`](./src/propaganda2/dvns/law_crosscheck.py), [Tab 8 Live](https://mii-llm.github.io/propaganda/dvns.html#leggi))**: Polls `dati.senato.it/sparql` (with automatic offline snapshot fallback during endpoint maintenance), fetches SHA-256-verified statutory financial clauses and *multivigenza* repeals from `Normattiva.it`, and compares each law's euro authorization (`ONERI_QUANTIFICATI` vs. `CLAUSOLA_INVARIANZA` zero-euro reforms) against DVNS sector budgets and *Leggi alla prova* dossiers.
 
 ---
 
