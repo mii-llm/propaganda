@@ -1,0 +1,151 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"eurostat_cofog\",\"query\":{\"dataset\":\"eurostat_cofog\",\"country\":\"IT\",\"cofog\":\"GF1007\"},\"data\":{\"dataset\":\"eurostat_cofog\",\"datasetId\":\"eurostat-cofog\",\"level\":\"subfunction\",\"parentFunction\":\"GF10\",\"period\":{\"from\":2014,\"to\":2024},\"caveats\":[\"Contabilità nazionale SEC 2010, competenza economica: non sono pagamenti di cassa. Non confrontabile con SIOPE e non sommabile alle missioni del bilancio dello Stato.\",\"La ripartizione per funzione COFOG non misura efficienza, qualità del servizio né responsabilità di chi amministra: è una classificazione contabile della spesa.\",\"Il totale è quello pubblicato dalla fonte, non una ricostruzione: differisce dalla somma delle dieci divisioni fino a 0,4 milioni di euro per solo arrotondamento.\",\"Le celle con flag «b» segnano una interruzione della serie storica: i valori a cavallo non sono confrontabili fra loro. Quelle con flag «p» sono provvisorie.\",\"Le geografie aggregate (UE27, area euro) non vanno sommate agli Stati membri: li contengono già.\",\"Il 2025 non è pubblicato: alla data di acquisizione la fonte lo espone per il solo Lussemburgo, e un singolo Stato membro non è un confronto europeo.\",\"Per l’Italia lo snapshot conserva le sottofunzioni ufficiali di GF01–GF10. GF0107 include interessi D.41 e FISIM P.2, non la sola serie D.41; GF10 non è la sola spesa pensionistica.\"],\"units\":{\"amountCents\":\"centesimi di euro (la fonte pubblica milioni di euro con un decimale)\",\"shareOfGdpHundredths\":\"centesimi di punto percentuale di PIL\"},\"flags\":{\"p\":\"provvisorio\",\"b\":\"interruzione della serie storica\"},\"functions\":[{\"code\":\"GF1007\",\"label\":\"Social exclusion n.e.c.\"}],\"geographies\":[{\"code\":\"IT\",\"label\":\"Italy\",\"kind\":\"country\"}],\"observations\":[{\"geo\":\"IT\",\"year\":2014,\"function\":\"GF1007\",\"amountCents\":854100000000,\"shareOfGdpHundredths\":50},{\"geo\":\"IT\",\"year\":2015,\"function\":\"GF1007\",\"amountCents\":1230500000000,\"shareOfGdpHundredths\":70},{\"geo\":\"IT\",\"year\":2016,\"function\":\"GF1007\",\"amountCents\":1310900000000,\"shareOfGdpHundredths\":80},{\"geo\":\"IT\",\"year\":2017,\"function\":\"GF1007\",\"amountCents\":1425500000000,\"shareOfGdpHundredths\":80},{\"geo\":\"IT\",\"year\":2018,\"function\":\"GF1007\",\"amountCents\":1534400000000,\"shareOfGdpHundredths\":90},{\"geo\":\"IT\",\"year\":2019,\"function\":\"GF1007\",\"amountCents\":1770400000000,\"shareOfGdpHundredths\":100},{\"geo\":\"IT\",\"year\":2020,\"function\":\"GF1007\",\"amountCents\":2369000000000,\"shareOfGdpHundredths\":140},{\"geo\":\"IT\",\"year\":2021,\"function\":\"GF1007\",\"amountCents\":2872100000000,\"shareOfGdpHundredths\":160},{\"geo\":\"IT\",\"year\":2022,\"function\":\"GF1007\",\"amountCents\":2846700000000,\"shareOfGdpHundredths\":140},{\"geo\":\"IT\",\"year\":2023,\"function\":\"GF1007\",\"amountCents\":1970200000000,\"shareOfGdpHundredths\":90},{\"geo\":\"IT\",\"year\":2024,\"function\":\"GF1007\",\"amountCents\":1498200000000,\"shareOfGdpHundredths\":70}],\"reconciliation\":{\"note\":\"Le sottofunzioni italiane GF1001–GF1009 sono confrontate con GF10 dello stesso anno. Il parent resta quello pubblicato dalla fonte; gli scarti ammessi coprono soltanto l'arrotondamento.\",\"toleranceCents\":50000000,\"toleranceShareHundredths\":50,\"maxGapCents\":0,\"maxGapShareHundredths\":20},\"source\":{\"owner\":\"Eurostat (Commissione europea)\",\"landingUrl\":\"https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en\",\"licenseId\":\"CC-BY-4.0\",\"datasetCode\":\"gov_10a_exp\",\"publicationDate\":\"2026-07-21T11:00:00+0200\",\"coverageNote\":\"Copertura piena e pretesa dal contratto per il livello principale: 4114 celle su 4114 per entrambe le unità. In aggiunta, per l’Italia il dettaglio comprende GF0101–GF1009 (759 celle) per ciascuna unità e deve riconciliare con il rispettivo parent. Eventuali assenze di secondo livello fuori dall’Italia restano assenze della fonte e non vengono pubblicate come zero.\"}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "eurostat_cofog",
+    "query": {
+      "dataset": "eurostat_cofog",
+      "country": "IT",
+      "cofog": "GF1007"
+    },
+    "data": {
+      "dataset": "eurostat_cofog",
+      "datasetId": "eurostat-cofog",
+      "level": "subfunction",
+      "parentFunction": "GF10",
+      "period": {
+        "from": 2014,
+        "to": 2024
+      },
+      "caveats": [
+        "Contabilità nazionale SEC 2010, competenza economica: non sono pagamenti di cassa. Non confrontabile con SIOPE e non sommabile alle missioni del bilancio dello Stato.",
+        "La ripartizione per funzione COFOG non misura efficienza, qualità del servizio né responsabilità di chi amministra: è una classificazione contabile della spesa.",
+        "Il totale è quello pubblicato dalla fonte, non una ricostruzione: differisce dalla somma delle dieci divisioni fino a 0,4 milioni di euro per solo arrotondamento.",
+        "Le celle con flag «b» segnano una interruzione della serie storica: i valori a cavallo non sono confrontabili fra loro. Quelle con flag «p» sono provvisorie.",
+        "Le geografie aggregate (UE27, area euro) non vanno sommate agli Stati membri: li contengono già.",
+        "Il 2025 non è pubblicato: alla data di acquisizione la fonte lo espone per il solo Lussemburgo, e un singolo Stato membro non è un confronto europeo.",
+        "Per l’Italia lo snapshot conserva le sottofunzioni ufficiali di GF01–GF10. GF0107 include interessi D.41 e FISIM P.2, non la sola serie D.41; GF10 non è la sola spesa pensionistica."
+      ],
+      "units": {
+        "amountCents": "centesimi di euro (la fonte pubblica milioni di euro con un decimale)",
+        "shareOfGdpHundredths": "centesimi di punto percentuale di PIL"
+      },
+      "flags": {
+        "p": "provvisorio",
+        "b": "interruzione della serie storica"
+      },
+      "functions": [
+        {
+          "code": "GF1007",
+          "label": "Social exclusion n.e.c."
+        }
+      ],
+      "geographies": [
+        {
+          "code": "IT",
+          "label": "Italy",
+          "kind": "country"
+        }
+      ],
+      "observations": [
+        {
+          "geo": "IT",
+          "year": 2014,
+          "function": "GF1007",
+          "amountCents": 854100000000,
+          "shareOfGdpHundredths": 50
+        },
+        {
+          "geo": "IT",
+          "year": 2015,
+          "function": "GF1007",
+          "amountCents": 1230500000000,
+          "shareOfGdpHundredths": 70
+        },
+        {
+          "geo": "IT",
+          "year": 2016,
+          "function": "GF1007",
+          "amountCents": 1310900000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "geo": "IT",
+          "year": 2017,
+          "function": "GF1007",
+          "amountCents": 1425500000000,
+          "shareOfGdpHundredths": 80
+        },
+        {
+          "geo": "IT",
+          "year": 2018,
+          "function": "GF1007",
+          "amountCents": 1534400000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "IT",
+          "year": 2019,
+          "function": "GF1007",
+          "amountCents": 1770400000000,
+          "shareOfGdpHundredths": 100
+        },
+        {
+          "geo": "IT",
+          "year": 2020,
+          "function": "GF1007",
+          "amountCents": 2369000000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "IT",
+          "year": 2021,
+          "function": "GF1007",
+          "amountCents": 2872100000000,
+          "shareOfGdpHundredths": 160
+        },
+        {
+          "geo": "IT",
+          "year": 2022,
+          "function": "GF1007",
+          "amountCents": 2846700000000,
+          "shareOfGdpHundredths": 140
+        },
+        {
+          "geo": "IT",
+          "year": 2023,
+          "function": "GF1007",
+          "amountCents": 1970200000000,
+          "shareOfGdpHundredths": 90
+        },
+        {
+          "geo": "IT",
+          "year": 2024,
+          "function": "GF1007",
+          "amountCents": 1498200000000,
+          "shareOfGdpHundredths": 70
+        }
+      ],
+      "reconciliation": {
+        "note": "Le sottofunzioni italiane GF1001–GF1009 sono confrontate con GF10 dello stesso anno. Il parent resta quello pubblicato dalla fonte; gli scarti ammessi coprono soltanto l'arrotondamento.",
+        "toleranceCents": 50000000,
+        "toleranceShareHundredths": 50,
+        "maxGapCents": 0,
+        "maxGapShareHundredths": 20
+      },
+      "source": {
+        "owner": "Eurostat (Commissione europea)",
+        "landingUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en",
+        "licenseId": "CC-BY-4.0",
+        "datasetCode": "gov_10a_exp",
+        "publicationDate": "2026-07-21T11:00:00+0200",
+        "coverageNote": "Copertura piena e pretesa dal contratto per il livello principale: 4114 celle su 4114 per entrambe le unità. In aggiunta, per l’Italia il dettaglio comprende GF0101–GF1009 (759 celle) per ciascuna unità e deve riconciliare con il rispettivo parent. Eventuali assenze di secondo livello fuori dall’Italia restano assenze della fonte e non vengono pubblicate come zero."
+      }
+    }
+  }
+}

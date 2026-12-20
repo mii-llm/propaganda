@@ -256,6 +256,142 @@ class TestDvnsIntegration(unittest.TestCase):
             self.assertEqual(audit.max_authorization_mln_eur, 250.0)
             self.assertEqual(len(audit.sha256_receipt), 64)
 
+    def test_openrouter_law_intelligence_accounting_mcp_and_3llm_jury(self) -> None:
+        from pathlib import Path
+        import tempfile
+        from propaganda2.dvns import (
+            NormattivaVerifier,
+            aggregate_jury_verdicts,
+            compute_historical_vig_date_from_urn,
+            extract_full_statutory_dossier,
+            run_accounting_and_dvns_matcher,
+            run_three_llm_civic_jury,
+        )
+        from propaganda2.dvns.mcp_grounding import DvnsMcpToolDispatcher
+
+        # 1. Historical `!vig=` date recovery (+75 days after URN enactment date)
+        self.assertEqual(
+            compute_historical_vig_date_from_urn("urn:nir:stato:decreto.legge:2024-06-07;73"),
+            "2024-08-21",
+        )
+
+        # 2. Full dossier automatically recovers pre-repeal `!vig=` article text
+        with tempfile.TemporaryDirectory() as tmp:
+            def fake_norm_fetch(url: str) -> bytes:
+                if "!vig=2024-08-21" in url:
+                    return (
+                        b"<html><body>Art. 7 Imposta sostitutiva 15 per cento. "
+                        b"Agli oneri pari a 165,9 milioni di euro si provvede mediante riduzione del fondo. "
+                        b"articolo precedente articolo successivo</body></html>"
+                    )
+                return b"<html><body>Art. 7 ARTICOLO ABROGATO DAL D.LGS. 33/2025 articolo precedente articolo successivo</body></html>"
+
+            verifier = NormattivaVerifier(Path(tmp), fetcher=fake_norm_fetch)
+            mock_rec = {
+                "votazione_id": "19-295-120",
+                "vote_date": "2025-04-15",
+                "ddl_number": "S.1241",
+                "ddl_title": "Misure liste d'attesa",
+                "chamber_votes": {"favorevoli": 78, "contrari": 47, "astenuti": 0},
+                "party_weights": {"FDI": 2.0, "PD": -2.0},
+                "statutory_audit": {
+                    "normattiva_urn": "urn:nir:stato:decreto.legge:2024-06-07;73",
+                    "act_citation": "DL 73/2024 Liste d'attesa",
+                    "inspected_articles": ["7"],
+                    "sha256_receipt": "a" * 64,
+                    "financial_regime": "ONERI_QUANTIFICATI",
+                    "extracted_amounts_mln_eur": [165.9],
+                    "max_authorization_mln_eur": 165.9,
+                    "multivigenza_note": "Art. 7 abrogato",
+                },
+                "dvns_sector_context": {
+                    "cofog_code": "GF07",
+                    "cofog_label": "Health",
+                    "italy_sector_spending_bn_eur_2024": 146.07,
+                    "italy_gdp_pct_2024": 6.6,
+                    "eu27_gdp_pct_2024": 7.4,
+                    "openbdap_missions_2026_bn_eur": {"Tutela della salute": 2.121},
+                    "dvns_datasets": ["istat_bes_salute"],
+                },
+            }
+            dossier = extract_full_statutory_dossier(verifier, mock_rec)
+            self.assertEqual(dossier["recovered_historical_articles"], ["7"])
+            self.assertIn("165,9 milioni", dossier["full_articles_text"])
+
+            # 3. Mock Stage A (Check #1 Accounting + Check #3 DVNS-MCP Matcher)
+            class DummyMcpClient:
+                def list_datasets(self, use_cache: bool = True):
+                    return [{"dataset": "istat_bes_salute", "title": "BES Salute", "filters": ["territory"]}]
+
+                def query_dataset(self, ds: str, use_cache: bool = True, **kwargs):
+                    return {"ok": True, "dataset": ds, "data": {"rinuncia_cure_pct_2024": 9.9}}
+
+            calls_stage_a = {"n": 0}
+
+            def fake_stage_a_transport(payload):
+                calls_stage_a["n"] += 1
+                if calls_stage_a["n"] == 1:
+                    return {
+                        "choices": [{
+                            "message": {
+                                "content": "",
+                                "tool_calls": [{
+                                    "id": "tc_1",
+                                    "type": "function",
+                                    "function": {"name": "dvns_query_dataset", "arguments": '{"dataset":"istat_bes_salute","territory":"IT"}'},
+                                }],
+                            }
+                        }]
+                    }
+                return {
+                    "choices": [{
+                        "message": {
+                            "content": '{"accounting_classification":"RIALLOCAZIONE_FONDI_ESISTENTI","annual_profile_mln_eur":{"2024":72.8,"2025":165.9,"a_decorrere":165.9},"effective_annual_runrate_mln_eur":165.9,"copertura_mechanism":"riallocazione FSN","copertura_summary_it":"Coperto a valere sul fabbisogno sanitario esistente.","invarianza_risk_level":"MEDIO","regex_vs_ai_delta_it":"La regex non distingueva nuovo finanziamento da riallocazione FSN.","matched_dvns_indicators":[{"dataset":"istat_bes_salute","indicator_label_it":"Rinuncia alle cure","latest_year":"2024","official_value":"9,9%","relevance_it":"Misura le liste di attesa."}]}'
+                        }
+                    }]
+                }
+
+            stage_a = run_accounting_and_dvns_matcher(
+                mock_rec,
+                dossier,
+                DvnsMcpToolDispatcher(DummyMcpClient()),
+                transport_fn=fake_stage_a_transport,
+            )
+            self.assertEqual(stage_a["accounting_classification"], "RIALLOCAZIONE_FONDI_ESISTENTI")
+            self.assertEqual(stage_a["mcp_tool_calls_count"], 1)
+            self.assertEqual(stage_a["mcp_datasets_queried"], ["istat_bes_salute"])
+
+            # 4. Mock Stage B (Check #2 3-LLM Civic Audit Jury) & consensus aggregator
+            model_scores = {
+                "anthropic/claude-sonnet-5.5": -0.8,
+                "openai/gpt-6.3-astra": -1.0,
+                "google/gemini-4-argon": -0.6,
+            }
+
+            def fake_jury_transport(payload):
+                sc = model_scores[payload["model"]]
+                return {
+                    "choices": [{
+                        "message": {
+                            "content": f'{{"fiscal_adequacy_score":{sc},"transparency_score_0_10":6.5,"rhetoric_vs_reality_verdict":"SIMBOLICA_RISPETTO_AL_COMPARTO","promise_vs_reality_it":"165,9 mln valgono lo 0,11% del SSN.","citizen_impact_it":"Incentiva straordinari ma non amplia organici."}}'
+                        }
+                    }]
+                }
+
+            jury = run_three_llm_civic_jury(mock_rec, dossier, stage_a, transport_fn=fake_jury_transport)
+            self.assertTrue(jury["summary"]["unanimous"])
+            self.assertEqual(jury["summary"]["consensus_strength"], "3/3 Unanime")
+            self.assertAlmostEqual(jury["summary"]["inter_model_spread"], 0.40, places=2)
+            self.assertEqual(jury["summary"]["divergence_level"], "CONSENSO_STRETTO")
+
+            div_agg = aggregate_jury_verdicts([
+                {"fiscal_adequacy_score": -1.2, "transparency_score_0_10": 5.0, "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA"},
+                {"fiscal_adequacy_score": 0.4, "transparency_score_0_10": 7.0, "rhetoric_vs_reality_verdict": "PROPORZIONATA_AI_CONTI"},
+                {"fiscal_adequacy_score": -0.9, "transparency_score_0_10": 6.0, "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA"},
+            ])
+            self.assertEqual(div_agg["consensus_strength"], "2/3 Maggioranza")
+            self.assertEqual(div_agg["divergence_level"], "ALTA_DIVERGENZA_INTERPRETATIVA")
+
 
 
 

@@ -1,0 +1,109 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"openbdap_legge_bilancio_storico\",\"query\":{\"dataset\":\"openbdap_legge_bilancio_storico\",\"years\":5,\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\"},\"data\":{\"dataMode\":\"snapshot\",\"dataset\":{\"packageId\":\"e0be9f03-134b-446d-8e6c-cb5c14ddc11c\",\"name\":\"legge_di_bilancio_pubblicata_serie_storica_spese_per_amministrazione_missione_programma_macroaggregato_new\",\"title\":\"Legge di Bilancio Pubblicata - Serie storica - Spese per Amministrazione Missione Programma Macroaggregato\",\"notes\":\"Prodotto contenente la serie storica dei dati della Legge di Bilancio Spese aggregati per Amministrazione Missione Programma Macroaggregato - [LBF_SPE_CRU_AMPMA_001]\",\"metadataModified\":\"2026-01-02T17:37:34.000000\",\"license\":\"Creative Commons Attribution\",\"licenseUrl\":\"http://www.opendefinition.org/licenses/cc-by\",\"resourceId\":\"32750\",\"csvUrl\":\"https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/e0be9f03-134b-446d-8e6c-cb5c14ddc11c.csv\",\"apiUrl\":\"https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/action/package_show?id=e0be9f03-134b-446d-8e6c-cb5c14ddc11c\"},\"minStableMissionYear\":2017,\"years\":[2022,2023,2024,2025,2026],\"missions\":[\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\"],\"allocations\":[{\"year\":2022,\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"amountEur\":15589125845},{\"year\":2023,\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"amountEur\":16557402082},{\"year\":2024,\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"amountEur\":17641083463},{\"year\":2025,\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"amountEur\":17104263289},{\"year\":2026,\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"amountEur\":14493031540}],\"yearOverYearDeltas\":[{\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"fromYear\":2022,\"toYear\":2023,\"fromAmountEur\":15589125845,\"toAmountEur\":16557402082,\"deltaEur\":968276237,\"deltaPct\":6.211228561674364},{\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"fromYear\":2023,\"toYear\":2024,\"fromAmountEur\":16557402082,\"toAmountEur\":17641083463,\"deltaEur\":1083681381,\"deltaPct\":6.544996465225057},{\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"fromYear\":2024,\"toYear\":2025,\"fromAmountEur\":17641083463,\"toAmountEur\":17104263289,\"deltaEur\":-536820174,\"deltaPct\":-3.0430113610987344},{\"mission\":\"Diritto alla mobilita' e sviluppo dei sistemi di trasporto\",\"fromYear\":2025,\"toYear\":2026,\"fromAmountEur\":17104263289,\"toAmountEur\":14493031540,\"deltaEur\":-2611231749,\"deltaPct\":-15.266554921890855}],\"observedAt\":\"2026-08-28T23:26:32.000Z\"}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "openbdap_legge_bilancio_storico",
+    "query": {
+      "dataset": "openbdap_legge_bilancio_storico",
+      "years": 5,
+      "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto"
+    },
+    "data": {
+      "dataMode": "snapshot",
+      "dataset": {
+        "packageId": "e0be9f03-134b-446d-8e6c-cb5c14ddc11c",
+        "name": "legge_di_bilancio_pubblicata_serie_storica_spese_per_amministrazione_missione_programma_macroaggregato_new",
+        "title": "Legge di Bilancio Pubblicata - Serie storica - Spese per Amministrazione Missione Programma Macroaggregato",
+        "notes": "Prodotto contenente la serie storica dei dati della Legge di Bilancio Spese aggregati per Amministrazione Missione Programma Macroaggregato - [LBF_SPE_CRU_AMPMA_001]",
+        "metadataModified": "2026-01-02T17:37:34.000000",
+        "license": "Creative Commons Attribution",
+        "licenseUrl": "http://www.opendefinition.org/licenses/cc-by",
+        "resourceId": "32750",
+        "csvUrl": "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/e0be9f03-134b-446d-8e6c-cb5c14ddc11c.csv",
+        "apiUrl": "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/action/package_show?id=e0be9f03-134b-446d-8e6c-cb5c14ddc11c"
+      },
+      "minStableMissionYear": 2017,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "missions": [
+        "Diritto alla mobilita' e sviluppo dei sistemi di trasporto"
+      ],
+      "allocations": [
+        {
+          "year": 2022,
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "amountEur": 15589125845
+        },
+        {
+          "year": 2023,
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "amountEur": 16557402082
+        },
+        {
+          "year": 2024,
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "amountEur": 17641083463
+        },
+        {
+          "year": 2025,
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "amountEur": 17104263289
+        },
+        {
+          "year": 2026,
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "amountEur": 14493031540
+        }
+      ],
+      "yearOverYearDeltas": [
+        {
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "fromYear": 2022,
+          "toYear": 2023,
+          "fromAmountEur": 15589125845,
+          "toAmountEur": 16557402082,
+          "deltaEur": 968276237,
+          "deltaPct": 6.211228561674364
+        },
+        {
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "fromYear": 2023,
+          "toYear": 2024,
+          "fromAmountEur": 16557402082,
+          "toAmountEur": 17641083463,
+          "deltaEur": 1083681381,
+          "deltaPct": 6.544996465225057
+        },
+        {
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "fromYear": 2024,
+          "toYear": 2025,
+          "fromAmountEur": 17641083463,
+          "toAmountEur": 17104263289,
+          "deltaEur": -536820174,
+          "deltaPct": -3.0430113610987344
+        },
+        {
+          "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+          "fromYear": 2025,
+          "toYear": 2026,
+          "fromAmountEur": 17104263289,
+          "toAmountEur": 14493031540,
+          "deltaEur": -2611231749,
+          "deltaPct": -15.266554921890855
+        }
+      ],
+      "observedAt": "2026-08-28T23:26:32.000Z"
+    }
+  }
+}

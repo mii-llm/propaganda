@@ -1,0 +1,586 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_bes_sicurezza\",\"query\":{\"dataset\":\"istat_bes_sicurezza\",\"territory\":\"ITF3\",\"limit\":30},\"data\":{\"dataset\":\"istat_bes_sicurezza\",\"datasetId\":\"istat-bes-sicurezza\",\"domain\":{\"code\":\"BES_07\",\"edition\":\"2025\",\"label\":\"Sicurezza\"},\"period\":{\"from\":2004,\"to\":2023},\"periodNote\":\"Il periodo complessivo non vale per tutti: 07SIC008P parte dal 2004, gli altri dal 2006; la copertura territoriale è dichiarata per ogni anno.\",\"scale\":{\"factor\":10,\"note\":\"Valori esatti in decimi dell'unità dichiarata per ogni indicatore.\"},\"flags\":[{\"code\":\"g\",\"meaning\":\"dato temporaneamente non disponibile / ignoto nella pubblicazione BesT\"}],\"caveats\":[\"Non è spesa pubblica: sono indicatori di sicurezza territoriale, non importi COFOG GF03, qualità o efficienza amministrativa.\",\"Nell'edizione 2025 il dataflow DF_BES_TERRIT_7 pubblica sei indicatori nel payload acquisito; altri codici 07SIC* restano fuori da questa fetta.\",\"Il payload espone solo il sesso T: non si inventano serie F/M.\",\"Tassi per 100.000 abitanti e mortalità stradale percentuale hanno unità e periodi distinti: non si sommano né formano un indice composito.\",\"Il flag g rende la cella null, distinto da zero osservato e da una riga assente; nessuna imputazione.\",\"Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante.\"],\"reconciliation\":{\"note\":\"Nessuna riconciliazione economica o F/M/T: il payload pubblica solo T e i territori compositi restano sovrapposti.\",\"territorialSum\":false,\"totalBetweenSexes\":false},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://www.istat.it/notizia/bes-dei-territori-edizione-2025/\",\"dataflowId\":\"DF_BES_TERRIT_7\",\"dataflowVersion\":\"1.0\",\"dataStructure\":\"BES_TERRIT v1.1\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.\",\"reuseTermsEvidence\":[\"https://www.istat.it/dati/open-data/\",\"https://www.istat.it/note-legali/\"],\"publicationDate\":\"2025-07-01\",\"acquisitionDate\":\"2026-09-16\",\"checkedAt\":\"2026-09-16\",\"assets\":{\"csv\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_7,1.0/A..BES_07..T.2025\",\"requestHeaders\":{\"Accept\":\"text/csv\"},\"format\":\"SDMX-CSV 1.0.0\",\"bytes\":1661976,\"sha256\":\"2e3d3b9313db9d10030a6ba748fdfe462a795b12baf1e97c802a330582e1c280\"},\"structure\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_7/1.0?references=all\",\"format\":\"SDMX-ML Structure 2.1\",\"bytes\":13319250,\"sha256\":\"4285fb1d40fd79329d983ed1a9b4fc41cf8ec849341a61a26ff74e3b4a91c3a9\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Non è spesa pubblica: sono indicatori di sicurezza con denominatori distinti, non importi COFOG GF03 o efficienza amministrativa.\"},\"periodo\":{\"referencePeriod\":\"2004–2023, intervalli per indicatore\",\"note\":\"Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte.\"},\"provenance\":{\"holder\":\"ISTAT\",\"publicationEdition\":\"2025\",\"publicationDate\":\"2025-07-01\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"acquisitionDate\":\"2026-09-16\",\"checkedAt\":\"2026-09-16\",\"license\":\"not-declared\"}},\"indicators\":[{\"code\":\"07SIC001P\",\"coverage\":{\"T/2006\":130,\"T/2007\":131,\"T/2008\":131,\"T/2009\":131,\"T/2010\":131,\"T/2011\":134,\"T/2012\":134,\"T/2013\":134,\"T/2014\":134,\"T/2015\":114,\"T/2016\":134,\"T/2017\":134,\"T/2018\":134,\"T/2019\":134,\"T/2020\":134,\"T/2021\":134,\"T/2022\":134,\"T/2023\":134},\"description\":\"numero di omicidi volontari consumati per 100.000 abitanti.\",\"label\":\"omicidi volontari\",\"observations\":2376,\"period\":{\"from\":2006,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)\",\"unit\":\"PER_100THOU_INHA\",\"unitLabel\":\"Per 100.000 abitanti\"},{\"code\":\"07SIC004P\",\"coverage\":{\"T/2006\":131,\"T/2007\":131,\"T/2008\":111,\"T/2009\":131,\"T/2010\":131,\"T/2011\":134,\"T/2012\":134,\"T/2013\":134,\"T/2014\":134,\"T/2015\":134,\"T/2016\":134,\"T/2017\":134,\"T/2018\":127,\"T/2019\":134,\"T/2020\":134,\"T/2021\":134,\"T/2022\":134,\"T/2023\":134},\"description\":\"numero di denunce di furto in abitazione per 100.000 residenti.\",\"label\":\"denunce di furto in abitazione\",\"observations\":2370,\"period\":{\"from\":2006,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)\",\"unit\":\"PER_100THOU_INHA\",\"unitLabel\":\"Per 100.000 abitanti\"},{\"code\":\"07SIC005P\",\"coverage\":{\"T/2006\":131,\"T/2007\":131,\"T/2008\":131,\"T/2009\":131,\"T/2010\":131,\"T/2011\":134,\"T/2012\":127,\"T/2013\":89,\"T/2014\":134,\"T/2015\":134,\"T/2016\":134,\"T/2017\":134,\"T/2018\":134,\"T/2019\":131,\"T/2020\":134,\"T/2021\":134,\"T/2022\":134,\"T/2023\":134},\"description\":\"numero di denunce di borseggio (furto con destrezza) per 100.000 residenti.\",\"label\":\"denunce di borseggio\",\"observations\":2342,\"period\":{\"from\":2006,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)\",\"unit\":\"PER_100THOU_INHA\",\"unitLabel\":\"Per 100.000 abitanti\"},{\"code\":\"07SIC006P\",\"coverage\":{\"T/2006\":131,\"T/2007\":131,\"T/2008\":131,\"T/2009\":131,\"T/2010\":131,\"T/2011\":134,\"T/2012\":134,\"T/2013\":134,\"T/2014\":134,\"T/2015\":134,\"T/2016\":134,\"T/2017\":134,\"T/2018\":134,\"T/2019\":127,\"T/2020\":134,\"T/2021\":134,\"T/2022\":134,\"T/2023\":134},\"description\":\"numero di denunce di rapina per 100.000 residenti.\",\"label\":\"denunce di rapina\",\"observations\":2390,\"period\":{\"from\":2006,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)\",\"unit\":\"PER_100THOU_INHA\",\"unitLabel\":\"Per 100.000 abitanti\"},{\"code\":\"07SIC007P\",\"coverage\":{\"T/2006\":131,\"T/2007\":131,\"T/2008\":131,\"T/2009\":131,\"T/2010\":131,\"T/2011\":134,\"T/2012\":134,\"T/2013\":134,\"T/2014\":134,\"T/2015\":112,\"T/2016\":134,\"T/2017\":134,\"T/2018\":134,\"T/2019\":134,\"T/2020\":134,\"T/2021\":134,\"T/2022\":55,\"T/2023\":132},\"description\":\"numero di denunce di omicidio preterintenzionale e colposo, strage, infanticidio per 100.000 residenti. sono esclusi gli omicidi volontari.\",\"label\":\"altri delitti mortali denunciati\",\"observations\":2294,\"period\":{\"from\":2006,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)\",\"unit\":\"PER_100THOU_INHA\",\"unitLabel\":\"Per 100.000 abitanti\"},{\"code\":\"07SIC008P\",\"coverage\":{\"T/2004\":138,\"T/2005\":138,\"T/2006\":138,\"T/2007\":138,\"T/2008\":138,\"T/2009\":138,\"T/2010\":129,\"T/2011\":131,\"T/2012\":138,\"T/2013\":138,\"T/2014\":138,\"T/2015\":131,\"T/2016\":138,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":128,\"T/2022\":135,\"T/2023\":135},\"description\":\"rapporto percentuale tra il numero dei morti a seguito di incidenti stradali avvenuti su strade extraurbane (statali, regionali, provinciali, comunali) e il numero di incidenti accaduti sulle stesse strade nell'anno.\",\"label\":\"mortalità stradale in ambito extraurbano\",\"observations\":2709,\"period\":{\"from\":2004,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - rilevazione degli incidenti stradali con lesione a persone\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"}],\"territories\":[{\"code\":\"ITF3\",\"depth\":2,\"kind\":\"regione\",\"label\":\"Campania\",\"parent\":\"ITF\"}],\"observations\":[{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2006,\"valueTenths\":24,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2007,\"valueTenths\":26,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2008,\"valueTenths\":19,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2009,\"valueTenths\":18,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2010,\"valueTenths\":11,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2011,\"valueTenths\":10,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2012,\"valueTenths\":15,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2013,\"valueTenths\":13,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2014,\"valueTenths\":12,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2016,\"valueTenths\":14,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2017,\"valueTenths\":9,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2018,\"valueTenths\":7,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2019,\"valueTenths\":6,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2020,\"valueTenths\":7,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2021,\"valueTenths\":8,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2022,\"valueTenths\":9,\"status\":null},{\"indicator\":\"07SIC001P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2023,\"valueTenths\":7,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2006,\"valueTenths\":1461,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2007,\"valueTenths\":1606,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2009,\"valueTenths\":1323,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2010,\"valueTenths\":1315,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2011,\"valueTenths\":1704,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2012,\"valueTenths\":1865,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2013,\"valueTenths\":1771,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2014,\"valueTenths\":1723,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2015,\"valueTenths\":1789,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2016,\"valueTenths\":1831,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2017,\"valueTenths\":1660,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2018,\"valueTenths\":1657,\"status\":null},{\"indicator\":\"07SIC004P\",\"territory\":\"ITF3\",\"sex\":\"T\",\"year\":2019,\"valueTenths\":1532,\"status\":null}],\"pagination\":{\"total\":107,\"returned\":30,\"limit\":30,\"offset\":0,\"hasMore\":true,\"nextOffset\":30}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_bes_sicurezza",
+    "query": {
+      "dataset": "istat_bes_sicurezza",
+      "territory": "ITF3",
+      "limit": 30
+    },
+    "data": {
+      "dataset": "istat_bes_sicurezza",
+      "datasetId": "istat-bes-sicurezza",
+      "domain": {
+        "code": "BES_07",
+        "edition": "2025",
+        "label": "Sicurezza"
+      },
+      "period": {
+        "from": 2004,
+        "to": 2023
+      },
+      "periodNote": "Il periodo complessivo non vale per tutti: 07SIC008P parte dal 2004, gli altri dal 2006; la copertura territoriale è dichiarata per ogni anno.",
+      "scale": {
+        "factor": 10,
+        "note": "Valori esatti in decimi dell'unità dichiarata per ogni indicatore."
+      },
+      "flags": [
+        {
+          "code": "g",
+          "meaning": "dato temporaneamente non disponibile / ignoto nella pubblicazione BesT"
+        }
+      ],
+      "caveats": [
+        "Non è spesa pubblica: sono indicatori di sicurezza territoriale, non importi COFOG GF03, qualità o efficienza amministrativa.",
+        "Nell'edizione 2025 il dataflow DF_BES_TERRIT_7 pubblica sei indicatori nel payload acquisito; altri codici 07SIC* restano fuori da questa fetta.",
+        "Il payload espone solo il sesso T: non si inventano serie F/M.",
+        "Tassi per 100.000 abitanti e mortalità stradale percentuale hanno unità e periodi distinti: non si sommano né formano un indice composito.",
+        "Il flag g rende la cella null, distinto da zero osservato e da una riga assente; nessuna imputazione.",
+        "Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante."
+      ],
+      "reconciliation": {
+        "note": "Nessuna riconciliazione economica o F/M/T: il payload pubblica solo T e i territori compositi restano sovrapposti.",
+        "territorialSum": false,
+        "totalBetweenSexes": false
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://www.istat.it/notizia/bes-dei-territori-edizione-2025/",
+        "dataflowId": "DF_BES_TERRIT_7",
+        "dataflowVersion": "1.0",
+        "dataStructure": "BES_TERRIT v1.1",
+        "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.",
+        "reuseTermsEvidence": [
+          "https://www.istat.it/dati/open-data/",
+          "https://www.istat.it/note-legali/"
+        ],
+        "publicationDate": "2025-07-01",
+        "acquisitionDate": "2026-09-16",
+        "checkedAt": "2026-09-16",
+        "assets": {
+          "csv": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_7,1.0/A..BES_07..T.2025",
+            "requestHeaders": {
+              "Accept": "text/csv"
+            },
+            "format": "SDMX-CSV 1.0.0",
+            "bytes": 1661976,
+            "sha256": "2e3d3b9313db9d10030a6ba748fdfe462a795b12baf1e97c802a330582e1c280"
+          },
+          "structure": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_7/1.0?references=all",
+            "format": "SDMX-ML Structure 2.1",
+            "bytes": 13319250,
+            "sha256": "4285fb1d40fd79329d983ed1a9b4fc41cf8ec849341a61a26ff74e3b4a91c3a9"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Non è spesa pubblica: sono indicatori di sicurezza con denominatori distinti, non importi COFOG GF03 o efficienza amministrativa."
+        },
+        "periodo": {
+          "referencePeriod": "2004–2023, intervalli per indicatore",
+          "note": "Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "publicationEdition": "2025",
+          "publicationDate": "2025-07-01",
+          "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+          "acquisitionDate": "2026-09-16",
+          "checkedAt": "2026-09-16",
+          "license": "not-declared"
+        }
+      },
+      "indicators": [
+        {
+          "code": "07SIC001P",
+          "coverage": {
+            "T/2006": 130,
+            "T/2007": 131,
+            "T/2008": 131,
+            "T/2009": 131,
+            "T/2010": 131,
+            "T/2011": 134,
+            "T/2012": 134,
+            "T/2013": 134,
+            "T/2014": 134,
+            "T/2015": 114,
+            "T/2016": 134,
+            "T/2017": 134,
+            "T/2018": 134,
+            "T/2019": 134,
+            "T/2020": 134,
+            "T/2021": 134,
+            "T/2022": 134,
+            "T/2023": 134
+          },
+          "description": "numero di omicidi volontari consumati per 100.000 abitanti.",
+          "label": "omicidi volontari",
+          "observations": 2376,
+          "period": {
+            "from": 2006,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)",
+          "unit": "PER_100THOU_INHA",
+          "unitLabel": "Per 100.000 abitanti"
+        },
+        {
+          "code": "07SIC004P",
+          "coverage": {
+            "T/2006": 131,
+            "T/2007": 131,
+            "T/2008": 111,
+            "T/2009": 131,
+            "T/2010": 131,
+            "T/2011": 134,
+            "T/2012": 134,
+            "T/2013": 134,
+            "T/2014": 134,
+            "T/2015": 134,
+            "T/2016": 134,
+            "T/2017": 134,
+            "T/2018": 127,
+            "T/2019": 134,
+            "T/2020": 134,
+            "T/2021": 134,
+            "T/2022": 134,
+            "T/2023": 134
+          },
+          "description": "numero di denunce di furto in abitazione per 100.000 residenti.",
+          "label": "denunce di furto in abitazione",
+          "observations": 2370,
+          "period": {
+            "from": 2006,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)",
+          "unit": "PER_100THOU_INHA",
+          "unitLabel": "Per 100.000 abitanti"
+        },
+        {
+          "code": "07SIC005P",
+          "coverage": {
+            "T/2006": 131,
+            "T/2007": 131,
+            "T/2008": 131,
+            "T/2009": 131,
+            "T/2010": 131,
+            "T/2011": 134,
+            "T/2012": 127,
+            "T/2013": 89,
+            "T/2014": 134,
+            "T/2015": 134,
+            "T/2016": 134,
+            "T/2017": 134,
+            "T/2018": 134,
+            "T/2019": 131,
+            "T/2020": 134,
+            "T/2021": 134,
+            "T/2022": 134,
+            "T/2023": 134
+          },
+          "description": "numero di denunce di borseggio (furto con destrezza) per 100.000 residenti.",
+          "label": "denunce di borseggio",
+          "observations": 2342,
+          "period": {
+            "from": 2006,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)",
+          "unit": "PER_100THOU_INHA",
+          "unitLabel": "Per 100.000 abitanti"
+        },
+        {
+          "code": "07SIC006P",
+          "coverage": {
+            "T/2006": 131,
+            "T/2007": 131,
+            "T/2008": 131,
+            "T/2009": 131,
+            "T/2010": 131,
+            "T/2011": 134,
+            "T/2012": 134,
+            "T/2013": 134,
+            "T/2014": 134,
+            "T/2015": 134,
+            "T/2016": 134,
+            "T/2017": 134,
+            "T/2018": 134,
+            "T/2019": 127,
+            "T/2020": 134,
+            "T/2021": 134,
+            "T/2022": 134,
+            "T/2023": 134
+          },
+          "description": "numero di denunce di rapina per 100.000 residenti.",
+          "label": "denunce di rapina",
+          "observations": 2390,
+          "period": {
+            "from": 2006,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)",
+          "unit": "PER_100THOU_INHA",
+          "unitLabel": "Per 100.000 abitanti"
+        },
+        {
+          "code": "07SIC007P",
+          "coverage": {
+            "T/2006": 131,
+            "T/2007": 131,
+            "T/2008": 131,
+            "T/2009": 131,
+            "T/2010": 131,
+            "T/2011": 134,
+            "T/2012": 134,
+            "T/2013": 134,
+            "T/2014": 134,
+            "T/2015": 112,
+            "T/2016": 134,
+            "T/2017": 134,
+            "T/2018": 134,
+            "T/2019": 134,
+            "T/2020": 134,
+            "T/2021": 134,
+            "T/2022": 55,
+            "T/2023": 132
+          },
+          "description": "numero di denunce di omicidio preterintenzionale e colposo, strage, infanticidio per 100.000 residenti. sono esclusi gli omicidi volontari.",
+          "label": "altri delitti mortali denunciati",
+          "observations": 2294,
+          "period": {
+            "from": 2006,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)",
+          "unit": "PER_100THOU_INHA",
+          "unitLabel": "Per 100.000 abitanti"
+        },
+        {
+          "code": "07SIC008P",
+          "coverage": {
+            "T/2004": 138,
+            "T/2005": 138,
+            "T/2006": 138,
+            "T/2007": 138,
+            "T/2008": 138,
+            "T/2009": 138,
+            "T/2010": 129,
+            "T/2011": 131,
+            "T/2012": 138,
+            "T/2013": 138,
+            "T/2014": 138,
+            "T/2015": 131,
+            "T/2016": 138,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 128,
+            "T/2022": 135,
+            "T/2023": 135
+          },
+          "description": "rapporto percentuale tra il numero dei morti a seguito di incidenti stradali avvenuti su strade extraurbane (statali, regionali, provinciali, comunali) e il numero di incidenti accaduti sulle stesse strade nell'anno.",
+          "label": "mortalità stradale in ambito extraurbano",
+          "observations": 2709,
+          "period": {
+            "from": 2004,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - rilevazione degli incidenti stradali con lesione a persone",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        }
+      ],
+      "territories": [
+        {
+          "code": "ITF3",
+          "depth": 2,
+          "kind": "regione",
+          "label": "Campania",
+          "parent": "ITF"
+        }
+      ],
+      "observations": [
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2006,
+          "valueTenths": 24,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2007,
+          "valueTenths": 26,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2008,
+          "valueTenths": 19,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2009,
+          "valueTenths": 18,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2010,
+          "valueTenths": 11,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2011,
+          "valueTenths": 10,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2012,
+          "valueTenths": 15,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2013,
+          "valueTenths": 13,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2014,
+          "valueTenths": 12,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2016,
+          "valueTenths": 14,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2017,
+          "valueTenths": 9,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2018,
+          "valueTenths": 7,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2019,
+          "valueTenths": 6,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2020,
+          "valueTenths": 7,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2021,
+          "valueTenths": 8,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2022,
+          "valueTenths": 9,
+          "status": null
+        },
+        {
+          "indicator": "07SIC001P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2023,
+          "valueTenths": 7,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2006,
+          "valueTenths": 1461,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2007,
+          "valueTenths": 1606,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2009,
+          "valueTenths": 1323,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2010,
+          "valueTenths": 1315,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2011,
+          "valueTenths": 1704,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2012,
+          "valueTenths": 1865,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2013,
+          "valueTenths": 1771,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2014,
+          "valueTenths": 1723,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2015,
+          "valueTenths": 1789,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2016,
+          "valueTenths": 1831,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2017,
+          "valueTenths": 1660,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2018,
+          "valueTenths": 1657,
+          "status": null
+        },
+        {
+          "indicator": "07SIC004P",
+          "territory": "ITF3",
+          "sex": "T",
+          "year": 2019,
+          "valueTenths": 1532,
+          "status": null
+        }
+      ],
+      "pagination": {
+        "total": 107,
+        "returned": 30,
+        "limit": 30,
+        "offset": 0,
+        "hasMore": true,
+        "nextOffset": 30
+      }
+    }
+  }
+}

@@ -1,0 +1,1626 @@
+{
+  "n_laws_audited": 12,
+  "accounting_auditor_model": "anthropic/claude-sonnet-5.5",
+  "jury_models": [
+    "anthropic/claude-sonnet-5.5",
+    "openai/gpt-6.3-astra",
+    "google/gemini-4-argon"
+  ],
+  "total_openrouter_runs": 48,
+  "total_dvns_mcp_tool_calls": 47,
+  "unique_dvns_mcp_datasets_queried": [
+    "cpt_finanza_regionale",
+    "debito_pubblico_italiano",
+    "eurostat_cofog",
+    "istat_bes_innovazione",
+    "istat_bes_lavoro",
+    "istat_bes_politica",
+    "istat_bes_sicurezza",
+    "istat_poverta_assoluta",
+    "mef_tax_gap_nazionale",
+    "openbdap_legge_bilancio_storico",
+    "openbdap_ssn_storico_nazionale"
+  ],
+  "accounting_classification_breakdown": {
+    "BILANCIO_GENERALE_STATO": 1,
+    "INVARIANZA_CON_RISCHIO_ATTUATIVO": 5,
+    "NUOVA_SPESA_NETTA": 2,
+    "RIALLOCAZIONE_FONDI_ESISTENTI": 2,
+    "RIDUZIONE_ENTRATE_COPERTA": 2
+  },
+  "jury_consensus_verdict_breakdown": {
+    "PROPORZIONATA_AI_CONTI": 2,
+    "INVARIANZA_CON_INCOGNITA_FUTURA": 5,
+    "ESPANSIVA_MA_DA_COPRIRE": 2,
+    "SIMBOLICA_RISPETTO_AL_COMPARTO": 3
+  },
+  "n_unanimous_3_of_3": 7,
+  "n_majority_at_least_2_of_3": 11,
+  "mean_inter_model_spread": 0.892,
+  "median_inter_model_spread": 0.8,
+  "per_model_jury_profile": {
+    "anthropic/claude-sonnet-5.5": {
+      "mean_adequacy_score": -0.283,
+      "sd_adequacy_score": 0.41,
+      "mean_transparency_score": 4.9
+    },
+    "openai/gpt-6.3-astra": {
+      "mean_adequacy_score": -0.558,
+      "sd_adequacy_score": 0.433,
+      "mean_transparency_score": 6.21
+    },
+    "google/gemini-4-argon": {
+      "mean_adequacy_score": -0.742,
+      "sd_adequacy_score": 0.808,
+      "mean_transparency_score": 5.5
+    }
+  },
+  "laws": [
+    {
+      "votazione_id": "19-375-3",
+      "vote_date": "2025-12-23",
+      "ddl_number": "S.1689",
+      "ddl_title": "Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio pluriennale per il triennio 2026-2028",
+      "topic": "fisco",
+      "act_citation": "Legge 30 dicembre 2025, n. 199 (Legge di Bilancio 2026)",
+      "normattiva_urn": "urn:nir:stato:legge:2025-12-30;199",
+      "regex_regime": "ONERI_QUANTIFICATI",
+      "regex_max_mln_eur": 1278258.45,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 4632,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "BILANCIO_GENERALE_STATO",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": 1253161.46,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 1253161.46,
+        "copertura_mechanism": "saldo generale di bilancio (totali generali di spesa e quadro generale riassuntivo)",
+        "copertura_summary_it": "Gli artt. 18-21 non creano nuovi oneri con coperture specifiche. Approvano i totali generali della spesa dello Stato per il 2026-2028: competenza 1.253.161 mln nel 2026, 1.215.178 mln nel 2027 e 1.219.624 mln nel 2028. In cassa sono 1.278.258, 1.231.073 e 1.232.378 mln. Il finanziamento passa dal quadro generale riassuntivo, cioè dal saldo netto da finanziare, e non da una clausola di copertura. L'art. 20 dà al MEF poteri di variazione compensativa con decreti: trasferimenti per interventi cofinanziati UE, riorganizzazioni, applicazione dei contratti collettivi.",
+        "invarianza_risk_level": "BASSO",
+        "regex_vs_ai_delta_it": "La regex ha letto come ONERI_QUANTIFICATI sei stock di bilancio. Sono totali di spesa in competenza e in cassa, su tre anni, che includono rimborso del debito e spese già esistenti, e non sono oneri aggiuntivi. Sommarli o prenderne il massimo (1.278.258 mln, cassa 2026) darebbe un doppio conteggio tra competenza e cassa e tra anni. Il testo non ha onere e copertura distinti. Il profilo 2026 è il totale di competenza, non una nuova spesa. I valori 2027 (1.215.178) e 2028 (1.219.624) non rientrano nelle colonne richieste del profilo, che arrivano al 2026. Le variazioni compensative dell'art. 20 sono a saldo zero sulla carta, ma il loro effetto reale dipende dai decreti attuativi.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "openbdap_legge_bilancio_storico",
+            "indicator_label_it": "Missione «Debito pubblico» nella Legge di Bilancio (stanziamento)",
+            "latest_year": "2026",
+            "official_value": "430,70 mld € (2026), contro 383,05 mld € nel 2025 (+12,4%) e 418,40 mld € nel 2024",
+            "relevance_it": "La missione vale circa un terzo del totale di competenza 2026 (1.253,16 mld €, circa 34%). Spiega gran parte del livello dei totali approvati dagli artt. 18-19."
+          },
+          {
+            "dataset": "debito_pubblico_italiano",
+            "indicator_label_it": "Stock del debito delle Amministrazioni pubbliche (Banca d'Italia)",
+            "latest_year": "2026 (31/08)",
+            "official_value": "3.200,85 mld € (320.084.770.000.000 centesimi); 3.097,09 mld € a fine 2025. Durata residua media 7,8 anni; il 18,3% scade entro un anno. I dati sono segnalati come «stale» (105 giorni).",
+            "relevance_it": "Misura lo stock che alimenta la spesa per rimborsi e interessi inclusa nel bilancio. Indica anche il fabbisogno di rifinanziamento che il saldo del quadro generale riassuntivo deve coprire."
+          },
+          {
+            "dataset": "debito_pubblico_italiano",
+            "indicator_label_it": "Spesa per interessi sul totale della spesa pubblica (citizenImpact)",
+            "latest_year": "2025",
+            "official_value": "87,15 mld € di interessi, pari al 7,54% della spesa pubblica totale (115.530,9 mld € in centesimi: 1.155,31 mld €). Cioè 7,54 € ogni 100 € spesi.",
+            "relevance_it": "Quantifica la parte di spesa pubblica che non finanzia servizi ma costo del debito, componente rilevante dei totali di spesa dello Stato autorizzati."
+          }
+        ],
+        "mcp_tool_calls_count": 4,
+        "mcp_datasets_queried": [
+          "debito_pubblico_italiano",
+          "eurostat_cofog",
+          "openbdap_legge_bilancio_storico"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "debito"
+            },
+            "output_bytes": 151
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "debito_pubblico_italiano"
+            },
+            "output_bytes": 6072
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "openbdap_legge_bilancio_storico",
+              "years": 3,
+              "mission": "Debito pubblico"
+            },
+            "output_bytes": 1695
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "eurostat_cofog",
+              "country": "IT",
+              "cofog": "TOTAL"
+            },
+            "output_bytes": 4288
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "PROPORZIONATA_AI_CONTI",
+          "consensus_strength": "2/3 Maggioranza",
+          "unanimous": false,
+          "mean_adequacy_score": 0.5,
+          "inter_model_spread": 1.2,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 7.5
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": 0.3,
+            "transparency_score_0_10": 6.0,
+            "rhetoric_vs_reality_verdict": "PROPORZIONATA_AI_CONTI",
+            "promise_vs_reality_it": "La maggioranza presenta la manovra come prudente e responsabile, l'opposizione come insufficiente su sanità e salari. Gli artt. 18-21 però non creano nuovi oneri e approvano soltanto i totali di spesa (1.253 mld € di competenza nel 2026), di cui circa un terzo, 430,7 mld €, va al debito pubblico: il confronto politico riguarda quindi margini molto più ridotti del totale.",
+            "citizen_impact_it": "Gli articoli esaminati non introducono nuovi servizi o diritti: autorizzano la spesa dello Stato e i poteri di variazione del MEF, e circa 7,5 € ogni 100 € di spesa pubblica restano assorbiti dagli interessi sul debito invece di finanziare servizi."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": 0.0,
+            "transparency_score_0_10": 8.5,
+            "rhetoric_vs_reality_verdict": "PROPORZIONATA_AI_CONTI",
+            "promise_vs_reality_it": "La maggioranza ha approvato il bilancio con 110 voti favorevoli contro 66 contrari, ma i 1.253,16 miliardi di euro autorizzati per il 2026 rappresentano la spesa complessiva dello Stato, non nuove risorse disponibili per le promesse politiche. La sola missione «Debito pubblico» assorbe 430,70 miliardi, circa il 34% del totale, tra rimborsi e interessi: i dati aggregati non consentono di stabilire se le nuove misure siano adeguate né di confrontare direttamente questo totale con la spesa pubblica consolidata COFOG.",
+            "citizen_impact_it": "Il bilancio autorizza il finanziamento delle attività statali e dei servizi pubblici, ma i totali approvati non garantiscono di per sé prestazioni migliori o maggiori risorse per le famiglie, mentre nel 2025 i soli interessi sul debito hanno assorbito 7,54 euro ogni 100 euro di spesa pubblica."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": 1.2,
+            "transparency_score_0_10": 8.0,
+            "rhetoric_vs_reality_verdict": "MANOVRA_STRUTTURALE_SISTEMICA",
+            "promise_vs_reality_it": "Mentre maggioranza e opposizione si scontrano sulle scelte politiche discrezionali, i saldi generali della Legge di Bilancio 2026 mostrano che su 1.253,16 miliardi di euro di spesa di competenza autorizzata, ben 430,70 miliardi (il 34,4%) sono assorbiti in via automatica dalla missione «Debito pubblico». L'ampiezza dei margini di manovra reale resta fortemente vincolata da uno stock di debito oltre i 3.097 miliardi e da una spesa per interessi che drena circa 7,54 euro ogni 100 euro di spesa pubblica.",
+            "citizen_impact_it": "L'approvazione dei totali di spesa (1.278,26 miliardi di cassa nel 2026) evita l'esercizio provvisorio e garantisce la continuità operativa dei servizi statali, dei fondi cofinanziati UE e dei rinnovi contrattuali pubblici, pur lasciando oltre un terzo delle risorse vincolato al servizio del debito."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-148-1",
+      "vote_date": "2024-01-23",
+      "ddl_number": "S.615",
+      "ddl_title": "Disposizioni per l'attuazione dell'autonomia differenziata delle Regioni a statuto ordinario ai sensi dell'articolo 116, terzo comma, della Costituzione",
+      "topic": "riforme_istituzionali",
+      "act_citation": "Legge 26 giugno 2024, n. 86 (Autonomia differenziata)",
+      "normattiva_urn": "urn:nir:stato:legge:2024-06-26;86",
+      "regex_regime": "CLAUSOLA_INVARIANZA",
+      "regex_max_mln_eur": null,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "INVARIANZA_CON_RISCHIO_ATTUATIVO",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": 0.0,
+          "2025": 0.0,
+          "2026": 0.0,
+          "a_decorrere": 0.0
+        },
+        "effective_annual_runrate_mln_eur": 0.0,
+        "copertura_mechanism": "invarianza finanziaria (clausola generale art. 9, c. 1) con rinvio al finanziamento dei LEP nel rispetto dell'art. 17 L. 196/2009",
+        "copertura_summary_it": "L'art. 9, c. 1 stabilisce che né la legge né le singole intese devono produrre nuovi o maggiori oneri per la finanza pubblica. Non c'è alcuno stanziamento e non c'è una copertura quantificata. Il finanziamento dei LEP è rinviato a successivi provvedimenti, da adottare con le procedure dell'art. 17 L. 196/2009 e nel rispetto degli equilibri di bilancio (art. 9, c. 2). L'art. 10 prevede solo la ricognizione e l'unificazione di fonti di finanziamento già esistenti, con finalità perequative. L'art. 8 affida alla Commissione paritetica il monitoraggio annuale degli oneri e delle compartecipazioni.",
+        "invarianza_risk_level": "ALTO",
+        "regex_vs_ai_delta_it": "La regex non trova importi in milioni di euro (max=None) e classifica il testo come CLAUSOLA_INVARIANZA. Questo è corretto sul piano formale, ma non dice che la delega a 0 € è solo sulla carta. Il costo effettivo dipende dalla determinazione dei LEP (art. 3 e 4) e dai trasferimenti di funzioni con compartecipazioni a tributi erariali (art. 5 e 8). Questi atti non sono quantificati nella legge. La Corte costituzionale (sent. 192/2024) ha dichiarato illegittimi l'art. 8, c. 2 e l'art. 9, c. 4, nella parte in cui rendeva facoltativo il concorso delle regioni differenziate alla finanza pubblica. Questo indebolisce le salvaguardie dell'invarianza e aumenta il rischio attuativo.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "openbdap_legge_bilancio_storico",
+            "indicator_label_it": "Missione «Relazioni finanziarie con le autonomie territoriali» (stanziamenti di bilancio)",
+            "latest_year": "2026",
+            "official_value": "156,92 mld € (2026), contro 151,11 mld € nel 2025 (+3,85%) e 147,39 mld € nel 2024 (+2,52%)",
+            "relevance_it": "È il capitolo di bilancio statale che finanzia le autonomie territoriali. Le intese e le compartecipazioni previste dalla legge andrebbero a incidere su questo perimetro, che oggi non ha alcuna quantificazione specifica per l'autonomia differenziata."
+          },
+          {
+            "dataset": "cpt_finanza_regionale",
+            "indicator_label_it": "Saldo entrate–spese territorializzato della PA consolidata, Lombardia (esempio di regione candidata a intesa)",
+            "latest_year": "2023",
+            "official_value": "+52,52 mld € (entrate 249,40 mld €, spese 196,89 mld €); circa 5.245 € pro capite, con 10.012.054 residenti",
+            "relevance_it": "Mostra l'ordine di grandezza dei flussi regionali su cui possono incidere le compartecipazioni ai tributi dell'art. 5 e dell'art. 8. Il saldo CPT non è un residuo fiscale e non misura i trasferimenti netti tra regioni."
+          },
+          {
+            "dataset": "istat_bes_politica",
+            "indicator_label_it": "Partecipazione elettorale alle elezioni del Parlamento europeo (BES Politica e istituzioni)",
+            "latest_year": "2024",
+            "official_value": "49,8% degli aventi diritto in Italia (56,1% nel 2019, 73,1% nel 2004)",
+            "relevance_it": "È un indicatore di contesto sulla partecipazione democratica e istituzionale. Non misura la spesa né gli effetti della legge, e va letto come un proxy debole del tema del decentramento."
+          }
+        ],
+        "mcp_tool_calls_count": 5,
+        "mcp_datasets_queried": [
+          "cpt_finanza_regionale",
+          "istat_bes_politica",
+          "openbdap_legge_bilancio_storico"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "cpt"
+            },
+            "output_bytes": 178
+          },
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "bes politica"
+            },
+            "output_bytes": 224
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "openbdap_legge_bilancio_storico",
+              "mission": "Relazioni finanziarie con le autonomie territoriali",
+              "years": 3
+            },
+            "output_bytes": 1906
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "istat_bes_politica",
+              "territory": "IT",
+              "limit": 10
+            },
+            "output_bytes": 10325
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "cpt_finanza_regionale",
+              "region": "Lombardia"
+            },
+            "output_bytes": 3174
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+          "consensus_strength": "3/3 Unanime",
+          "unanimous": true,
+          "mean_adequacy_score": -1.2,
+          "inter_model_spread": 0.8,
+          "divergence_level": "DIVERGENZA_MODERATA",
+          "mean_transparency_score": 4.0
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": -0.8,
+            "transparency_score_0_10": 4.0,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (FdI, Lega, FI) presenta la legge come strumento di responsabilità, efficienza e superamento dei divari, mentre l'opposizione (PD, M5S, AVS, IV) denuncia il rischio di frammentare l'unità del Paese e di aumentare le disuguaglianze territoriali. Sul piano contabile la legge stanzia 0 euro e rinvia a provvedimenti futuri il finanziamento dei LEP, senza quantificarne il costo, in un perimetro di bilancio (Relazioni finanziarie con le autonomie territoriali, circa 157 mld € nel 2026) su cui le intese potrebbero incidere in misura oggi non stimata.",
+            "citizen_impact_it": "Nell'immediato non cambia nulla per i cittadini, perché la legge è solo procedurale; gli effetti sui servizi (sanità, istruzione, trasporti) dipenderanno dalle singole intese, e soprattutto dalla definizione e dal finanziamento dei LEP, che al momento non sono né quantificati né coperti."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -1.2,
+            "transparency_score_0_10": 5.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza presenta l’autonomia differenziata come uno strumento di efficienza e responsabilizzazione delle Regioni, mentre le principali opposizioni temono un ampliamento dei divari territoriali. A fronte di 156,92 miliardi di euro stanziati nel 2026 per le relazioni finanziarie con le autonomie territoriali, la legge non introduce risorse aggiuntive e rinvia a provvedimenti successivi il finanziamento dei livelli essenziali delle prestazioni, lasciando incerto il costo effettivo della riforma.",
+            "citizen_impact_it": "La legge non finanzia direttamente nuovi servizi per i cittadini: gli effetti concreti su sanità, istruzione e altre prestazioni dipenderanno dalle future intese regionali e dalle risorse disponibili per garantire livelli essenziali uniformi sul territorio nazionale."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -1.6,
+            "transparency_score_0_10": 2.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza presenta il provvedimento come una riforma storica per l'efficienza e il superamento dei divari territoriali, mentre l'opposizione denuncia il rischio di una spaccatura del Paese e di un definanziamento dei servizi al Sud. Sul piano strettamente contabile, a fronte di un perimetro delle relazioni finanziarie con le autonomie da oltre 150 miliardi di euro annui, la legge impone una clausola di totale invarianza finanziaria (0 euro stanziati), rinviando a futuri provvedimenti l'intera quantificazione e copertura dei Livelli Essenziali delle Prestazioni (LEP).",
+            "citizen_impact_it": "Nell'immediato non cambia nulla per i servizi pubblici e la fiscalità dei cittadini, poiché il trasferimento effettivo delle funzioni alle Regioni sulle materie legate ai diritti civili e sociali resta bloccato fino alla futura definizione e copertura finanziaria dei LEP."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-80-1",
+      "vote_date": "2023-06-22",
+      "ddl_number": "S.685",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 4 maggio 2023, n. 48, recante misure urgenti per l'inclusione sociale e l'accesso al mondo del lavoro",
+      "topic": "welfare_pensioni",
+      "act_citation": "Decreto-Legge 4 maggio 2023, n. 48",
+      "normattiva_urn": "urn:nir:stato:decreto.legge:2023-05-04;48",
+      "regex_regime": "ONERI_QUANTIFICATI",
+      "regex_max_mln_eur": 5050.8,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "NUOVA_SPESA_NETTA",
+        "annual_profile_mln_eur": {
+          "2023": 3905.5,
+          "2024": 5050.8,
+          "2025": 317.0,
+          "2026": 330.0,
+          "a_decorrere": 495.0
+        },
+        "effective_annual_runrate_mln_eur": 5050.8,
+        "copertura_mechanism": "ricorso all'indebitamento (scostamento di bilancio autorizzato) per gli oneri 2023-2024; dal 2025 il profilo residuo è quasi solo interessi passivi",
+        "copertura_summary_it": "L'art. 44, comma 4, finanzia gli oneri degli artt. 18, 39-42 e dei commi 1 e 3 (3.905,5 mln nel 2023, 5.050,8 mln nel 2024, 317 mln nel 2025, 330 mln nel 2026 e 495 mln annui a decorrere dal 2033) con il ricorso all'indebitamento indicato alla lett. g) del comma 4. Gli interessi passivi sul nuovo debito sono valutati in 43 mln nel 2023, 184 mln nel 2024 e 490 mln annui dal 2033. Il testo fornito si interrompe prima delle altre lettere del comma 4, quindi non si può verificare se ci siano coperture aggiuntive. Il comma 2 modifica l'acconto IRES/IRAP per le assicurazioni (0,60% per il periodo d'imposta 2022, 0,50% dal periodo successivo). Il comma 3 incrementa di 545 mln nel 2023 il fondo del DL 251/1981. L'art. 42 (60 mln nel 2023 per i centri estivi e i servizi socio-educativi) è coperto rinviando all'art. 44.",
+        "invarianza_risk_level": "MEDIO",
+        "regex_vs_ai_delta_it": "La regex elenca 8 importi come se fossero oneri distinti, ma mescola oneri lordi (5.050,8; 3.905,5), versioni di indebitamento netto (3.937,5; 516) e voci di interessi o una tantum (545 del fondo 2023; 495 e 516 a regime). Questi importi non vanno sommati, perché il comma 4 aggrega gli oneri di più articoli e l'onere dell'art. 42 (60 mln) è già compreso nel totale. Il testo troncato non permette di attribuire ad ADI e SFL la quota esatta, che sta negli articoli iniziali non forniti. Solo la lettura semantica mostra che 5.050,8 mln è il picco 2024 e che il profilo di lungo periodo (317-495 mln) è dominato dagli interessi sul debito. Il rischio attuativo sta nei limiti di spesa dell'Assegno di inclusione e nel decreto di riparto dell'art. 42, che richiede un DPCM entro 90 giorni.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "istat_poverta_assoluta",
+            "indicator_label_it": "Incidenza di povertà assoluta individuale (% di persone in famiglie in povertà assoluta)",
+            "latest_year": "2024",
+            "official_value": "9,8% (9,7% nel 2022 e 2023; 8,3% nel 2018)",
+            "relevance_it": "È il fenomeno che l'Assegno di inclusione e il SFL, successori del Reddito di cittadinanza, dovrebbero contrastare. L'incidenza non è scesa dopo il 2023."
+          },
+          {
+            "dataset": "eurostat_cofog",
+            "indicator_label_it": "Spesa pubblica COFOG GF1007 – Esclusione sociale n.c.a. (Italia)",
+            "latest_year": "2024",
+            "official_value": "14,98 mld € (0,7% del PIL), contro 19,70 mld € (0,9%) nel 2023 e 28,47 mld € (1,4%) nel 2022",
+            "relevance_it": "Questa sottofunzione include le misure di contrasto alla povertà. Il calo dal 2022 al 2024 coincide con il passaggio dal Reddito di cittadinanza a ADI e SFL, e la nuova misura non compensa quella riduzione. Gli importi sono in contabilità SEC e non sono confrontabili con gli oneri del decreto."
+          }
+        ],
+        "mcp_tool_calls_count": 3,
+        "mcp_datasets_queried": [
+          "eurostat_cofog",
+          "istat_poverta_assoluta"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "poverta"
+            },
+            "output_bytes": 839
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "istat_poverta_assoluta",
+              "measure": "INCID_POVASS_INDIV",
+              "territory": "IT"
+            },
+            "output_bytes": 6678
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "eurostat_cofog",
+              "country": "IT",
+              "cofog": "GF1007"
+            },
+            "output_bytes": 3824
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "ESPANSIVA_MA_DA_COPRIRE",
+          "consensus_strength": "2/3 Maggioranza",
+          "unanimous": false,
+          "mean_adequacy_score": -0.13,
+          "inter_model_spread": 1.2,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 6.2
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": -0.4,
+            "transparency_score_0_10": 5.5,
+            "rhetoric_vs_reality_verdict": "ESPANSIVA_MA_DA_COPRIRE",
+            "promise_vs_reality_it": "La maggioranza ha presentato il decreto come il superamento del Reddito di cittadinanza con misure mirate su inclusione e lavoro, mentre le opposizioni (PD, M5S, AVS) lo hanno letto come un taglio alle fasce povere. I conti mostrano oneri reali ma concentrati nel 2023-2024 (3,9 e 5,05 mld €) e finanziati con scostamento di bilancio, con un profilo residuo di soli 317-495 mln €/anno; la spesa pubblica per l'esclusione sociale è scesa da 28,5 mld € (2022) a 15 mld € (2024) e la povertà assoluta è rimasta al 9,8%.",
+            "citizen_impact_it": "Dal 2024 il sostegno al reddito passa all'Assegno di inclusione, subordinato alla prova dei mezzi e a un percorso di attivazione, e al Supporto per la formazione e il lavoro, mentre i Comuni ricevono 60 mln € una tantum nel 2023 per centri estivi e servizi socio-educativi per minori, senza che si osservi una riduzione della povertà assoluta."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -0.6,
+            "transparency_score_0_10": 6.5,
+            "rhetoric_vs_reality_verdict": "ESPANSIVA_MA_DA_COPRIRE",
+            "promise_vs_reality_it": "La maggioranza di centrodestra ha approvato la riforma dell'inclusione e del lavoro, contrastata da PD, M5S e AVS, con oneri che raggiungono 5,05 miliardi nel 2024, equivalenti per ordine di grandezza all'1,08% della spesa pubblica per la protezione sociale. Il ricorso all'indebitamento autorizzato limita la solidità strutturale dell'intervento: dal 2033, 490 dei 495 milioni annui residui sono interessi passivi, mentre la povertà assoluta individuale è passata dal 9,7% del 2023 al 9,8% del 2024, senza che questo dato dimostri un effetto causale della riforma.",
+            "citizen_impact_it": "Dal 2024 le famiglie in possesso dei requisiti possono ricevere l'Assegno di inclusione aderendo a percorsi personalizzati di inserimento sociale e lavorativo, mentre per i centri estivi e i servizi socioeducativi comunali sono stati stanziati 60 milioni limitatamente al 2023."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": 0.6,
+            "transparency_score_0_10": 6.5,
+            "rhetoric_vs_reality_verdict": "MANOVRA_STRUTTURALE_SISTEMICA",
+            "promise_vs_reality_it": "La maggioranza ha presentato il decreto come una riforma organica per il superamento del Reddito di cittadinanza a favore del lavoro, mentre le opposizioni hanno denunciato un taglio netto al sostegno contro la povertà. Nei conti pubblici si registra un intervento rilevante (fino a 5,05 miliardi nel 2024 per le misure complessive del decreto, in larga parte coperte a debito nel primo biennio), che si inserisce tuttavia in una contrazione strutturale della spesa per l'esclusione sociale scesa da 28,47 miliardi nel 2022 a 14,98 miliardi nel 2024 a fronte di un'incidenza della povertà assoluta rimasta stabile al 9,8%.",
+            "citizen_impact_it": "Dal 2024 il Reddito di cittadinanza viene sostituito dall'Assegno di inclusione (riservato ai nuclei con minori, disabili, over 60 o in condizione di svantaggio) e dal Supporto per la formazione e il lavoro per gli occupabili, oltre a uno stanziamento di 60 milioni nel 2023 ai Comuni per i centri estivi."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-160-76",
+      "vote_date": "2024-02-20",
+      "ddl_number": "S.1005",
+      "ddl_title": "Conversione in legge del decreto-legge 29 dicembre 2023, n. 212, recante misure urgenti relative alle agevolazioni fiscali di cui agli articoli 119, 119-ter e 121 del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77",
+      "topic": "fisco",
+      "act_citation": "Decreto-Legge 29 dicembre 2023, n. 212",
+      "normattiva_urn": "urn:nir:stato:decreto.legge:2023-12-29;212",
+      "regex_regime": "ONERI_QUANTIFICATI",
+      "regex_max_mln_eur": 16.44,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 8827,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "RIALLOCAZIONE_FONDI_ESISTENTI",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": 16.44,
+          "2025": null,
+          "2026": null,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 16.44,
+        "copertura_mechanism": "riduzione del fondo per la compensazione degli effetti finanziari non previsti a legislazione vigente (attualizzazione contributi pluriennali, art. 6 c. 2 DL 154/2023)",
+        "copertura_summary_it": "L'unico onere quantificato è il contributo dell'art. 1 c. 2 per i soggetti con reddito di riferimento fino a 15.000 euro. Vale 16,441 mln € nel solo 2024 (fabbisogno e indebitamento netto). Si copre con la riduzione del fondo per l'attualizzazione dei contributi pluriennali (art. 1 c. 3). Il testo Normattiva fornito si interrompe a metà di questo rinvio, quindi il riferimento normativo esatto del fondo non è verificabile. Il contributo è erogato 'nei limiti delle risorse disponibili' e a valere sulle risorse dell'art. 9 c. 3 DL 176/2022. Gli artt. 2 e 3 (restrizioni su cessione/sconto, obbligo assicurativo, revisione del bonus barriere architettoniche) non riportano oneri o coperture nel testo fornito.",
+        "invarianza_risk_level": "MEDIO",
+        "regex_vs_ai_delta_it": "La regex coglie solo 16,44 mln € e li legge come onere strutturale con massimo 16,44. Si tratta invece di un onere una tantum del 2024, già coperto da una riduzione di fondo, quindi cifra di onere e di copertura coincidono e non vanno sommate. La regex non vede gli effetti non quantificati: la non recuperabilità delle detrazioni Superbonus con SAL al 31/12/2023 anche senza il salto di due classi, la chiusura della cessione del credito per i bonus barriere architettoniche dal 2024 (con eccezioni), il decreto MEF per i criteri del contributo e il decreto attuativo sull'obbligo assicurativo. Un'eventuale perdita di gettito dall'art. 1 c. 1 non risulta quantificata nel testo fornito e andrebbe verificata nella relazione tecnica.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "debito_pubblico_italiano",
+            "indicator_label_it": "Stock del debito pubblico (Banca d'Italia)",
+            "latest_year": "2026 (31/08/2026)",
+            "official_value": "≈ 3.200,8 mld € (320.084.770.000.000 centesimi); segnalato come dato 'stale' (105 giorni)",
+            "relevance_it": "I crediti d'imposta e la cessione dei bonus edilizi pesano sul fabbisogno e sul debito, e il DL 212/2023 limita questo canale di spesa."
+          },
+          {
+            "dataset": "debito_pubblico_italiano",
+            "indicator_label_it": "Spesa per interessi sul debito e quota sulla spesa pubblica totale",
+            "latest_year": "2025",
+            "official_value": "≈ 87,15 mld € di interessi, pari al 7,54% della spesa pubblica totale (754 punti base), contro 7,70% nel 2024",
+            "relevance_it": "Misura il costo di finanziamento del debito, a cui hanno contribuito gli effetti di cassa dei crediti da bonus edilizi che la norma cerca di contenere."
+          },
+          {
+            "dataset": "istat_poverta_assoluta",
+            "indicator_label_it": "Incidenza di povertà assoluta individuale (% di individui)",
+            "latest_year": "2024",
+            "official_value": "9,8% (era 9,7% nel 2023)",
+            "relevance_it": "Il contributo e la deroga alla cessione del credito riguardano i contribuenti con reddito di riferimento fino a 15.000 euro, cioè la fascia a basso reddito più esposta alla stretta. Il dato ISTAT è un'incidenza, non una spesa, e non misura l'efficacia della norma."
+          }
+        ],
+        "mcp_tool_calls_count": 5,
+        "mcp_datasets_queried": [
+          "debito_pubblico_italiano",
+          "istat_poverta_assoluta",
+          "mef_tax_gap_nazionale"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "superbonus"
+            },
+            "output_bytes": 40
+          },
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "debito"
+            },
+            "output_bytes": 151
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "debito_pubblico_italiano"
+            },
+            "output_bytes": 6072
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "mef_tax_gap_nazionale"
+            },
+            "output_bytes": 17661
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "istat_poverta_assoluta",
+              "measure": "INCID_POVASS_INDIV",
+              "territory": "IT"
+            },
+            "output_bytes": 6678
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "PROPORZIONATA_AI_CONTI",
+          "consensus_strength": "2/3 Maggioranza",
+          "unanimous": false,
+          "mean_adequacy_score": -0.17,
+          "inter_model_spread": 0.8,
+          "divergence_level": "DIVERGENZA_MODERATA",
+          "mean_transparency_score": 6.2
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": 0.3,
+            "transparency_score_0_10": 5.0,
+            "rhetoric_vs_reality_verdict": "PROPORZIONATA_AI_CONTI",
+            "promise_vs_reality_it": "La maggioranza presenta il decreto come una stretta necessaria per frenare l'impatto dei bonus edilizi sui conti pubblici, mentre l'opposizione denuncia il danno a famiglie e imprese. L'onere diretto è però minimo (16,4 milioni nel solo 2024, coperti con un fondo esistente) rispetto a un debito di circa 3.200 miliardi: il peso reale della norma sta nei risparmi attesi dalla stretta, che il testo non quantifica, e non in nuova spesa. Il contributo, inoltre, è erogato solo 'nei limiti delle risorse disponibili' e la sua copertura finale non è del tutto verificabile.",
+            "citizen_impact_it": "Chi ha un reddito di riferimento fino a 15.000 euro e lavori già al 60% a fine 2023 può ottenere un contributo limitato per le spese del 2024, ma per tutti gli altri diventano più restrittivi cessione e sconto in fattura, con l'obbligo di assicurazione contro le calamità e una revisione del bonus barriere architettoniche."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -0.3,
+            "transparency_score_0_10": 7.0,
+            "rhetoric_vs_reality_verdict": "PROPORZIONATA_AI_CONTI",
+            "promise_vs_reality_it": "La maggioranza ha approvato la stretta sui bonus edilizi, mentre M5S, PD e AVS hanno votato contro: il sostegno compensativo ai redditi bassi dispone di 16,441 milioni di euro per il solo 2024, mediante riallocazione di risorse esistenti. La misura è coerente con l'obiettivo di contenere gli impegni finanziari pubblici, ma i dati disponibili non consentono di quantificare i risparmi complessivi né di verificare se il contributo sia sufficiente per tutti i beneficiari.",
+            "citizen_impact_it": "I contribuenti con reddito di riferimento fino a 15.000 euro e lavori ammessi già completati almeno al 60% entro il 2023 possono ottenere un contributo per le spese sostenute da gennaio a ottobre 2024, nei limiti dei fondi disponibili, mentre si restringono le possibilità di cessione del credito e sconto in fattura."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -0.5,
+            "transparency_score_0_10": 6.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "Mentre la maggioranza presenta il decreto come una messa in sicurezza dei conti pubblici con tutele per i meno abbienti e l'opposizione denuncia l'abbandono di imprese e condomini con lavori in corso, il provvedimento stanzia appena 16,44 milioni di euro nel solo 2024 per i redditi sotto i 15.000 euro. Tale cifra, ricavata da residui di fondi preesistenti, appare puramente simbolica sia rispetto alla mole multimiliardaria dei crediti edilizi che gravano su un debito pubblico oltre i 3.200 miliardi, sia rispetto al reale fabbisogno dei cantieri rimasti bloccati dal décalage dell'aliquota.",
+            "citizen_impact_it": "I proprietari e i condomini con lavori Superbonus già contabilizzati entro fine 2023 evitano la restituzione dei crediti ceduti anche senza il salto di due classi energetiche, ma subiscono una forte stretta sul bonus barriere architettoniche al 75% e l'obbligo di polizza catastrofale nei crateri sismici, mentre i nuclei a basso reddito possono accedere a un fondo di compensazione estremamente limitato."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-95-326",
+      "vote_date": "2023-08-02",
+      "ddl_number": "S.797",
+      "ddl_title": "Delega al Governo per la riforma fiscale",
+      "topic": "fisco",
+      "act_citation": "Legge 9 agosto 2023, n. 111 (Delega riforma fiscale)",
+      "normattiva_urn": "urn:nir:stato:legge:2023-08-09;111",
+      "regex_regime": "ONERI_QUANTIFICATI",
+      "regex_max_mln_eur": 8000.0,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "INVARIANZA_CON_RISCHIO_ATTUATIVO",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": null,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 0.0,
+        "copertura_mechanism": "invarianza con compensazione interna ai decreti legislativi, fondo MEF per maggiori entrate/risparmi e art. 17 c. 2 L. 196/2009; uso eventuale delle risorse di cui all'art. 1 c. 2 L. 178/2020",
+        "copertura_summary_it": "L'art. 22 c. 1 esclude nuovi o maggiori oneri e aumenti della pressione tributaria. Se un decreto legislativo genera oneri, questi vanno coperti con compensazioni interne, con l'uso parziale delle risorse dell'art. 1 c. 2 della L. 178/2020 (eventualmente integrate) o con le procedure dell'art. 17 c. 2 della L. 196/2009. In alternativa si usano le maggiori entrate o i risparmi dei decreti già trasmessi alle Camere, che confluiscono in un fondo del MEF. Il testo fornito si interrompe a metà dell'art. 22, quindi le clausole finali dei decreti onerosi non sono verificabili.",
+        "invarianza_risk_level": "ALTO",
+        "regex_vs_ai_delta_it": "La regex ha classificato la legge come ONERI_QUANTIFICATI con un massimo di 8.000 mln €, ma nel testo fornito non compare nessuna autorizzazione di spesa con profilo annuo. Quegli importi (8.000, 7.000, 6.000, 5.000) sono con ogni probabilità un riferimento alle risorse del fondo della L. 178/2020, che sono una possibile copertura e non un onere della legge. L'onere netto della delega è quindi 0 € sulla carta, mentre il costo reale (taglio IRPEF/cuneo, flat tax incrementale, revisione dei regimi agevolati) dipenderà dai decreti attuativi, dalle relazioni tecniche e dal rispetto della sequenza di compensazione, e non si ricava dal testo.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "mef_tax_gap_nazionale",
+            "indicator_label_it": "Tax gap IRPEF lavoro autonomo e impresa (gettito evaso stimato)",
+            "latest_year": "2022",
+            "official_value": "36,95 mld € (propensione all'evasione 59,8%); per confronto IVA 28,97 mld € (18,4%)",
+            "relevance_it": "La delega punta a recuperare base imponibile e a semplificare il sistema; l'evasione IRPEF degli autonomi è la componente più ampia del tax gap su cui si dovrebbero finanziare le riduzioni di aliquota."
+          },
+          {
+            "dataset": "debito_pubblico_italiano",
+            "indicator_label_it": "Stock del debito delle Amministrazioni pubbliche",
+            "latest_year": "2026 (31 agosto)",
+            "official_value": "3.200,85 mld € (stock di fine mese, dato segnalato come non aggiornato)",
+            "relevance_it": "La clausola di invarianza tutela i saldi di finanza pubblica: un decreto delegato non coperto si sommerebbe a uno stock di debito già molto elevato."
+          },
+          {
+            "dataset": "debito_pubblico_italiano",
+            "indicator_label_it": "Spesa per interessi sul debito e quota sulla spesa pubblica totale",
+            "latest_year": "2025",
+            "official_value": "87,15 mld € di interessi, pari al 7,54% della spesa pubblica totale (7,54 € ogni 100 €)",
+            "relevance_it": "Il costo degli interessi riduce lo spazio fiscale per coprire eventuali oneri dei decreti attuativi della riforma e rende più stringente il vincolo di neutralità finanziaria dell'art. 22."
+          }
+        ],
+        "mcp_tool_calls_count": 4,
+        "mcp_datasets_queried": [
+          "debito_pubblico_italiano",
+          "mef_tax_gap_nazionale"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "tax_gap"
+            },
+            "output_bytes": 158
+          },
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "irpef"
+            },
+            "output_bytes": 406
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "mef_tax_gap_nazionale"
+            },
+            "output_bytes": 17661
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "debito_pubblico_italiano",
+              "limit": 5
+            },
+            "output_bytes": 6115
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+          "consensus_strength": "3/3 Unanime",
+          "unanimous": true,
+          "mean_adequacy_score": -0.57,
+          "inter_model_spread": 1.2,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 4.8
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": 0.0,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (110 voti favorevoli) presenta la delega come la grande riforma che semplifica il fisco e riduce le aliquote, mentre l'opposizione (M5S, PD, AVS) teme tagli di entrate non coperti e vantaggi squilibrati. La legge però stanzia 0 euro: dichiara che non ci sono nuovi oneri e rimanda la copertura ai singoli decreti legislativi. Il tax gap IRPEF di autonomi e imprese (circa 37 mld € l'anno) e 87 mld € di interessi sul debito mostrano quanto sarà stretto il margine per finanziare le promesse.",
+            "citizen_impact_it": "Nell'immediato non cambia nulla per cittadini e imprese, perché la legge è solo una cornice di principi; gli effetti concreti su aliquote, sanzioni e adempimenti dipenderanno dai decreti attuativi da adottare entro 36 mesi e dalle coperture che questi riusciranno a trovare."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -0.5,
+            "transparency_score_0_10": 6.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza, sostenuta anche da Azione e Italia Viva, ha approvato una riforma fiscale di ampia portata, mentre PD, M5S e AVS hanno votato contro: la delega, però, non stanzia nuove risorse nette e rinvia le coperture ai decreti attuativi. A fronte di un’evasione IRPEF di autonomi e imprese stimata in 36,95 miliardi di euro nel 2022, il recupero di gettito rappresenta una possibilità, non una copertura già disponibile per ridurre le imposte.",
+            "citizen_impact_it": "La delega non riduce direttamente le imposte: eventuali risparmi per i contribuenti, semplificazioni degli adempimenti e modifiche delle sanzioni dipendono dai decreti attuativi e dalla disponibilità delle relative coperture."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -1.2,
+            "transparency_score_0_10": 3.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "Mentre la maggioranza (e Azione-IV) presenta la delega come una svolta epocale di riduzione fiscale e le opposizioni (PD, M5S, AVS) denunciano tagli regressivi e condoni, il testo di legge non stanzia un solo euro aggiuntivo, rinviando ogni copertura ai futuri decreti attuativi. Questa neutralità formale si scontra con un vincolo di bilancio rigidissimo, segnato da 87,15 miliardi di spesa annua per interessi sul debito e da un tax gap di quasi 37 miliardi solo sull'IRPEF di autonomi e imprese.",
+            "citizen_impact_it": "Nell'immediato non cambia nulla per le tasche dei contribuenti, poiché il taglio delle aliquote, la semplificazione degli adempimenti e la revisione delle sanzioni dipenderanno interamente dalle risorse che il Governo riuscirà a reperire nei successivi decreti legislativi."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-295-120",
+      "vote_date": "2025-04-15",
+      "ddl_number": "S.1241",
+      "ddl_title": "Misure di garanzia per l'erogazione delle prestazioni sanitarie e altre disposizioni in materia sanitaria",
+      "topic": "sanita",
+      "act_citation": "DL 7 giugno 2024, n. 73 conv. L. 107/2024 & DDL S.1241 (Liste d'attesa SSN)",
+      "normattiva_urn": "urn:nir:stato:decreto.legge:2024-06-07;73",
+      "regex_regime": "ONERI_QUANTIFICATI",
+      "regex_max_mln_eur": 165.9,
+      "recovered_historical_articles": [
+        "7"
+      ],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "RIDUZIONE_ENTRATE_COPERTA",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": 165.9,
+          "2025": 165.5,
+          "2026": 160.3,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 165.5,
+        "copertura_mechanism": "riduzione di fondi/autorizzazioni di spesa e riallocazione interna al FSN, con invarianza per le misure organizzative",
+        "copertura_summary_it": "Il testo Normattiva fornito è troncato prima del comma 3 dell'art. 7 e prima dell'articolo sulla copertura finanziaria. Gli oneri quantificati sembrano essere soprattutto la minore entrata dell'imposta sostitutiva del 15% sulle prestazioni aggiuntive del personale sanitario (art. 7), più i costi della Piattaforma AGENAS (art. 1). La copertura non è leggibile per intero: la attribuisco a riduzioni di fondi e a risorse del FSN, in modo non verificato. Gli artt. 5 e 6 sono neutri sul bilancio: il tetto di spesa per il personale si alza «nell'ambito del livello di finanziamento» del FSN, e il piano d'azione usa le risorse del Programma Equità nella Salute 2021-2027.",
+        "invarianza_risk_level": "MEDIO",
+        "regex_vs_ai_delta_it": "La regex estrae 8 importi (max 165,9 mln) senza distinguere oneri lordi, coperture e valori compensativi. Le serie 165,9/165,5/160,3 e 135,9/135,6/131,5 sembrano riferirsi allo stesso onere in versioni diverse, lorda e netta, o a onere e relativa copertura. Sommarle o prendere il massimo porterebbe a un doppio conteggio. La lettura semantica rileva inoltre che l'art. 5 (tetto del personale, +10% dell'incremento del FSN, fino al 5% con compensazioni) è a 0 € sulla carta ma può far salire la spesa regionale per il personale, e che l'art. 7 è stato poi abrogato o consolidato. Il profilo annuo indicato è quindi una stima non verificata sul testo integrale.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "eurostat_cofog",
+            "indicator_label_it": "Spesa pubblica per la sanità (COFOG GF07) in Italia",
+            "latest_year": "2024",
+            "official_value": "146,08 mld € (6,6% del PIL); 2023: 139,65 mld € (6,5% del PIL)",
+            "relevance_it": "Il costo massimo della legge (circa 0,17 mld €/anno) è circa lo 0,11% della spesa sanitaria pubblica: è un intervento marginale sul totale, mirato su liste d'attesa e personale."
+          },
+          {
+            "dataset": "openbdap_ssn_storico_nazionale",
+            "indicator_label_it": "Costo del personale degli enti del SSN (Conto economico)",
+            "latest_year": "2024",
+            "official_value": "40,38 mld € (2023: 39,23 mld €; 2019: 34,97 mld €)",
+            "relevance_it": "L'art. 5 alza il tetto di spesa per il personale a partire dal 2024 e l'art. 7 tassa al 15% le prestazioni aggiuntive. Entrambe le misure incidono direttamente su questa voce di costo."
+          },
+          {
+            "dataset": "openbdap_ssn_storico_nazionale",
+            "indicator_label_it": "Totale costi della produzione degli enti del SSN",
+            "latest_year": "2024",
+            "official_value": "149,20 mld € (2023: 143,17 mld €)",
+            "relevance_it": "Il totale dei costi indica la dimensione del perimetro di spesa in cui la norma opera. L'invarianza dichiarata per il personale e per la Piattaforma va confrontata con una crescita dei costi di circa 6,0 mld € tra il 2023 e il 2024."
+          }
+        ],
+        "mcp_tool_calls_count": 4,
+        "mcp_datasets_queried": [
+          "eurostat_cofog",
+          "openbdap_ssn_storico_nazionale"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "ssn"
+            },
+            "output_bytes": 348
+          },
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "salute"
+            },
+            "output_bytes": 604
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "openbdap_ssn_storico_nazionale"
+            },
+            "output_bytes": 16507
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "eurostat_cofog",
+              "cofog": "GF07",
+              "country": "IT"
+            },
+            "output_bytes": 4262
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+          "consensus_strength": "3/3 Unanime",
+          "unanimous": true,
+          "mean_adequacy_score": -0.9,
+          "inter_model_spread": 0.6,
+          "divergence_level": "DIVERGENZA_MODERATA",
+          "mean_transparency_score": 4.9
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": -0.6,
+            "transparency_score_0_10": 4.8,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza presenta la legge come la svolta contro le liste d'attesa, mentre l'opposizione (PD, M5S, AVS, AZ, IV) denuncia la mancanza di risorse fresche per il personale. I conti le danno ragione: il costo è di circa 165 mln €/anno, lo 0,11% dei 146 mld € di spesa sanitaria pubblica, e deriva soprattutto dalla minore entrata dell'imposta sostitutiva del 15%, mentre il tetto al personale sale solo «nell'ambito del livello di finanziamento» già esistente del FSN, a fronte di costi del SSN cresciuti di circa 6 mld € in un anno.",
+            "citizen_impact_it": "I cittadini potranno vedere una Piattaforma nazionale AGENAS per monitorare le liste d'attesa e un po' più di margine per assumere e pagare prestazioni aggiuntive, ma senza finanziamenti aggiuntivi di scala adeguata i tempi di attesa dipenderanno dalla capacità delle singole regioni di assumere con le risorse già disponibili."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -0.9,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza ha sostenuto il provvedimento contro le liste d'attesa, mentre le opposizioni hanno votato contro: gli oneri stimati di 165,5 milioni di euro nel 2025 equivalgono ad appena lo 0,11% della spesa sanitaria pubblica del 2024. Le agevolazioni fiscali e la maggiore flessibilità nelle assunzioni possono migliorare l'offerta di prestazioni, ma non costituiscono un rifinanziamento strutturale del SSN e le coperture non sono integralmente verificabili nell'estratto disponibile.",
+            "citizen_impact_it": "I cittadini potrebbero ottenere visite ed esami in tempi più brevi grazie alle prestazioni aggiuntive e al monitoraggio nazionale delle prenotazioni, ma i risultati dipenderanno dalla disponibilità di personale e dalle risorse effettivamente utilizzabili dalle singole regioni."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -1.2,
+            "transparency_score_0_10": 5.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "Mentre la maggioranza presenta il provvedimento come la svolta decisiva per abbattere le liste d'attesa e superare il tetto alle assunzioni, i dati certificano un impegno netto di soli 165,5 milioni di euro l'anno (per lo più detassazione di straordinari), pari ad appena lo 0,11% dei 146,08 miliardi di spesa sanitaria pubblica. Come evidenziato dalle opposizioni, l'allentamento dei vincoli sul personale (che cuba già 40,38 miliardi) avviene ad invarianza di risorse attingendo al Fondo Sanitario già esistente, scaricando di fatto sulle Regioni l'onere di trovare le coperture nei propri bilanci.",
+            "citizen_impact_it": "Per i cittadini si avvia il monitoraggio nazionale dei tempi d'attesa tramite piattaforma AGENAS e si incentivano fiscalmente gli straordinari di medici e infermieri, ma senza nuovi fondi strutturali l'effettiva riduzione dei tempi di prenotazione dipenderà dalla capacità organizzativa e finanziaria della singola Regione."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-159-1",
+      "vote_date": "2024-02-15",
+      "ddl_number": "S.995",
+      "ddl_title": "Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il Consiglio dei ministri della Repubblica di Albania per il rafforzamento della collaborazione in materia migratoria, fatto a Roma il 6 novembre 2023, nonché norme di coordinamento con l'ordinamento interno",
+      "topic": "immigrazione",
+      "act_citation": "Legge 21 febbraio 2024, n. 14 (Ratifica Protocollo Italia-Albania)",
+      "normattiva_urn": "urn:nir:stato:legge:2024-02-21;14",
+      "regex_regime": "MISTO_ONERI_E_INVARIANZA",
+      "regex_max_mln_eur": 125.5,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "NUOVA_SPESA_NETTA",
+        "annual_profile_mln_eur": {
+          "2023": 0.0,
+          "2024": 134.99,
+          "2025": 80.78,
+          "2026": 80.78,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 80.78,
+        "copertura_mechanism": "riduzione di fondi/accantonamenti MEF tramite il comma 5 dell'art. 6 (testo troncato: voci non verificabili); invarianza solo per le funzioni di cui all'art. 5, c. 1",
+        "copertura_summary_it": "L'art. 6 autorizza spese dirette per il 2024: 65 mln per le strutture in Albania (Difesa), 7,3 mln (Interno) e 1,18 mln (Giustizia) in conto capitale. Le spese valutate dei commi 2-4 (gratuito patrocinio/giudiziario, fondo di garanzia e rimborsi, art. 7 del Protocollo) sono coperte tramite il comma 5. Il testo fornito si interrompe prima del comma 5, quindi non si può verificare quali fondi vengano ridotti. Le funzioni di «responsabile italiano» (art. 5, c. 1) sono dichiarate a invarianza, con personale già in servizio.",
+        "invarianza_risk_level": "MEDIO",
+        "regex_vs_ai_delta_it": "La regex estrae otto importi (65,0; 73,48; 125,5 ecc.) come se fossero oneri distinti, ma sono in parte somme parziali o importi di copertura che si sovrappongono. Per esempio 73,48 è la somma 65+7,3+1,18, e 65 è una sua componente, quindi sommarli genera doppi conteggi. La lettura semantica separa le spese in conto capitale una tantum del 2024 (73,48 mln) dagli oneri correnti pluriennali (circa 80,8 mln/anno dal 2025 al 2028 per i soli commi 2-4). Segnala inoltre che gli oneri sono «valutati» e quindi soggetti a scostamenti, che restano fuori dal conteggio le assunzioni di 45 funzionari (art. 5, c. 3) e gli altri costi del comma 4 oltre il 2028 (testo troncato), e che la clausola «senza nuovi o maggiori oneri» dell'art. 5, c. 1 riguarda solo il personale individuato, non l'intera operazione. Anche il contenzioso a Roma ha costi non quantificabili.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "openbdap_legge_bilancio_storico",
+            "indicator_label_it": "Missione «Immigrazione, accoglienza e garanzia dei diritti» (stanziamenti di bilancio)",
+            "latest_year": "2026",
+            "official_value": "3.182,3 mln € nel 2026 (3.229,7 mln nel 2024; 3.514,4 mln nel 2025)",
+            "relevance_it": "Gli oneri della legge (circa 135 mln nel 2024, circa 81 mln/anno dal 2025) valgono circa il 2,5-4% della missione. Questo è un ordine di grandezza di confronto, perché le voci della legge possono essere coperte da fondi esterni alla missione."
+          },
+          {
+            "dataset": "eurostat_cofog",
+            "indicator_label_it": "Spesa pubblica per ordine pubblico e sicurezza (COFOG GF03), Italia",
+            "latest_year": "2024",
+            "official_value": "39,09 mld € (1,80% del PIL)",
+            "relevance_it": "Il Protocollo incide su polizia, giustizia e strutture di trattenimento, cioè sulla funzione GF03. L'onere annuo a regime è circa lo 0,2% di questa spesa (80,8 mln su 39.094 mln)."
+          }
+        ],
+        "mcp_tool_calls_count": 3,
+        "mcp_datasets_queried": [
+          "eurostat_cofog",
+          "openbdap_legge_bilancio_storico"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "immigrazione"
+            },
+            "output_bytes": 40
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "openbdap_legge_bilancio_storico",
+              "mission": "Immigrazione, accoglienza e garanzia dei diritti",
+              "years": 5
+            },
+            "output_bytes": 2513
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "eurostat_cofog",
+              "country": "IT",
+              "cofog": "GF03"
+            },
+            "output_bytes": 4251
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "ESPANSIVA_MA_DA_COPRIRE",
+          "consensus_strength": "1/3 Giuria Divisa",
+          "unanimous": false,
+          "mean_adequacy_score": -0.2,
+          "inter_model_spread": 0.8,
+          "divergence_level": "DIVERGENZA_MODERATA",
+          "mean_transparency_score": 5.8
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": -0.4,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "ESPANSIVA_MA_DA_COPRIRE",
+            "promise_vs_reality_it": "La maggioranza (93 sì) presenta il Protocollo come uno strumento per rafforzare la gestione dei flussi migratori, mentre l'opposizione (61 no) ne contesta efficacia e costi. Sui conti pubblici l'onere è reale ma contenuto (135 mln nel 2024 e circa 81 mln l'anno dal 2025, pari a circa lo 0,2% della spesa per ordine pubblico e sicurezza), e resta poco verificabile perché la copertura del comma 5 dell'art. 6 non indica con certezza quali fondi MEF vengano ridotti.",
+            "citizen_impact_it": "Per i cittadini cambia poco nell'immediato: le risorse vanno soprattutto alle strutture in Albania (Difesa, Interno, Giustizia) e ai costi giudiziari per i migranti trasferiti, con fondi sottratti ad accantonamenti MEF non identificabili e con funzioni di controllo affidate a personale già in servizio, a invarianza di spesa."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": 0.3,
+            "transparency_score_0_10": 6.5,
+            "rhetoric_vs_reality_verdict": "PROPORZIONATA_AI_CONTI",
+            "promise_vs_reality_it": "La maggioranza ha sostenuto il Protocollo come strumento di gestione dei flussi migratori, mentre le opposizioni hanno votato contro: gli stanziamenti sono concreti, con 135 milioni nel 2024 e circa 81 milioni annui nel 2025 e nel 2026. L'impegno equivale a circa il 2,3-4,2% degli stanziamenti della missione immigrazione nei rispettivi anni, ma non dimostra di per sé l'efficacia dell'intervento e le singole fonti di copertura non sono verificabili nell'estratto disponibile.",
+            "citizen_impact_it": "Le risorse pubbliche finanziano strutture e procedure migratorie in Albania sotto giurisdizione italiana, senza che i dati disponibili dimostrino una riduzione dei costi o della pressione sui servizi di accoglienza in Italia."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -0.5,
+            "transparency_score_0_10": 6.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza presenta il Protocollo come una svolta strategica per il contrasto ai flussi migratori mentre l'opposizione lo denuncia come uno spreco milionario ed esternalizzante, ma a livello macroeconomico l'intervento assorbe solo il 2,5-4% della Missione Immigrazione (circa 81 milioni di euro annui a regime su oltre 3,2 miliardi) e appena lo 0,2% della spesa complessiva per ordine pubblico e sicurezza. Pur comportando costi unitari elevati per la realizzazione e gestione extraterritoriale di due soli centri, la misura ha una dimensione finanziaria e operativa marginale rispetto alla gestione strutturale del fenomeno migratorio nazionale.",
+            "citizen_impact_it": "Vengono destinati circa 296 milioni di euro nel triennio 2024-2026 per costruire e gestire due centri per migranti in Albania sotto giurisdizione italiana, con un accentramento dei carichi giudiziari sul Tribunale di Roma e l'impiego in missione di personale di polizia e giustizia già in organico."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-342-2",
+      "vote_date": "2025-09-17",
+      "ddl_number": "S.1146-B",
+      "ddl_title": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale",
+      "topic": "tecnologia_ai",
+      "act_citation": "Legge 23 settembre 2025, n. 132 (Legge sull'Intelligenza Artificiale)",
+      "normattiva_urn": "urn:nir:stato:legge:2025-09-23;132",
+      "regex_regime": "CLAUSOLA_INVARIANZA",
+      "regex_max_mln_eur": null,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "INVARIANZA_CON_RISCHIO_ATTUATIVO",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": null,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 0.0,
+        "copertura_mechanism": "invarianza (risorse umane, strumentali e finanziarie disponibili a legislazione vigente), con eccezione dell'art. 21",
+        "copertura_summary_it": "L'art. 27 prevede che dall'attuazione della legge non derivino nuovi o maggiori oneri. Le amministrazioni provvedono con le risorse già disponibili a legislazione vigente. Fa eccezione l'art. 21, che l'art. 27 esclude dalla clausola. Il testo fornito non riporta l'art. 21, quindi non si può ricostruire l'eventuale onere né la sua copertura. Gli artt. 1, 25, 26 e 28 non contengono importi né coperture.",
+        "invarianza_risk_level": "MEDIO",
+        "regex_vs_ai_delta_it": "La regex rileva la clausola di invarianza ma non vede l'esclusione dell'art. 21, che è l'unica parte della legge fuori dall'invarianza e che il testo fornito non riporta. Non coglie nemmeno che le nuove funzioni (strategia nazionale, autorità di vigilanza, deleghe, nuove fattispecie penali) possono costare in fase attuativa anche con importi 0 € sulla carta. Per questo il profilo annuo resta null (non quantificabile) e non zero, e il rischio attuativo è medio.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "istat_bes_innovazione",
+            "indicator_label_it": "Propensione alla brevettazione (11RIC002), brevetti per milione di abitanti, Italia",
+            "latest_year": "2022",
+            "official_value": "74,4 per milione di abitanti (90,1 nel 2021)",
+            "relevance_it": "Misura la capacità innovativa nazionale che la legge vuole promuovere e regolare; il calo del 2022 mostra che c'è margine di miglioramento senza risorse aggiuntive."
+          },
+          {
+            "dataset": "istat_bes_innovazione",
+            "indicator_label_it": "Comuni con servizi per le famiglie interamente online (11RIC022), Italia",
+            "latest_year": "2022",
+            "official_value": "53,6% (25,1% nel 2018)",
+            "relevance_it": "Indica il grado di digitalizzazione della PA, su cui ricade l'adozione dell'IA con le sole risorse a legislazione vigente."
+          },
+          {
+            "dataset": "openbdap_legge_bilancio_storico",
+            "indicator_label_it": "Missione «Ricerca e innovazione», stanziamenti di Legge di Bilancio",
+            "latest_year": "2026",
+            "official_value": "4.254,6 mln € (4.294,5 mln nel 2025; 4.992,1 mln nel 2024; -0,9% sul 2025 e -14,8% sul 2024)",
+            "relevance_it": "Con la clausola di invarianza l'attuazione si finanzia dentro stanziamenti come questo, che sono in calo, quindi il rischio di compressione di altre voci di ricerca e innovazione è reale."
+          }
+        ],
+        "mcp_tool_calls_count": 3,
+        "mcp_datasets_queried": [
+          "istat_bes_innovazione",
+          "openbdap_legge_bilancio_storico"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "innovazione"
+            },
+            "output_bytes": 238
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "istat_bes_innovazione",
+              "territory": "IT"
+            },
+            "output_bytes": 9936
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "openbdap_legge_bilancio_storico",
+              "mission": "Ricerca e innovazione",
+              "years": 3
+            },
+            "output_bytes": 1716
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+          "consensus_strength": "3/3 Unanime",
+          "unanimous": true,
+          "mean_adequacy_score": -0.83,
+          "inter_model_spread": 0.6,
+          "divergence_level": "DIVERGENZA_MODERATA",
+          "mean_transparency_score": 5.2
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": -0.6,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza presenta la legge come un quadro antropocentrico per cogliere le opportunità dell'IA e rafforzare la competitività, mentre l'opposizione denuncia tutele deboli e assenza di investimenti. I conti danno ragione al secondo rilievo: l'art. 27 impone l'invarianza (0 mln €/anno) su un comparto da 112,38 mld € e su una missione «Ricerca e innovazione» in calo (4.254,6 mln € nel 2026, -14,8% sul 2024), mentre l'art. 21, escluso dalla clausola, non ha onere né copertura verificabili nel testo fornito.",
+            "citizen_impact_it": "Per i cittadini cambiano soprattutto le regole (diritto d'autore riservato alle opere dell'ingegno umano, uso dell'IA conforme al regolamento UE 2024/1689), ma i servizi pubblici dovranno adottare e vigilare sull'IA senza fondi aggiuntivi, con il rischio di tempi lunghi o di compressione di altre voci di ricerca e digitalizzazione."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -0.7,
+            "transparency_score_0_10": 5.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (FdI, Lega e FI) ha approvato una legge che punta a promuovere e regolamentare l’intelligenza artificiale, mentre le opposizioni (PD, M5S, AVS e IV) hanno votato contro. Nel comparto degli affari economici, che vale 112,38 miliardi di euro annui, la legge impone generalmente l’utilizzo delle risorse esistenti, mentre gli stanziamenti per ricerca e innovazione diminuiscono del 14,8% tra il 2024 e il 2026 e resta da quantificare, sulla base degli estratti disponibili, l’eccezione finanziaria dell’articolo 21.",
+            "citizen_impact_it": "I cittadini beneficiano di nuove regole sull’uso dell’intelligenza artificiale e sulla tutela del diritto d’autore, ma l’effettiva capacità delle amministrazioni di garantire vigilanza e servizi digitali migliori dipenderà dalle risorse e dalle competenze già disponibili."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -1.2,
+            "transparency_score_0_10": 5.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza ha approvato la legge quadro sull'intelligenza artificiale (con il voto contrario compatto delle opposizioni) presentandola come una svolta strategica per governare e promuovere l'innovazione tecnologica nazionale. Tuttavia, sul piano dei conti pubblici il provvedimento si regge quasi interamente sulla clausola di invarianza finanziaria (0 euro di stanziamento netto stimato, salvo il rinvio dell'art. 21), scaricando i costi di adozione e vigilanza su amministrazioni pubbliche la cui missione «Ricerca e innovazione» subisce già una contrazione del 14,8% tra il 2024 e il 2026.",
+            "citizen_impact_it": "Per cittadini e creatori vengono fissati principi di tutela sul diritto d'autore per le opere assistite da IA e sull'uso antropocentrico degli algoritmi in linea con l'AI Act europeo, ma il potenziamento concreto dei servizi digitali della PA (oggi fermi al 53,6% di piena operatività online nei comuni) avverrà senza fondi aggiuntivi dedicati."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-303-16",
+      "vote_date": "2025-05-14",
+      "ddl_number": "S.1407",
+      "ddl_title": "Disposizioni per la partecipazione dei lavoratori alla gestione, al capitale e agli utili delle imprese",
+      "topic": "lavoro",
+      "act_citation": "Legge 15 maggio 2025, n. 76 (Partecipazione dei lavoratori alle imprese)",
+      "normattiva_urn": "urn:nir:stato:legge:2025-05-15;76",
+      "regex_regime": "MISTO_ONERI_E_INVARIANZA",
+      "regex_max_mln_eur": 300.0,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "RIDUZIONE_ENTRATE_COPERTA",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": null,
+          "2025": 70.0,
+          "2026": 0.8,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 70.0,
+        "copertura_mechanism": "riduzione del fondo di cui all'art. 1, c. 457, L. 207/2024, più utilizzo delle maggiori entrate dell'art. 5 per l'incremento del fondo nel 2027",
+        "copertura_summary_it": "L'art. 15 valuta gli oneri degli artt. 5 e 6 in 70 milioni di euro per il 2025 e 0,8 milioni per il 2026. Li copre con la riduzione del fondo di cui all'art. 1, c. 457, L. 207/2024. Lo stesso fondo è poi reintegrato di 0,1 milioni per il 2027 con le maggiori entrate derivanti dall'art. 5. Le altre disposizioni, come la formazione dell'art. 12 e la Commissione CNEL dell'art. 13, non hanno stanziamenti propri nel testo letto.",
+        "invarianza_risk_level": "MEDIO",
+        "regex_vs_ai_delta_it": "Il massimo di 300 milioni della regex, insieme a 230 e 200, viene dalle note che riportano l'art. 88 DL 34/2020 sul Fondo Nuove Competenze, una norma storica del 2020 non autorizzata da questa legge. Gli oneri reali sono solo 70 milioni nel 2025 e 0,8 milioni nel 2026, con 0,1 milioni di reintegro del fondo nel 2027. Il 2 è presumibilmente un residuo di numerazione o di nota; l'importo è una tantum e non strutturale. Il rischio residuo sta nella formazione (art. 12) e nel funzionamento della Commissione CNEL (art. 13). Per questi punti il testo che ho a disposizione è troncato e non mostra se è prevista l'invarianza. Il testo rinvia a fondi esistenti come il Fondo Nuove Competenze e i fondi interprofessionali, e a decreti attuativi. Non ho potuto verificare la clausola di invarianza finanziaria né il comma sui compensi della Commissione.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "openbdap_legge_bilancio_storico",
+            "indicator_label_it": "Stanziamenti missione «Politiche per il lavoro» (Legge di Bilancio)",
+            "latest_year": "2026",
+            "official_value": "17,10 mld € (2026), contro 17,57 mld € nel 2025 (-2,7%)",
+            "relevance_it": "L'onere di 70 milioni nel 2025 vale circa lo 0,4% della missione lavoro, quindi l'impatto sul bilancio è marginale."
+          },
+          {
+            "dataset": "istat_bes_lavoro",
+            "indicator_label_it": "Tasso di occupazione 20-64 anni (Italia, totale)",
+            "latest_year": "2024",
+            "official_value": "67,1%",
+            "relevance_it": "Descrive la base occupazionale che la legge vuole coinvolgere con la partecipazione dei lavoratori, e il suo obiettivo dichiarato di preservare e incrementare l'occupazione."
+          },
+          {
+            "dataset": "istat_bes_lavoro",
+            "indicator_label_it": "Tasso di mancata partecipazione al lavoro (Italia, totale)",
+            "latest_year": "2024",
+            "official_value": "13,3%",
+            "relevance_it": "Misura la quota di forza lavoro inutilizzata, il contesto in cui la legge cerca di valorizzare il lavoro sul piano economico e sociale."
+          }
+        ],
+        "mcp_tool_calls_count": 4,
+        "mcp_datasets_queried": [
+          "istat_bes_lavoro",
+          "openbdap_legge_bilancio_storico"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "bes_lavoro"
+            },
+            "output_bytes": 206
+          },
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "cig"
+            },
+            "output_bytes": 467
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "openbdap_legge_bilancio_storico",
+              "mission": "Politiche per il lavoro",
+              "years": 3
+            },
+            "output_bytes": 1735
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "istat_bes_lavoro",
+              "territory": "IT",
+              "sex": "T"
+            },
+            "output_bytes": 15004
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+          "consensus_strength": "2/3 Maggioranza",
+          "unanimous": false,
+          "mean_adequacy_score": -0.33,
+          "inter_model_spread": 1.4,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 7.5
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": 0.4,
+            "transparency_score_0_10": 6.5,
+            "rhetoric_vs_reality_verdict": "PROPORZIONATA_AI_CONTI",
+            "promise_vs_reality_it": "La maggioranza, con il sostegno di Azione e Italia Viva, presenta la legge come attuazione dell'art. 46 della Costituzione e come strumento per rafforzare occupazione e democrazia economica, mentre M5S e AVS la contestano e il PD si astiene. Sul piano contabile l'intervento è molto contenuto: 70 milioni nel 2025 e 0,8 milioni nel 2026, circa lo 0,4% della missione «Politiche per il lavoro», coperti con il fondo della L. 207/2024. Il resto della riforma (partecipazione, commissioni paritetiche, formazione) è in gran parte facoltativo o finanziato con fondi già esistenti, quindi la portata effettiva dipenderà dall'adesione volontaria delle imprese.",
+            "citizen_impact_it": "I lavoratori delle imprese che sceglieranno di adottare forme di partecipazione (commissioni paritetiche, quote di utili, presenza negli organi societari) potranno contare su incentivi e su una formazione minima di dieci ore annue per i rappresentanti, senza che sia previsto alcun nuovo diritto generalizzato né un impatto rilevante sul bilancio dello Stato."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -0.4,
+            "transparency_score_0_10": 8.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza, sostenuta anche da Azione e Italia Viva, ha approvato una legge che punta a rafforzare la democrazia economica, con il voto contrario di M5S e AVS e l'astensione del PD. Gli incentivi fiscali sono coperti, ma valgono appena lo 0,4% degli stanziamenti per le politiche del lavoro nel 2025 e scendono da 70 milioni a 800 mila euro nel 2026, senza risorse strutturali dedicate alla formazione.",
+            "citizen_impact_it": "I lavoratori delle imprese che adottano forme di partecipazione potranno beneficiare di agevolazioni fiscali e di un maggiore coinvolgimento nelle decisioni aziendali, mentre per i loro rappresentanti negli organismi previsti sono garantite almeno dieci ore annue di formazione."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -1.0,
+            "transparency_score_0_10": 7.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "Mentre la maggioranza e il centro riformista celebrano l'attuazione storica dell'articolo 46 della Costituzione (con il PD astenuto e M5S e AVS contrari), l'impegno finanziario è limitato al solo 2025 per 70 milioni di euro, per poi crollare a 0,8 milioni nel 2026 e azzerarsi a regime. Rispetto ai 17,57 miliardi della missione Politiche per il lavoro, si tratta di un incentivo fiscale una tantum che vale appena lo 0,4% del comparto e non introduce una riforma strutturale.",
+            "citizen_impact_it": "Per il solo anno 2025 i lavoratori dipendenti di aziende che attivano volontariamente accordi di partecipazione potranno beneficiare di sgravi fiscali su utili e dividendi distribuiti, oltre a 10 ore annue di formazione per i loro rappresentanti finanziate tramite fondi interprofessionali già esistenti."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-71-141",
+      "vote_date": "2023-05-24",
+      "ddl_number": "S.705",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 31 marzo 2023, n. 35, recante disposizioni urgenti per la realizzazione del collegamento stabile tra la Sicilia e la Calabria",
+      "topic": "economia",
+      "act_citation": "Decreto-Legge 31 marzo 2023, n. 35",
+      "normattiva_urn": "urn:nir:stato:decreto.legge:2023-03-31;35",
+      "regex_regime": "CLAUSOLA_INVARIANZA",
+      "regex_max_mln_eur": null,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "INVARIANZA_CON_RISCHIO_ATTUATIVO",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": null,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 0.0,
+        "copertura_mechanism": "riallocazione di risorse già stanziate (art. 1 c. 493 L. 197/2022 e art. 4 c. 9 DL) tramite aumento di capitale MEF; clausole di 'nessun nuovo o maggiore onere' sugli atti aggiuntivi",
+        "copertura_summary_it": "Il testo Normattiva fornito non quantifica nuovi oneri lordi. L'art. 2 c. 3 fa sottoscrivere al MEF, entro il 31/12/2023, un aumento di capitale di Stretto di Messina S.p.a. pari alle risorse già previste dall'art. 1 c. 493 L. 197/2022 e dall'art. 4 c. 9 del decreto. L'art. 2 c. 4 autorizza per il 2023 ulteriori rafforzamenti patrimoniali. L'art. 4 c. 3 ammette la ripresa dei contratti caducati solo 'senza nuovi o maggiori oneri a carico della finanza pubblica'. Il testo è troncato prima dell'art. 4 c. 9 e del resto dell'art. 2 c. 4, quindi non ho potuto verificare importi e coperture puntuali, e non li ho inventati.",
+        "invarianza_risk_level": "ALTO",
+        "regex_vs_ai_delta_it": "La regex ha trovato solo la clausola di invarianza e nessun importo (max None). Non coglie che la norma sposta risorse già stanziate verso il capitale della società, e che questo non equivale a spesa zero. Non coglie nemmeno che l'opera (progetto definitivo del 2011, da aggiornare alle NTC2018) ha un costo e un fabbisogno residuo molto superiori. Questi emergeranno con l'inserimento nell'Allegato infrastrutture al DEF, con le transazioni e rinunce ai contenziosi del contraente generale e con i futuri atti aggiuntivi. L'onere reale è quindi rinviato a provvedimenti successivi ed è alto, anche se sulla carta è 0 €.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "openbdap_legge_bilancio_storico",
+            "indicator_label_it": "Missione 'Diritto alla mobilità e sviluppo dei sistemi di trasporto' – stanziamenti di spesa in Legge di Bilancio",
+            "latest_year": "2026",
+            "official_value": "14,49 mld € nel 2026 (17,10 mld nel 2025; picco 17,64 mld nel 2024; 16,56 mld nel 2023); variazione 2025-2026: -15,3%",
+            "relevance_it": "È la missione di bilancio in cui rientra il collegamento stabile sullo Stretto, e misura il perimetro entro cui le risorse del ponte dovrebbero essere reperite o riallocate."
+          },
+          {
+            "dataset": "eurostat_cofog",
+            "indicator_label_it": "Spesa pubblica italiana per trasporti (COFOG GF0405)",
+            "latest_year": "2024",
+            "official_value": "51,82 mld € (2,4% del PIL); 47,49 mld € nel 2023 (2,2% del PIL)",
+            "relevance_it": "Quantifica la spesa pubblica annua per trasporti, da confrontare con il costo pluriennale dell'opera e con il suo fabbisogno residuo non coperto."
+          },
+          {
+            "dataset": "eurostat_cofog",
+            "indicator_label_it": "Spesa per affari economici (COFOG GF04), contesto di comparto",
+            "latest_year": "2024",
+            "official_value": "112,38 mld € l'anno (5,1% del PIL Italia contro 5,3% UE-27)",
+            "relevance_it": "Mostra la spesa complessiva per affari economici, di cui le infrastrutture di trasporto sono una componente, e la colloca rispetto alla media UE."
+          }
+        ],
+        "mcp_tool_calls_count": 3,
+        "mcp_datasets_queried": [
+          "eurostat_cofog",
+          "openbdap_legge_bilancio_storico"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "opere pubbliche"
+            },
+            "output_bytes": 153
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "openbdap_legge_bilancio_storico",
+              "mission": "Diritto alla mobilita' e sviluppo dei sistemi di trasporto",
+              "years": 5
+            },
+            "output_bytes": 2632
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "eurostat_cofog",
+              "country": "IT",
+              "cofog": "GF0405"
+            },
+            "output_bytes": 3818
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+          "consensus_strength": "3/3 Unanime",
+          "unanimous": true,
+          "mean_adequacy_score": -1.07,
+          "inter_model_spread": 1.1,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 4.0
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": -0.4,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza presenta il decreto come il rilancio di un'opera strategica per il Mezzogiorno, mentre le opposizioni (PD, AVS e M5S) contestano la scelta di investire in un'opera così costosa. Sul piano contabile il testo non quantifica nuovi oneri lordi e si limita a riallocare risorse già stanziate (L. 197/2022 e art. 4 c. 9) tramite un aumento di capitale del MEF in Stretto di Messina S.p.a., senza una copertura pluriennale esplicita per un'opera da molti miliardi.",
+            "citizen_impact_it": "Nell'immediato cambia soprattutto la governance (controllo del MEF con indirizzo del MIT, società concessionaria riattivata), mentre per i cittadini non ci sono cantieri o servizi di trasporto nuovi e il costo finale, che pesa sulla missione trasporti in calo del 15,3% nel 2026, resta da definire."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -1.3,
+            "transparency_score_0_10": 4.0,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza, sostenuta anche da Azione e Italia Viva, ha approvato il rilancio del Ponte sullo Stretto, mentre PD, M5S e AVS si sono schierati contro: il decreto riattiva la concessione e riorganizza la società, ma non dimostra la copertura integrale dell'opera. A fronte di una spesa pubblica per i trasporti di 47,49 miliardi di euro nel 2023, il testo disponibile non quantifica nuovi stanziamenti netti né consente di verificare il fabbisogno pluriennale, lasciando un elevato rischio finanziario nelle successive fasi attuative.",
+            "citizen_impact_it": "Per i cittadini si riavvia l'iter per il collegamento stabile tra Sicilia e Calabria, senza benefici immediati sui tempi di attraversamento e con possibili future riallocazioni di risorse destinate ad altre infrastrutture."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -1.5,
+            "transparency_score_0_10": 3.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (con il sostegno di Azione-IV) ha celebrato il decreto come il riavvio definitivo del Ponte sullo Stretto contro il fronte contrario di PD, M5S e AVS, ma il provvedimento è prevalentemente ordinamentale e riattiva società e contratti pregressi mediante riallocazioni ed esplicite clausole di invarianza finanziaria. Il vero fabbisogno pluriennale dell'opera viene così rinviato alle successive manovre di bilancio, all'interno di una Missione trasporti che tra il 2025 e il 2026 registra un calo degli stanziamenti del 15,3% (da 17,10 a 14,49 miliardi di euro).",
+            "citizen_impact_it": "Nell'immediato non vi è alcun cambiamento nei collegamenti tra Calabria e Sicilia per i cittadini, poiché il decreto si limita a ricostituire la governance della società Stretto di Messina S.p.A. e l'iter procedurale e contrattuale."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-118-3",
+      "vote_date": "2023-10-26",
+      "ddl_number": "S.878",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 15 settembre 2023, n. 123, recante misure urgenti di contrasto al disagio giovanile, alla povertà educativa e alla criminalità minorile, nonché per la sicurezza dei minori in ambito digitale",
+      "topic": "sicurezza",
+      "act_citation": "Decreto-Legge 15 settembre 2023, n. 123",
+      "normattiva_urn": "urn:nir:stato:decreto.legge:2023-09-15;123",
+      "regex_regime": "MISTO_ONERI_E_INVARIANZA",
+      "regex_max_mln_eur": 30.0,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 9000,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "RIALLOCAZIONE_FONDI_ESISTENTI",
+        "annual_profile_mln_eur": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": null,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 30.0,
+        "copertura_mechanism": "riallocazione interna: risorse già stanziate nel Fondo sviluppo e coesione (FSC) 2021-2027, più invarianza per gli articoli digitali",
+        "copertura_summary_it": "L'art. 1 assegna fino a 30 milioni complessivi per il piano straordinario di Caivano. Le risorse sono prese dal FSC 2021-2027 (art. 1, c. 177, L. 178/2020), con delibera del CdM e «in coerenza con le disponibilità» del Fondo. Nel testo disponibile gli artt. 13-15 (controllo parentale, alfabetizzazione digitale, AGCOM come Coordinatore dei servizi digitali) non mostrano stanziamenti. Le clausole finanziarie finali sono troncate nell'estratto, quindi l'invarianza di questi articoli va verificata.",
+        "invarianza_risk_level": "MEDIO",
+        "regex_vs_ai_delta_it": "La regex trova solo «30 milioni» e lo legge come onere con regime misto. La lettura semantica lo qualifica come tetto massimo pluriennale, non annuale, coperto con fondi FSC già esistenti, quindi una riallocazione e non nuova spesa netta. Il testo non dice come i 30 milioni si distribuiscono negli anni, per cui il profilo annuo resta null. La regex non coglie nemmeno che gli artt. 13-15 sono a 0 € sulla carta ma possono costare in attuazione: relazioni annuali, campagne informative, funzioni AGCOM di vigilanza e Centri per la famiglia. Gli oneri di Invitalia (testo troncato a «oneri post…») possono essere assorbiti nel tetto di 30 milioni o aggiungersi ad esso.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "eurostat_cofog",
+            "indicator_label_it": "Spesa pubblica per ordine pubblico e sicurezza (COFOG GF03), Italia",
+            "latest_year": "2024",
+            "official_value": "39,09 mld € (1,8% del PIL)",
+            "relevance_it": "Il piano Caivano da 30 milioni vale circa lo 0,08% della spesa GF03 annua, quindi è piccolo rispetto al comparto sicurezza."
+          },
+          {
+            "dataset": "istat_poverta_assoluta",
+            "indicator_label_it": "Incidenza di povertà assoluta individuale (% di persone), Italia e Sud",
+            "latest_year": "2024",
+            "official_value": "Italia 9,8%; Sud 12,1%; Isole 13,4%",
+            "relevance_it": "Misura il disagio socio-economico che il decreto vuole contrastare (povertà educativa, degrado a Caivano, in Campania), con un'incidenza più alta nel Mezzogiorno."
+          },
+          {
+            "dataset": "istat_bes_sicurezza",
+            "indicator_label_it": "Omicidi volontari per 100.000 abitanti, Campania",
+            "latest_year": "2023",
+            "official_value": "0,7 per 100.000 abitanti (2,4 nel 2006)",
+            "relevance_it": "Dà il contesto di sicurezza territoriale della Campania, dove si trova Caivano. È un dato regionale e non comunale, e non misura l'effetto della norma."
+          }
+        ],
+        "mcp_tool_calls_count": 5,
+        "mcp_datasets_queried": [
+          "eurostat_cofog",
+          "istat_bes_sicurezza",
+          "istat_poverta_assoluta"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "sicurezza"
+            },
+            "output_bytes": 212
+          },
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "poverta"
+            },
+            "output_bytes": 839
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "eurostat_cofog",
+              "country": "IT",
+              "cofog": "GF03"
+            },
+            "output_bytes": 4251
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "istat_poverta_assoluta",
+              "measure": "INCID_POVASS_INDIV"
+            },
+            "output_bytes": 13940
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "istat_bes_sicurezza",
+              "territory": "ITF3",
+              "limit": 30
+            },
+            "output_bytes": 11170
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+          "consensus_strength": "3/3 Unanime",
+          "unanimous": true,
+          "mean_adequacy_score": -0.8,
+          "inter_model_spread": 0.4,
+          "divergence_level": "CONSENSO_STRETTO",
+          "mean_transparency_score": 5.7
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": -0.8,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza ha presentato il decreto come una risposta forte al disagio giovanile e alla criminalità minorile, mentre l'opposizione (PD, M5S, AVS, IV) ha votato contro la conversione. In concreto lo stanziamento certificato è di 30 milioni, tutti per Caivano e presi dal Fondo sviluppo e coesione già esistente (circa lo 0,08% della spesa annua per ordine pubblico e sicurezza), mentre le misure digitali nazionali restano senza fondi dedicati.",
+            "citizen_impact_it": "Gli effetti diretti si concentrano su Caivano, con un commissario e interventi di riqualificazione e di recupero di immobili pubblici per fini sociali, mentre per le famiglie del resto d'Italia il cambiamento principale è la disponibilità di strumenti di controllo parentale offerti dagli operatori, senza risorse aggiuntive per i servizi contro la povertà educativa."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -0.6,
+            "transparency_score_0_10": 6.0,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "Nel voto indicato, la maggioranza di governo si è espressa contro e gran parte delle opposizioni a favore, ma il risultato non va confuso con il voto finale sulla conversione del decreto. A fronte degli ambiziosi obiettivi di contrasto al disagio giovanile, il piano per Caivano dispone di un massimo di 30 milioni complessivi, non annui, ricavati da fondi già stanziati: circa lo 0,08% della spesa nazionale annua per ordine pubblico e sicurezza, una cifra potenzialmente significativa a livello locale ma non strutturale su scala nazionale.",
+            "citizen_impact_it": "A Caivano potranno essere riqualificate strutture e spazi pubblici destinati anche ai giovani, mentre le famiglie italiane avranno maggiore accesso agli strumenti di controllo parentale, senza che dall'estratto emergano risorse aggiuntive certe per le misure digitali."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -1.0,
+            "transparency_score_0_10": 6.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "Il provvedimento e i relativi emendamenti alimentano il confronto tra maggioranza e opposizione su disagio giovanile e criminalità minorile, ma sul piano finanziario la dote di 30 milioni di euro per il piano Caivano non rappresenta risorse aggiuntive, bensì una semplice riallocazione dal Fondo per lo sviluppo e la coesione 2021-2027. Rispetto a una spesa annua per ordine pubblico e sicurezza di 39,09 miliardi di euro (lo 0,08% del comparto) e a un'incidenza di povertà assoluta del 12,1% nel Mezzogiorno, l'intervento ha carattere puntuale ed emergenziale, lasciando le misure nazionali su sicurezza digitale e contrasto alla devianza prive di stanziamenti strutturali dedicati.",
+            "citizen_impact_it": "Il Comune di Caivano ottiene un Commissario straordinario e fino a 30 milioni di euro dal FSC per riqualificazioni infrastrutturali e sociali, mentre per le famiglie scatta l'obbligo per operatori telefonici e produttori di preinstallare o fornire gratuitamente sistemi di controllo parentale sui dispositivi usati dai minori."
+          }
+        ]
+      }
+    },
+    {
+      "votazione_id": "19-27-4",
+      "vote_date": "2023-01-11",
+      "ddl_number": "S.389",
+      "ddl_title": "Conversione in legge del decreto-legge 2 dicembre 2022, n. 185, recante disposizioni urgenti per la proroga dell'autorizzazione alla cessione di mezzi, materiali ed equipaggiamenti militari in favore delle Autorità governative dell'Ucraina",
+      "topic": "difesa",
+      "act_citation": "Decreto-Legge 2 dicembre 2022, n. 185",
+      "normattiva_urn": "urn:nir:stato:decreto.legge:2022-12-02;185",
+      "regex_regime": "ORDINAMENTALE",
+      "regex_max_mln_eur": null,
+      "recovered_historical_articles": [],
+      "full_text_chars_inspected": 6878,
+      "stage_a_accounting": {
+        "auditor_model": "anthropic/claude-sonnet-5.5",
+        "accounting_classification": "INVARIANZA_CON_RISCHIO_ATTUATIVO",
+        "annual_profile_mln_eur": {
+          "2023": 0.0,
+          "2024": null,
+          "2025": null,
+          "2026": null,
+          "a_decorrere": null
+        },
+        "effective_annual_runrate_mln_eur": 0.0,
+        "copertura_mechanism": "invarianza (risorse a legislazione vigente)",
+        "copertura_summary_it": "L'art. 1, comma 2, dice che all'attuazione si provvede «nell'ambito delle risorse previste a legislazione vigente». Il decreto non autorizza nuovi oneri e non indica coperture. Proroga fino al 31 dicembre 2023 l'autorizzazione alla cessione di mezzi, materiali ed equipaggiamenti militari all'Ucraina, previo atto di indirizzo delle Camere. L'art. 2 contiene solo l'entrata in vigore.",
+        "invarianza_risk_level": "MEDIO",
+        "regex_vs_ai_delta_it": "La regex non trova importi (lista vuota, max None) e li legge come assenza di dati. La lettura semantica li classifica come invarianza finanziaria formale, cioè 0 € sulla carta. Il costo reale dipende dai decreti interministeriali attuativi (art. 2-bis DL 14/2022), che elencano i mezzi ceduti. Il valore dei beni ceduti e il costo di reintegro delle scorte non compaiono nel testo, quindi l'onere effettivo non è quantificabile da questo testo. Questo è il rischio attuativo, e il testo non dà un importo per misurarlo.",
+        "matched_dvns_indicators": [
+          {
+            "dataset": "eurostat_cofog",
+            "indicator_label_it": "Spesa pubblica per Difesa (COFOG GF02), Italia",
+            "latest_year": "2024",
+            "official_value": "28.301 mln € (28,3 mld €), pari all'1,3% del PIL (2023: 25.513 mln €, 1,2% del PIL)",
+            "relevance_it": "È il comparto di spesa in cui rientrano le cessioni di materiali militari all'Ucraina. Un onere a legislazione vigente va assorbito da questo aggregato."
+          },
+          {
+            "dataset": "eurostat_cofog",
+            "indicator_label_it": "Spesa pubblica per Difesa (COFOG GF02), UE-27",
+            "latest_year": "2024",
+            "official_value": "266.360 mln € (266,4 mld €), pari all'1,5% del PIL",
+            "relevance_it": "Il confronto mostra che l'Italia (1,3% del PIL) spende meno della media UE-27 (1,5%) in difesa, con un margine ridotto per assorbire oneri non coperti."
+          },
+          {
+            "dataset": "openbdap_legge_bilancio_storico",
+            "indicator_label_it": "Stanziamenti della missione «Difesa e sicurezza del territorio» in Legge di Bilancio",
+            "latest_year": "2026",
+            "official_value": "31.829 mln € (31,83 mld €); 2025: 30.963 mln €; 2024: 29.015 mln €",
+            "relevance_it": "Sono le risorse a legislazione vigente a cui rinvia la clausola di invarianza. Sono stanziamenti di bilancio dello Stato e non vanno sommati ai dati COFOG."
+          }
+        ],
+        "mcp_tool_calls_count": 4,
+        "mcp_datasets_queried": [
+          "eurostat_cofog",
+          "openbdap_legge_bilancio_storico"
+        ],
+        "mcp_tool_trace": [
+          {
+            "tool": "dvns_search_catalog",
+            "args": {
+              "keyword": "cofog"
+            },
+            "output_bytes": 341
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "eurostat_cofog",
+              "country": "IT",
+              "cofog": "GF02"
+            },
+            "output_bytes": 4251
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "openbdap_legge_bilancio_storico",
+              "mission": "Difesa e sicurezza del territorio",
+              "years": 3
+            },
+            "output_bytes": 1792
+          },
+          {
+            "tool": "dvns_query_dataset",
+            "args": {
+              "dataset": "eurostat_cofog",
+              "country": "EU27_2020",
+              "cofog": "GF02",
+              "year": 2024
+            },
+            "output_bytes": 3224
+          }
+        ]
+      },
+      "stage_b_jury": {
+        "summary": {
+          "n_jurors": 3,
+          "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+          "consensus_strength": "3/3 Unanime",
+          "unanimous": true,
+          "mean_adequacy_score": -0.63,
+          "inter_model_spread": 0.6,
+          "divergence_level": "DIVERGENZA_MODERATA",
+          "mean_transparency_score": 4.7
+        },
+        "jurors": [
+          {
+            "model": "anthropic/claude-sonnet-5.5",
+            "family": "anthropic",
+            "fiscal_adequacy_score": -0.4,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (con PD, Azione e IV) presenta la proroga come un impegno internazionale di continuità, mentre M5S e AVS contestano la prosecuzione dell'invio di armi. Sul piano contabile il decreto non stanzia nulla e rinvia alle risorse a legislazione vigente, perciò il costo reale di una cessione di materiali militari, non quantificato nel testo, ricade sul bilancio ordinario della Difesa (28,3 mld € l'anno, 1,3% del PIL).",
+            "citizen_impact_it": "Per i cittadini non c'è alcun nuovo onere diretto né un nuovo servizio, ma il costo delle cessioni all'Ucraina fino al 31 dicembre 2023 resta non quantificato e viene assorbito dal bilancio ordinario della Difesa, con il rischio di sottrarre risorse ad altre voci dello stesso comparto."
+          },
+          {
+            "model": "openai/gpt-6.3-astra",
+            "family": "openai",
+            "fiscal_adequacy_score": -0.5,
+            "transparency_score_0_10": 5.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza, con il sostegno di buona parte del PD, Azione e Italia Viva, ha approvato la prosecuzione degli aiuti militari all'Ucraina, mentre M5S e AVS si sono opposti. A fronte di una spesa italiana per la difesa di 25,5 miliardi di euro nel 2023, il decreto non stanzia risorse aggiuntive e non quantifica il valore dei materiali ceduti né gli eventuali costi futuri per reintegrare le scorte.",
+            "citizen_impact_it": "La proroga consente di proseguire le forniture militari all'Ucraina fino al 31 dicembre 2023 senza nuovi stanziamenti immediati, ma l'eventuale sostituzione dei materiali ceduti potrebbe richiedere ulteriori risorse pubbliche in futuro."
+          },
+          {
+            "model": "google/gemini-4-argon",
+            "family": "google",
+            "fiscal_adequacy_score": -1.0,
+            "transparency_score_0_10": 4.0,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "L'ampia maggioranza trasversale (FDI, Lega, FI, PD, Azione-IV) rivendica la continuità del sostegno militare all'Ucraina mentre M5S e AVS si oppongono denunciando l'escalation bellica, ma sul piano contabile il decreto non stanzia alcun euro aggiuntivo. L'invio di armamenti viene formalmente coperto a invarianza finanziaria all'interno dei 28,3 miliardi di euro annui della spesa per la Difesa (1,3% del PIL), rinviando al futuro l'onere reale di ricostituzione delle scorte militari cedute.",
+            "citizen_impact_it": "Nessun impatto immediato su tasse o servizi pubblici nel 2023, ma la cessione di equipaggiamenti militari senza nuovi stanziamenti riduce le scorte della Difesa nazionale, generando fabbisogni di riacquisto futuri a carico del bilancio statale."
+          }
+        ]
+      }
+    }
+  ]
+}

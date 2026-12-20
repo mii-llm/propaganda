@@ -23,6 +23,17 @@ from .law_crosscheck import (
     parse_italian_euro_mentions_mln,
     resolve_senato_vote_resilient,
 )
+from .law_intelligence import (
+    ACCOUNTING_CLASSIFICATIONS,
+    DEFAULT_JURY_MODELS,
+    JURY_VERDICTS,
+    aggregate_jury_verdicts,
+    compute_historical_vig_date_from_urn,
+    extract_full_statutory_dossier,
+    render_law_intelligence_svg,
+    run_accounting_and_dvns_matcher,
+    run_three_llm_civic_jury,
+)
 from .mcp_client import (
     DVNS_MCP_ENDPOINT,
     DvnsMcpClient,

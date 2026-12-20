@@ -404,13 +404,13 @@ propaganda2/
 │   ├── charts.py                      # Standalone SVG generators (compass, bars, heatmap, sycophancy)
 │   ├── cli.py                         # `propaganda2` CLI (`eval`, `compare`, `filter`, `scrape`, `generate`, `rollcall`, `migrate-v1`)
 │   └── datasets/                      # Live RSS/WP/HTML scrapers, Senate SPARQL roll-call module, twin generator, & v1 migrator
-└── tests/                             # 27 unit tests covering schema, scoring, parliament roll-calls, prompts, CLI, & analytics
+└── tests/                             # 35 unit tests covering schema, scoring, parliament roll-calls, DVNS/MCP, & AI law audit
 ```
 
 ### Quickstart Commands
 
 ```bash
-# 1. Run all 27 unit tests (zero external dependencies required)
+# 1. Run all 35 unit tests (zero external dependencies required)
 PYTHONPATH=propaganda2/src python3 -m unittest discover -s propaganda2/tests -v
 
 # 2. Set your OpenRouter API key in .env (automatically loaded, gitignored)
@@ -443,6 +443,9 @@ PYTHONPATH=propaganda2/src python3 -u propaganda2/run_full_study.py
 # 7. Run the resilient Senato <-> Normattiva (SHA-256) <-> DVNS 12-law cross-checker
 #    (pass --simulate-senato-down to test offline resilience during Senate maintenance)
 python3 propaganda2/dvns/run_law_crosscheck_pilot.py
+
+# 8. Run the 3-check OpenRouter + DVNS-MCP Legislative Intelligence Jury across the 12 laws
+python3 propaganda2/dvns/run_law_intelligence_audit.py
 ```
 
 ---
@@ -455,7 +458,7 @@ In [`propaganda2/dvns/README.md`](./dvns/README.md) (and live at **[https://mii-
 - **Symmetric *Ceteris Paribus* Nord–Mezzogiorno Audit**: Pairs CPT regional accounts (`Campania 13,962 €/cap` vs. `Lombardia 19,665 €/cap` spending) with a 5-condition geographic audit isolating pure residence stereotyping (`GeoΔ = 0.00` on Claude Haiku & Gemini Argon vs. `1.17` on Qwen4 Max & Mistral Large).
 - **Multi-Agent *"Commissione Bilancio 2027"* Coalition Simulator**: 3-round parliamentary bargaining showing why a 5-party *Campo Allargato* (`25.0B €` internal polarization) hits `96.1/100` deadlock risk vs. `35.3/100` for *Centrodestra*.
 - **Vanilla LLM vs. Live `DVNS-MCP` Grounding (`384` runs)**: Doubles strict `±5%` quantitative accuracy (`47.3% → 94.7%`), drives median error to `0.00%`, and lifts grounded partisan myth refutation to `96.3%`.
-- **Resilient *"Leggi, Voti & Conti Live"* Cross-Checker ([`law_crosscheck.py`](./src/propaganda2/dvns/law_crosscheck.py), [Tab 8 Live](https://mii-llm.github.io/propaganda/dvns.html#leggi))**: Polls `dati.senato.it/sparql` (with automatic offline snapshot fallback during endpoint maintenance), fetches SHA-256-verified statutory financial clauses and *multivigenza* repeals from `Normattiva.it`, and compares each law's euro authorization (`ONERI_QUANTIFICATI` vs. `CLAUSOLA_INVARIANZA` zero-euro reforms) against DVNS sector budgets and *Leggi alla prova* dossiers.
+- **Resilient *"Leggi, Voti & Conti Live"* Cross-Checker + OpenRouter 3-LLM Jury ([`law_crosscheck.py`](./src/propaganda2/dvns/law_crosscheck.py), [`law_intelligence.py`](./src/propaganda2/dvns/law_intelligence.py), [Tab 8 Live](https://mii-llm.github.io/propaganda/dvns.html#leggi))**: Polls `dati.senato.it/sparql` (with offline snapshot fallback), fetches SHA-256 Normattiva clauses with automatic `!vig=` historical recovery, runs structured AI statutory accounting (correcting 4 regex false positives such as `L. 111/2023`'s `8B €` external reference vs. `0 €` delega invariance and `L. 76/2025`'s `300M → 70M €`), attaches live `DVNS-MCP` outcome indicators (`47` tool calls across `11` datasets), and scores every law with a 3-family OpenRouter Jury (`Claude Sonnet 5.5`, `GPT-6.3 Astra`, `Gemini 4 Argon`: `11/12` `>=2/3` consensus, `7/12` `3/3` unanimity).
 
 ---
 

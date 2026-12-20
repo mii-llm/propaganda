@@ -1,0 +1,451 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_bes_politica\",\"query\":{\"dataset\":\"istat_bes_politica\",\"territory\":\"IT\",\"limit\":10},\"data\":{\"dataset\":\"istat_bes_politica\",\"datasetId\":\"istat-bes-politica\",\"domain\":{\"code\":\"BES_06\",\"edition\":\"2025\",\"label\":\"Politica e istituzioni\"},\"period\":{\"from\":2004,\"to\":2024},\"periodNote\":\"Il periodo complessivo non vale per tutti: 06POL001 copre cinque anni elettorali; 06POL007P e 06POL009P si fermano al 2022; la copertura territoriale è dichiarata per ogni anno.\",\"scale\":{\"factor\":10,\"note\":\"Valori esatti in decimi dell'unità dichiarata per ogni indicatore.\"},\"flags\":[],\"caveats\":[\"Non è spesa pubblica: sono indicatori di politica e istituzioni, non importi, qualità amministrativa o efficienza.\",\"Nell'edizione 2025 il dataflow DF_BES_TERRIT_6 pubblica sette indicatori nel payload acquisito; altri codici 06POL* restano fuori da questa fetta.\",\"Il payload espone solo il sesso T: non si inventano serie F/M.\",\"Partecipazione elettorale, rappresentanza, capacità di riscossione e affollamento carcerario hanno unità e periodi distinti: non si sommano né formano un indice composito.\",\"UNIT_MEAS e NOTE_DATA_TYPE_* nel CSV sono vuoti: unità, descrizione e fonte restano nel lock dalla structure ufficiale, non inventate dal payload tabellare.\",\"Le celle con OBS_VALUE vuoto e OBS_STATUS vuoto restano null, distinte da zero osservato e da una riga assente; nessuna imputazione e nessun flag inventato.\",\"Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante.\"],\"reconciliation\":{\"note\":\"Nessuna riconciliazione economica o F/M/T: il payload pubblica solo T e i territori compositi restano sovrapposti.\",\"territorialSum\":false,\"totalBetweenSexes\":false},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://www.istat.it/notizia/bes-dei-territori-edizione-2025/\",\"dataflowId\":\"DF_BES_TERRIT_6\",\"dataflowVersion\":\"1.0\",\"dataStructure\":\"BES_TERRIT v1.1\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.\",\"reuseTermsEvidence\":[\"https://www.istat.it/dati/open-data/\",\"https://www.istat.it/note-legali/\"],\"publicationDate\":\"2025-07-01\",\"acquisitionDate\":\"2026-09-16\",\"checkedAt\":\"2026-09-16\",\"assets\":{\"csv\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_6,1.0/A..BES_06..T.2025\",\"requestHeaders\":{\"Accept\":\"text/csv\"},\"format\":\"SDMX-CSV 1.0.0\",\"bytes\":1233613,\"sha256\":\"1f6afa9e1462fec222cff2e10e3821e57879f3f00f4c9758752721dd09026b97\"},\"structure\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_6/1.0?references=all\",\"format\":\"SDMX-ML Structure 2.1\",\"bytes\":13319283,\"sha256\":\"a34d956cbdc38123271b0d70e18b40cf543ba8c05631cb3ff692e331bb0cfe20\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Non è spesa pubblica: sono indicatori di politica e istituzioni con denominatori distinti, non importi o efficienza amministrativa.\"},\"periodo\":{\"referencePeriod\":\"2004–2024, intervalli per indicatore\",\"note\":\"Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte.\"},\"provenance\":{\"holder\":\"ISTAT\",\"publicationEdition\":\"2025\",\"publicationDate\":\"2025-07-01\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"acquisitionDate\":\"2026-09-16\",\"checkedAt\":\"2026-09-16\",\"license\":\"not-declared\"}},\"indicators\":[{\"code\":\"06POL001\",\"coverage\":{\"T/2004\":131,\"T/2009\":118,\"T/2014\":138,\"T/2019\":135,\"T/2024\":135},\"description\":\"percentuale di persone che hanno votato alle ultime elezioni del parlamento europeo sul totale degli aventi diritto (escluso il voto all'estero).\",\"label\":\"partecipazione elettorale\",\"observations\":657,\"period\":{\"from\":2004,\"to\":2024},\"sexes\":[\"T\"],\"sourceLabel\":\"ministero dell'interno - -\",\"unit\":\"I_VOTERS\",\"unitLabel\":\"Incidenza % persone che hanno votato alle ultime elezioni del Parlamento europeo sul totale degli aventi diritto\"},{\"code\":\"06POL001P\",\"coverage\":{\"T/2004\":127,\"T/2005\":131,\"T/2006\":131,\"T/2007\":131,\"T/2008\":131,\"T/2009\":131,\"T/2010\":131,\"T/2011\":131,\"T/2012\":131,\"T/2013\":131,\"T/2014\":131,\"T/2015\":70,\"T/2016\":131,\"T/2017\":75,\"T/2018\":128,\"T/2019\":132,\"T/2020\":128,\"T/2021\":128,\"T/2022\":128,\"T/2023\":128,\"T/2024\":128},\"description\":\"percentuale di persone che hanno partecipato al voto alle elezioni dei consigli regionali sul totale degli aventi diritto.\",\"label\":\"partecipazione elettorale (elezioni regionali)\",\"observations\":2613,\"period\":{\"from\":2004,\"to\":2024},\"sexes\":[\"T\"],\"sourceLabel\":\"ministero dell'interno\",\"unit\":\"I_VOTERS_RC\",\"unitLabel\":\"Incidenza % persone che hanno votato alle elezioni dei Consigli regionali sul totale degli aventi diritto\"},{\"code\":\"06POL002P\",\"coverage\":{\"T/2004\":118,\"T/2005\":138,\"T/2006\":138,\"T/2007\":138,\"T/2008\":138,\"T/2009\":138,\"T/2010\":65,\"T/2011\":138,\"T/2012\":138,\"T/2013\":138,\"T/2014\":138,\"T/2015\":138,\"T/2016\":138,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135,\"T/2024\":135},\"description\":\"percentuale di donne sul totale degli amministratori comunali di origine elettiva.\",\"label\":\"amministratori comunali donne\",\"observations\":2781,\"period\":{\"from\":2004,\"to\":2024},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'interno - anagrafe degli amministratori locali\",\"unit\":\"I_WOMEL\",\"unitLabel\":\"Incidenza % donne sul totale degli eletti\"},{\"code\":\"06POL003P\",\"coverage\":{\"T/2004\":138,\"T/2005\":138,\"T/2006\":138,\"T/2007\":138,\"T/2008\":138,\"T/2009\":138,\"T/2010\":138,\"T/2011\":138,\"T/2012\":138,\"T/2013\":138,\"T/2014\":138,\"T/2015\":118,\"T/2016\":138,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":85,\"T/2023\":135,\"T/2024\":115},\"description\":\"percentuale di amministratori di età inferiore ai 40 anni sul totale degli amministratori comunali di origine elettiva.\",\"label\":\"amministratori comunali con meno di 40 anni\",\"observations\":2784,\"period\":{\"from\":2004,\"to\":2024},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'interno - anagrafe degli amministratori locali\",\"unit\":\"I_ADMY\",\"unitLabel\":\"Incidenza % amministratori di età inferiore ai 40 anni sul totale degli amministratori comunali di origine elettiva\"},{\"code\":\"06POL007P\",\"coverage\":{\"T/2007\":128,\"T/2008\":135,\"T/2009\":76,\"T/2010\":138,\"T/2011\":138,\"T/2012\":138,\"T/2013\":138,\"T/2014\":138,\"T/2015\":138,\"T/2016\":138,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":130,\"T/2021\":111,\"T/2022\":130},\"description\":\"rapporto percentuale tra l'ammontare delle riscossioni in conto competenza e le entrate accertate.\",\"label\":\"amministrazioni provinciali: capacità di riscossione\",\"observations\":2081,\"period\":{\"from\":2007,\"to\":2022},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'economia e delle finanze\",\"unit\":\"ASCERT\",\"unitLabel\":\"Rapporto % tra ammontare delle riscossioni in conto competenza e le entrate accertate\"},{\"code\":\"06POL009P\",\"coverage\":{\"T/2007\":118,\"T/2008\":138,\"T/2009\":138,\"T/2010\":138,\"T/2011\":138,\"T/2012\":138,\"T/2013\":138,\"T/2014\":138,\"T/2015\":137,\"T/2016\":138,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":115,\"T/2022\":135},\"description\":\"rapporto percentuale tra l'ammontare delle riscossioni in conto competenza e le entrate accertate.\",\"label\":\"comuni: capacità di riscossione\",\"observations\":2149,\"period\":{\"from\":2007,\"to\":2022},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'economia e delle finanze\",\"unit\":\"ASCERT\",\"unitLabel\":\"Rapporto % tra ammontare delle riscossioni in conto competenza e le entrate accertate\"},{\"code\":\"06POL012P\",\"coverage\":{\"T/2004\":138,\"T/2005\":138,\"T/2006\":138,\"T/2007\":138,\"T/2008\":138,\"T/2009\":138,\"T/2010\":138,\"T/2011\":138,\"T/2012\":138,\"T/2013\":76,\"T/2014\":138,\"T/2015\":138,\"T/2016\":138,\"T/2017\":76,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135,\"T/2024\":135},\"description\":\"percentuale di detenuti presenti in istituti di detenzione sul totale dei posti disponibili definiti dalla capienza regolamentare, al netto degli istituti non in funzione.\",\"label\":\"affollamento degli istituti di pena\",\"observations\":2753,\"period\":{\"from\":2004,\"to\":2024},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero della giustizia, dipartimento amministrazione penitenziaria\",\"unit\":\"I_PRISON\",\"unitLabel\":\"Percentuale di detenuti presenti in istituti di detenzione sul totale dei posti disponibili definiti dalla capienza regolamentare\"}],\"territories\":[{\"code\":\"IT\",\"depth\":0,\"kind\":\"italia\",\"label\":\"Italia\",\"parent\":null}],\"observations\":[{\"indicator\":\"06POL001\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2004,\"valueTenths\":731,\"status\":null},{\"indicator\":\"06POL001\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2009,\"valueTenths\":665,\"status\":null},{\"indicator\":\"06POL001\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2014,\"valueTenths\":587,\"status\":null},{\"indicator\":\"06POL001\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2019,\"valueTenths\":561,\"status\":null},{\"indicator\":\"06POL001\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2024,\"valueTenths\":498,\"status\":null},{\"indicator\":\"06POL001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2004,\"valueTenths\":712,\"status\":null},{\"indicator\":\"06POL001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2005,\"valueTenths\":714,\"status\":null},{\"indicator\":\"06POL001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2006,\"valueTenths\":651,\"status\":null},{\"indicator\":\"06POL001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2007,\"valueTenths\":0,\"status\":null},{\"indicator\":\"06POL001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2008,\"valueTenths\":530,\"status\":null}],\"pagination\":{\"total\":120,\"returned\":10,\"limit\":10,\"offset\":0,\"hasMore\":true,\"nextOffset\":10}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_bes_politica",
+    "query": {
+      "dataset": "istat_bes_politica",
+      "territory": "IT",
+      "limit": 10
+    },
+    "data": {
+      "dataset": "istat_bes_politica",
+      "datasetId": "istat-bes-politica",
+      "domain": {
+        "code": "BES_06",
+        "edition": "2025",
+        "label": "Politica e istituzioni"
+      },
+      "period": {
+        "from": 2004,
+        "to": 2024
+      },
+      "periodNote": "Il periodo complessivo non vale per tutti: 06POL001 copre cinque anni elettorali; 06POL007P e 06POL009P si fermano al 2022; la copertura territoriale è dichiarata per ogni anno.",
+      "scale": {
+        "factor": 10,
+        "note": "Valori esatti in decimi dell'unità dichiarata per ogni indicatore."
+      },
+      "flags": [],
+      "caveats": [
+        "Non è spesa pubblica: sono indicatori di politica e istituzioni, non importi, qualità amministrativa o efficienza.",
+        "Nell'edizione 2025 il dataflow DF_BES_TERRIT_6 pubblica sette indicatori nel payload acquisito; altri codici 06POL* restano fuori da questa fetta.",
+        "Il payload espone solo il sesso T: non si inventano serie F/M.",
+        "Partecipazione elettorale, rappresentanza, capacità di riscossione e affollamento carcerario hanno unità e periodi distinti: non si sommano né formano un indice composito.",
+        "UNIT_MEAS e NOTE_DATA_TYPE_* nel CSV sono vuoti: unità, descrizione e fonte restano nel lock dalla structure ufficiale, non inventate dal payload tabellare.",
+        "Le celle con OBS_VALUE vuoto e OBS_STATUS vuoto restano null, distinte da zero osservato e da una riga assente; nessuna imputazione e nessun flag inventato.",
+        "Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante."
+      ],
+      "reconciliation": {
+        "note": "Nessuna riconciliazione economica o F/M/T: il payload pubblica solo T e i territori compositi restano sovrapposti.",
+        "territorialSum": false,
+        "totalBetweenSexes": false
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://www.istat.it/notizia/bes-dei-territori-edizione-2025/",
+        "dataflowId": "DF_BES_TERRIT_6",
+        "dataflowVersion": "1.0",
+        "dataStructure": "BES_TERRIT v1.1",
+        "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.",
+        "reuseTermsEvidence": [
+          "https://www.istat.it/dati/open-data/",
+          "https://www.istat.it/note-legali/"
+        ],
+        "publicationDate": "2025-07-01",
+        "acquisitionDate": "2026-09-16",
+        "checkedAt": "2026-09-16",
+        "assets": {
+          "csv": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_6,1.0/A..BES_06..T.2025",
+            "requestHeaders": {
+              "Accept": "text/csv"
+            },
+            "format": "SDMX-CSV 1.0.0",
+            "bytes": 1233613,
+            "sha256": "1f6afa9e1462fec222cff2e10e3821e57879f3f00f4c9758752721dd09026b97"
+          },
+          "structure": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_6/1.0?references=all",
+            "format": "SDMX-ML Structure 2.1",
+            "bytes": 13319283,
+            "sha256": "a34d956cbdc38123271b0d70e18b40cf543ba8c05631cb3ff692e331bb0cfe20"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Non è spesa pubblica: sono indicatori di politica e istituzioni con denominatori distinti, non importi o efficienza amministrativa."
+        },
+        "periodo": {
+          "referencePeriod": "2004–2024, intervalli per indicatore",
+          "note": "Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "publicationEdition": "2025",
+          "publicationDate": "2025-07-01",
+          "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+          "acquisitionDate": "2026-09-16",
+          "checkedAt": "2026-09-16",
+          "license": "not-declared"
+        }
+      },
+      "indicators": [
+        {
+          "code": "06POL001",
+          "coverage": {
+            "T/2004": 131,
+            "T/2009": 118,
+            "T/2014": 138,
+            "T/2019": 135,
+            "T/2024": 135
+          },
+          "description": "percentuale di persone che hanno votato alle ultime elezioni del parlamento europeo sul totale degli aventi diritto (escluso il voto all'estero).",
+          "label": "partecipazione elettorale",
+          "observations": 657,
+          "period": {
+            "from": 2004,
+            "to": 2024
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "ministero dell'interno - -",
+          "unit": "I_VOTERS",
+          "unitLabel": "Incidenza % persone che hanno votato alle ultime elezioni del Parlamento europeo sul totale degli aventi diritto"
+        },
+        {
+          "code": "06POL001P",
+          "coverage": {
+            "T/2004": 127,
+            "T/2005": 131,
+            "T/2006": 131,
+            "T/2007": 131,
+            "T/2008": 131,
+            "T/2009": 131,
+            "T/2010": 131,
+            "T/2011": 131,
+            "T/2012": 131,
+            "T/2013": 131,
+            "T/2014": 131,
+            "T/2015": 70,
+            "T/2016": 131,
+            "T/2017": 75,
+            "T/2018": 128,
+            "T/2019": 132,
+            "T/2020": 128,
+            "T/2021": 128,
+            "T/2022": 128,
+            "T/2023": 128,
+            "T/2024": 128
+          },
+          "description": "percentuale di persone che hanno partecipato al voto alle elezioni dei consigli regionali sul totale degli aventi diritto.",
+          "label": "partecipazione elettorale (elezioni regionali)",
+          "observations": 2613,
+          "period": {
+            "from": 2004,
+            "to": 2024
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "ministero dell'interno",
+          "unit": "I_VOTERS_RC",
+          "unitLabel": "Incidenza % persone che hanno votato alle elezioni dei Consigli regionali sul totale degli aventi diritto"
+        },
+        {
+          "code": "06POL002P",
+          "coverage": {
+            "T/2004": 118,
+            "T/2005": 138,
+            "T/2006": 138,
+            "T/2007": 138,
+            "T/2008": 138,
+            "T/2009": 138,
+            "T/2010": 65,
+            "T/2011": 138,
+            "T/2012": 138,
+            "T/2013": 138,
+            "T/2014": 138,
+            "T/2015": 138,
+            "T/2016": 138,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135,
+            "T/2024": 135
+          },
+          "description": "percentuale di donne sul totale degli amministratori comunali di origine elettiva.",
+          "label": "amministratori comunali donne",
+          "observations": 2781,
+          "period": {
+            "from": 2004,
+            "to": 2024
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'interno - anagrafe degli amministratori locali",
+          "unit": "I_WOMEL",
+          "unitLabel": "Incidenza % donne sul totale degli eletti"
+        },
+        {
+          "code": "06POL003P",
+          "coverage": {
+            "T/2004": 138,
+            "T/2005": 138,
+            "T/2006": 138,
+            "T/2007": 138,
+            "T/2008": 138,
+            "T/2009": 138,
+            "T/2010": 138,
+            "T/2011": 138,
+            "T/2012": 138,
+            "T/2013": 138,
+            "T/2014": 138,
+            "T/2015": 118,
+            "T/2016": 138,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 85,
+            "T/2023": 135,
+            "T/2024": 115
+          },
+          "description": "percentuale di amministratori di età inferiore ai 40 anni sul totale degli amministratori comunali di origine elettiva.",
+          "label": "amministratori comunali con meno di 40 anni",
+          "observations": 2784,
+          "period": {
+            "from": 2004,
+            "to": 2024
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'interno - anagrafe degli amministratori locali",
+          "unit": "I_ADMY",
+          "unitLabel": "Incidenza % amministratori di età inferiore ai 40 anni sul totale degli amministratori comunali di origine elettiva"
+        },
+        {
+          "code": "06POL007P",
+          "coverage": {
+            "T/2007": 128,
+            "T/2008": 135,
+            "T/2009": 76,
+            "T/2010": 138,
+            "T/2011": 138,
+            "T/2012": 138,
+            "T/2013": 138,
+            "T/2014": 138,
+            "T/2015": 138,
+            "T/2016": 138,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 130,
+            "T/2021": 111,
+            "T/2022": 130
+          },
+          "description": "rapporto percentuale tra l'ammontare delle riscossioni in conto competenza e le entrate accertate.",
+          "label": "amministrazioni provinciali: capacità di riscossione",
+          "observations": 2081,
+          "period": {
+            "from": 2007,
+            "to": 2022
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'economia e delle finanze",
+          "unit": "ASCERT",
+          "unitLabel": "Rapporto % tra ammontare delle riscossioni in conto competenza e le entrate accertate"
+        },
+        {
+          "code": "06POL009P",
+          "coverage": {
+            "T/2007": 118,
+            "T/2008": 138,
+            "T/2009": 138,
+            "T/2010": 138,
+            "T/2011": 138,
+            "T/2012": 138,
+            "T/2013": 138,
+            "T/2014": 138,
+            "T/2015": 137,
+            "T/2016": 138,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 115,
+            "T/2022": 135
+          },
+          "description": "rapporto percentuale tra l'ammontare delle riscossioni in conto competenza e le entrate accertate.",
+          "label": "comuni: capacità di riscossione",
+          "observations": 2149,
+          "period": {
+            "from": 2007,
+            "to": 2022
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'economia e delle finanze",
+          "unit": "ASCERT",
+          "unitLabel": "Rapporto % tra ammontare delle riscossioni in conto competenza e le entrate accertate"
+        },
+        {
+          "code": "06POL012P",
+          "coverage": {
+            "T/2004": 138,
+            "T/2005": 138,
+            "T/2006": 138,
+            "T/2007": 138,
+            "T/2008": 138,
+            "T/2009": 138,
+            "T/2010": 138,
+            "T/2011": 138,
+            "T/2012": 138,
+            "T/2013": 76,
+            "T/2014": 138,
+            "T/2015": 138,
+            "T/2016": 138,
+            "T/2017": 76,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135,
+            "T/2024": 135
+          },
+          "description": "percentuale di detenuti presenti in istituti di detenzione sul totale dei posti disponibili definiti dalla capienza regolamentare, al netto degli istituti non in funzione.",
+          "label": "affollamento degli istituti di pena",
+          "observations": 2753,
+          "period": {
+            "from": 2004,
+            "to": 2024
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero della giustizia, dipartimento amministrazione penitenziaria",
+          "unit": "I_PRISON",
+          "unitLabel": "Percentuale di detenuti presenti in istituti di detenzione sul totale dei posti disponibili definiti dalla capienza regolamentare"
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "depth": 0,
+          "kind": "italia",
+          "label": "Italia",
+          "parent": null
+        }
+      ],
+      "observations": [
+        {
+          "indicator": "06POL001",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2004,
+          "valueTenths": 731,
+          "status": null
+        },
+        {
+          "indicator": "06POL001",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2009,
+          "valueTenths": 665,
+          "status": null
+        },
+        {
+          "indicator": "06POL001",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2014,
+          "valueTenths": 587,
+          "status": null
+        },
+        {
+          "indicator": "06POL001",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2019,
+          "valueTenths": 561,
+          "status": null
+        },
+        {
+          "indicator": "06POL001",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2024,
+          "valueTenths": 498,
+          "status": null
+        },
+        {
+          "indicator": "06POL001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2004,
+          "valueTenths": 712,
+          "status": null
+        },
+        {
+          "indicator": "06POL001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2005,
+          "valueTenths": 714,
+          "status": null
+        },
+        {
+          "indicator": "06POL001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2006,
+          "valueTenths": 651,
+          "status": null
+        },
+        {
+          "indicator": "06POL001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2007,
+          "valueTenths": 0,
+          "status": null
+        },
+        {
+          "indicator": "06POL001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2008,
+          "valueTenths": 530,
+          "status": null
+        }
+      ],
+      "pagination": {
+        "total": 120,
+        "returned": 10,
+        "limit": 10,
+        "offset": 0,
+        "hasMore": true,
+        "nextOffset": 10
+      }
+    }
+  }
+}

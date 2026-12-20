@@ -1,0 +1,557 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_bes_innovazione\",\"query\":{\"dataset\":\"istat_bes_innovazione\",\"territory\":\"IT\"},\"data\":{\"dataset\":\"istat_bes_innovazione\",\"datasetId\":\"istat-bes-innovazione\",\"domain\":{\"code\":\"BES_11\",\"edition\":\"2025\",\"label\":\"Innovazione, ricerca e creatività\"},\"period\":{\"from\":2004,\"to\":2023},\"periodNote\":\"Il periodo complessivo non vale per tutti: 11RIC002 copre 2004–2022; 11RIC004P copre 2008–2022; 11RIC022 copre 2018 e 2022; 11RIC025 copre 2019–2023; la copertura territoriale è dichiarata per ogni anno e non include le quattro province sarde storiche ITG29/ITG2A/ITG2B/ITG2C assenti dal payload.\",\"scale\":{\"factor\":10,\"note\":\"Valori esatti in decimi dell'unità dichiarata per ogni indicatore.\"},\"flags\":[{\"code\":\"n\",\"meaning\":\"dato statisticamente non significativo (vedasi metadati di dataset)\"},{\"code\":\"g\",\"meaning\":\"il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione\"}],\"caveats\":[\"Non è spesa pubblica: sono indicatori di innovazione, ricerca e creatività, non importi, qualità amministrativa o efficienza.\",\"Nell'edizione 2025 il dataflow DF_BES_TERRIT_11 pubblica quattro indicatori nel payload acquisito; altri codici 11RIC* restano fuori da questa fetta.\",\"Il payload espone solo il sesso T: non si inventano serie F/M.\",\"Propensione alla brevettazione, addetti culturali, comuni online e mobilità dei laureati hanno unità e periodi distinti: non si sommano né formano un indice composito.\",\"11RIC025 (mobilità dei laureati) pubblica saldi anche negativi: restano firmati, non azzerati.\",\"In questo payload non compaiono flag n/g: le celle assenti sono righe mancanti, distinte da zero osservato.\",\"Mancano dal payload le quattro province sarde storiche ITG29/ITG2A/ITG2B/ITG2C. Nord e Mezzogiorno sono compositi; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali.\"],\"reconciliation\":{\"note\":\"Nessuna riconciliazione economica o F+M=T: gli indicatori non sono sommabili fra territori né fra sessi.\",\"territorialSum\":false,\"totalBetweenSexes\":false},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://www.istat.it/notizia/bes-dei-territori-edizione-2025/\",\"dataflowId\":\"DF_BES_TERRIT_11\",\"dataflowVersion\":\"1.0\",\"dataStructure\":\"BES_TERRIT v1.1\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.\",\"reuseTermsEvidence\":[\"https://www.istat.it/dati/open-data/\",\"https://www.istat.it/note-legali/\"],\"publicationDate\":\"2025-07-01\",\"acquisitionDate\":\"2026-09-17\",\"checkedAt\":\"2026-09-17\",\"assets\":{\"csv\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_11,1.0/A..BES_11..T.2025\",\"requestHeaders\":{\"Accept\":\"text/csv\"},\"format\":\"SDMX-CSV 1.0.0\",\"bytes\":607584,\"sha256\":\"6f4787bc5a802ec61873ce33c841446566b7a1ce44cd2c889f5c6f9439da1cd7\"},\"structure\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_11/1.0?references=all\",\"format\":\"SDMX-ML Structure 2.1\",\"bytes\":13319309,\"sha256\":\"467f9c9524ceebeb29ea79e694aeb3377b3c1c31815643f7e841e1ffb18242d1\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Non è spesa pubblica: sono indicatori di innovazione, ricerca e creatività (densità, percentuali, saldi), non importi o efficienza amministrativa.\"},\"periodo\":{\"referencePeriod\":\"2004–2023, intervalli per indicatore\",\"note\":\"Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte.\"},\"provenance\":{\"holder\":\"ISTAT\",\"publicationEdition\":\"2025\",\"publicationDate\":\"2025-07-01\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"acquisitionDate\":\"2026-09-17\",\"checkedAt\":\"2026-09-17\",\"license\":\"not-declared\"}},\"indicators\":[{\"code\":\"11RIC002\",\"coverage\":{\"T/2004\":135,\"T/2005\":128,\"T/2006\":135,\"T/2007\":135,\"T/2008\":135,\"T/2009\":135,\"T/2010\":135,\"T/2011\":135,\"T/2012\":135,\"T/2013\":135,\"T/2014\":135,\"T/2015\":135,\"T/2016\":135,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135},\"description\":\"propensione alla brevettazione\",\"observations\":2558,\"period\":{\"from\":2004,\"to\":2022},\"sexes\":[\"T\"],\"unit\":\"PER_MILLION_INHA\",\"unitLabel\":\"Per milione di abitanti\"},{\"code\":\"11RIC004P\",\"coverage\":{\"T/2008\":135,\"T/2009\":135,\"T/2010\":135,\"T/2011\":135,\"T/2012\":135,\"T/2013\":135,\"T/2014\":128,\"T/2015\":135,\"T/2016\":135,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135},\"description\":\"addetti nelle imprese culturali\",\"observations\":2018,\"period\":{\"from\":2008,\"to\":2022},\"sexes\":[\"T\"],\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"11RIC022\",\"coverage\":{\"T/2018\":135,\"T/2022\":28},\"description\":\"comuni con servizi per le famiglie interamente online\",\"observations\":163,\"period\":{\"from\":2018,\"to\":2022},\"sexes\":[\"T\"],\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"11RIC025\",\"coverage\":{\"T/2019\":135,\"T/2020\":134,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135},\"description\":\"mobilità dei laureati italiani (25-39 anni)\",\"observations\":674,\"period\":{\"from\":2019,\"to\":2023},\"sexes\":[\"T\"],\"unit\":\"PER_1THOU_RESGRAD\",\"unitLabel\":\"Per 1.000 laureati residenti\"}],\"territories\":[{\"code\":\"IT\",\"depth\":0,\"kind\":\"italia\",\"label\":\"Italia\",\"parent\":null}],\"observations\":[{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2004,\"valueTenths\":788,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2005,\"valueTenths\":817,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2006,\"valueTenths\":845,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2007,\"valueTenths\":859,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2008,\"valueTenths\":823,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2009,\"valueTenths\":713,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2010,\"valueTenths\":762,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2011,\"valueTenths\":762,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2012,\"valueTenths\":744,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2013,\"valueTenths\":726,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2014,\"valueTenths\":724,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2015,\"valueTenths\":752,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2016,\"valueTenths\":797,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2017,\"valueTenths\":808,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2018,\"valueTenths\":817,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2019,\"valueTenths\":838,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2020,\"valueTenths\":880,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2021,\"valueTenths\":901,\"status\":null},{\"indicator\":\"11RIC002\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2022,\"valueTenths\":744,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2008,\"valueTenths\":16,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2009,\"valueTenths\":16,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2010,\"valueTenths\":17,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2011,\"valueTenths\":16,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2012,\"valueTenths\":16,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2013,\"valueTenths\":15,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2014,\"valueTenths\":15,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2015,\"valueTenths\":15,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2016,\"valueTenths\":15,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2017,\"valueTenths\":15,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2018,\"valueTenths\":15,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2019,\"valueTenths\":14,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2020,\"valueTenths\":15,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2021,\"valueTenths\":16,\"status\":null},{\"indicator\":\"11RIC004P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2022,\"valueTenths\":16,\"status\":null},{\"indicator\":\"11RIC022\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2018,\"valueTenths\":251,\"status\":null},{\"indicator\":\"11RIC022\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2022,\"valueTenths\":536,\"status\":null},{\"indicator\":\"11RIC025\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2019,\"valueTenths\":-49,\"status\":null},{\"indicator\":\"11RIC025\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2021,\"valueTenths\":-27,\"status\":null},{\"indicator\":\"11RIC025\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2022,\"valueTenths\":-45,\"status\":null},{\"indicator\":\"11RIC025\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2023,\"valueTenths\":-62,\"status\":null}],\"pagination\":{\"total\":40,\"returned\":40,\"limit\":100,\"offset\":0,\"hasMore\":false,\"nextOffset\":null}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_bes_innovazione",
+    "query": {
+      "dataset": "istat_bes_innovazione",
+      "territory": "IT"
+    },
+    "data": {
+      "dataset": "istat_bes_innovazione",
+      "datasetId": "istat-bes-innovazione",
+      "domain": {
+        "code": "BES_11",
+        "edition": "2025",
+        "label": "Innovazione, ricerca e creatività"
+      },
+      "period": {
+        "from": 2004,
+        "to": 2023
+      },
+      "periodNote": "Il periodo complessivo non vale per tutti: 11RIC002 copre 2004–2022; 11RIC004P copre 2008–2022; 11RIC022 copre 2018 e 2022; 11RIC025 copre 2019–2023; la copertura territoriale è dichiarata per ogni anno e non include le quattro province sarde storiche ITG29/ITG2A/ITG2B/ITG2C assenti dal payload.",
+      "scale": {
+        "factor": 10,
+        "note": "Valori esatti in decimi dell'unità dichiarata per ogni indicatore."
+      },
+      "flags": [
+        {
+          "code": "n",
+          "meaning": "dato statisticamente non significativo (vedasi metadati di dataset)"
+        },
+        {
+          "code": "g",
+          "meaning": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione"
+        }
+      ],
+      "caveats": [
+        "Non è spesa pubblica: sono indicatori di innovazione, ricerca e creatività, non importi, qualità amministrativa o efficienza.",
+        "Nell'edizione 2025 il dataflow DF_BES_TERRIT_11 pubblica quattro indicatori nel payload acquisito; altri codici 11RIC* restano fuori da questa fetta.",
+        "Il payload espone solo il sesso T: non si inventano serie F/M.",
+        "Propensione alla brevettazione, addetti culturali, comuni online e mobilità dei laureati hanno unità e periodi distinti: non si sommano né formano un indice composito.",
+        "11RIC025 (mobilità dei laureati) pubblica saldi anche negativi: restano firmati, non azzerati.",
+        "In questo payload non compaiono flag n/g: le celle assenti sono righe mancanti, distinte da zero osservato.",
+        "Mancano dal payload le quattro province sarde storiche ITG29/ITG2A/ITG2B/ITG2C. Nord e Mezzogiorno sono compositi; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali."
+      ],
+      "reconciliation": {
+        "note": "Nessuna riconciliazione economica o F+M=T: gli indicatori non sono sommabili fra territori né fra sessi.",
+        "territorialSum": false,
+        "totalBetweenSexes": false
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://www.istat.it/notizia/bes-dei-territori-edizione-2025/",
+        "dataflowId": "DF_BES_TERRIT_11",
+        "dataflowVersion": "1.0",
+        "dataStructure": "BES_TERRIT v1.1",
+        "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.",
+        "reuseTermsEvidence": [
+          "https://www.istat.it/dati/open-data/",
+          "https://www.istat.it/note-legali/"
+        ],
+        "publicationDate": "2025-07-01",
+        "acquisitionDate": "2026-09-17",
+        "checkedAt": "2026-09-17",
+        "assets": {
+          "csv": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_11,1.0/A..BES_11..T.2025",
+            "requestHeaders": {
+              "Accept": "text/csv"
+            },
+            "format": "SDMX-CSV 1.0.0",
+            "bytes": 607584,
+            "sha256": "6f4787bc5a802ec61873ce33c841446566b7a1ce44cd2c889f5c6f9439da1cd7"
+          },
+          "structure": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_11/1.0?references=all",
+            "format": "SDMX-ML Structure 2.1",
+            "bytes": 13319309,
+            "sha256": "467f9c9524ceebeb29ea79e694aeb3377b3c1c31815643f7e841e1ffb18242d1"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Non è spesa pubblica: sono indicatori di innovazione, ricerca e creatività (densità, percentuali, saldi), non importi o efficienza amministrativa."
+        },
+        "periodo": {
+          "referencePeriod": "2004–2023, intervalli per indicatore",
+          "note": "Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "publicationEdition": "2025",
+          "publicationDate": "2025-07-01",
+          "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+          "acquisitionDate": "2026-09-17",
+          "checkedAt": "2026-09-17",
+          "license": "not-declared"
+        }
+      },
+      "indicators": [
+        {
+          "code": "11RIC002",
+          "coverage": {
+            "T/2004": 135,
+            "T/2005": 128,
+            "T/2006": 135,
+            "T/2007": 135,
+            "T/2008": 135,
+            "T/2009": 135,
+            "T/2010": 135,
+            "T/2011": 135,
+            "T/2012": 135,
+            "T/2013": 135,
+            "T/2014": 135,
+            "T/2015": 135,
+            "T/2016": 135,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135
+          },
+          "description": "propensione alla brevettazione",
+          "observations": 2558,
+          "period": {
+            "from": 2004,
+            "to": 2022
+          },
+          "sexes": [
+            "T"
+          ],
+          "unit": "PER_MILLION_INHA",
+          "unitLabel": "Per milione di abitanti"
+        },
+        {
+          "code": "11RIC004P",
+          "coverage": {
+            "T/2008": 135,
+            "T/2009": 135,
+            "T/2010": 135,
+            "T/2011": 135,
+            "T/2012": 135,
+            "T/2013": 135,
+            "T/2014": 128,
+            "T/2015": 135,
+            "T/2016": 135,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135
+          },
+          "description": "addetti nelle imprese culturali",
+          "observations": 2018,
+          "period": {
+            "from": 2008,
+            "to": 2022
+          },
+          "sexes": [
+            "T"
+          ],
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "11RIC022",
+          "coverage": {
+            "T/2018": 135,
+            "T/2022": 28
+          },
+          "description": "comuni con servizi per le famiglie interamente online",
+          "observations": 163,
+          "period": {
+            "from": 2018,
+            "to": 2022
+          },
+          "sexes": [
+            "T"
+          ],
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "11RIC025",
+          "coverage": {
+            "T/2019": 135,
+            "T/2020": 134,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135
+          },
+          "description": "mobilità dei laureati italiani (25-39 anni)",
+          "observations": 674,
+          "period": {
+            "from": 2019,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "unit": "PER_1THOU_RESGRAD",
+          "unitLabel": "Per 1.000 laureati residenti"
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "depth": 0,
+          "kind": "italia",
+          "label": "Italia",
+          "parent": null
+        }
+      ],
+      "observations": [
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2004,
+          "valueTenths": 788,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2005,
+          "valueTenths": 817,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2006,
+          "valueTenths": 845,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2007,
+          "valueTenths": 859,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2008,
+          "valueTenths": 823,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2009,
+          "valueTenths": 713,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2010,
+          "valueTenths": 762,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2011,
+          "valueTenths": 762,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2012,
+          "valueTenths": 744,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2013,
+          "valueTenths": 726,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2014,
+          "valueTenths": 724,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2015,
+          "valueTenths": 752,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2016,
+          "valueTenths": 797,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2017,
+          "valueTenths": 808,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2018,
+          "valueTenths": 817,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2019,
+          "valueTenths": 838,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2020,
+          "valueTenths": 880,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2021,
+          "valueTenths": 901,
+          "status": null
+        },
+        {
+          "indicator": "11RIC002",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2022,
+          "valueTenths": 744,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2008,
+          "valueTenths": 16,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2009,
+          "valueTenths": 16,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2010,
+          "valueTenths": 17,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2011,
+          "valueTenths": 16,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2012,
+          "valueTenths": 16,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2013,
+          "valueTenths": 15,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2014,
+          "valueTenths": 15,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2015,
+          "valueTenths": 15,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2016,
+          "valueTenths": 15,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2017,
+          "valueTenths": 15,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2018,
+          "valueTenths": 15,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2019,
+          "valueTenths": 14,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2020,
+          "valueTenths": 15,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2021,
+          "valueTenths": 16,
+          "status": null
+        },
+        {
+          "indicator": "11RIC004P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2022,
+          "valueTenths": 16,
+          "status": null
+        },
+        {
+          "indicator": "11RIC022",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2018,
+          "valueTenths": 251,
+          "status": null
+        },
+        {
+          "indicator": "11RIC022",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2022,
+          "valueTenths": 536,
+          "status": null
+        },
+        {
+          "indicator": "11RIC025",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2019,
+          "valueTenths": -49,
+          "status": null
+        },
+        {
+          "indicator": "11RIC025",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2021,
+          "valueTenths": -27,
+          "status": null
+        },
+        {
+          "indicator": "11RIC025",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2022,
+          "valueTenths": -45,
+          "status": null
+        },
+        {
+          "indicator": "11RIC025",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2023,
+          "valueTenths": -62,
+          "status": null
+        }
+      ],
+      "pagination": {
+        "total": 40,
+        "returned": 40,
+        "limit": 100,
+        "offset": 0,
+        "hasMore": false,
+        "nextOffset": null
+      }
+    }
+  }
+}

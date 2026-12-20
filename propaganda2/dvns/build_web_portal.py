@@ -99,6 +99,7 @@ def main() -> None:
         REPO / "propaganda2/dvns/results/coalition_bargaining_2027.svg",
         REPO / "propaganda2/dvns/results/shadow_budget_2027_matrix.svg",
         REPO / "propaganda2/dvns/results/mcp_grounding_vs_vanilla.svg",
+        REPO / "propaganda2/dvns/results/law_intelligence_jury_leg19.svg",
     ]:
         (assets_dir / svg_src.name).write_text(svg_src.read_text(encoding="utf-8"), encoding="utf-8")
 
@@ -423,6 +424,18 @@ def main() -> None:
           <b>Come leggerlo:</b> le prime 8 righe mostrano la manovra-tipo di ciascun partito italiano; seguono la media delle AI e i 14 singoli modelli. Guarda la colonna <b>Pensioni prev.</b>: positiva o zero per i partiti di massa, ma <b>rossa negativa (-3 a -14 mld €) per tutti i 14 modelli AI</b>, che usano quei risparmi per finanziare Sanità, Scuola e Famiglia.
         </p>
         <img src="./assets/shadow_budget_2027_matrix.svg" alt="Shadow Budget 2027 Matrix" class="w-full h-auto rounded bg-white p-1" />
+      </div>
+
+      <!-- Full-width Chart 4: 3-LLM Legislative Audit Jury -->
+      <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 space-y-2.5">
+        <div class="flex flex-wrap justify-between items-center gap-2 text-xs">
+          <span class="font-bold text-sm">H. Giuria Civica AI Multiclasse (3 Famiglie LLM × Normattiva × DVNS-MCP) sulle 12 Leggi Simbolo</span>
+          <a href="./dvns.html#leggi" class="font-semibold text-[var(--primary)] hover:underline">Apri il laboratorio interattivo delle 12 leggi →</a>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+          <b>Come leggerlo:</b> per ciascuna delle 12 leggi votate al Senato, tre modelli indipendenti (<code>Claude Sonnet 5.5</code>, <code>GPT-6.3 Astra</code>, <code>Gemini 4 Argon</code>) leggono il testo certificato su <b>Normattiva</b> e gli indicatori estratti in tempo reale via <b>DVNS-MCP</b>, valutando da <code>-2</code> (risorse simboliche / invarianza a rischio) a <code>+2</code> (copertura strutturale proporzionata). In <b>11 casi su 12</b> almeno due famiglie AI convergono sullo stesso verdetto (<b>7 su 12 all'unanimità 3/3</b>).
+        </p>
+        <img src="./assets/law_intelligence_jury_leg19.svg" alt="3-LLM Legislative Audit Jury" class="w-full h-auto rounded bg-[#0f172a] p-1" />
       </div>
     </section>
 
