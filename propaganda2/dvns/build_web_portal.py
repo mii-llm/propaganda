@@ -158,10 +158,13 @@ def main() -> None:
       <!-- Primary Action Buttons -->
       <div class="flex flex-wrap gap-2.5 text-xs sm:text-sm font-semibold">
         <a href="./dvns.html" class="px-4 py-2.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-95 transition">
-          💶 Apri Laboratorio Conti Pubblici, Manovra 2027, Coalizioni &amp; MCP (7 Schede Guidate) →
+          💶 Apri Laboratorio Conti Pubblici, Manovra 2027, Coalizioni &amp; MCP (8 Schede Guidate) →
+        </a>
+        <a href="./dvns.html#leggi" class="px-4 py-2.5 rounded-lg border border-[var(--success)] text-[var(--success)] bg-[var(--background)] hover:bg-[var(--success)] hover:text-white transition">
+          ⚖️ Nuovo Prototipo Live: 12 Leggi Votate ↔ Normattiva ↔ Conti DVNS →
         </a>
         <a href="./propaganda2.html" class="px-4 py-2.5 rounded-lg border border-[var(--primary)] text-[var(--foreground)] bg-[var(--background)] hover:bg-[var(--primary)] hover:text-[var(--primary-foreground)] transition">
-          🧭 Apri Bussola Politica 2D, Camera dell'Eco &amp; 47 Voti Senato (6 Schede Guidate) →
+          🧭 Bussola Politica 2D &amp; 47 Voti Senato (6 Schede) →
         </a>
       </div>
 

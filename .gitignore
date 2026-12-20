@@ -166,3 +166,6 @@ cython_debug/
 
 # macOS metadata
 .DS_Store
+
+# Cached Normattiva HTML pages (SHA-256 receipts stored in results JSON)
+propaganda2/dvns/data/normattiva_cache/

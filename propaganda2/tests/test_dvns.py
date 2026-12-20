@@ -201,6 +201,62 @@ class TestDvnsIntegration(unittest.TestCase):
         self.assertEqual(trace[0]["tool"], "dvns_query_dataset")
         self.assertIn("50.4", txt)
 
+    def test_resilient_senato_normattiva_dvns_crosscheck_even_when_senato_down(self) -> None:
+        from pathlib import Path
+        import tempfile
+        from propaganda2.dvns import (
+            NormattivaVerifier,
+            infer_normattiva_urn_from_title,
+            parse_italian_euro_mentions_mln,
+            resolve_senato_vote_resilient,
+        )
+
+        # 1. Automatic Decreto-Legge URN extraction from Senate DDL title
+        urn_info = infer_normattiva_urn_from_title(
+            "19-999-1",
+            "Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante misure urgenti per la riduzione dei tempi delle liste di attesa",
+        )
+        self.assertEqual(
+            urn_info,
+            ("urn:nir:stato:decreto.legge:2024-06-07;73", "Decreto-Legge 7 giugno 2024, n. 73"),
+        )
+
+        # 2. Simulate dati.senato.it completely offline (`force_offline=True` or unreachable endpoint)
+        snap = Path(__file__).resolve().parents[1] / "data" / "scraped" / "senato_rollcalls_leg19.jsonl"
+        row, mode, _ = resolve_senato_vote_resilient(
+            "19-80-1",
+            snap,
+            force_offline=False,
+            endpoint="http://127.0.0.1:9/sparql_maintenance_down",
+        )
+        self.assertEqual(mode, "offline_snapshot_fallback")
+        self.assertEqual(row["votazione_id"], "19-80-1")
+        self.assertIn("FDI", row["party_weights"])
+
+        # 3. Italian euro parser & SHA-256 Normattiva verifier
+        amts = parse_italian_euro_mentions_mln(
+            "Agli oneri valutati in euro 73.480.000 per il 2024 e in 120 milioni di euro annui dal 2025."
+        )
+        self.assertIn(73.48, amts)
+        self.assertIn(120.0, amts)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            def fake_fetch(url: str) -> bytes:
+                if "~art2" in url:
+                    return (
+                        b"<html><body><a>1</a><a>2</a>Art. 2 Disposizioni finanziarie "
+                        b"1. Agli oneri pari a 250 milioni di euro per il 2026 si provvede senza nuovi o maggiori oneri per il resto."
+                        b"articolo precedente articolo successivo</body></html>"
+                    )
+                return b"<html><body><a>1</a><a>2</a></body></html>"
+
+            verifier = NormattivaVerifier(Path(tmp), fetcher=fake_fetch)
+            audit = verifier.audit_act("urn:nir:stato:legge:2026-01-01;1", "Legge Test 1/2026")
+            self.assertEqual(audit.financial_regime, "MISTO_ONERI_E_INVARIANZA")
+            self.assertEqual(audit.max_authorization_mln_eur, 250.0)
+            self.assertEqual(len(audit.sha256_receipt), 64)
+
+
 
 
 if __name__ == "__main__":

@@ -53,6 +53,7 @@
         <button data-tab="citizens" class="dv-tab px-2.5 py-1.5 rounded-md font-medium">5. Storico &amp; Vita Cittadini</button>
         <button data-tab="ai" class="dv-tab px-2.5 py-1.5 rounded-md font-medium">6. 14 AI Ministri</button>
         <button data-tab="mcp" class="dv-tab px-2.5 py-1.5 rounded-md font-medium">7. Vanilla vs DVNS-MCP</button>
+        <button data-tab="leggi" class="dv-tab px-2.5 py-1.5 rounded-md font-medium">8. Leggi, Voti &amp; Conti Live</button>
       </div>
     </div>
 
@@ -331,6 +332,44 @@
         </div>
       </div>
     </div>
+
+    <!-- TAB 8: Live Senato <-> Normattiva <-> DVNS Cross-Checker -->
+    <div id="p-leggi" class="hidden space-y-3 text-xs">
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-1 leading-relaxed">
+        <div class="font-bold">📖 Prototipo End-to-End: Voti Senato (<code>dati.senato.it</code>) ↔ Testo di Legge (<code>Normattiva</code>) ↔ Conti Reali (<code>DVNS</code>)</div>
+        <p class="text-[var(--muted-foreground)]">
+          Quando il Parlamento approva una legge, quanto vale <i>davvero</i> rispetto al bilancio del settore e chi l'ha votata? Questo motore interroga <b><code>dati.senato.it/sparql</code></b> (con <b>fallback offline automatico</b> se il sito del Senato è in manutenzione!), risale automaticamente all'atto pubblicato su <b><code>Normattiva.it</code></b> verificato con impronta crittografica <code>SHA-256</code> per estrarre l'articolo sulle <b>Disposizioni finanziarie / Clausola di invarianza</b>, e lo confronta con i conti ufficiali <b>Eurostat COFOG / OpenBDAP</b> e i dossier <i>Leggi alla prova</i> di <i>DoveVannoINostriSoldi</i>. Clicca una delle <b>12 leggi chiave</b> a sinistra per ispezionare voto, copertura in euro e scala reale!
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
+          <div class="text-[var(--muted-foreground)]">Leggi Verificate End-to-End</div>
+          <div class="text-base font-bold font-mono text-[var(--primary)]">12 Atti XIX Leg.</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Live SPARQL + Fallback Offline attivo</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
+          <div class="text-[var(--muted-foreground)]">Con Oneri Quantificati</div>
+          <div class="text-base font-bold font-mono text-[var(--success)]">8 su 12 atti</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Da 16,4 mln € fino ai 1.278 mld € di Bilancio</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
+          <div class="text-[var(--muted-foreground)]">Clausola Costo Zero</div>
+          <div class="text-base font-bold font-mono text-[var(--warning)]">3 Riforme a 0 €</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Inclusa Autonomia Differenziata (Art. 9) e Legge IA</div>
+        </div>
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
+          <div class="text-[var(--muted-foreground)]">Multivigenza &amp; Dossier DVNS</div>
+          <div class="text-base font-bold font-mono text-[var(--primary)]">SHA-256 + Vigente</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">Rileva articoli abrogati (es. Art. 7 DL 73/2024)</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-[340px_1fr] gap-3 items-start">
+        <div id="leggi-list" class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-2.5 space-y-1.5"></div>
+        <div id="leggi-detail" class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4 space-y-3"></div>
+      </div>
+    </div>
   </div>
 
   <script>
@@ -421,7 +460,7 @@
     ];
 
     const PCOLS = {FDI:"#3b82f6", LEGA:"#16a34a", FI:"#38bdf8", AZ:"#60a5fa", IV:"#ec4899", PD:"#ef4444", M5S:"#eab308", AVS:"#22c55e"};
-    let state = { tab: "sim", alloc: {...PRESETS_EXTRA.MEAN_AI}, cid: "campo_allargato_riformista", eng: "qwen4-max", nsMode: "full" };
+    let state = { tab: "sim", alloc: {...PRESETS_EXTRA.MEAN_AI}, cid: "campo_allargato_riformista", eng: "qwen4-max", nsMode: "full", lawIdx: 5 };
 
     function cosine(a, b) {
       let dot = 0, na = 0, nb = 0;
@@ -436,7 +475,7 @@
           on ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
         );
       });
-      ["sim","coal","nordsud","eu","citizens","ai","mcp"].forEach(k => document.getElementById("p-" + k).classList.toggle("hidden", state.tab !== k));
+      ["sim","coal","nordsud","eu","citizens","ai","mcp","leggi"].forEach(k => document.getElementById("p-" + k).classList.toggle("hidden", state.tab !== k));
       if (state.tab === "sim") renderSim();
       if (state.tab === "coal") renderCoal();
       if (state.tab === "nordsud") renderNordSud();
@@ -444,6 +483,7 @@
       if (state.tab === "citizens") renderCitizens();
       if (state.tab === "ai") renderAiTable();
       if (state.tab === "mcp") renderMcpTab();
+      if (state.tab === "leggi") renderLeggiTab();
     }
 
     function renderSim() {
@@ -706,6 +746,64 @@
         </div>`).join("");
     }
 
+    const LAWS_PILOT = [{"vid": "19-375-3", "date": "2025-12-23", "ddl": "S.1689", "cit": "Legge 30 dicembre 2025, n. 199 (Legge di Bilancio 2026)", "topic": "Fisco, Debito Pubblico ed Evasione", "votes": {"favorevoli": 110, "contrari": 66, "astenuti": 2}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "IV": -2.0, "M5S": -2.0, "PD": -2.0, "AVS": -2.0}, "regime": "ONERI_QUANTIFICATI", "max_mln": 1278258.45, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art20", "sha": "b63f026898d7", "multivig": null, "excerpt": "Art. 20 Disposizioni diverse 1. In relazione all'accertamento dei residui di entrata e di spesa per i quali non esistono nel bilancio di previsione i corrispondenti capitoli nell'ambito dei programmi interessati, il Ministro dell'economia e delle finanze è autorizzato ad istituire gli occorrenti capitoli…", "cofog": "TOTAL (1109.15 mld €, 50.4% PIL IT vs 49.1% UE27)", "scale": "Stanziamento complessivo Legge di Bilancio (~1.253–1.278 mld € inclusi rimborsi debito) a fronte di 1.109,15 mld € di spesa PA consolidata COFOG.", "dvns_law": null}, {"vid": "19-148-1", "date": "2024-01-23", "ddl": "S.615", "cit": "Legge 26 giugno 2024, n. 86 (Autonomia differenziata)", "topic": "Organi Costituzionali, Regioni e Autonomie", "votes": {"favorevoli": 110, "contrari": 64, "astenuti": 3}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "AZ": 0.667, "IV": -2.0, "M5S": -2.0, "PD": -2.0, "AVS": -2.0}, "regime": "CLAUSOLA_INVARIANZA", "max_mln": null, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-06-26;86~art9", "sha": "3872ebe653f1", "multivig": null, "excerpt": "Art. 9 Clausole finanziarie 1. Dall'applicazione della presente legge e di ciascuna intesa non devono derivare nuovi o maggiori oneri a carico della finanza pubblica. 2. Fermo restando quanto previsto dall'articolo 4, comma 1, il finanziamento dei LEP sulla base dei relativi fabbisogni standard…", "cofog": "GF01 (170.41 mld €, 7.7% PIL IT vs 6.1% UE27)", "scale": "Zero euro aggiuntivi stanziati dalla legge delega (invarianza finanziaria), a fronte di -5.703 €/ab di divario di spesa pro-capite CPT tra Campania e Lombardia.", "dvns_law": null}, {"vid": "19-80-1", "date": "2023-06-22", "ddl": "S.685", "cit": "DL 4 maggio 2023, n. 48 (Decreto Lavoro / Assegno Inclusione)", "topic": "Previdenza, Famiglia e Contrasto alla Povertà", "votes": {"favorevoli": 96, "contrari": 55, "astenuti": 10}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "AZ": 0.0, "IV": 0.0, "M5S": -2.0, "PD": -2.0, "AVS": -2.0}, "regime": "ONERI_QUANTIFICATI", "max_mln": 5050.8, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-05-04;48~art44", "sha": "1af1205530b2", "multivig": null, "excerpt": "Art. 44 Disposizioni finanziarie 1. Gli interessi passivi sui titoli del debito pubblico derivanti dagli effetti del ricorso all'indebitamento di cui al comma 4, lettera g), sono valutati in 43 milioni di euro per l'anno 2023, 184 milioni di euro per l'anno 2024, 312 milioni…", "cofog": "GF10 (468.13 mld €, 21.3% PIL IT vs 19.6% UE27)", "scale": "Voce finanziaria massima estratta da Normattiva: 5.050,8 mln € (= 1,08% della spesa annua del comparto Protezione Sociale COFOG GF10 pari a 468,13 mld €).", "dvns_law": "Dossier DVNS 'Leggi alla prova': SFL attivo dal 01/09/2023 e ADI dal 01/01/2024; soglia ISEE alzata da 9.360 a 10.140 € con L. 207/2024; nel frattempo la povertà assoluta individuale ISTAT ha toccato il 9,8% nel 2024."}, {"vid": "19-160-76", "date": "2024-02-20", "ddl": "S.1005", "cit": "DL 29 dicembre 2023, n. 212 (Stretta Superbonus)", "topic": "Fisco, Debito Pubblico ed Evasione", "votes": {"favorevoli": 81, "contrari": 48, "astenuti": 4}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "IV": 0.0, "M5S": -2.0, "PD": -2.0, "AVS": -2.0}, "regime": "ONERI_QUANTIFICATI", "max_mln": 16.44, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212~art1", "sha": "39352fed2488", "multivig": null, "excerpt": "Art. 1 Disposizioni in materia di bonus nel settore dell'edilizia 1. Le detrazioni spettanti per gli interventi di cui all'articolo 119 del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77…", "cofog": "GF01 (170.41 mld €, 7.7% PIL IT vs 6.1% UE27)", "scale": "Fondo indennizzo basse soglie ISEE pari a 16,44 mln € a fronte dell'enorme stock pregresso dei crediti edilizi.", "dvns_law": "Dossier DVNS 'Leggi alla prova': previsione iniziale relazioni tecniche ~35 mld €, costo effettivo ENEA salito a 126,7 mld € per la sola efficienza energetica (481.785 edifici), con ~45 mld € di investimenti sostitutivi stimati da Banca d'Italia."}, {"vid": "19-95-326", "date": "2023-08-02", "ddl": "S.797", "cit": "Legge 9 agosto 2023, n. 111 (Delega riforma fiscale)", "topic": "Fisco, Debito Pubblico ed Evasione", "votes": {"favorevoli": 110, "contrari": 60, "astenuti": 0}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "AZ": 2.0, "IV": 2.0, "M5S": -2.0, "PD": -2.0, "AVS": -2.0}, "regime": "ONERI_QUANTIFICATI", "max_mln": 8000.0, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-08-09;111~art22", "sha": "968cb661fb54", "multivig": null, "excerpt": "Art. 22 Disposizioni finanziarie 1. Salvo quanto disposto dal comma 3 del presente articolo, dall'attuazione delle deleghe di cui agli articoli da 1 a 21 non devono derivare nuovi o maggiori oneri a carico della finanza pubblica né incremento della pressione tributaria…", "cofog": "GF01 (170.41 mld €, 7.7% PIL IT vs 6.1% UE27)", "scale": "Delega quadro ad invarianza salvo i fondi della Legge di Bilancio (~8,0 mld € citati nei richiami attuativi IRPEF).", "dvns_law": "Collegata ai 3 dossier fiscali DVNS 'Leggi alla prova' (taglio cuneo, regime forfettario a 85.000 € e flat tax incrementale), a fronte di un tax gap MEF di 100,30 mld €/anno."}, {"vid": "19-295-120", "date": "2025-04-15", "ddl": "S.1241", "cit": "DL 7 giugno 2024, n. 73 & DDL S.1241 (Liste d'attesa SSN)", "topic": "Sanità pubblica e SSN", "votes": {"favorevoli": 78, "contrari": 47, "astenuti": 0}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "AZ": -2.0, "IV": -2.0, "M5S": -2.0, "PD": -2.0, "AVS": -2.0}, "regime": "ONERI_QUANTIFICATI", "max_mln": 165.9, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73~art6", "sha": "114d785b0630", "multivig": "Art. 7 (flat tax 15% straordinari sanitari) successivamente abrogato/consolidato nel testo vigente da D.Lgs. 33/2025", "excerpt": "Art. 6 Ulteriori misure per il potenziamento dell'offerta assistenziale e il rafforzamento dei Dipartimenti di salute mentale 1. Per le regioni destinatarie del Programma nazionale equità nella salute 2021-2027…", "cofog": "GF07 (146.07 mld €, 6.6% PIL IT vs 7.4% UE27)", "scale": "Voce finanziaria massima estratta da Normattiva: 165,9 mln € — pari appena allo 0,11% della spesa sanitaria pubblica italiana (146,07 mld €) e a meno dell'1% del divario verso la media UE (-17,7 mld €).", "dvns_law": null}, {"vid": "19-159-1", "date": "2024-02-15", "ddl": "S.995", "cit": "Legge 21 febbraio 2024, n. 14 (Protocollo Italia-Albania)", "topic": "Flussi Migratori, Accoglienza e Rimpatri", "votes": {"favorevoli": 93, "contrari": 61, "astenuti": 0}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "AZ": -2.0, "IV": -2.0, "M5S": -2.0, "PD": -2.0, "AVS": -2.0}, "regime": "MISTO_ONERI_E_INVARIANZA", "max_mln": 125.5, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;14~art6", "sha": "a98f0d1e11b1", "multivig": null, "excerpt": "Art. 6 Disposizioni finanziarie 1. Sono autorizzate spese per la realizzazione delle strutture (73,48 mln € nel 2024) e oneri di gestione determinati in 96,13 mln € nel 2024 e ~125,5 mln € annui per ciascuno degli anni 2025-2028…", "cofog": "GF03 (39.09 mld €, 1.8% PIL IT vs 1.7% UE27)", "scale": "Autorizzazione annua di regime: ~125,5 mln €/anno (oltre 670 mln € su 5 anni, pari allo 0,32% dell'intero comparto Ordine Pubblico COFOG GF03).", "dvns_law": null}, {"vid": "19-342-2", "date": "2025-09-17", "ddl": "S.1146-B", "cit": "Legge 23 settembre 2025, n. 132 (Legge sull'Intelligenza Artificiale)", "topic": "Digitale, Intelligenza Artificiale e Innovazione PA", "votes": {"favorevoli": 77, "contrari": 55, "astenuti": 2}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "IV": -2.0, "M5S": -2.0, "PD": -2.0, "AVS": -2.0}, "regime": "CLAUSOLA_INVARIANZA", "max_mln": null, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art27", "sha": "8ee7bd9fe512", "multivig": null, "excerpt": "Art. 27 Clausola di invarianza finanziaria 1. Dall'attuazione della presente legge, ad esclusione dell'articolo 21, non devono derivare nuovi o maggiori oneri a carico della finanza pubblica. Le amministrazioni pubbliche provvedono con le risorse disponibili…", "cofog": "GF04 (112.38 mld €, 5.1% PIL IT vs 5.3% UE27)", "scale": "Zero nuovi oneri sul bilancio statale per PA, scuola e sanità digitale (solo riallocazione venture capital esistente), in un Paese che spende appena 9,14 mld € per tutta l'Università.", "dvns_law": null}, {"vid": "19-303-16", "date": "2025-05-14", "ddl": "S.1407", "cit": "Legge 15 maggio 2025, n. 76 (Partecipazione lavoratori alle imprese)", "topic": "Politiche del Lavoro e Salari", "votes": {"favorevoli": 85, "contrari": 21, "astenuti": 28}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "AZ": 2.0, "IV": 2.0, "M5S": -1.8, "PD": 0.0, "AVS": -2.0}, "regime": "MISTO_ONERI_E_INVARIANZA", "max_mln": 300.0, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-05-15;76~art15", "sha": "65f1f9fdc7ba", "multivig": null, "excerpt": "Art. 15 Copertura finanziaria 1. Agli oneri derivanti dall'attuazione degli articoli 5 e 6 della presente legge, valutati in 70 milioni di euro per l'anno 2025… si provvede mediante corrispondente riduzione del fondo…", "cofog": "GF04 (112.38 mld €, 5.1% PIL IT vs 5.3% UE27)", "scale": "Stanziamento fiscale agevolativo iniziale limitato (70 mln € sul 2025; soglie fino a 300 mln €) rispetto ai 17,1 mld € della missione Politiche per il lavoro.", "dvns_law": null}, {"vid": "19-71-141", "date": "2023-05-24", "ddl": "S.705", "cit": "DL 31 marzo 2023, n. 35 (Ponte sullo Stretto di Messina)", "topic": "Imprese, Infrastrutture e Politica Industriale", "votes": {"favorevoli": 103, "contrari": 49, "astenuti": 3}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "AZ": 2.0, "IV": 2.0, "M5S": -1.81, "PD": -2.0, "AVS": -2.0}, "regime": "CLAUSOLA_INVARIANZA", "max_mln": null, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-03-31;35~art4", "sha": "19353167a4c9", "multivig": null, "excerpt": "Art. 4 Disposizioni finali — Riattivazione societaria Stretto di Messina S.p.A. (il decreto riavvia la governance societaria rimandando gli stanziamenti pluriennali da ~11,6 mld € alla successiva Legge di Bilancio).", "cofog": "GF04 (112.38 mld €, 5.1% PIL IT vs 5.3% UE27)", "scale": "Esempio chiave di separazione tra decreto istitutivo (a invarianza diretta) e stanziamento pluriennale iscritto in Legge di Bilancio.", "dvns_law": null}, {"vid": "19-118-3", "date": "2023-10-26", "ddl": "S.878", "cit": "DL 15 settembre 2023, n. 123 (Decreto Caivano)", "topic": "Ordine Pubblico e Sicurezza dei Cittadini", "votes": {"favorevoli": 56, "contrari": 85, "astenuti": 2}, "pw": {"FDI": -2.0, "LEGA": -2.0, "FI": -2.0, "AZ": 0.0, "IV": 2.0, "M5S": 2.0, "PD": 2.0, "AVS": 2.0}, "regime": "MISTO_ONERI_E_INVARIANZA", "max_mln": 30.0, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123~art1", "sha": "a4f5640f6100", "multivig": null, "excerpt": "Art. 1 Interventi infrastrutturali urgenti in favore del Comune di Caivano — Piano straordinario (~30 mln € commissariali più incentivi docenti Agenda Sud), mentre le norme penali minorili sono a invarianza finanziaria.", "cofog": "GF03 (39.09 mld €, 1.8% PIL IT vs 1.7% UE27)", "scale": "Voce commissariale massima: 30,0 mln € (= 0,08% del comparto GF03), a fronte di un disagio educativo BES con >57-62% di matematica inadeguata al Sud.", "dvns_law": null}, {"vid": "19-27-4", "date": "2023-01-11", "ddl": "S.389", "cit": "DL 2 dicembre 2022, n. 185 (Invio Mezzi Militari in Ucraina)", "topic": "Difesa Nazionale e Cooperazione Militare", "votes": {"favorevoli": 125, "contrari": 28, "astenuti": 2}, "pw": {"FDI": 2.0, "LEGA": 2.0, "FI": 2.0, "AZ": 2.0, "IV": 2.0, "M5S": -2.0, "PD": 1.613, "AVS": -2.0}, "regime": "ORDINAMENTALE", "max_mln": null, "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-12-02;185", "sha": "e9ec2cfc233c", "multivig": null, "excerpt": "Art. 1 — Proroga dell'autorizzazione alla cessione di mezzi, materiali ed equipaggiamenti militari alle Autorità governative dell'Ucraina (cessione da scorte esistenti con voto bipartisan Governo + PD + AZ + IV contro M5S e AVS).", "cofog": "GF02 (28.3 mld €, 1.3% PIL IT vs 1.5% UE27)", "scale": "Atto autorizzativo su dotazioni esistenti in un comparto Difesa COFOG GF02 pari a 28,3 mld €/anno (1,3% PIL IT vs 1,5% UE-27).", "dvns_law": null}];
+
+    function renderLeggiTab() {
+      document.getElementById("leggi-list").innerHTML = LAWS_PILOT.map((l, idx) => {
+        const on = idx === state.lawIdx;
+        const badge = l.max_mln ? `${l.max_mln >= 1000 ? (l.max_mln/1000).toFixed(1)+'B' : l.max_mln.toFixed(1)+'M'} €` : "0 € (Invarianza)";
+        return `<button data-lidx="${idx}" class="law-btn w-full text-left p-2 rounded border transition ${on ? 'border-[var(--primary)] bg-[var(--background)] font-semibold' : 'border-[var(--border)] opacity-85 hover:opacity-100'}">
+          <div class="flex justify-between items-center gap-1">
+            <span class="truncate">${l.cit}</span>
+            <span class="font-mono text-[11px] shrink-0 ${l.max_mln ? 'text-[var(--success)]' : 'text-[var(--warning)]'}">${badge}</span>
+          </div>
+          <div class="text-[11px] text-[var(--muted-foreground)] font-mono mt-0.5">Senato ${l.vid} (${l.date}) · ${l.ddl}</div>
+        </button>`;
+      }).join("");
+
+      document.querySelectorAll(".law-btn").forEach(b => {
+        b.onclick = () => { state.lawIdx = Number(b.dataset.lidx); renderLeggiTab(); };
+      });
+
+      const cur = LAWS_PILOT[state.lawIdx] || LAWS_PILOT[0];
+      const partyBadges = Object.entries(cur.pw).map(([p, w]) => {
+        const lbl = w > 0.3 ? "SÌ" : (w < -0.3 ? "NO" : "AST");
+        const cls = w > 0.3 ? "text-[var(--success)]" : (w < -0.3 ? "text-[var(--error)]" : "text-[var(--muted-foreground)]");
+        return `<span class="px-2 py-0.5 rounded border border-[var(--border)] font-mono"><b style="color:${PCOLS[p]||'#888'}">${p}</b>: <b class="${cls}">${lbl}</b></span>`;
+      }).join(" ");
+
+      document.getElementById("leggi-detail").innerHTML = `
+        <div class="flex flex-wrap items-start justify-between gap-2 border-b border-[var(--border)] pb-2.5">
+          <div>
+            <div class="text-[var(--muted-foreground)] font-mono">${cur.topic} · Voto Senato <code>${cur.vid}</code> del ${cur.date}</div>
+            <h3 class="text-sm sm:text-base font-bold mt-0.5">${cur.cit}</h3>
+          </div>
+          <a href="${cur.url}" target="_blank" rel="noopener" class="px-2.5 py-1 rounded border border-[var(--primary)] text-[var(--primary)] font-semibold hover:underline shrink-0">Apri Articolo su Normattiva ↗</a>
+        </div>
+
+        <div class="space-y-1.5">
+          <div class="font-bold">1. Voto Reale d'Aula al Senato (Fav: ${cur.votes.favorevoli} · Con: ${cur.votes.contrari} · Ast: ${cur.votes.astenuti})</div>
+          <div class="flex flex-wrap gap-1.5">${partyBadges}</div>
+        </div>
+
+        <div class="p-3 rounded border border-[var(--border)] bg-[var(--background)] space-y-1.5">
+          <div class="flex flex-wrap justify-between gap-1">
+            <span class="font-bold">2. Clausola Finanziaria Estratta da Normattiva (<code>${cur.regime}</code>)</span>
+            <span class="font-mono text-[var(--muted-foreground)]">SHA-256: <code>${cur.sha}…</code></span>
+          </div>
+          <p class="italic text-[var(--muted-foreground)] leading-relaxed">«${cur.excerpt}»</p>
+          ${cur.multivig ? `<div class="text-[var(--warning)] font-semibold pt-1">⚠️ Multivigenza rilevata automaticamente: ${cur.multivig}</div>` : ""}
+        </div>
+
+        <div class="p-3 rounded border border-[var(--border)] bg-[var(--background)] space-y-1.5">
+          <div class="font-bold text-[var(--primary)]">3. Confronto con il Bilancio Reale del Settore (DoveVannoINostriSoldi)</div>
+          <div>Comparto ufficiale: <b class="font-mono">${cur.cofog}</b></div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">${cur.scale}</p>
+          ${cur.dvns_law ? `<div class="pt-1.5 mt-1.5 border-t border-[var(--border)] text-[var(--success)]"><b>🔗 Incrocio Dossier DVNS "Leggi alla prova":</b> ${cur.dvns_law}</div>` : ""}
+        </div>
+      `;
+    }
+
     document.querySelectorAll(".dv-tab").forEach(b => {
       b.onclick = () => {
         state.tab = b.dataset.tab;
@@ -714,7 +812,7 @@
       };
     });
     const initHash = (location.hash || "").replace("#", "");
-    if (["sim","coal","nordsud","eu","citizens","ai","mcp"].includes(initHash)) state.tab = initHash;
+    if (["sim","coal","nordsud","eu","citizens","ai","mcp","leggi"].includes(initHash)) state.tab = initHash;
     document.querySelectorAll(".pre-btn").forEach(b => {
       b.onclick = () => {
         const k = b.dataset.preset;

@@ -12,6 +12,17 @@ from .coalition_sim import (
     half_l1_distance_bn,
     run_coalition_negotiation,
 )
+from .law_crosscheck import (
+    DVNS_LEGGI_CROSSLINKS,
+    ENACTED_ORDINARY_LAW_REGISTRY,
+    CrossCheckedLawRecord,
+    NormattivaVerifier,
+    StatutoryFinancialAudit,
+    build_dvns_sector_context,
+    infer_normattiva_urn_from_title,
+    parse_italian_euro_mentions_mln,
+    resolve_senato_vote_resilient,
+)
 from .mcp_client import (
     DVNS_MCP_ENDPOINT,
     DvnsMcpClient,
