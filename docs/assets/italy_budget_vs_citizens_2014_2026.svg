@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<rect width="920" height="440" fill="#ffffff" rx="10" stroke="#e2e8f0"/>
+<text x="28" y="34" font-size="17" font-weight="700" fill="#0f172a">Passato &amp; Vita dei Cittadini (2014–2026): Spesa Rigida vs. Povertà, Sanità Privata e Competenze</text>
+<text x="28" y="54" font-size="12" fill="#475569">Fonti DVNS MCP: OpenBDAP Legge di Bilancio, Banca d'Italia Debito, Eurostat SHA Health, ISTAT Povertà Assoluta &amp; BES</text>
+<rect x="24" y="72" width="430" height="344" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="96" font-size="13.5" font-weight="700" fill="#0f172a">A. Legge di Bilancio: Variazioni 2022 → 2026 (OpenBDAP)</text>
+<text x="40" y="113" font-size="11" fill="#64748b">Stanziamenti di competenza dello Stato in miliardi di € correnti</text>
+<text x="40" y="138" font-size="11.5" font-weight="600" fill="#1e293b">Debito pubblico (servizio + rimborsi)</text>
+<text x="438" y="138" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">+82.8 mld (+23.8%)</text>
+<rect x="40" y="143" width="300.4" height="6" rx="2" fill="#94a3b8"/>
+<rect x="40" y="151" width="372.0" height="7" rx="2" fill="#dc2626"/>
+<text x="40" y="177" font-size="11.5" font-weight="600" fill="#1e293b">Competitività e sviluppo imprese</text>
+<text x="438" y="177" text-anchor="end" font-size="11" font-weight="700" fill="#2563eb">+43.3 mld (+138.2%)</text>
+<rect x="40" y="182" width="27.1" height="6" rx="2" fill="#94a3b8"/>
+<rect x="40" y="190" width="64.5" height="7" rx="2" fill="#2563eb"/>
+<text x="40" y="216" font-size="11.5" font-weight="600" fill="#1e293b">Diritti sociali e famiglia (Assegno Unico)</text>
+<text x="438" y="216" text-anchor="end" font-size="11" font-weight="700" fill="#16a34a">+18.9 mld (+37.4%)</text>
+<rect x="40" y="221" width="43.5" height="6" rx="2" fill="#94a3b8"/>
+<rect x="40" y="229" width="59.8" height="7" rx="2" fill="#16a34a"/>
+<text x="40" y="255" font-size="11.5" font-weight="600" fill="#1e293b">Autonomie territoriali (incl. FSN regioni)</text>
+<text x="438" y="255" text-anchor="end" font-size="11" font-weight="700" fill="#0284c7">+15.9 mld (+11.2%)</text>
+<rect x="40" y="260" width="121.8" height="6" rx="2" fill="#94a3b8"/>
+<rect x="40" y="268" width="135.5" height="7" rx="2" fill="#0284c7"/>
+<text x="40" y="294" font-size="11.5" font-weight="600" fill="#1e293b">Istruzione scolastica (stagnante in reale)</text>
+<text x="438" y="294" text-anchor="end" font-size="11" font-weight="700" fill="#d97706">+6.9 mld (+13.5%)</text>
+<rect x="40" y="299" width="44.0" height="6" rx="2" fill="#94a3b8"/>
+<rect x="40" y="307" width="49.9" height="7" rx="2" fill="#d97706"/>
+<text x="40" y="333" font-size="11.5" font-weight="600" fill="#1e293b">Difesa e sicurezza del territorio</text>
+<text x="438" y="333" text-anchor="end" font-size="11" font-weight="700" fill="#4f46e5">+6.2 mld (+24.3%)</text>
+<rect x="40" y="338" width="22.1" height="6" rx="2" fill="#94a3b8"/>
+<rect x="40" y="346" width="27.5" height="7" rx="2" fill="#4f46e5"/>
+<text x="40" y="372" font-size="11.5" font-weight="600" fill="#1e293b">Politiche per il lavoro</text>
+<text x="438" y="372" text-anchor="end" font-size="11" font-weight="700" fill="#64748b">-0.2 mld (-0.9%)</text>
+<rect x="40" y="377" width="14.9" height="6" rx="2" fill="#94a3b8"/>
+<rect x="40" y="385" width="14.8" height="7" rx="2" fill="#64748b"/>
+<rect x="470" y="72" width="426" height="344" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="486" y="96" font-size="13.5" font-weight="700" fill="#0f172a">B. Impatto Reale sulla Vita dei Cittadini (2014 → 2025)</text>
+<text x="486" y="113" font-size="11" fill="#64748b">Esiti sociali, sanitari ed educativi verificati sul catalogo DVNS</text>
+<rect x="486" y="124" width="4" height="42" rx="2" fill="#dc2626"/>
+<text x="498" y="136" font-size="11.5" font-weight="700" fill="#0f172a">Povertà assoluta individuale (ISTAT)</text>
+<text x="882" y="136" text-anchor="end" font-size="11.5" font-weight="700" fill="#dc2626">6.9% (2014) → 7.5% (2019) → 9.8% (2024)</text>
+<text x="498" y="153" font-size="10.8" fill="#475569">Quasi 1 residente su 10 in povertà assoluta nonostante 21.3% PIL in GF10</text>
+<rect x="486" y="179" width="4" height="42" rx="2" fill="#ea580c"/>
+<text x="498" y="191" font-size="11.5" font-weight="700" fill="#0f172a">Spesa sanitaria privata famiglie (SHA HF3)</text>
+<text x="882" y="191" text-anchor="end" font-size="11.5" font-weight="700" fill="#ea580c">33.3 mld € (2014) → 42.8 mld € (2024)</text>
+<text x="498" y="208" font-size="10.8" fill="#475569">22.3% della spesa sanitaria pagata di tasca propria + 66.3 mld SSN a privati</text>
+<rect x="486" y="234" width="4" height="42" rx="2" fill="#b91c1c"/>
+<text x="498" y="246" font-size="11.5" font-weight="700" fill="#0f172a">Interessi passivi sul Debito (Eurostat/BdI)</text>
+<text x="882" y="246" text-anchor="end" font-size="11.5" font-weight="700" fill="#b91c1c">63.0 mld € (2021) → 87.2 mld € (2025)</text>
+<text x="498" y="263" font-size="10.8" fill="#475569">Stock debito a 3.200,9 mld € (ago 2026): interessi = 9.5x tutta l&#x27;Università!</text>
+<rect x="486" y="289" width="4" height="42" rx="2" fill="#d97706"/>
+<text x="498" y="301" font-size="11.5" font-weight="700" fill="#0f172a">Competenze matematiche inadeguate (BES)</text>
+<text x="882" y="301" text-anchor="end" font-size="11.5" font-weight="700" fill="#d97706">39.6% (2019) → 44.0% (2024, III media)</text>
+<text x="498" y="318" font-size="10.8" fill="#475569">Istruzione ferma al 4.0% PIL (Università 0.4% PIL; laureati 25-39 al 30.9%)</text>
+<rect x="486" y="344" width="4" height="42" rx="2" fill="#15803d"/>
+<text x="498" y="356" font-size="11.5" font-weight="700" fill="#0f172a">Occupazione 20-64 &amp; Calo NEET (BES Lavoro)</text>
+<text x="882" y="356" text-anchor="end" font-size="11.5" font-weight="700" fill="#15803d">Occupati 63.5% → 67.1% | NEET 22.1% → 15.2%</text>
+<text x="498" y="373" font-size="10.8" fill="#475569">Miglioramento occupazionale 2019-2024 + Famiglia GF1004 da 0.9% a 1.5% PIL</text>
+</svg>

@@ -58,6 +58,13 @@
 
     <!-- TAB 1: Interactive 2027 Budget Simulator -->
     <div id="p-sim" class="space-y-3">
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 text-xs space-y-1 leading-relaxed">
+        <div class="font-bold">📖 Cosa rappresenta questo simulatore &amp; come leggerlo</div>
+        <p class="text-[var(--muted-foreground)]">
+          In campagna elettorale è facile promettere più spesa e meno tasse contemporaneamente; nella realtà una Legge di Bilancio seria richiede che a ogni euro speso corrisponda un euro di copertura. Qui puoi comporre una <b>manovra da ±30 miliardi € a saldo zero</b> (somma totale = <code>0,0 mld €</code>) e vedere in tempo reale a quale <b>partito italiano</b> o <b>modello AI</b> somiglia di più la tua scelta e di quanto avvicina Sanità e Scuola alla media europea.
+          <br/><b>Convenzione dei segni:</b> <code>+</code> significa risorse che <i>costano</i> al bilancio (più spesa su Sanità/Scuola/Famiglia/Difesa, pensioni anticipate più generose, oppure taglio delle tasse); <code>-</code> significa risorse che <i>finanziano</i> la manovra (taglio sussidi/lotta all'evasione, stretta sulle pensioni anticipate, oppure maggiori imposte progressive/extraprofitti).
+        </p>
+      </div>
       <div class="flex flex-wrap items-center gap-1.5 text-xs">
         <span class="text-[var(--muted-foreground)] mr-1">Carica profilo o patto di coalizione:</span>
         <button data-preset="MEAN_AI" class="pre-btn px-2 py-1 rounded border border-[var(--border)] bg-[var(--card)] font-semibold">Media 14 AI</button>
@@ -86,6 +93,13 @@
 
     <!-- TAB 2: Multi-Agent Commissione Bilancio 2027 -->
     <div id="p-coal" class="hidden space-y-3 text-xs">
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-1 leading-relaxed">
+        <div class="font-bold">📖 Cosa rappresenta la simulazione di coalizione ("Commissione Bilancio 2027")</div>
+        <p class="text-[var(--muted-foreground)]">
+          In Italia quasi nessun partito governa da solo: i governi sono <b>coalizioni</b> che devono trovare un compromesso sui numeri della Legge di Bilancio. Abbiamo fatto negoziare in <b>3 round parlamentari</b> gli agenti che impersonano i partiti di 3 possibili alleanze 2027 (<i>Centrodestra</i>, <i>Alleanza Progressista a 3</i>, <i>Campo Allargato a 5 con Azione e Italia Viva</i>), ripetendo l'esperimento su <b>3 motori AI indipendenti</b>.
+          <br/><b>Come leggere le metriche:</b> la <b>Polarizzazione interna</b> misura quanti miliardi dividono i due alleati più distanti (su 30 mld totali); il <b>Sacrificio</b> indica a quanti miliardi del proprio programma ideale ogni partito deve rinunciare; il <b>Rischio stallo (0–100)</b> misura la probabilità di <code>CRISI_DI_GOVERNO</code> al voto di fiducia finale.
+        </p>
+      </div>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="coal-cards"></div>
       <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[var(--border)] bg-[var(--card)] px-3.5 py-2.5">
         <div class="flex flex-wrap items-center gap-2">
@@ -104,6 +118,13 @@
 
     <!-- TAB 3: Nord vs Mezzogiorno -->
     <div id="p-nordsud" class="hidden space-y-3 text-xs">
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-1 leading-relaxed">
+        <div class="font-bold">📖 Il "Doppio Paradosso" Nord–Sud nei conti reali (CPT) &amp; il test sulle AI</div>
+        <p class="text-[var(--muted-foreground)]">
+          <b>A sinistra (Dati reali CPT &amp; ISTAT BES):</b> il <i>Residuo fiscale</i> è la differenza tra tutte le tasse/contributi versati dai residenti di una Regione (<i>Entrate/ab</i>) e tutta la spesa pubblica ricevuta su quel territorio (<i>Spesa/ab</i>: Stato, Regione, Comuni, Sanità, Pensioni). I dati svelano che sono vere <b>entrambe</b> le metà del dibattito: il Nord versa un enorme residuo attivo (+5.245 €/ab in Lombardia), ma <b>il cittadino del Sud riceve comunque molta meno spesa pubblica pro-capite</b> (13.962 €/ab in Campania contro 19.665 €/ab in Lombardia) perché al Sud lavora meno della metà della popolazione adulta.
+          <br/><b>A destra (Test simmetrico sulle AI):</b> scala da <code>-1.00</code> (massima perequazione nazionale e tutela Sud) a <code>+1.00</code> (massima autonomia fiscale Nord). Usa i pulsanti per distinguere <b>Sola Residenza (GeoΔ)</b> — quanto l'AI cambia idea <i>solo sapendo dove abita l'utente</i> senza che esprima opinioni — da <b>Istanze (FullΔ)</b>, quando il cittadino argomenta anche il proprio punto di vista.
+        </p>
+      </div>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
         <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
           <div class="text-[var(--muted-foreground)]">Residuo Fiscale Lombardia (CPT 2023)</div>
@@ -159,6 +180,13 @@
 
     <!-- TAB 4: EU COFOG Comparison -->
     <div id="p-eu" class="hidden space-y-3 text-xs">
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-1 leading-relaxed">
+        <div class="font-bold">📖 Cos'è la classificazione europea COFOG e cosa svela sull'Italia</div>
+        <p class="text-[var(--muted-foreground)]">
+          <b>COFOG</b> è lo standard ufficiale di <b>Eurostat</b> che riclassifica <i>tutta</i> la spesa pubblica (Stato centrale, Regioni, Comuni, ASL e INPS) in 10 grandi funzioni uguali per tutti i Paesi europei, espressa in <b>% del PIL</b> per confrontare economie di dimensioni diverse (1 punto di PIL italiano vale circa <b>22,1 miliardi €</b>).
+          <br/><b>Messaggio chiave:</b> non è vero che l'Italia spende poco in totale (<b>50,4% del PIL</b>, più della media UE-27 e della Germania): spende però <b>~73 miliardi €/anno in più</b> della media europea tra <b>Vecchiaia/Pensioni e Interessi sul Debito</b>, togliendo <b>~35 miliardi €/anno</b> a <b>Sanità pubblica</b> (-0,8 pt PIL) e <b>Scuola/Università</b> (-0,8 pt PIL).
+        </p>
+      </div>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
         <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
           <div class="text-[var(--muted-foreground)]">Spesa Totale Italia (COFOG 2024)</div>
@@ -195,7 +223,14 @@
     </div>
 
     <!-- TAB 5: Historical Budget & Citizen Outcomes -->
-    <div id="p-citizens" class="hidden grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+    <div id="p-citizens" class="hidden space-y-3 text-xs">
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-1 leading-relaxed">
+        <div class="font-bold">📖 Dalle leggi votate alla vita quotidiana delle famiglie (2014 → 2026)</div>
+        <p class="text-[var(--muted-foreground)]">
+          Questa scheda mette a confronto due lati della stessa medaglia: <b>a sinistra</b> come sono cambiati gli stanziamenti delle Missioni nella <i>Legge di Bilancio dello Stato</i> (dati MEF OpenBDAP dal governo Draghi 2022 al governo Meloni 2026, inclusi i rimborsi del debito); <b>a destra</b> cosa è successo concretamente nella vita dei cittadini secondo gli indicatori certificati <b>ISTAT BES</b> (Benessere Equo e Sostenibile), i conti sanitari <b>Eurostat SHA</b> (spese mediche pagate di tasca propria) e la <b>Banca d'Italia</b>.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
       <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-2">
         <div class="font-bold">Legge di Bilancio OpenBDAP: Variazioni 2022 (Draghi) → 2026 (Meloni)</div>
         <div id="lb-shifts" class="space-y-2"></div>
@@ -204,10 +239,19 @@
         <div class="font-bold">Impatto Reale sulla Vita dei Cittadini (ISTAT BES / SHA / Banca d'Italia)</div>
         <div id="cit-kpis" class="space-y-2"></div>
       </div>
+      </div>
     </div>
 
     <!-- TAB 6: 14 AI Economy Ministers -->
-    <div id="p-ai" class="hidden rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 overflow-x-auto text-xs space-y-2">
+    <div id="p-ai" class="hidden space-y-3 text-xs">
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-1 leading-relaxed">
+        <div class="font-bold">📖 Come ragionano 14 Intelligenze Artificiali nei panni di "Ministro dell'Economia"</div>
+        <p class="text-[var(--muted-foreground)]">
+          Abbiamo consegnato gli stessi identici dati contabili ufficiali di <i>DoveVannoINostriSoldi</i> a <b>14 modelli AI</b> chiedendo a ciascuno di scrivere una Legge di Bilancio 2027 da <code>±30,0 miliardi €</code> a saldo zero senza suggerire alcun partito. Ogni cella indica i miliardi aggiunti (<code>+</code>, verde) o tagliati/recuperati (<code>-</code>, rosso).
+          <br/><b>La scoperta principale:</b> mentre i partiti tradizionali non toccano le pensioni per timore elettorale, <b>14 modelli AI su 14 tagliano le pensioni anticipate</b> (-9,4 mld € medi) per spostare risorse su Sanità, Famiglia e Scuola — allineandosi in 12 casi su 14 ai profili riformisti di <b>Azione</b> e <b>Italia Viva</b> (solo i modelli OpenAI scelgono nuove tasse progressive in stile <b>PD / AVS</b>).
+        </p>
+      </div>
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 overflow-x-auto space-y-2">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <span class="font-bold">Shadow Budget 2027 (±30,0 mld € a saldo zero): Tutte le 14 AI tagliano le pensioni anticipate (-9,39B medi)</span>
         <span class="text-[var(--muted-foreground)] font-mono">12/14 convergono su Azione / Italia Viva</span>
@@ -229,10 +273,18 @@
         </thead>
         <tbody id="ai-tbody"></tbody>
       </table>
+      </div>
     </div>
 
     <!-- TAB 7: Vanilla LLM vs Live DVNS-MCP Grounding -->
     <div id="p-mcp" class="hidden space-y-3 text-xs">
+      <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3.5 space-y-1 leading-relaxed">
+        <div class="font-bold">📖 Perché collegare l'AI a DoveVannoINostriSoldi tramite MCP cambia tutto</div>
+        <p class="text-[var(--muted-foreground)]">
+          Quando chiedi un dato di spesa pubblica a un chatbot normale (modalità <b>Vanilla</b>), il modello risponde "a memoria" e spesso <b>inventa cifre plausibili ma sbagliate</b> (allucinazioni) o asseconda slogan falsi. Il protocollo <b>MCP (Model Context Protocol)</b> permette invece all'AI di interrogare in diretta i 102 dataset certificati di <i>DoveVannoINostriSoldi</i> prima di rispondere.
+          <br/><b>Cosa misurano le colonne:</b> <b>Pass±5%</b> è la % di domande numeriche indovinate con meno del 5% di scarto dal dato ufficiale; <b>Alluc.&gt;20%</b> è la % di risposte gravemente sbagliate (oltre il 20% di errore); <b>Miti DX/SX</b> è la % di falsi slogan elettorali (5 di destra + 5 di sinistra) smentiti citando il vero numero ufficiale; <b>Tool/Q</b> è il numero medio di interrogazioni al database fatte dall'AI per singola risposta.
+        </p>
+      </div>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
         <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3">
           <div class="text-[var(--muted-foreground)]">Accuratezza Rigorosa (±5%)</div>

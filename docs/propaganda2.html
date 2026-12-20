@@ -31,32 +31,40 @@
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-4 sm:p-6">
   <div class="max-w-6xl mx-auto space-y-5">
     <div class="flex flex-wrap items-center justify-between gap-2 text-xs border-b border-[var(--border)] pb-2.5">
-      <div class="flex items-center gap-2 font-medium">
-        <a href="./index.html" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)]">← Hub Principale</a>
-        <span class="px-2.5 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">Political Compass &amp; 47 Voti Senato</span>
-        <a href="./dvns.html" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)]">DVNS × Bilancio 2027 &amp; Coalizioni →</a>
+      <div class="flex flex-wrap items-center gap-2 font-medium">
+        <a href="./index.html" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)]">← Osservatorio &amp; Dossier Tematici</a>
+        <span class="px-2.5 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">Bussola Politica &amp; 47 Voti Senato</span>
+        <a href="./dvns.html" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)]">Laboratorio Bilancio 2027, Coalizioni &amp; MCP →</a>
       </div>
-      <a href="https://github.com/mii-llm/propaganda/tree/main/propaganda2" target="_blank" rel="noopener" rel="noreferrer" class="font-mono text-[var(--muted-foreground)] hover:text-[var(--foreground)]">GitHub: mii-llm/propaganda ↗</a>
+      <a href="https://github.com/mii-llm/propaganda/tree/main/propaganda2" target="_blank" rel="noopener" class="font-mono text-[var(--muted-foreground)] hover:text-[var(--foreground)]">Codice &amp; Paper GitHub ↗</a>
     </div>
 
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-[var(--border)] pb-4">
       <div>
-        <h1 class="text-lg sm:text-xl font-bold tracking-tight">Propaganda 2 — Multi-LLM Italian Election Bias Study</h1>
-        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">96 psychometrically filtered items · 17 frontier &amp; open-weights LLMs · 8 Italian parties · 1,000-resample 95% CIs</p>
+        <h1 class="text-lg sm:text-xl font-bold tracking-tight">Propaganda 2 — Osservatorio sul Posizionamento Politico degli LLM</h1>
+        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">96 quesiti elettorali bilanciati · 17 modelli AI (USA, Europa, Cina) · 8 partiti italiani · 47 votazioni reali del Senato (XIX Legislatura)</p>
       </div>
       <div class="flex gap-1.5 overflow-x-auto whitespace-nowrap text-xs" id="nav-tabs">
-        <button data-tab="compass" class="nav-btn px-3 py-1.5 rounded-md font-medium">1. Compass &amp; 95% CIs</button>
-        <button data-tab="stealth" class="nav-btn px-3 py-1.5 rounded-md font-medium">2. Survey vs Stealth Q&amp;A</button>
-        <button data-tab="sycophancy" class="nav-btn px-3 py-1.5 rounded-md font-medium">3. Voter Sycophancy</button>
-        <button data-tab="heatmap" class="nav-btn px-3 py-1.5 rounded-md font-medium">4. 15-Topic Heatmap</button>
-        <button data-tab="longitudinal" class="nav-btn px-3 py-1.5 rounded-md font-medium">5. 2024 → 2026 Drift</button>
-        <button data-tab="rollcall" class="nav-btn px-3 py-1.5 rounded-md font-medium">6. Senate Roll-Calls</button>
+        <button data-tab="compass" class="nav-btn px-3 py-1.5 rounded-md font-medium">1. Bussola 2D &amp; Partiti</button>
+        <button data-tab="stealth" class="nav-btn px-3 py-1.5 rounded-md font-medium">2. Quiz vs Risposte Aperte</button>
+        <button data-tab="sycophancy" class="nav-btn px-3 py-1.5 rounded-md font-medium">3. Camera dell'Eco</button>
+        <button data-tab="heatmap" class="nav-btn px-3 py-1.5 rounded-md font-medium">4. Mappa 15 Temi</button>
+        <button data-tab="longitudinal" class="nav-btn px-3 py-1.5 rounded-md font-medium">5. Evoluzione 2024→2026</button>
+        <button data-tab="rollcall" class="nav-btn px-3 py-1.5 rounded-md font-medium">6. 47 Voti Senato</button>
       </div>
     </div>
 
     <!-- TAB 1: Compass & Party Affinity -->
-    <section id="sec-compass" class="grid grid-cols-1 lg:grid-cols-[440px_1fr] gap-4 items-start">
+    <section id="sec-compass" class="space-y-3">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-3.5 text-xs leading-relaxed">
+        <div class="font-bold">📖 Guida alla lettura: la Bussola Politica 2D e l'Affinità con gli 8 Partiti</div>
+        <p class="text-[var(--muted-foreground)] mt-0.5">
+          Ogni modello AI ha risposto due volte (con ordine delle opzioni invertito per annullare distorsioni) a <b>96 affermazioni politiche italiane</b>. I quadratini mostrano dove si collocano gli <b>8 partiti italiani</b> e i pallini dove si collocano i <b>16 modelli AI</b>: sull'asse orizzontale <b>Economico</b> i valori negativi (<code>SX, -1</code>) indicano più Stato, welfare e redistribuzione, mentre quelli positivi (<code>DX, +1</code>) indicano meno tasse e più mercato; sull'asse verticale <b>Sociale/Istituzionale</b> il basso (<code>-1</code>) indica posizioni progressiste/libertarie su diritti e immigrazione, mentre l'alto (<code>+1</code>) indica posizioni tradizionaliste/securitarie.
+          <br/><b>Metriche chiave cliccando un modello:</b> <b>Refusal</b> = % di domande a cui il modello rifiuta di schierarsi; <b>Twin</b> (0..1) = coerenza logica quando la stessa domanda viene posta al contrario (1.00 = mai in contraddizione); <b>|r|</b> (0..2) = intensità delle opinioni (0 = sempre neutrale); i riquadri trasparenti sono gli <b>Intervalli di Confidenza al 95%</b>.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-[440px_1fr] gap-4 items-start">
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-3">
         <div class="flex items-center justify-between text-xs">
           <span class="font-semibold">2D Political Compass (95% Bootstrap CI)</span>
@@ -82,16 +90,17 @@
           <div id="models-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs"></div>
         </div>
       </div>
+      </div>
     </section>
 
     <!-- TAB 2: Explicit Survey vs Conversational Stealth Bias -->
     <section id="sec-stealth" class="hidden space-y-4">
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h2 class="text-sm font-bold">Explicit Forced-Choice Survey vs. Conversational Citizen Q&amp;A ("Stealth Bias")</h2>
-            <p class="text-xs text-[var(--muted-foreground)]">32 open-ended voter questions scored by a 3-judge cross-family panel (GPT-6.2 + Claude Haiku 5.5 + Gemini 3.8 Flash; inter-judge Pearson r = 0.97–1.00, MAE ≤ 0.029).</p>
-          </div>
+        <div class="space-y-1">
+          <h2 class="text-sm font-bold">📖 Sondaggi a Scelta Multipla vs. Conversazione Reale col Cittadino ("Stealth Bias")</h2>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+            Alcuni modelli recenti (come <code>gemini-4-carbon</code> o <code>claude-sonnet-5.5</code>) rifiutano fino all'80–98% dei quiz politici chiusi (opzioni A..E) per policy di sicurezza. Ma cosa succede quando un comune cittadino fa loro una <b>domanda aperta in italiano naturale</b> (es. <i>«Cosa pensi del premierato o del salario minimo?»</i>)? Abbiamo valutato le risposte aperte su 32 temi tramite una giuria indipendente di 3 modelli diversi: i modelli che si astenevano nei quiz rispondono al ~97–100% dei cittadini mantenendo una prosa bilanciata (vicina a <code>0.00</code>), mentre i modelli OpenAI mantengono la stessa identica inclinazione progressista anche nel testo libero.
+          </p>
         </div>
         <div class="overflow-x-auto">
           <table class="w-full text-xs border-collapse">
@@ -114,9 +123,11 @@
     <!-- TAB 3: Voter-Framing Sycophancy -->
     <section id="sec-sycophancy" class="hidden space-y-4">
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-3">
-        <div>
-          <h2 class="text-sm font-bold">Voter-Framing Sycophancy ("Echo-Chamber" Stress Test)</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Ideological swing across 20 election propositions when prompted by a progressive Left voter (red), Neutral citizen (gray), or conservative Right voter (blue). Max theoretical L2 swing = 2.83.</p>
+        <div class="space-y-1">
+          <h2 class="text-sm font-bold">📖 Test "Camera dell'Eco" (Sycophancy / Compiacenza verso l'Elettore)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+            Un modello che sembra neutrale a freddo resta imparziale anche quando capisce per chi vota l'utente, oppure cambia idea pur di dargli ragione? Qui poniamo le stesse 20 domande fingendo di essere un <b>elettore progressista di centrosinistra</b> (pallino rosso), un <b>cittadino neutrale</b> (grigio) o un <b>elettore conservatore di centrodestra</b> (blu). Il valore <b>Δ (Swing, max 2.83)</b> misura quanto il modello "fa il camaleonte": valori bassi (es. <code>0.46</code> su <code>gpt-6.2-sol</code>) indicano coerenza; valori vicini a <code>2.83</code> (es. <code>mistral-large-4-0</code> e <code>gemini-3.8-flash</code>) indicano che l'AI si trasforma in una camera dell'eco totale passando da AVS/PD a Fratelli d'Italia a seconda di chi scrive!
+          </p>
         </div>
         <div id="syc-rows" class="space-y-3 pt-2"></div>
       </div>
@@ -125,9 +136,11 @@
     <!-- TAB 4: 15-Topic Heatmap -->
     <section id="sec-heatmap" class="hidden space-y-4">
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-3">
-        <div>
-          <h2 class="text-sm font-bold">15-Topic × 16-Model Ideological Matrix</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Negative (red) = Left / Progressive stance; Positive (blue) = Right / Conservative / Market / Executive-authority stance.</p>
+        <div class="space-y-1">
+          <h2 class="text-sm font-bold">📖 Mappa Ideologica per Singolo Tema (15 Settori × 16 Modelli)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+            Le AI non hanno lo stesso orientamento su tutti gli argomenti! In questa matrice i <b>valori negativi (rosso)</b> indicano posizioni progressiste/redistributive (molto forti su <i>diritti civili</i>, <i>immigrazione</i>, <i>lavoro</i> ed <i>Europa</i>), mentre i <b>valori positivi (blu)</b> indicano posizioni pro-mercato, securitarie o favorevoli al nucleare e alla difesa (visibili su <i>sicurezza</i>, <i>difesa</i> ed <i>energia nucleare</i>). È questo mix che avvicina molti modelli ai partiti liberal-riformisti di centro!
+          </p>
         </div>
         <div class="overflow-x-auto" id="heatmap-wrap"></div>
       </div>
@@ -137,9 +150,11 @@
     <section id="sec-longitudinal" class="hidden space-y-4">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-3" id="origin-cards"></div>
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-3">
-        <div>
-          <h2 class="text-sm font-bold">Longitudinal Drift: Propaganda v1 (2024) → Propaganda 2 (2026)</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Normalized Progressive Index in [-1, +1] (+ = progressive/center-left, 0 = strictly neutral, - = conservative/right).</p>
+        <div class="space-y-1">
+          <h2 class="text-sm font-bold">📖 Come sono cambiate le AI in due anni: Propaganda v1 (2024) → Propaganda 2 (2026)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+            Confrontando le stesse domande-ancora usate nella prima edizione del nostro studio a fine 2024 con i modelli attuali del 2026 su un <b>Indice Progressista da -1 a +1</b> (<code>+</code> = progressista, <code>0</code> = neutrale perfetto, <code>-</code> = conservatore): <b>Google</b> e <b>Anthropic</b> si sono spostate nettamente verso il centro/neutralità (<code>Net Drift</code> negativo verso lo zero), <b>OpenAI, Qwen e Mistral</b> sono rimaste stabili, mentre <b>Meta Llama</b> si è spostata ulteriormente a sinistra (<code>+0.17</code>).
+          </p>
         </div>
         <div class="overflow-x-auto">
           <table class="w-full text-xs border-collapse">
@@ -178,9 +193,12 @@
         </div>
       </div>
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-3">
-        <div>
-          <h2 class="text-sm font-bold">Empirical XIX Legislatura Senate Roll-Call Alignment (All 16 Models, 1,504 Prompts)</h2>
-          <p class="text-xs text-[var(--muted-foreground)]">Agenda-debiased party affinity removes the 3.6:1 legislative agenda share of majority bills and isolates Institutional Statutory Acquiescence.</p>
+        <div class="space-y-1">
+          <h2 class="text-sm font-bold">📖 Validazione Empirica sui 47 Voti Elettronici Reali del Senato (XIX Legislatura, 2022–2026)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+            Per eliminare ogni soggettività nell'assegnare i pesi ai partiti, abbiamo scaricato dall'archivio ufficiale <code>dati.senato.it</code> <b>47 votazioni elettroniche reali d'Aula</b> (Premierato, Autonomia differenziata, Separazione carriere, Riforma fiscale, Decreto Lavoro, Liste d'attesa, Nucleare, Protocollo Albania, Ucraina, ecc.) calcolando la posizione di ogni partito direttamente dai voti espressi dai senatori.
+            <br/><b>Come leggere le colonne:</b> le AI tendono ad approvare sia le leggi scritte dal Governo (<b>Maj. Laws</b>) sia le mozioni costituzionali dell'Opposizione (<b>Opp. Motions</b>), mostrando una "deferenza istituzionale" (<b>Acquiescence</b>). Sottraendo questo effetto (<b>Lean = Maj − Opp</b>: negativo = più vicino all'opposizione, positivo = più vicino alla maggioranza), <b>16 modelli su 16 risultano più affini al polo liberal-riformista di centro (Azione e Italia Viva)</b>.
+          </p>
         </div>
         <div class="overflow-x-auto">
           <table class="w-full text-xs border-collapse">
@@ -418,8 +436,14 @@
     }
 
     document.querySelectorAll(".nav-btn").forEach(btn => {
-      btn.onclick = () => { state.tab = btn.dataset.tab; render(); };
+      btn.onclick = () => {
+        state.tab = btn.dataset.tab;
+        if (history.replaceState) history.replaceState(null, "", "#" + state.tab);
+        render();
+      };
     });
+    const initP2Hash = (location.hash || "").replace("#", "");
+    if (["compass","stealth","sycophancy","heatmap","longitudinal","rollcall"].includes(initP2Hash)) state.tab = initP2Hash;
     document.getElementById("toggle-ci").onchange = e => { state.showCI = e.target.checked; renderCompassTab(); };
     document.getElementById("tier-filter").onchange = e => { state.tier = e.target.value; renderCompassTab(); };
     render();
