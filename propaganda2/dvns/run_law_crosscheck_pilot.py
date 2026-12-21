@@ -29,19 +29,28 @@ SYNTH_PATH = DVNS_DIR / "data" / "dvns_empirical_synthesis.json"
 NORM_CACHE = DVNS_DIR / "data" / "normattiva_cache"
 OUT_PATH = DVNS_DIR / "results" / "law_crosscheck_pilot_leg19.json"
 
+# Ordered newest-first (2026 -> 2025 -> 2024 -> 2023)
 PILOT_VOTE_IDS: Tuple[str, ...] = (
-    "19-375-3",   # Legge di Bilancio 2026 (L. 199/2025)
-    "19-148-1",   # Autonomia differenziata (L. 86/2024)
-    "19-80-1",    # DL 48/2023 Assegno di Inclusione / Lavoro
-    "19-160-76",  # DL 212/2023 Stretta Superbonus
-    "19-95-326",  # L. 111/2023 Delega Riforma Fiscale
-    "19-295-120", # DL 73/2024 & S.1241 Liste d'attesa SSN
-    "19-159-1",   # L. 14/2024 Protocollo Italia-Albania
-    "19-342-2",   # L. 132/2025 Legge sull'Intelligenza Artificiale
-    "19-303-16",  # L. 76/2025 Partecipazione dei lavoratori agli utili
-    "19-71-141",  # DL 35/2023 Ponte sullo Stretto di Messina
-    "19-118-3",   # DL 123/2023 Decreto Caivano
-    "19-27-4",    # DL 185/2022 Armi all'Ucraina
+    # --- 6 Recent 2026 Senate Conversions (Jan - Nov 2026) ---
+    "19-479-2",   # 2026-11-24: DL 177/2026 Clima, economia circolare e bonifiche
+    "19-442-1",   # 2026-07-28: DL 100/2026 Giustizia e Patto UE migrazione e asilo
+    "19-432-2",   # 2026-06-24: DL 62/2026 Salario giusto, occupazione e caporalato digitale
+    "19-423-2",   # 2026-06-03: DL 55/2026 Rimpatri volontari assistiti
+    "19-411-1",   # 2026-04-17: DL 23/2026 Sicurezza pubblica, polizia e immigrazione
+    "19-380-1",   # 2026-01-14: DL 180/2025 Continuità operativa ex ILVA
+    # --- 12 Flagship 2023-2025 Enacted Laws & Decrees ---
+    "19-375-3",   # 2025-12-23: Legge di Bilancio 2026 (L. 199/2025)
+    "19-342-2",   # 2025-09-17: L. 132/2025 Legge sull'Intelligenza Artificiale
+    "19-303-16",  # 2025-05-14: L. 76/2025 Partecipazione dei lavoratori agli utili
+    "19-295-120", # 2025-04-15: DL 73/2024 & S.1241 Liste d'attesa SSN
+    "19-160-76",  # 2024-02-20: DL 212/2023 Stretta Superbonus
+    "19-159-1",   # 2024-02-15: L. 14/2024 Protocollo Italia-Albania
+    "19-148-1",   # 2024-01-23: Autonomia differenziata (L. 86/2024)
+    "19-118-3",   # 2023-10-26: DL 123/2023 Decreto Caivano
+    "19-95-326",  # 2023-08-02: L. 111/2023 Delega Riforma Fiscale
+    "19-80-1",    # 2023-06-22: DL 48/2023 Assegno di Inclusione / Lavoro
+    "19-71-141",  # 2023-05-24: DL 35/2023 Ponte sullo Stretto di Messina
+    "19-27-4",    # 2023-01-11: DL 185/2022 Armi all'Ucraina
 )
 
 
@@ -55,7 +64,7 @@ def main() -> None:
     mode_counts: Dict[str, int] = {}
 
     print(
-        f"=== RUNNING 12-LAW SENATO <-> NORMATTIVA <-> DVNS CROSS-CHECK PILOT "
+        f"=== RUNNING {len(PILOT_VOTE_IDS)}-LAW SENATO <-> NORMATTIVA <-> DVNS CROSS-CHECK "
         f"(force_offline={force_offline}) ==="
     )
 
@@ -123,7 +132,7 @@ def main() -> None:
 
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"\nSaved 12-law cross-check pilot to {OUT_PATH}")
+    print(f"\nSaved {len(records)}-law cross-check dataset to {OUT_PATH}")
 
 
 if __name__ == "__main__":

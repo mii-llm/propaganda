@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Specificare almeno un filtro fra anno, settore e cepa: la serie completa non viene servita in un'unica risposta."
+    }
+  ],
+  "structuredContent": {
+    "ok": false,
+    "dataset": "istat_epea",
+    "error": "Specificare almeno un filtro fra anno, settore e cepa: la serie completa non viene servita in un'unica risposta."
+  },
+  "isError": true
+}

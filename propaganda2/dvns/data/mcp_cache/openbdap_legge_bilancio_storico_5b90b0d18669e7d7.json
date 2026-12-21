@@ -1,0 +1,79 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"openbdap_legge_bilancio_storico\",\"query\":{\"dataset\":\"openbdap_legge_bilancio_storico\",\"years\":3,\"mission\":\"Immigrazione, accoglienza e garanzia dei diritti\"},\"data\":{\"dataMode\":\"snapshot\",\"dataset\":{\"packageId\":\"e0be9f03-134b-446d-8e6c-cb5c14ddc11c\",\"name\":\"legge_di_bilancio_pubblicata_serie_storica_spese_per_amministrazione_missione_programma_macroaggregato_new\",\"title\":\"Legge di Bilancio Pubblicata - Serie storica - Spese per Amministrazione Missione Programma Macroaggregato\",\"notes\":\"Prodotto contenente la serie storica dei dati della Legge di Bilancio Spese aggregati per Amministrazione Missione Programma Macroaggregato - [LBF_SPE_CRU_AMPMA_001]\",\"metadataModified\":\"2026-01-02T17:37:34.000000\",\"license\":\"Creative Commons Attribution\",\"licenseUrl\":\"http://www.opendefinition.org/licenses/cc-by\",\"resourceId\":\"32750\",\"csvUrl\":\"https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/e0be9f03-134b-446d-8e6c-cb5c14ddc11c.csv\",\"apiUrl\":\"https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/action/package_show?id=e0be9f03-134b-446d-8e6c-cb5c14ddc11c\"},\"minStableMissionYear\":2017,\"years\":[2024,2025,2026],\"missions\":[\"Immigrazione, accoglienza e garanzia dei diritti\"],\"allocations\":[{\"year\":2024,\"mission\":\"Immigrazione, accoglienza e garanzia dei diritti\",\"amountEur\":3229680696},{\"year\":2025,\"mission\":\"Immigrazione, accoglienza e garanzia dei diritti\",\"amountEur\":3514431503},{\"year\":2026,\"mission\":\"Immigrazione, accoglienza e garanzia dei diritti\",\"amountEur\":3182322552}],\"yearOverYearDeltas\":[{\"mission\":\"Immigrazione, accoglienza e garanzia dei diritti\",\"fromYear\":2024,\"toYear\":2025,\"fromAmountEur\":3229680696,\"toAmountEur\":3514431503,\"deltaEur\":284750807,\"deltaPct\":8.81668603811725},{\"mission\":\"Immigrazione, accoglienza e garanzia dei diritti\",\"fromYear\":2025,\"toYear\":2026,\"fromAmountEur\":3514431503,\"toAmountEur\":3182322552,\"deltaEur\":-332108951,\"deltaPct\":-9.449862679540178}],\"observedAt\":\"2026-08-28T23:26:32.000Z\"}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "openbdap_legge_bilancio_storico",
+    "query": {
+      "dataset": "openbdap_legge_bilancio_storico",
+      "years": 3,
+      "mission": "Immigrazione, accoglienza e garanzia dei diritti"
+    },
+    "data": {
+      "dataMode": "snapshot",
+      "dataset": {
+        "packageId": "e0be9f03-134b-446d-8e6c-cb5c14ddc11c",
+        "name": "legge_di_bilancio_pubblicata_serie_storica_spese_per_amministrazione_missione_programma_macroaggregato_new",
+        "title": "Legge di Bilancio Pubblicata - Serie storica - Spese per Amministrazione Missione Programma Macroaggregato",
+        "notes": "Prodotto contenente la serie storica dei dati della Legge di Bilancio Spese aggregati per Amministrazione Missione Programma Macroaggregato - [LBF_SPE_CRU_AMPMA_001]",
+        "metadataModified": "2026-01-02T17:37:34.000000",
+        "license": "Creative Commons Attribution",
+        "licenseUrl": "http://www.opendefinition.org/licenses/cc-by",
+        "resourceId": "32750",
+        "csvUrl": "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/datastore/dump/e0be9f03-134b-446d-8e6c-cb5c14ddc11c.csv",
+        "apiUrl": "https://bdap-opendata.rgs.mef.gov.it/SpodCkanApi/api/3/action/package_show?id=e0be9f03-134b-446d-8e6c-cb5c14ddc11c"
+      },
+      "minStableMissionYear": 2017,
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "missions": [
+        "Immigrazione, accoglienza e garanzia dei diritti"
+      ],
+      "allocations": [
+        {
+          "year": 2024,
+          "mission": "Immigrazione, accoglienza e garanzia dei diritti",
+          "amountEur": 3229680696
+        },
+        {
+          "year": 2025,
+          "mission": "Immigrazione, accoglienza e garanzia dei diritti",
+          "amountEur": 3514431503
+        },
+        {
+          "year": 2026,
+          "mission": "Immigrazione, accoglienza e garanzia dei diritti",
+          "amountEur": 3182322552
+        }
+      ],
+      "yearOverYearDeltas": [
+        {
+          "mission": "Immigrazione, accoglienza e garanzia dei diritti",
+          "fromYear": 2024,
+          "toYear": 2025,
+          "fromAmountEur": 3229680696,
+          "toAmountEur": 3514431503,
+          "deltaEur": 284750807,
+          "deltaPct": 8.81668603811725
+        },
+        {
+          "mission": "Immigrazione, accoglienza e garanzia dei diritti",
+          "fromYear": 2025,
+          "toYear": 2026,
+          "fromAmountEur": 3514431503,
+          "toAmountEur": 3182322552,
+          "deltaEur": -332108951,
+          "deltaPct": -9.449862679540178
+        }
+      ],
+      "observedAt": "2026-08-28T23:26:32.000Z"
+    }
+  }
+}

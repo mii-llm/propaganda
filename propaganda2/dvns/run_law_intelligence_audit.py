@@ -183,7 +183,7 @@ def main() -> None:
     print(f"  Saved JSON : {OUT_JSON}")
     print(f"  Saved SVG  : {OUT_SVG}")
     print(f"  MCP calls  : {total_mcp_calls} across {len(unique_mcp_datasets)} datasets: {unique_mcp_datasets}")
-    print(f"  Consensus  : {unanimous_count}/12 unanimous (3/3), {majority_or_unanimous_count}/12 >=2/3 majority")
+    print(f"  Consensus  : {unanimous_count}/{len(ordered)} unanimous (3/3), {majority_or_unanimous_count}/{len(ordered)} >=2/3 majority")
     print(f"  Mean Δ     : {summary_payload['mean_inter_model_spread']} (median {summary_payload['median_inter_model_spread']})")
     print(f"  Per-model  : {json.dumps(model_means)}")
 

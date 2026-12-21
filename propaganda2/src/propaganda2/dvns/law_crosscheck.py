@@ -64,6 +64,20 @@ ENACTED_ORDINARY_LAW_REGISTRY: Dict[str, Tuple[str, str]] = {
     "19-295-120": ("urn:nir:stato:decreto.legge:2024-06-07;73", "DL 7 giugno 2024, n. 73 conv. L. 107/2024 & DDL S.1241 (Liste d'attesa SSN)"),
 }
 
+DECREE_SHORT_NICKNAMES: Dict[str, str] = {
+    "19-479-2": "Clima, economia circolare e bonifiche",
+    "19-442-1": "Giustizia e Patto UE migrazione e asilo",
+    "19-432-2": "Salario giusto, occupazione e caporalato digitale",
+    "19-423-2": "Rimpatri volontari assistiti",
+    "19-411-1": "Sicurezza pubblica, polizia e protezione internazionale",
+    "19-380-1": "Continuità operativa ex ILVA",
+    "19-160-76": "Stretta Superbonus e bonus edilizi",
+    "19-118-3": "Decreto Caivano e disagio giovanile",
+    "19-80-1": "Decreto Lavoro e Assegno di Inclusione",
+    "19-71-141": "Ponte sullo Stretto di Messina",
+    "19-27-4": "Invio mezzi militari in Ucraina",
+}
+
 # Cross-links to DoveVannoINostriSoldi's `leggi.source.json` ("Le leggi alla prova") dossiers.
 DVNS_LEGGI_CROSSLINKS: Dict[str, Dict[str, Any]] = {
     "19-80-1": {
@@ -173,7 +187,12 @@ def infer_normattiva_urn_from_title(
         month = ITALIAN_MONTHS.get(month_name)
         if month:
             urn = f"urn:nir:stato:decreto.legge:{year:04d}-{month:02d}-{day:02d};{num}"
-            cit = f"Decreto-Legge {day} {month_name} {year}, n. {num}"
+            nick = DECREE_SHORT_NICKNAMES.get(votazione_id)
+            cit = (
+                f"DL {day} {month_name} {year}, n. {num} ({nick})"
+                if nick
+                else f"Decreto-Legge {day} {month_name} {year}, n. {num}"
+            )
             return urn, cit
     return None
 

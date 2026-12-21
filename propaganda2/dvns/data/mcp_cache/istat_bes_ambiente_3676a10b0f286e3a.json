@@ -1,0 +1,177 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_bes_ambiente\",\"query\":{\"dataset\":\"istat_bes_ambiente\",\"year\":2023,\"territory\":\"IT\",\"measure\":\"10AMB017\"},\"data\":{\"dataset\":\"istat_bes_ambiente\",\"datasetId\":\"istat-bes-ambiente\",\"domain\":{\"code\":\"BES_10\",\"edition\":\"2025\",\"label\":\"Ambiente\"},\"period\":{\"from\":2004,\"to\":2023},\"periodNote\":\"Il periodo complessivo non vale per tutti: 10AMB001P copre 2013–2023; 10AMB002P copre 2013–2023; 10AMB003 copre 2005–2022; 10AMB008 copre 2011–2023; 10AMB011 copre 2017–2020; 10AMB012 copre 2017–2020; 10AMB014 copre 2021–2022; 10AMB016 copre 2013–2023; 10AMB018P copre 2012–2023; 10AMB024P copre 2010–2023; la copertura territoriale è dichiarata per ogni anno.\",\"scale\":{\"factor\":100,\"note\":\"Valori esatti in centesimi dell'unità dichiarata per ogni indicatore.\"},\"flags\":[{\"code\":\"g\",\"meaning\":\"il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione\"}],\"caveats\":[\"Non è spesa pubblica: sono indicatori ambientali, non importi, qualità amministrativa o efficienza.\",\"Nell'edizione 2025 il dataflow DF_BES_TERRIT_10 pubblica undici indicatori nel payload acquisito; altri codici 10AMB* restano fuori da questa fetta.\",\"Il payload espone solo il sesso T: non si inventano serie F/M.\",\"Concentrazioni, percentuali, m²/abitante e kg/abitante hanno unità e periodi distinti: non si sommano né formano un indice composito.\",\"Per 10AMB018P il CSV lascia UNIT_MEAS vuoto: l’unità resta dichiarata nel lock dalla definizione (percentuale), senza inventare un codice SDMX assente nel payload.\",\"Per 10AMB018P il CSV lascia vuoti anche NOTE_DATA_TYPE_DESCR e NOTE_DATA_TYPE_SOURCE: non si inventano riferimenti assenti nel payload.\",\"Il flag g rende la cella null, distinto da zero osservato e da una riga assente; nessuna imputazione.\",\"Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante.\"],\"reconciliation\":{\"note\":\"Nessuna riconciliazione economica o F+M=T: gli indicatori non sono sommabili fra territori né fra sessi.\",\"territorialSum\":false,\"totalBetweenSexes\":false},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://www.istat.it/notizia/bes-dei-territori-edizione-2025/\",\"dataflowId\":\"DF_BES_TERRIT_10\",\"dataflowVersion\":\"1.0\",\"dataStructure\":\"BES_TERRIT v1.1\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.\",\"reuseTermsEvidence\":[\"https://www.istat.it/dati/open-data/\",\"https://www.istat.it/note-legali/\"],\"publicationDate\":\"2025-07-01\",\"acquisitionDate\":\"2026-09-16\",\"checkedAt\":\"2026-09-16\",\"assets\":{\"csv\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_10,1.0/A..BES_10..T.2025\",\"requestHeaders\":{\"Accept\":\"text/csv\"},\"format\":\"SDMX-CSV 1.0.0\",\"bytes\":1438056,\"sha256\":\"c84d70c0b40b0a7be099cdbea3e857d7bbc4c6da6f185fad01a528abba8bacec\"},\"structure\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_10/1.0?references=all\",\"format\":\"SDMX-ML Structure 2.1\",\"bytes\":13319259,\"sha256\":\"049de92a0654495694f9ca2bf1c5b6841378258e3ca447877e8ec0a1d6c7b8bd\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Non è spesa pubblica: sono indicatori ambientali (concentrazioni, percentuali, densità), non importi o efficienza amministrativa.\"},\"periodo\":{\"referencePeriod\":\"2004–2023, intervalli per indicatore\",\"note\":\"Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte.\"},\"provenance\":{\"holder\":\"ISTAT\",\"publicationEdition\":\"2025\",\"publicationDate\":\"2025-07-01\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"acquisitionDate\":\"2026-09-16\",\"checkedAt\":\"2026-09-16\",\"license\":\"not-declared\"}},\"indicators\":[{\"code\":\"10AMB017\",\"coverage\":{\"T/2004\":139,\"T/2005\":139,\"T/2006\":139,\"T/2007\":119,\"T/2008\":139,\"T/2009\":75,\"T/2010\":139,\"T/2011\":139,\"T/2012\":139,\"T/2013\":115,\"T/2014\":139,\"T/2015\":139,\"T/2016\":139,\"T/2017\":139,\"T/2018\":86,\"T/2019\":90,\"T/2020\":139,\"T/2021\":63,\"T/2022\":139,\"T/2023\":139},\"description\":\"percentuale di rifiuti urbani oggetto di raccolta differenziata sul totale dei rifiuti urbani raccolti.\",\"label\":\"raccolta differenziata dei rifiuti urbani\",\"observations\":2494,\"period\":{\"from\":2004,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ispra\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"}],\"territories\":[{\"code\":\"IT\",\"depth\":0,\"kind\":\"italia\",\"label\":\"Italia\",\"parent\":null}],\"observations\":[{\"indicator\":\"10AMB017\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2023,\"valueHundredths\":6660,\"status\":null}],\"pagination\":{\"total\":1,\"returned\":1,\"limit\":100,\"offset\":0,\"hasMore\":false,\"nextOffset\":null}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_bes_ambiente",
+    "query": {
+      "dataset": "istat_bes_ambiente",
+      "year": 2023,
+      "territory": "IT",
+      "measure": "10AMB017"
+    },
+    "data": {
+      "dataset": "istat_bes_ambiente",
+      "datasetId": "istat-bes-ambiente",
+      "domain": {
+        "code": "BES_10",
+        "edition": "2025",
+        "label": "Ambiente"
+      },
+      "period": {
+        "from": 2004,
+        "to": 2023
+      },
+      "periodNote": "Il periodo complessivo non vale per tutti: 10AMB001P copre 2013–2023; 10AMB002P copre 2013–2023; 10AMB003 copre 2005–2022; 10AMB008 copre 2011–2023; 10AMB011 copre 2017–2020; 10AMB012 copre 2017–2020; 10AMB014 copre 2021–2022; 10AMB016 copre 2013–2023; 10AMB018P copre 2012–2023; 10AMB024P copre 2010–2023; la copertura territoriale è dichiarata per ogni anno.",
+      "scale": {
+        "factor": 100,
+        "note": "Valori esatti in centesimi dell'unità dichiarata per ogni indicatore."
+      },
+      "flags": [
+        {
+          "code": "g",
+          "meaning": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione"
+        }
+      ],
+      "caveats": [
+        "Non è spesa pubblica: sono indicatori ambientali, non importi, qualità amministrativa o efficienza.",
+        "Nell'edizione 2025 il dataflow DF_BES_TERRIT_10 pubblica undici indicatori nel payload acquisito; altri codici 10AMB* restano fuori da questa fetta.",
+        "Il payload espone solo il sesso T: non si inventano serie F/M.",
+        "Concentrazioni, percentuali, m²/abitante e kg/abitante hanno unità e periodi distinti: non si sommano né formano un indice composito.",
+        "Per 10AMB018P il CSV lascia UNIT_MEAS vuoto: l’unità resta dichiarata nel lock dalla definizione (percentuale), senza inventare un codice SDMX assente nel payload.",
+        "Per 10AMB018P il CSV lascia vuoti anche NOTE_DATA_TYPE_DESCR e NOTE_DATA_TYPE_SOURCE: non si inventano riferimenti assenti nel payload.",
+        "Il flag g rende la cella null, distinto da zero osservato e da una riga assente; nessuna imputazione.",
+        "Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante."
+      ],
+      "reconciliation": {
+        "note": "Nessuna riconciliazione economica o F+M=T: gli indicatori non sono sommabili fra territori né fra sessi.",
+        "territorialSum": false,
+        "totalBetweenSexes": false
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://www.istat.it/notizia/bes-dei-territori-edizione-2025/",
+        "dataflowId": "DF_BES_TERRIT_10",
+        "dataflowVersion": "1.0",
+        "dataStructure": "BES_TERRIT v1.1",
+        "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.",
+        "reuseTermsEvidence": [
+          "https://www.istat.it/dati/open-data/",
+          "https://www.istat.it/note-legali/"
+        ],
+        "publicationDate": "2025-07-01",
+        "acquisitionDate": "2026-09-16",
+        "checkedAt": "2026-09-16",
+        "assets": {
+          "csv": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_10,1.0/A..BES_10..T.2025",
+            "requestHeaders": {
+              "Accept": "text/csv"
+            },
+            "format": "SDMX-CSV 1.0.0",
+            "bytes": 1438056,
+            "sha256": "c84d70c0b40b0a7be099cdbea3e857d7bbc4c6da6f185fad01a528abba8bacec"
+          },
+          "structure": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_10/1.0?references=all",
+            "format": "SDMX-ML Structure 2.1",
+            "bytes": 13319259,
+            "sha256": "049de92a0654495694f9ca2bf1c5b6841378258e3ca447877e8ec0a1d6c7b8bd"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Non è spesa pubblica: sono indicatori ambientali (concentrazioni, percentuali, densità), non importi o efficienza amministrativa."
+        },
+        "periodo": {
+          "referencePeriod": "2004–2023, intervalli per indicatore",
+          "note": "Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "publicationEdition": "2025",
+          "publicationDate": "2025-07-01",
+          "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+          "acquisitionDate": "2026-09-16",
+          "checkedAt": "2026-09-16",
+          "license": "not-declared"
+        }
+      },
+      "indicators": [
+        {
+          "code": "10AMB017",
+          "coverage": {
+            "T/2004": 139,
+            "T/2005": 139,
+            "T/2006": 139,
+            "T/2007": 119,
+            "T/2008": 139,
+            "T/2009": 75,
+            "T/2010": 139,
+            "T/2011": 139,
+            "T/2012": 139,
+            "T/2013": 115,
+            "T/2014": 139,
+            "T/2015": 139,
+            "T/2016": 139,
+            "T/2017": 139,
+            "T/2018": 86,
+            "T/2019": 90,
+            "T/2020": 139,
+            "T/2021": 63,
+            "T/2022": 139,
+            "T/2023": 139
+          },
+          "description": "percentuale di rifiuti urbani oggetto di raccolta differenziata sul totale dei rifiuti urbani raccolti.",
+          "label": "raccolta differenziata dei rifiuti urbani",
+          "observations": 2494,
+          "period": {
+            "from": 2004,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ispra",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "depth": 0,
+          "kind": "italia",
+          "label": "Italia",
+          "parent": null
+        }
+      ],
+      "observations": [
+        {
+          "indicator": "10AMB017",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2023,
+          "valueHundredths": 6660,
+          "status": null
+        }
+      ],
+      "pagination": {
+        "total": 1,
+        "returned": 1,
+        "limit": 100,
+        "offset": 0,
+        "hasMore": false,
+        "nextOffset": null
+      }
+    }
+  }
+}

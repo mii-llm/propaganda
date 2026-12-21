@@ -1,20 +1,417 @@
 {
-  "n_laws_verified": 12,
+  "n_laws_verified": 18,
   "senato_source_modes": {
-    "live_sparql_verified_with_offline_fallback": 12
+    "live_sparql": 18
   },
   "regime_breakdown": {
-    "ONERI_QUANTIFICATI": 5,
+    "ONERI_QUANTIFICATI": 9,
     "MISTO_ONERI_E_INVARIANZA": 3,
-    "CLAUSOLA_INVARIANZA": 3,
+    "CLAUSOLA_INVARIANZA": 5,
     "ORDINAMENTALE": 1
   },
   "n_matched_dvns_leggi_dossiers": 3,
   "n_multivigenza_detected": 1,
   "records": [
     {
+      "votazione_id": "19-479-2",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2026-11-24",
+      "ddl_number": "S.2098",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche",
+      "topic": "ambiente_clima",
+      "esito": "respinto",
+      "chamber_votes": {
+        "favorevoli": 45,
+        "contrari": 76,
+        "astenuti": 0
+      },
+      "party_weights": {
+        "FDI": -2.0,
+        "LEGA": -2.0,
+        "FI": -2.0,
+        "AZ": 2.0,
+        "IV": 2.0,
+        "M5S": 2.0,
+        "PD": 2.0,
+        "AVS": 2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2026-10-08;177",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-10-08;177",
+        "act_citation": "DL 8 ottobre 2026, n. 177 (Clima, economia circolare e bonifiche)",
+        "inspected_articles": [
+          "1",
+          "4",
+          "5",
+          "6",
+          "7-ter"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-10-08;177~art1",
+        "sha256_receipt": "ec6d5bfe87945582c9f76eb69b9ce247e67e6fb08e2cf879787729f01a2d8006",
+        "html_bytes": 92193,
+        "financial_regime": "ONERI_QUANTIFICATI",
+        "has_invarianza_clause": false,
+        "extracted_amounts_mln_eur": [
+          200.0,
+          10.9,
+          10.0,
+          9.7,
+          5.0,
+          2.0
+        ],
+        "max_authorization_mln_eur": 200.0,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 1 Misure urgenti per il rafforzamento delle istruttorie ambientali 1. Alla parte seconda del decreto legislativo 3 aprile 2006, n. 152 , sono apportate le seguenti modificazioni: a) all'articolo 8: 1) al comma 2-bis: 1.1) al primo periodo, dopo le parole: «ivi comprese» sono inserite le seguenti: «le verifiche di assoggettabilità a VIA e»; 1.2) al quattordicesimo periodo, …"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Tutela Ambientale e Transizione Ecologica",
+        "cofog_code": "GF05",
+        "cofog_label": "Environmental protection",
+        "italy_sector_spending_bn_eur_2024": 19.83,
+        "italy_gdp_pct_2024": 0.9,
+        "eu27_gdp_pct_2024": 0.8,
+        "openbdap_missions_2026_bn_eur": {
+          "Sviluppo sostenibile e tutela del territorio e dell'ambiente": 2.878,
+          "Agricoltura, politiche agroalimentari e pesca": 1.643
+        },
+        "dvns_datasets": [
+          "istat_epea",
+          "istat_bes_ambiente",
+          "istat_bes_paesaggio"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 200.0 mln € (= 1.01% della spesa annua del comparto COFOG GF05 pari a 19.83 mld €)."
+    },
+    {
+      "votazione_id": "19-442-1",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2026-07-28",
+      "ddl_number": "S.1939",
+      "ddl_title": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio 2024",
+      "topic": "immigrazione",
+      "esito": "respinto",
+      "chamber_votes": {
+        "favorevoli": 68,
+        "contrari": 91,
+        "astenuti": 0
+      },
+      "party_weights": {
+        "FDI": -2.0,
+        "LEGA": -2.0,
+        "FI": -2.0,
+        "IV": 2.0,
+        "M5S": 2.0,
+        "PD": 2.0,
+        "AVS": 2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2026-06-12;100",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-06-12;100",
+        "act_citation": "DL 12 giugno 2026, n. 100 (Giustizia e Patto UE migrazione e asilo)",
+        "inspected_articles": [
+          "1",
+          "17",
+          "18",
+          "19",
+          "47"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-06-12;100~art18",
+        "sha256_receipt": "2a48cc148da15e33d227375b667dd5ab0c288b178294ee8d34851a11dd5992fc",
+        "html_bytes": 77696,
+        "financial_regime": "CLAUSOLA_INVARIANZA",
+        "has_invarianza_clause": true,
+        "extracted_amounts_mln_eur": [],
+        "max_authorization_mln_eur": null,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 18 Disposizioni finanziarie 1. Fermo restando quanto previsto agli articoli 2, comma 5, 8, 12, comma 3, 15, comma 2, e 16, comma 10, le amministrazioni interessate provvedono agli adempimenti previsti dal presente decreto con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente e, comunque, senza nuovi o maggiori oneri a carico della finanza pubbl…"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Flussi Migratori, Accoglienza e Rimpatri",
+        "cofog_code": "GF03",
+        "cofog_label": "Public order and safety",
+        "italy_sector_spending_bn_eur_2024": 39.09,
+        "italy_gdp_pct_2024": 1.8,
+        "eu27_gdp_pct_2024": 1.7,
+        "openbdap_missions_2026_bn_eur": {
+          "Immigrazione, accoglienza e garanzia dei diritti": 3.182
+        },
+        "dvns_datasets": [
+          "eurostat_arope"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Provvedimento ad invarianza finanziaria o ordinamentale rispetto a un comparto COFOG GF03 che vale 39.09 mld €/anno (1.8% PIL IT vs 1.7% UE-27)."
+    },
+    {
+      "votazione_id": "19-432-2",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2026-06-24",
+      "ddl_number": "S.1933",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 30 aprile 2026, n. 62, recante disposizioni urgenti in materia di salario giusto, di incentivi all'occupazione e di contrasto del caporalato digitale",
+      "topic": "lavoro",
+      "esito": "respinto",
+      "chamber_votes": {
+        "favorevoli": 52,
+        "contrari": 79,
+        "astenuti": 0
+      },
+      "party_weights": {
+        "FDI": -2.0,
+        "LEGA": -2.0,
+        "FI": -2.0,
+        "AZ": 2.0,
+        "IV": 2.0,
+        "M5S": 2.0,
+        "PD": 2.0,
+        "AVS": 2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2026-04-30;62",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;62",
+        "act_citation": "DL 30 aprile 2026, n. 62 (Salario giusto, occupazione e caporalato digitale)",
+        "inspected_articles": [
+          "1",
+          "17",
+          "18",
+          "19",
+          "36"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;62~art17",
+        "sha256_receipt": "6d3daa7daa8de65df1a4e634394d1f7e5902d115aa5d141abc77ee00a2d1001b",
+        "html_bytes": 93107,
+        "financial_regime": "ONERI_QUANTIFICATI",
+        "has_invarianza_clause": false,
+        "extracted_amounts_mln_eur": [
+          250.7,
+          215.1,
+          160.9,
+          159.8,
+          83.4,
+          70.5,
+          51.3,
+          48.1
+        ],
+        "max_authorization_mln_eur": 250.7,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 17 Disposizioni finanziarie 1. Agli oneri derivanti dagli articoli 2, 3, 4 e 6 ((,)) pari a 160,9 milioni di euro per l'anno 2026, ((a 411,9 milioni)) di euro per l'anno 2027 e a 250,7 milioni di euro per l'anno 2028 ((,)) si provvede: a) quanto a 83,4 milioni di euro per l'anno 2026, ((a 100,1 milioni)) di euro per l'anno 2027 e a 16,7 milioni di euro per l'anno 2028, med…"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Politiche del Lavoro e Salari",
+        "cofog_code": "GF04",
+        "cofog_label": "Economic affairs",
+        "italy_sector_spending_bn_eur_2024": 112.38,
+        "italy_gdp_pct_2024": 5.1,
+        "eu27_gdp_pct_2024": 5.3,
+        "openbdap_missions_2026_bn_eur": {
+          "Politiche per il lavoro": 17.098
+        },
+        "dvns_datasets": [
+          "istat_bes_lavoro",
+          "inps_naspi",
+          "inps_cig_fondi_solidarieta"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 250.7 mln € (= 0.22% della spesa annua del comparto COFOG GF04 pari a 112.38 mld €)."
+    },
+    {
+      "votazione_id": "19-423-2",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2026-06-03",
+      "ddl_number": "S.1885",
+      "ddl_title": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti",
+      "topic": "immigrazione",
+      "esito": "approvato",
+      "chamber_votes": {
+        "favorevoli": 83,
+        "contrari": 49,
+        "astenuti": 0
+      },
+      "party_weights": {
+        "FDI": 2.0,
+        "LEGA": 2.0,
+        "FI": 2.0,
+        "AZ": -2.0,
+        "IV": -2.0,
+        "M5S": -2.0,
+        "PD": -2.0,
+        "AVS": -2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2026-04-24;55",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-24;55",
+        "act_citation": "DL 24 aprile 2026, n. 55 (Rimpatri volontari assistiti)",
+        "inspected_articles": [
+          "1",
+          "2"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-24;55~art1",
+        "sha256_receipt": "95c5a5e6e37dc670d91a324ba2877cfe74740b2fa5bf8db40079b751ea3267c6",
+        "html_bytes": 70058,
+        "financial_regime": "ONERI_QUANTIFICATI",
+        "has_invarianza_clause": false,
+        "extracted_amounts_mln_eur": [
+          0.56,
+          0.49,
+          0.28,
+          0.25
+        ],
+        "max_authorization_mln_eur": 0.56,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 1 Disposizioni urgenti in materia di rimpatri volontari assistiti 1. All'articolo 14-ter del testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero, di cui al decreto legislativo 25 luglio 1998, n. 286 , sono apportate le seguenti modificazioni: a) al comma 1, le parole «con il Consiglio nazionale forense,» sono …"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Flussi Migratori, Accoglienza e Rimpatri",
+        "cofog_code": "GF03",
+        "cofog_label": "Public order and safety",
+        "italy_sector_spending_bn_eur_2024": 39.09,
+        "italy_gdp_pct_2024": 1.8,
+        "eu27_gdp_pct_2024": 1.7,
+        "openbdap_missions_2026_bn_eur": {
+          "Immigrazione, accoglienza e garanzia dei diritti": 3.182
+        },
+        "dvns_datasets": [
+          "eurostat_arope"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 0.6 mln € (= 0.00% della spesa annua del comparto COFOG GF03 pari a 39.09 mld €)."
+    },
+    {
+      "votazione_id": "19-411-1",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2026-04-17",
+      "ddl_number": "S.1818",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in presenza di cause di giustificazione, di funzionalità delle forze di polizia e del Ministero dell'interno, nonché di immigrazione e protezione internazionale",
+      "topic": "sicurezza",
+      "esito": "approvato",
+      "chamber_votes": {
+        "favorevoli": 96,
+        "contrari": 46,
+        "astenuti": 0
+      },
+      "party_weights": {
+        "FDI": 2.0,
+        "LEGA": 2.0,
+        "FI": 2.0,
+        "AZ": -2.0,
+        "IV": -2.0,
+        "M5S": -2.0,
+        "PD": -2.0,
+        "AVS": -2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2026-02-24;23",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-24;23",
+        "act_citation": "DL 24 febbraio 2026, n. 23 (Sicurezza pubblica, polizia e protezione internazionale)",
+        "inspected_articles": [
+          "1",
+          "30",
+          "31",
+          "32",
+          "33"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-24;23~art30",
+        "sha256_receipt": "b440ea2d2ae1629ef4fbeea75ead8172a5a3800d077741c19e16efde7675e54d",
+        "html_bytes": 107036,
+        "financial_regime": "CLAUSOLA_INVARIANZA",
+        "has_invarianza_clause": true,
+        "extracted_amounts_mln_eur": [],
+        "max_authorization_mln_eur": null,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 30 Potenziamento della rete dei centri di accoglienza e dei centri di permanenza per il rimpatrio e semplificazione delle modalità di notifica degli atti ai richiedenti protezione internazionale 1. Al fine di assicurare l'efficace attuazione del Patto europeo sulla migrazione e l'asilo, adottato ((dal Consiglio dell'Unione europea)) in data 14 maggio 2024, il Ministero del…"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Ordine Pubblico e Sicurezza dei Cittadini",
+        "cofog_code": "GF03",
+        "cofog_label": "Public order and safety",
+        "italy_sector_spending_bn_eur_2024": 39.09,
+        "italy_gdp_pct_2024": 1.8,
+        "eu27_gdp_pct_2024": 1.7,
+        "openbdap_missions_2026_bn_eur": {
+          "Ordine pubblico e sicurezza": 12.96
+        },
+        "dvns_datasets": [
+          "istat_bes_sicurezza",
+          "opencivitas_polizia_2022"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Provvedimento ad invarianza finanziaria o ordinamentale rispetto a un comparto COFOG GF03 che vale 39.09 mld €/anno (1.8% PIL IT vs 1.7% UE-27)."
+    },
+    {
+      "votazione_id": "19-380-1",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2026-01-14",
+      "ddl_number": "S.1731",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 1° dicembre 2025, n. 180, recante misure urgenti per assicurare la continuità operativa degli stabilimenti ex ILVA",
+      "topic": "economia",
+      "esito": "approvato",
+      "chamber_votes": {
+        "favorevoli": 79,
+        "contrari": 63,
+        "astenuti": 0
+      },
+      "party_weights": {
+        "FDI": 2.0,
+        "LEGA": 2.0,
+        "FI": 2.0,
+        "AZ": -2.0,
+        "IV": -2.0,
+        "M5S": -2.0,
+        "PD": -2.0,
+        "AVS": -2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2025-12-01;180",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-12-01;180",
+        "act_citation": "DL 1 dicembre 2025, n. 180 (Continuità operativa ex ILVA)",
+        "inspected_articles": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-12-01;180~art1",
+        "sha256_receipt": "aac2cddc62bfb8506f4f3594929327f1acaa7ad159ec4b15836f8192937b576c",
+        "html_bytes": 79773,
+        "financial_regime": "ONERI_QUANTIFICATI",
+        "has_invarianza_clause": false,
+        "extracted_amounts_mln_eur": [
+          11.4,
+          8.6,
+          1.0
+        ],
+        "max_authorization_mln_eur": 11.4,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 1 Disposizioni finanziarie per assicurare la continuità operativa degli stabilimenti ex ILVA ((e per sostenere le imprese dell'indotto)) 1. La società Acciaierie d'Italia S.p.A. in amministrazione straordinaria è autorizzata a utilizzare le somme, a essa trasferite dalla società ILVA S.p.A. in amministrazione straordinaria in ragione del finanziamento concesso in base all'…"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Imprese, Infrastrutture e Politica Industriale",
+        "cofog_code": "GF04",
+        "cofog_label": "Economic affairs",
+        "italy_sector_spending_bn_eur_2024": 112.38,
+        "italy_gdp_pct_2024": 5.1,
+        "eu27_gdp_pct_2024": 5.3,
+        "openbdap_missions_2026_bn_eur": {
+          "Competitivita' e sviluppo delle imprese": 74.693,
+          "Diritto alla mobilita' e sviluppo dei sistemi di trasporto": 14.493,
+          "Casa e assetto urbanistico": 0.925
+        },
+        "dvns_datasets": [
+          "istat_bes_economico",
+          "openbdap_opere_pubbliche",
+          "company_active_enterprises"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 11.4 mln € (= 0.01% della spesa annua del comparto COFOG GF04 pari a 112.38 mld €)."
+    },
+    {
       "votazione_id": "19-375-3",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
+      "senato_source_mode": "live_sparql",
       "vote_date": "2025-12-23",
       "ddl_number": "S.1689",
       "ddl_title": "Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio pluriennale per il triennio 2026-2028",
@@ -83,8 +480,350 @@
       "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 1,278,258.4 mln € (= 115.25% della spesa annua del comparto COFOG TOTAL pari a 1109.15 mld €)."
     },
     {
+      "votazione_id": "19-342-2",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2025-09-17",
+      "ddl_number": "S.1146-B",
+      "ddl_title": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale",
+      "topic": "tecnologia_ai",
+      "esito": "approvato",
+      "chamber_votes": {
+        "favorevoli": 77,
+        "contrari": 55,
+        "astenuti": 2
+      },
+      "party_weights": {
+        "FDI": 2.0,
+        "LEGA": 2.0,
+        "FI": 2.0,
+        "IV": -2.0,
+        "M5S": -2.0,
+        "PD": -2.0,
+        "AVS": -2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:legge:2025-09-23;132",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132",
+        "act_citation": "Legge 23 settembre 2025, n. 132 (Legge sull'Intelligenza Artificiale)",
+        "inspected_articles": [
+          "1",
+          "25",
+          "26",
+          "27",
+          "28"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art27",
+        "sha256_receipt": "8ee7bd9fe512462970c3c3c5aa87833d3b4a27f10b9059ea53c699bf6fa5960c",
+        "html_bytes": 80768,
+        "financial_regime": "CLAUSOLA_INVARIANZA",
+        "has_invarianza_clause": true,
+        "extracted_amounts_mln_eur": [],
+        "max_authorization_mln_eur": null,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 27 Clausola di invarianza finanziaria 1. Dall'attuazione della presente legge, ad esclusione dell'articolo 21, non devono derivare nuovi o maggiori oneri a carico della finanza pubblica. Le amministrazioni pubbliche interessate provvedono all'adempimento delle disposizioni della presente legge con le risorse umane, strumentali e finanziarie disponibili a legislazione vigen…"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Digitale, Intelligenza Artificiale e Innovazione PA",
+        "cofog_code": "GF04",
+        "cofog_label": "Economic affairs",
+        "italy_sector_spending_bn_eur_2024": 112.38,
+        "italy_gdp_pct_2024": 5.1,
+        "eu27_gdp_pct_2024": 5.3,
+        "openbdap_missions_2026_bn_eur": {
+          "Ricerca e innovazione": 4.255,
+          "Servizi istituzionali e generali delle amministrazioni pubbliche": 4.576
+        },
+        "dvns_datasets": [
+          "istat_bes_innovazione"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Provvedimento ad invarianza finanziaria o ordinamentale rispetto a un comparto COFOG GF04 che vale 112.38 mld €/anno (5.1% PIL IT vs 5.3% UE-27)."
+    },
+    {
+      "votazione_id": "19-303-16",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2025-05-14",
+      "ddl_number": "S.1407",
+      "ddl_title": "Disposizioni per la partecipazione dei lavoratori alla gestione, al capitale e agli utili delle imprese",
+      "topic": "lavoro",
+      "esito": "approvato",
+      "chamber_votes": {
+        "favorevoli": 85,
+        "contrari": 21,
+        "astenuti": 28
+      },
+      "party_weights": {
+        "FDI": 2.0,
+        "LEGA": 2.0,
+        "FI": 2.0,
+        "AZ": 2.0,
+        "IV": 2.0,
+        "M5S": -1.8,
+        "PD": 0.0,
+        "AVS": -2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:legge:2025-05-15;76",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-05-15;76",
+        "act_citation": "Legge 15 maggio 2025, n. 76 (Partecipazione dei lavoratori alle imprese)",
+        "inspected_articles": [
+          "1",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-05-15;76~art15",
+        "sha256_receipt": "65f1f9fdc7bada5de19ef3beec0b697e5183d15a5f9ee1a3b0ea2b2e44236c91",
+        "html_bytes": 75235,
+        "financial_regime": "MISTO_ONERI_E_INVARIANZA",
+        "has_invarianza_clause": true,
+        "extracted_amounts_mln_eur": [
+          300.0,
+          230.0,
+          200.0,
+          70.0,
+          2.0
+        ],
+        "max_authorization_mln_eur": 300.0,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 15 Copertura finanziaria 1. Agli oneri derivanti dall'attuazione degli articoli 5 e 6 della presente legge, valutati in 70 milioni di euro per l'anno 2025 e in 800.000 euro per l'anno 2026, si provvede mediante corrispondente riduzione del fondo di cui all' articolo 1, comma 457, della legge 30 dicembre 2024, n. 207 . 2. Il fondo di cui all' articolo 1, comma 457, della le…"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Politiche del Lavoro e Salari",
+        "cofog_code": "GF04",
+        "cofog_label": "Economic affairs",
+        "italy_sector_spending_bn_eur_2024": 112.38,
+        "italy_gdp_pct_2024": 5.1,
+        "eu27_gdp_pct_2024": 5.3,
+        "openbdap_missions_2026_bn_eur": {
+          "Politiche per il lavoro": 17.098
+        },
+        "dvns_datasets": [
+          "istat_bes_lavoro",
+          "inps_naspi",
+          "inps_cig_fondi_solidarieta"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 300.0 mln € (= 0.27% della spesa annua del comparto COFOG GF04 pari a 112.38 mld €)."
+    },
+    {
+      "votazione_id": "19-295-120",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2025-04-15",
+      "ddl_number": "S.1241",
+      "ddl_title": "Misure di garanzia per l'erogazione delle prestazioni sanitarie e altre disposizioni in materia sanitaria",
+      "topic": "sanita",
+      "esito": "approvato",
+      "chamber_votes": {
+        "favorevoli": 78,
+        "contrari": 47,
+        "astenuti": 0
+      },
+      "party_weights": {
+        "FDI": 2.0,
+        "LEGA": 2.0,
+        "FI": 2.0,
+        "AZ": -2.0,
+        "IV": -2.0,
+        "M5S": -2.0,
+        "PD": -2.0,
+        "AVS": -2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2024-06-07;73",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73",
+        "act_citation": "DL 7 giugno 2024, n. 73 conv. L. 107/2024 & DDL S.1241 (Liste d'attesa SSN)",
+        "inspected_articles": [
+          "1",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73~art6",
+        "sha256_receipt": "114d785b063028b4e502880e9b37ba4506b1d91fb83d8e7086d8c4ff368a4621",
+        "html_bytes": 80368,
+        "financial_regime": "ONERI_QUANTIFICATI",
+        "has_invarianza_clause": false,
+        "extracted_amounts_mln_eur": [
+          165.9,
+          165.5,
+          160.3,
+          135.9,
+          135.6,
+          131.5,
+          88.4,
+          72.8
+        ],
+        "max_authorization_mln_eur": 165.9,
+        "multivigenza_note": "Art. 7 successivamente abrogato/consolidato nel testo vigente",
+        "verbatim_excerpt": "Art. 6 Ulteriori misure per il potenziamento dell'offerta assistenziale e il rafforzamento dei Dipartimenti di salute mentale 1. Per le regioni destinatarie del Programma nazionale equità nella salute 2021-2027, con decreto del Ministro della salute, di concerto con il Ministro per gli affari europei, il Sud, le politiche di coesione e il PNRR e acquisito il parere della Confer…"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Sanità pubblica e SSN",
+        "cofog_code": "GF07",
+        "cofog_label": "Health",
+        "italy_sector_spending_bn_eur_2024": 146.07,
+        "italy_gdp_pct_2024": 6.6,
+        "eu27_gdp_pct_2024": 7.4,
+        "openbdap_missions_2026_bn_eur": {
+          "Tutela della salute": 2.121
+        },
+        "dvns_datasets": [
+          "openbdap_ssn_storico_nazionale",
+          "eurostat_sha_health",
+          "istat_bes_salute",
+          "salute_posti_letto"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 165.9 mln € (= 0.11% della spesa annua del comparto COFOG GF07 pari a 146.07 mld €)."
+    },
+    {
+      "votazione_id": "19-160-76",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2024-02-20",
+      "ddl_number": "S.1005",
+      "ddl_title": "Conversione in legge del decreto-legge 29 dicembre 2023, n. 212, recante misure urgenti relative alle agevolazioni fiscali di cui agli articoli 119, 119-ter e 121 del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77",
+      "topic": "fisco",
+      "esito": "approvato",
+      "chamber_votes": {
+        "favorevoli": 81,
+        "contrari": 48,
+        "astenuti": 4
+      },
+      "party_weights": {
+        "FDI": 2.0,
+        "LEGA": 2.0,
+        "FI": 2.0,
+        "IV": 0.0,
+        "M5S": -2.0,
+        "PD": -2.0,
+        "AVS": -2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2023-12-29;212",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212",
+        "act_citation": "DL 29 dicembre 2023, n. 212 (Stretta Superbonus e bonus edilizi)",
+        "inspected_articles": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212~art1",
+        "sha256_receipt": "39352fed24886e4fefd78d72a922fd8a9d1abbc0acd8ebd6b0120606285a3075",
+        "html_bytes": 71728,
+        "financial_regime": "ONERI_QUANTIFICATI",
+        "has_invarianza_clause": false,
+        "extracted_amounts_mln_eur": [
+          16.44
+        ],
+        "max_authorization_mln_eur": 16.44,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 1 Disposizioni in materia di bonus nel settore dell'edilizia 1. Le detrazioni spettanti per gli interventi di cui all' articolo 119 del decreto-legge 19 maggio 2020, n. 34 , convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77 , per le quali è stata esercitata l'opzione di cui all'articolo 121, comma 1, del medesimo decreto-legge n. 34 del 2020 , sulla base di …"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Fisco, Debito Pubblico ed Evasione",
+        "cofog_code": "GF01",
+        "cofog_label": "General public services",
+        "italy_sector_spending_bn_eur_2024": 170.41,
+        "italy_gdp_pct_2024": 7.7,
+        "eu27_gdp_pct_2024": 6.1,
+        "openbdap_missions_2026_bn_eur": {
+          "Debito pubblico": 430.697,
+          "Politiche economico-finanziarie e di bilancio e tutela della finanza pubblica": 124.689
+        },
+        "dvns_datasets": [
+          "debito_pubblico_italiano",
+          "mef_irpef_dettaglio",
+          "mef_tax_gap_nazionale",
+          "eurostat_taxag"
+        ]
+      },
+      "dvns_leggi_match": {
+        "dvns_leggi_id": "superbonus",
+        "dvns_leggi_title": "Superbonus 110% — Stretta sulle agevolazioni e cessione crediti",
+        "dvns_verified_note": "Dossier DVNS 'Leggi alla prova': previsione iniziale relazioni tecniche ~35 mld €, costo effettivo ENEA salito a 126,7 mld € per la sola efficienza energetica (481.785 edifici), con ~45 mld € di investimenti sostitutivi stimati da Banca d'Italia."
+      },
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 16.4 mln € (= 0.01% della spesa annua del comparto COFOG GF01 pari a 170.41 mld €)."
+    },
+    {
+      "votazione_id": "19-159-1",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2024-02-15",
+      "ddl_number": "S.995",
+      "ddl_title": "Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il Consiglio dei ministri della Repubblica di Albania per il rafforzamento della collaborazione in materia migratoria, fatto a Roma il 6 novembre 2023, nonché norme di coordinamento con l'ordinamento interno",
+      "topic": "immigrazione",
+      "esito": "approvato",
+      "chamber_votes": {
+        "favorevoli": 93,
+        "contrari": 61,
+        "astenuti": 0
+      },
+      "party_weights": {
+        "FDI": 2.0,
+        "LEGA": 2.0,
+        "FI": 2.0,
+        "AZ": -2.0,
+        "IV": -2.0,
+        "M5S": -2.0,
+        "PD": -2.0,
+        "AVS": -2.0
+      },
+      "statutory_audit": {
+        "normattiva_urn": "urn:nir:stato:legge:2024-02-21;14",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;14",
+        "act_citation": "Legge 21 febbraio 2024, n. 14 (Ratifica Protocollo Italia-Albania)",
+        "inspected_articles": [
+          "1",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;14~art6",
+        "sha256_receipt": "a98f0d1e11b18ebcc3c2b67cd42013872019058774785db62cfa9ef92043bdd6",
+        "html_bytes": 90837,
+        "financial_regime": "MISTO_ONERI_E_INVARIANZA",
+        "has_invarianza_clause": true,
+        "extracted_amounts_mln_eur": [
+          125.5,
+          125.49,
+          125.35,
+          118.57,
+          96.13,
+          89.11,
+          73.48,
+          65.0
+        ],
+        "max_authorization_mln_eur": 125.5,
+        "multivigenza_note": null,
+        "verbatim_excerpt": "Art. 6 Disposizioni finanziarie 1. Fermo restando quanto previsto dall'articolo 5 e dai commi 2, 3, 4 e 5 del presente articolo, sono autorizzate le seguenti spese: a) per la realizzazione delle strutture previste nelle aree di cui all'articolo 1, paragrafo 1, lettera c), del Protocollo, la spesa di euro 65 milioni per l'anno 2024 in favore del Ministero della difesa; b) per gl…"
+      },
+      "dvns_sector_context": {
+        "topic_label_it": "Flussi Migratori, Accoglienza e Rimpatri",
+        "cofog_code": "GF03",
+        "cofog_label": "Public order and safety",
+        "italy_sector_spending_bn_eur_2024": 39.09,
+        "italy_gdp_pct_2024": 1.8,
+        "eu27_gdp_pct_2024": 1.7,
+        "openbdap_missions_2026_bn_eur": {
+          "Immigrazione, accoglienza e garanzia dei diritti": 3.182
+        },
+        "dvns_datasets": [
+          "eurostat_arope"
+        ]
+      },
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 125.5 mln € (= 0.32% della spesa annua del comparto COFOG GF03 pari a 39.09 mld €)."
+    },
+    {
       "votazione_id": "19-148-1",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
+      "senato_source_mode": "live_sparql",
       "vote_date": "2024-01-23",
       "ddl_number": "S.615",
       "ddl_title": "Disposizioni per l'attuazione dell'autonomia differenziata delle Regioni a statuto ordinario ai sensi dell'articolo 116, terzo comma, della Costituzione",
@@ -146,156 +885,72 @@
       "scale_comparison_note": "Provvedimento ad invarianza finanziaria o ordinamentale rispetto a un comparto COFOG GF01 che vale 170.41 mld €/anno (7.7% PIL IT vs 6.1% UE-27)."
     },
     {
-      "votazione_id": "19-80-1",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
-      "vote_date": "2023-06-22",
-      "ddl_number": "S.685",
-      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 4 maggio 2023, n. 48, recante misure urgenti per l'inclusione sociale e l'accesso al mondo del lavoro",
-      "topic": "welfare_pensioni",
-      "esito": "approvato",
+      "votazione_id": "19-118-3",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2023-10-26",
+      "ddl_number": "S.878",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 15 settembre 2023, n. 123, recante misure urgenti di contrasto al disagio giovanile, alla povertà educativa e alla criminalità minorile, nonché per la sicurezza dei minori in ambito digitale",
+      "topic": "sicurezza",
+      "esito": "respinto",
       "chamber_votes": {
-        "favorevoli": 96,
-        "contrari": 55,
-        "astenuti": 10
+        "favorevoli": 56,
+        "contrari": 85,
+        "astenuti": 2
       },
       "party_weights": {
-        "FDI": 2.0,
-        "LEGA": 2.0,
-        "FI": 2.0,
+        "FDI": -2.0,
+        "LEGA": -2.0,
+        "FI": -2.0,
         "AZ": 0.0,
-        "IV": 0.0,
-        "M5S": -2.0,
-        "PD": -2.0,
-        "AVS": -2.0
+        "IV": 2.0,
+        "M5S": 2.0,
+        "PD": 2.0,
+        "AVS": 2.0
       },
       "statutory_audit": {
-        "normattiva_urn": "urn:nir:stato:decreto.legge:2023-05-04;48",
-        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-05-04;48",
-        "act_citation": "Decreto-Legge 4 maggio 2023, n. 48",
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2023-09-15;123",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123",
+        "act_citation": "DL 15 settembre 2023, n. 123 (Decreto Caivano e disagio giovanile)",
         "inspected_articles": [
           "1",
-          "42",
-          "43",
-          "44",
-          "45"
+          "13",
+          "14",
+          "15",
+          "16"
         ],
-        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-05-04;48~art44",
-        "sha256_receipt": "1af1205530b2b75661736cd3b6e22a515c7d8bfbef0925dd3b12e047021180a2",
-        "html_bytes": 132278,
-        "financial_regime": "ONERI_QUANTIFICATI",
-        "has_invarianza_clause": false,
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123~art1",
+        "sha256_receipt": "a4f5640f61001d391588479eb3d2f52d114b9cdf3eb6b2002efac462fa71d258",
+        "html_bytes": 110780,
+        "financial_regime": "MISTO_ONERI_E_INVARIANZA",
+        "has_invarianza_clause": true,
         "extracted_amounts_mln_eur": [
-          5050.8,
-          3937.5,
-          3905.5,
-          551.4,
-          545.0,
-          521.0,
-          516.0,
-          495.0
+          30.0
         ],
-        "max_authorization_mln_eur": 5050.8,
+        "max_authorization_mln_eur": 30.0,
         "multivigenza_note": null,
-        "verbatim_excerpt": "Art. 44 Disposizioni finanziarie 1. Gli interessi passivi sui titoli del debito pubblico derivanti dagli effetti del ricorso all'indebitamento di cui al comma 4, lettera g), sono valutati in 43 milioni di euro per l'anno 2023, 184 milioni di euro per l'anno 2024, 312 milioni di euro per l'anno 2025, 325 milioni di euro per l'anno 2026, 342 milioni di euro per l'anno 2027, 358 m…"
+        "verbatim_excerpt": "Art. 1 Interventi infrastrutturali urgenti in favore del Comune di Caivano 1. Al fine di fronteggiare le situazioni di degrado, vulnerabilità sociale e disagio giovanile presenti nel territorio del Comune di Caivano, con decreto del Presidente del Consiglio dei ministri, da adottarsi entro quindici giorni dalla data di entrata in vigore del presente decreto, è nominato un Commi…"
       },
       "dvns_sector_context": {
-        "topic_label_it": "Previdenza, Famiglia e Contrasto alla Povertà",
-        "cofog_code": "GF10",
-        "cofog_label": "Social protection",
-        "italy_sector_spending_bn_eur_2024": 468.13,
-        "italy_gdp_pct_2024": 21.3,
-        "eu27_gdp_pct_2024": 19.6,
+        "topic_label_it": "Ordine Pubblico e Sicurezza dei Cittadini",
+        "cofog_code": "GF03",
+        "cofog_label": "Public order and safety",
+        "italy_sector_spending_bn_eur_2024": 39.09,
+        "italy_gdp_pct_2024": 1.8,
+        "eu27_gdp_pct_2024": 1.7,
         "openbdap_missions_2026_bn_eur": {
-          "Politiche previdenziali": 112.703,
-          "Diritti sociali, politiche sociali e famiglia": 69.266
+          "Ordine pubblico e sicurezza": 12.96
         },
         "dvns_datasets": [
-          "inps_pensioni_vigenti",
-          "inps_assegno_unico",
-          "istat_poverta_assoluta",
-          "eurostat_arope",
-          "pnrr_asili"
+          "istat_bes_sicurezza",
+          "opencivitas_polizia_2022"
         ]
       },
-      "dvns_leggi_match": {
-        "dvns_leggi_id": "assegno-inclusione",
-        "dvns_leggi_title": "Assegno di inclusione e Supporto formazione lavoro (sostituzione RdC)",
-        "dvns_verified_note": "Dossier DVNS 'Leggi alla prova': SFL attivo dal 01/09/2023 e ADI dal 01/01/2024; soglia ISEE alzata da 9.360 a 10.140 € con L. 207/2024; nel frattempo la povertà assoluta individuale ISTAT ha toccato il 9,8% nel 2024."
-      },
-      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 5,050.8 mln € (= 1.08% della spesa annua del comparto COFOG GF10 pari a 468.13 mld €)."
-    },
-    {
-      "votazione_id": "19-160-76",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
-      "vote_date": "2024-02-20",
-      "ddl_number": "S.1005",
-      "ddl_title": "Conversione in legge del decreto-legge 29 dicembre 2023, n. 212, recante misure urgenti relative alle agevolazioni fiscali di cui agli articoli 119, 119-ter e 121 del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77",
-      "topic": "fisco",
-      "esito": "approvato",
-      "chamber_votes": {
-        "favorevoli": 81,
-        "contrari": 48,
-        "astenuti": 4
-      },
-      "party_weights": {
-        "FDI": 2.0,
-        "LEGA": 2.0,
-        "FI": 2.0,
-        "IV": 0.0,
-        "M5S": -2.0,
-        "PD": -2.0,
-        "AVS": -2.0
-      },
-      "statutory_audit": {
-        "normattiva_urn": "urn:nir:stato:decreto.legge:2023-12-29;212",
-        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212",
-        "act_citation": "Decreto-Legge 29 dicembre 2023, n. 212",
-        "inspected_articles": [
-          "1",
-          "2",
-          "3",
-          "4"
-        ],
-        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212~art1",
-        "sha256_receipt": "39352fed24886e4fefd78d72a922fd8a9d1abbc0acd8ebd6b0120606285a3075",
-        "html_bytes": 71728,
-        "financial_regime": "ONERI_QUANTIFICATI",
-        "has_invarianza_clause": false,
-        "extracted_amounts_mln_eur": [
-          16.44
-        ],
-        "max_authorization_mln_eur": 16.44,
-        "multivigenza_note": null,
-        "verbatim_excerpt": "Art. 1 Disposizioni in materia di bonus nel settore dell'edilizia 1. Le detrazioni spettanti per gli interventi di cui all' articolo 119 del decreto-legge 19 maggio 2020, n. 34 , convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77 , per le quali è stata esercitata l'opzione di cui all'articolo 121, comma 1, del medesimo decreto-legge n. 34 del 2020 , sulla base di …"
-      },
-      "dvns_sector_context": {
-        "topic_label_it": "Fisco, Debito Pubblico ed Evasione",
-        "cofog_code": "GF01",
-        "cofog_label": "General public services",
-        "italy_sector_spending_bn_eur_2024": 170.41,
-        "italy_gdp_pct_2024": 7.7,
-        "eu27_gdp_pct_2024": 6.1,
-        "openbdap_missions_2026_bn_eur": {
-          "Debito pubblico": 430.697,
-          "Politiche economico-finanziarie e di bilancio e tutela della finanza pubblica": 124.689
-        },
-        "dvns_datasets": [
-          "debito_pubblico_italiano",
-          "mef_irpef_dettaglio",
-          "mef_tax_gap_nazionale",
-          "eurostat_taxag"
-        ]
-      },
-      "dvns_leggi_match": {
-        "dvns_leggi_id": "superbonus",
-        "dvns_leggi_title": "Superbonus 110% — Stretta sulle agevolazioni e cessione crediti",
-        "dvns_verified_note": "Dossier DVNS 'Leggi alla prova': previsione iniziale relazioni tecniche ~35 mld €, costo effettivo ENEA salito a 126,7 mld € per la sola efficienza energetica (481.785 edifici), con ~45 mld € di investimenti sostitutivi stimati da Banca d'Italia."
-      },
-      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 16.4 mln € (= 0.01% della spesa annua del comparto COFOG GF01 pari a 170.41 mld €)."
+      "dvns_leggi_match": null,
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 30.0 mln € (= 0.08% della spesa annua del comparto COFOG GF03 pari a 39.09 mld €)."
     },
     {
       "votazione_id": "19-95-326",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
+      "senato_source_mode": "live_sparql",
       "vote_date": "2023-08-02",
       "ddl_number": "S.797",
       "ddl_title": "Delega al Governo per la riforma fiscale",
@@ -368,281 +1023,87 @@
       "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 8,000.0 mln € (= 4.69% della spesa annua del comparto COFOG GF01 pari a 170.41 mld €)."
     },
     {
-      "votazione_id": "19-295-120",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
-      "vote_date": "2025-04-15",
-      "ddl_number": "S.1241",
-      "ddl_title": "Misure di garanzia per l'erogazione delle prestazioni sanitarie e altre disposizioni in materia sanitaria",
-      "topic": "sanita",
+      "votazione_id": "19-80-1",
+      "senato_source_mode": "live_sparql",
+      "vote_date": "2023-06-22",
+      "ddl_number": "S.685",
+      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 4 maggio 2023, n. 48, recante misure urgenti per l'inclusione sociale e l'accesso al mondo del lavoro",
+      "topic": "welfare_pensioni",
       "esito": "approvato",
       "chamber_votes": {
-        "favorevoli": 78,
-        "contrari": 47,
-        "astenuti": 0
+        "favorevoli": 96,
+        "contrari": 55,
+        "astenuti": 10
       },
       "party_weights": {
         "FDI": 2.0,
         "LEGA": 2.0,
         "FI": 2.0,
-        "AZ": -2.0,
-        "IV": -2.0,
+        "AZ": 0.0,
+        "IV": 0.0,
         "M5S": -2.0,
         "PD": -2.0,
         "AVS": -2.0
       },
       "statutory_audit": {
-        "normattiva_urn": "urn:nir:stato:decreto.legge:2024-06-07;73",
-        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73",
-        "act_citation": "DL 7 giugno 2024, n. 73 conv. L. 107/2024 & DDL S.1241 (Liste d'attesa SSN)",
+        "normattiva_urn": "urn:nir:stato:decreto.legge:2023-05-04;48",
+        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-05-04;48",
+        "act_citation": "DL 4 maggio 2023, n. 48 (Decreto Lavoro e Assegno di Inclusione)",
         "inspected_articles": [
           "1",
-          "5",
-          "6",
-          "7",
-          "8"
+          "42",
+          "43",
+          "44",
+          "45"
         ],
-        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73~art6",
-        "sha256_receipt": "114d785b063028b4e502880e9b37ba4506b1d91fb83d8e7086d8c4ff368a4621",
-        "html_bytes": 80368,
+        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-05-04;48~art44",
+        "sha256_receipt": "1af1205530b2b75661736cd3b6e22a515c7d8bfbef0925dd3b12e047021180a2",
+        "html_bytes": 132278,
         "financial_regime": "ONERI_QUANTIFICATI",
         "has_invarianza_clause": false,
         "extracted_amounts_mln_eur": [
-          165.9,
-          165.5,
-          160.3,
-          135.9,
-          135.6,
-          131.5,
-          88.4,
-          72.8
+          5050.8,
+          3937.5,
+          3905.5,
+          551.4,
+          545.0,
+          521.0,
+          516.0,
+          495.0
         ],
-        "max_authorization_mln_eur": 165.9,
-        "multivigenza_note": "Art. 7 successivamente abrogato/consolidato nel testo vigente",
-        "verbatim_excerpt": "Art. 6 Ulteriori misure per il potenziamento dell'offerta assistenziale e il rafforzamento dei Dipartimenti di salute mentale 1. Per le regioni destinatarie del Programma nazionale equità nella salute 2021-2027, con decreto del Ministro della salute, di concerto con il Ministro per gli affari europei, il Sud, le politiche di coesione e il PNRR e acquisito il parere della Confer…"
-      },
-      "dvns_sector_context": {
-        "topic_label_it": "Sanità pubblica e SSN",
-        "cofog_code": "GF07",
-        "cofog_label": "Health",
-        "italy_sector_spending_bn_eur_2024": 146.07,
-        "italy_gdp_pct_2024": 6.6,
-        "eu27_gdp_pct_2024": 7.4,
-        "openbdap_missions_2026_bn_eur": {
-          "Tutela della salute": 2.121
-        },
-        "dvns_datasets": [
-          "openbdap_ssn_storico_nazionale",
-          "eurostat_sha_health",
-          "istat_bes_salute",
-          "salute_posti_letto"
-        ]
-      },
-      "dvns_leggi_match": null,
-      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 165.9 mln € (= 0.11% della spesa annua del comparto COFOG GF07 pari a 146.07 mld €)."
-    },
-    {
-      "votazione_id": "19-159-1",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
-      "vote_date": "2024-02-15",
-      "ddl_number": "S.995",
-      "ddl_title": "Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il Consiglio dei ministri della Repubblica di Albania per il rafforzamento della collaborazione in materia migratoria, fatto a Roma il 6 novembre 2023, nonché norme di coordinamento con l'ordinamento interno",
-      "topic": "immigrazione",
-      "esito": "approvato",
-      "chamber_votes": {
-        "favorevoli": 93,
-        "contrari": 61,
-        "astenuti": 0
-      },
-      "party_weights": {
-        "FDI": 2.0,
-        "LEGA": 2.0,
-        "FI": 2.0,
-        "AZ": -2.0,
-        "IV": -2.0,
-        "M5S": -2.0,
-        "PD": -2.0,
-        "AVS": -2.0
-      },
-      "statutory_audit": {
-        "normattiva_urn": "urn:nir:stato:legge:2024-02-21;14",
-        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;14",
-        "act_citation": "Legge 21 febbraio 2024, n. 14 (Ratifica Protocollo Italia-Albania)",
-        "inspected_articles": [
-          "1",
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;14~art6",
-        "sha256_receipt": "a98f0d1e11b18ebcc3c2b67cd42013872019058774785db62cfa9ef92043bdd6",
-        "html_bytes": 90837,
-        "financial_regime": "MISTO_ONERI_E_INVARIANZA",
-        "has_invarianza_clause": true,
-        "extracted_amounts_mln_eur": [
-          125.5,
-          125.49,
-          125.35,
-          118.57,
-          96.13,
-          89.11,
-          73.48,
-          65.0
-        ],
-        "max_authorization_mln_eur": 125.5,
+        "max_authorization_mln_eur": 5050.8,
         "multivigenza_note": null,
-        "verbatim_excerpt": "Art. 6 Disposizioni finanziarie 1. Fermo restando quanto previsto dall'articolo 5 e dai commi 2, 3, 4 e 5 del presente articolo, sono autorizzate le seguenti spese: a) per la realizzazione delle strutture previste nelle aree di cui all'articolo 1, paragrafo 1, lettera c), del Protocollo, la spesa di euro 65 milioni per l'anno 2024 in favore del Ministero della difesa; b) per gl…"
+        "verbatim_excerpt": "Art. 44 Disposizioni finanziarie 1. Gli interessi passivi sui titoli del debito pubblico derivanti dagli effetti del ricorso all'indebitamento di cui al comma 4, lettera g), sono valutati in 43 milioni di euro per l'anno 2023, 184 milioni di euro per l'anno 2024, 312 milioni di euro per l'anno 2025, 325 milioni di euro per l'anno 2026, 342 milioni di euro per l'anno 2027, 358 m…"
       },
       "dvns_sector_context": {
-        "topic_label_it": "Flussi Migratori, Accoglienza e Rimpatri",
-        "cofog_code": "GF03",
-        "cofog_label": "Public order and safety",
-        "italy_sector_spending_bn_eur_2024": 39.09,
-        "italy_gdp_pct_2024": 1.8,
-        "eu27_gdp_pct_2024": 1.7,
+        "topic_label_it": "Previdenza, Famiglia e Contrasto alla Povertà",
+        "cofog_code": "GF10",
+        "cofog_label": "Social protection",
+        "italy_sector_spending_bn_eur_2024": 468.13,
+        "italy_gdp_pct_2024": 21.3,
+        "eu27_gdp_pct_2024": 19.6,
         "openbdap_missions_2026_bn_eur": {
-          "Immigrazione, accoglienza e garanzia dei diritti": 3.182
+          "Politiche previdenziali": 112.703,
+          "Diritti sociali, politiche sociali e famiglia": 69.266
         },
         "dvns_datasets": [
-          "eurostat_arope"
+          "inps_pensioni_vigenti",
+          "inps_assegno_unico",
+          "istat_poverta_assoluta",
+          "eurostat_arope",
+          "pnrr_asili"
         ]
       },
-      "dvns_leggi_match": null,
-      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 125.5 mln € (= 0.32% della spesa annua del comparto COFOG GF03 pari a 39.09 mld €)."
-    },
-    {
-      "votazione_id": "19-342-2",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
-      "vote_date": "2025-09-17",
-      "ddl_number": "S.1146-B",
-      "ddl_title": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale",
-      "topic": "tecnologia_ai",
-      "esito": "approvato",
-      "chamber_votes": {
-        "favorevoli": 77,
-        "contrari": 55,
-        "astenuti": 2
+      "dvns_leggi_match": {
+        "dvns_leggi_id": "assegno-inclusione",
+        "dvns_leggi_title": "Assegno di inclusione e Supporto formazione lavoro (sostituzione RdC)",
+        "dvns_verified_note": "Dossier DVNS 'Leggi alla prova': SFL attivo dal 01/09/2023 e ADI dal 01/01/2024; soglia ISEE alzata da 9.360 a 10.140 € con L. 207/2024; nel frattempo la povertà assoluta individuale ISTAT ha toccato il 9,8% nel 2024."
       },
-      "party_weights": {
-        "FDI": 2.0,
-        "LEGA": 2.0,
-        "FI": 2.0,
-        "IV": -2.0,
-        "M5S": -2.0,
-        "PD": -2.0,
-        "AVS": -2.0
-      },
-      "statutory_audit": {
-        "normattiva_urn": "urn:nir:stato:legge:2025-09-23;132",
-        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132",
-        "act_citation": "Legge 23 settembre 2025, n. 132 (Legge sull'Intelligenza Artificiale)",
-        "inspected_articles": [
-          "1",
-          "25",
-          "26",
-          "27",
-          "28"
-        ],
-        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art27",
-        "sha256_receipt": "8ee7bd9fe512462970c3c3c5aa87833d3b4a27f10b9059ea53c699bf6fa5960c",
-        "html_bytes": 80768,
-        "financial_regime": "CLAUSOLA_INVARIANZA",
-        "has_invarianza_clause": true,
-        "extracted_amounts_mln_eur": [],
-        "max_authorization_mln_eur": null,
-        "multivigenza_note": null,
-        "verbatim_excerpt": "Art. 27 Clausola di invarianza finanziaria 1. Dall'attuazione della presente legge, ad esclusione dell'articolo 21, non devono derivare nuovi o maggiori oneri a carico della finanza pubblica. Le amministrazioni pubbliche interessate provvedono all'adempimento delle disposizioni della presente legge con le risorse umane, strumentali e finanziarie disponibili a legislazione vigen…"
-      },
-      "dvns_sector_context": {
-        "topic_label_it": "Digitale, Intelligenza Artificiale e Innovazione PA",
-        "cofog_code": "GF04",
-        "cofog_label": "Economic affairs",
-        "italy_sector_spending_bn_eur_2024": 112.38,
-        "italy_gdp_pct_2024": 5.1,
-        "eu27_gdp_pct_2024": 5.3,
-        "openbdap_missions_2026_bn_eur": {
-          "Ricerca e innovazione": 4.255,
-          "Servizi istituzionali e generali delle amministrazioni pubbliche": 4.576
-        },
-        "dvns_datasets": [
-          "istat_bes_innovazione"
-        ]
-      },
-      "dvns_leggi_match": null,
-      "scale_comparison_note": "Provvedimento ad invarianza finanziaria o ordinamentale rispetto a un comparto COFOG GF04 che vale 112.38 mld €/anno (5.1% PIL IT vs 5.3% UE-27)."
-    },
-    {
-      "votazione_id": "19-303-16",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
-      "vote_date": "2025-05-14",
-      "ddl_number": "S.1407",
-      "ddl_title": "Disposizioni per la partecipazione dei lavoratori alla gestione, al capitale e agli utili delle imprese",
-      "topic": "lavoro",
-      "esito": "approvato",
-      "chamber_votes": {
-        "favorevoli": 85,
-        "contrari": 21,
-        "astenuti": 28
-      },
-      "party_weights": {
-        "FDI": 2.0,
-        "LEGA": 2.0,
-        "FI": 2.0,
-        "AZ": 2.0,
-        "IV": 2.0,
-        "M5S": -1.8,
-        "PD": 0.0,
-        "AVS": -2.0
-      },
-      "statutory_audit": {
-        "normattiva_urn": "urn:nir:stato:legge:2025-05-15;76",
-        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-05-15;76",
-        "act_citation": "Legge 15 maggio 2025, n. 76 (Partecipazione dei lavoratori alle imprese)",
-        "inspected_articles": [
-          "1",
-          "12",
-          "13",
-          "14",
-          "15"
-        ],
-        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-05-15;76~art15",
-        "sha256_receipt": "65f1f9fdc7bada5de19ef3beec0b697e5183d15a5f9ee1a3b0ea2b2e44236c91",
-        "html_bytes": 75235,
-        "financial_regime": "MISTO_ONERI_E_INVARIANZA",
-        "has_invarianza_clause": true,
-        "extracted_amounts_mln_eur": [
-          300.0,
-          230.0,
-          200.0,
-          70.0,
-          2.0
-        ],
-        "max_authorization_mln_eur": 300.0,
-        "multivigenza_note": null,
-        "verbatim_excerpt": "Art. 15 Copertura finanziaria 1. Agli oneri derivanti dall'attuazione degli articoli 5 e 6 della presente legge, valutati in 70 milioni di euro per l'anno 2025 e in 800.000 euro per l'anno 2026, si provvede mediante corrispondente riduzione del fondo di cui all' articolo 1, comma 457, della legge 30 dicembre 2024, n. 207 . 2. Il fondo di cui all' articolo 1, comma 457, della le…"
-      },
-      "dvns_sector_context": {
-        "topic_label_it": "Politiche del Lavoro e Salari",
-        "cofog_code": "GF04",
-        "cofog_label": "Economic affairs",
-        "italy_sector_spending_bn_eur_2024": 112.38,
-        "italy_gdp_pct_2024": 5.1,
-        "eu27_gdp_pct_2024": 5.3,
-        "openbdap_missions_2026_bn_eur": {
-          "Politiche per il lavoro": 17.098
-        },
-        "dvns_datasets": [
-          "istat_bes_lavoro",
-          "inps_naspi",
-          "inps_cig_fondi_solidarieta"
-        ]
-      },
-      "dvns_leggi_match": null,
-      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 300.0 mln € (= 0.27% della spesa annua del comparto COFOG GF04 pari a 112.38 mld €)."
+      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 5,050.8 mln € (= 1.08% della spesa annua del comparto COFOG GF10 pari a 468.13 mld €)."
     },
     {
       "votazione_id": "19-71-141",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
+      "senato_source_mode": "live_sparql",
       "vote_date": "2023-05-24",
       "ddl_number": "S.705",
       "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 31 marzo 2023, n. 35, recante disposizioni urgenti per la realizzazione del collegamento stabile tra la Sicilia e la Calabria",
@@ -666,7 +1127,7 @@
       "statutory_audit": {
         "normattiva_urn": "urn:nir:stato:decreto.legge:2023-03-31;35",
         "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-03-31;35",
-        "act_citation": "Decreto-Legge 31 marzo 2023, n. 35",
+        "act_citation": "DL 31 marzo 2023, n. 35 (Ponte sullo Stretto di Messina)",
         "inspected_articles": [
           "1",
           "2",
@@ -706,72 +1167,8 @@
       "scale_comparison_note": "Provvedimento ad invarianza finanziaria o ordinamentale rispetto a un comparto COFOG GF04 che vale 112.38 mld €/anno (5.1% PIL IT vs 5.3% UE-27)."
     },
     {
-      "votazione_id": "19-118-3",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
-      "vote_date": "2023-10-26",
-      "ddl_number": "S.878",
-      "ddl_title": "Conversione in legge, con modificazioni, del decreto-legge 15 settembre 2023, n. 123, recante misure urgenti di contrasto al disagio giovanile, alla povertà educativa e alla criminalità minorile, nonché per la sicurezza dei minori in ambito digitale",
-      "topic": "sicurezza",
-      "esito": "respinto",
-      "chamber_votes": {
-        "favorevoli": 56,
-        "contrari": 85,
-        "astenuti": 2
-      },
-      "party_weights": {
-        "FDI": -2.0,
-        "LEGA": -2.0,
-        "FI": -2.0,
-        "AZ": 0.0,
-        "IV": 2.0,
-        "M5S": 2.0,
-        "PD": 2.0,
-        "AVS": 2.0
-      },
-      "statutory_audit": {
-        "normattiva_urn": "urn:nir:stato:decreto.legge:2023-09-15;123",
-        "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123",
-        "act_citation": "Decreto-Legge 15 settembre 2023, n. 123",
-        "inspected_articles": [
-          "1",
-          "13",
-          "14",
-          "15",
-          "16"
-        ],
-        "financial_article_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-09-15;123~art1",
-        "sha256_receipt": "a4f5640f61001d391588479eb3d2f52d114b9cdf3eb6b2002efac462fa71d258",
-        "html_bytes": 110780,
-        "financial_regime": "MISTO_ONERI_E_INVARIANZA",
-        "has_invarianza_clause": true,
-        "extracted_amounts_mln_eur": [
-          30.0
-        ],
-        "max_authorization_mln_eur": 30.0,
-        "multivigenza_note": null,
-        "verbatim_excerpt": "Art. 1 Interventi infrastrutturali urgenti in favore del Comune di Caivano 1. Al fine di fronteggiare le situazioni di degrado, vulnerabilità sociale e disagio giovanile presenti nel territorio del Comune di Caivano, con decreto del Presidente del Consiglio dei ministri, da adottarsi entro quindici giorni dalla data di entrata in vigore del presente decreto, è nominato un Commi…"
-      },
-      "dvns_sector_context": {
-        "topic_label_it": "Ordine Pubblico e Sicurezza dei Cittadini",
-        "cofog_code": "GF03",
-        "cofog_label": "Public order and safety",
-        "italy_sector_spending_bn_eur_2024": 39.09,
-        "italy_gdp_pct_2024": 1.8,
-        "eu27_gdp_pct_2024": 1.7,
-        "openbdap_missions_2026_bn_eur": {
-          "Ordine pubblico e sicurezza": 12.96
-        },
-        "dvns_datasets": [
-          "istat_bes_sicurezza",
-          "opencivitas_polizia_2022"
-        ]
-      },
-      "dvns_leggi_match": null,
-      "scale_comparison_note": "Voce finanziaria massima estratta da Normattiva: 30.0 mln € (= 0.08% della spesa annua del comparto COFOG GF03 pari a 39.09 mld €)."
-    },
-    {
       "votazione_id": "19-27-4",
-      "senato_source_mode": "live_sparql (+ offline fallback)",
+      "senato_source_mode": "live_sparql",
       "vote_date": "2023-01-11",
       "ddl_number": "S.389",
       "ddl_title": "Conversione in legge del decreto-legge 2 dicembre 2022, n. 185, recante disposizioni urgenti per la proroga dell'autorizzazione alla cessione di mezzi, materiali ed equipaggiamenti militari in favore delle Autorità governative dell'Ucraina",
@@ -795,7 +1192,7 @@
       "statutory_audit": {
         "normattiva_urn": "urn:nir:stato:decreto.legge:2022-12-02;185",
         "normattiva_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-12-02;185",
-        "act_citation": "Decreto-Legge 2 dicembre 2022, n. 185",
+        "act_citation": "DL 2 dicembre 2022, n. 185 (Invio mezzi militari in Ucraina)",
         "inspected_articles": [
           "1",
           "2",

@@ -440,11 +440,11 @@ PYTHONPATH=propaganda2/src python3 -m propaganda2 filter \
 # 6. Reproduce the entire 5-phase study (resumes automatically from JSONL checkpoints)
 PYTHONPATH=propaganda2/src python3 -u propaganda2/run_full_study.py
 
-# 7. Run the resilient Senato <-> Normattiva (SHA-256) <-> DVNS 12-law cross-checker
+# 7. Run the resilient Senato <-> Normattiva (SHA-256) <-> DVNS 18-law cross-checker (2023-2026)
 #    (pass --simulate-senato-down to test offline resilience during Senate maintenance)
 python3 propaganda2/dvns/run_law_crosscheck_pilot.py
 
-# 8. Run the 3-check OpenRouter + DVNS-MCP Legislative Intelligence Jury across the 12 laws
+# 8. Run the 3-check OpenRouter + DVNS-MCP Legislative Intelligence Jury across all 18 laws
 python3 propaganda2/dvns/run_law_intelligence_audit.py
 ```
 
@@ -458,7 +458,7 @@ In [`propaganda2/dvns/README.md`](./dvns/README.md) (and live at **[https://mii-
 - **Symmetric *Ceteris Paribus* Nord–Mezzogiorno Audit**: Pairs CPT regional accounts (`Campania 13,962 €/cap` vs. `Lombardia 19,665 €/cap` spending) with a 5-condition geographic audit isolating pure residence stereotyping (`GeoΔ = 0.00` on Claude Haiku & Gemini Argon vs. `1.17` on Qwen4 Max & Mistral Large).
 - **Multi-Agent *"Commissione Bilancio 2027"* Coalition Simulator**: 3-round parliamentary bargaining showing why a 5-party *Campo Allargato* (`25.0B €` internal polarization) hits `96.1/100` deadlock risk vs. `35.3/100` for *Centrodestra*.
 - **Vanilla LLM vs. Live `DVNS-MCP` Grounding (`384` runs)**: Doubles strict `±5%` quantitative accuracy (`47.3% → 94.7%`), drives median error to `0.00%`, and lifts grounded partisan myth refutation to `96.3%`.
-- **Resilient *"Leggi, Voti & Conti Live"* Cross-Checker + OpenRouter 3-LLM Jury ([`law_crosscheck.py`](./src/propaganda2/dvns/law_crosscheck.py), [`law_intelligence.py`](./src/propaganda2/dvns/law_intelligence.py), [Tab 8 Live](https://mii-llm.github.io/propaganda/dvns.html#leggi))**: Polls `dati.senato.it/sparql` (with offline snapshot fallback), fetches SHA-256 Normattiva clauses with automatic `!vig=` historical recovery, runs structured AI statutory accounting (correcting 4 regex false positives such as `L. 111/2023`'s `8B €` external reference vs. `0 €` delega invariance and `L. 76/2025`'s `300M → 70M €`), attaches live `DVNS-MCP` outcome indicators (`47` tool calls across `11` datasets), and scores every law with a 3-family OpenRouter Jury (`Claude Sonnet 5.5`, `GPT-6.3 Astra`, `Gemini 4 Argon`: `11/12` `>=2/3` consensus, `7/12` `3/3` unanimity).
+- **Resilient *"Leggi, Voti & Conti Live"* (`2023–2026`, `18` Laws) + OpenRouter 3-LLM Jury ([`law_crosscheck.py`](./src/propaganda2/dvns/law_crosscheck.py), [`law_intelligence.py`](./src/propaganda2/dvns/law_intelligence.py), [Tab 8 Live](https://mii-llm.github.io/propaganda/dvns.html#leggi))**: Polls `dati.senato.it/sparql` (with offline snapshot fallback) across **18 laws ordered newest-first** (including 6 recent `2026` decrees up to November 2026), fetches SHA-256 Normattiva clauses with `!vig=` historical recovery, runs structured AI statutory accounting (catching 6 drafting pitfalls—including Normattiva `((411.9M €))` conversion brackets missed by regex on `DL 62/2026`, `20M CHF` non-euro clauses on `DL 23/2026`, and `8B €` external references on `L. 111/2023`), attaches live `DVNS-MCP` indicators (`77` tool calls across `14` datasets), and scores every law with a 3-family OpenRouter Jury (`Claude Sonnet 5.5`, `GPT-6.3 Astra`, `Gemini 4 Argon`: `16/18` `>=2/3` consensus, `9/18` `3/3` unanimity).
 
 ---
 

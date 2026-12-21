@@ -151,7 +151,7 @@ ACCOUNTING_AND_MCP_SYSTEM_PROMPT = (
     "Rispondi ESCLUSIVAMENTE con un oggetto JSON valido con questa struttura esatta:\n"
     "{\n"
     '  "accounting_classification": "<NUOVA_SPESA_NETTA | RIALLOCAZIONE_FONDI_ESISTENTI | RIDUZIONE_ENTRATE_COPERTA | INVARIANZA_PURA | INVARIANZA_CON_RISCHIO_ATTUATIVO | BILANCIO_GENERALE_STATO>",\n'
-    '  "annual_profile_mln_eur": {"2023": <float|null>, "2024": <float|null>, "2025": <float|null>, "2026": <float|null>, "a_decorrere": <float|null>},\n'
+    '  "annual_profile_mln_eur": {"2023": <float|null>, "2024": <float|null>, "2025": <float|null>, "2026": <float|null>, "2027": <float|null>, "a_decorrere": <float|null>},\n'
     '  "effective_annual_runrate_mln_eur": <float, stima miglior onere annuo a regime o anno principale in mln €, 0.0 se invarianza pura>,\n'
     '  "copertura_mechanism": "<es. riduzione fondi speciali MEF | riallocazione interna | maggiori entrate | invarianza | saldo generale bilancio>",\n'
     '  "copertura_summary_it": "<1-2 frasi chiare in italiano su come viene finanziata la norma secondo il testo Normattiva>",\n'
@@ -278,7 +278,7 @@ def run_accounting_and_dvns_matcher(
     raw_prof = parsed.get("annual_profile_mln_eur") if isinstance(parsed.get("annual_profile_mln_eur"), dict) else {}
     profile = {
         yr: _safe_float(raw_prof.get(yr), None)
-        for yr in ("2023", "2024", "2025", "2026", "a_decorrere")
+        for yr in ("2023", "2024", "2025", "2026", "2027", "a_decorrere")
     }
     runrate = _safe_float(parsed.get("effective_annual_runrate_mln_eur"), 0.0) or 0.0
     risk = str(parsed.get("invarianza_risk_level") or "BASSO").strip().upper()
@@ -494,7 +494,7 @@ def render_law_intelligence_svg(audited_laws: Sequence[Dict[str, Any]], out_path
     lines: List[str] = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">',
         f'  <rect width="{width}" height="{height}" fill="#0f172a" rx="12"/>',
-        '  <text x="28" y="36" fill="#f8fafc" font-size="18" font-weight="700">Giuria AI Multiclasse (3 Famiglie LLM via OpenRouter) sulle 12 Leggi Simbolo della XIX Legislatura</text>',
+        '  <text x="28" y="36" fill="#f8fafc" font-size="18" font-weight="700">Giuria AI Multiclasse (3 Famiglie LLM via OpenRouter) sulle 18 Leggi e Decreti della XIX Legislatura (2023–2026)</text>',
         '  <text x="28" y="58" fill="#94a3b8" font-size="12">Adeguatezza finanziaria rispetto ai conti reali DVNS (-2 = simbolica / invarianza critica · 0 = proporzionata · +2 = strutturale coperta) e spread tra modelli</text>',
         # Legend
         '  <circle cx="395" cy="82" r="5.5" fill="#d97706"/><text x="406" y="86" fill="#cbd5e1" font-size="11" font-weight="600">Claude Sonnet 5.5</text>',

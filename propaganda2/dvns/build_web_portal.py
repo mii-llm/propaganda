@@ -429,11 +429,11 @@ def main() -> None:
       <!-- Full-width Chart 4: 3-LLM Legislative Audit Jury -->
       <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 space-y-2.5">
         <div class="flex flex-wrap justify-between items-center gap-2 text-xs">
-          <span class="font-bold text-sm">H. Giuria Civica AI Multiclasse (3 Famiglie LLM × Normattiva × DVNS-MCP) sulle 12 Leggi Simbolo</span>
-          <a href="./dvns.html#leggi" class="font-semibold text-[var(--primary)] hover:underline">Apri il laboratorio interattivo delle 12 leggi →</a>
+          <span class="font-bold text-sm">H. Giuria Civica AI Multiclasse (3 Famiglie LLM × Normattiva × DVNS-MCP) sulle 18 Leggi e Decreti 2023–2026</span>
+          <a href="./dvns.html#leggi" class="font-semibold text-[var(--primary)] hover:underline">Apri il laboratorio interattivo delle 18 leggi (2023–2026) →</a>
         </div>
         <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-          <b>Come leggerlo:</b> per ciascuna delle 12 leggi votate al Senato, tre modelli indipendenti (<code>Claude Sonnet 5.5</code>, <code>GPT-6.3 Astra</code>, <code>Gemini 4 Argon</code>) leggono il testo certificato su <b>Normattiva</b> e gli indicatori estratti in tempo reale via <b>DVNS-MCP</b>, valutando da <code>-2</code> (risorse simboliche / invarianza a rischio) a <code>+2</code> (copertura strutturale proporzionata). In <b>11 casi su 12</b> almeno due famiglie AI convergono sullo stesso verdetto (<b>7 su 12 all'unanimità 3/3</b>).
+          <b>Come leggerlo:</b> ordinato dal voto più recente (<b>novembre 2026</b>), tre modelli indipendenti (<code>Claude Sonnet 5.5</code>, <code>GPT-6.3 Astra</code>, <code>Gemini 4 Argon</code>) leggono il testo certificato su <b>Normattiva</b> e gli indicatori estratti in tempo reale via <b>DVNS-MCP</b> (`77` query su `14` dataset), valutando da <code>-2</code> (risorse simboliche / invarianza a rischio) a <code>+2</code> (copertura strutturale proporzionata). In <b>16 casi su 18 (88,9%)</b> almeno due famiglie AI convergono sullo stesso verdetto (<b>9 su 18 all'unanimità 3/3</b>).
         </p>
         <img src="./assets/law_intelligence_jury_leg19.svg" alt="3-LLM Legislative Audit Jury" class="w-full h-auto rounded bg-[#0f172a] p-1" />
       </div>

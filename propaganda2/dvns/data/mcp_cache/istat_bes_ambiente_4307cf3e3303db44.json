@@ -1,0 +1,591 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ok\":true,\"dataset\":\"istat_bes_ambiente\",\"query\":{\"dataset\":\"istat_bes_ambiente\",\"territory\":\"IT\",\"limit\":20},\"data\":{\"dataset\":\"istat_bes_ambiente\",\"datasetId\":\"istat-bes-ambiente\",\"domain\":{\"code\":\"BES_10\",\"edition\":\"2025\",\"label\":\"Ambiente\"},\"period\":{\"from\":2004,\"to\":2023},\"periodNote\":\"Il periodo complessivo non vale per tutti: 10AMB001P copre 2013–2023; 10AMB002P copre 2013–2023; 10AMB003 copre 2005–2022; 10AMB008 copre 2011–2023; 10AMB011 copre 2017–2020; 10AMB012 copre 2017–2020; 10AMB014 copre 2021–2022; 10AMB016 copre 2013–2023; 10AMB018P copre 2012–2023; 10AMB024P copre 2010–2023; la copertura territoriale è dichiarata per ogni anno.\",\"scale\":{\"factor\":100,\"note\":\"Valori esatti in centesimi dell'unità dichiarata per ogni indicatore.\"},\"flags\":[{\"code\":\"g\",\"meaning\":\"il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione\"}],\"caveats\":[\"Non è spesa pubblica: sono indicatori ambientali, non importi, qualità amministrativa o efficienza.\",\"Nell'edizione 2025 il dataflow DF_BES_TERRIT_10 pubblica undici indicatori nel payload acquisito; altri codici 10AMB* restano fuori da questa fetta.\",\"Il payload espone solo il sesso T: non si inventano serie F/M.\",\"Concentrazioni, percentuali, m²/abitante e kg/abitante hanno unità e periodi distinti: non si sommano né formano un indice composito.\",\"Per 10AMB018P il CSV lascia UNIT_MEAS vuoto: l’unità resta dichiarata nel lock dalla definizione (percentuale), senza inventare un codice SDMX assente nel payload.\",\"Per 10AMB018P il CSV lascia vuoti anche NOTE_DATA_TYPE_DESCR e NOTE_DATA_TYPE_SOURCE: non si inventano riferimenti assenti nel payload.\",\"Il flag g rende la cella null, distinto da zero osservato e da una riga assente; nessuna imputazione.\",\"Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante.\"],\"reconciliation\":{\"note\":\"Nessuna riconciliazione economica o F+M=T: gli indicatori non sono sommabili fra territori né fra sessi.\",\"territorialSum\":false,\"totalBetweenSexes\":false},\"source\":{\"owner\":\"ISTAT — Istituto nazionale di statistica\",\"landingUrl\":\"https://www.istat.it/notizia/bes-dei-territori-edizione-2025/\",\"dataflowId\":\"DF_BES_TERRIT_10\",\"dataflowVersion\":\"1.0\",\"dataStructure\":\"BES_TERRIT v1.1\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"licenseId\":\"not-declared\",\"licenseNote\":\"La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.\",\"reuseTermsEvidence\":[\"https://www.istat.it/dati/open-data/\",\"https://www.istat.it/note-legali/\"],\"publicationDate\":\"2025-07-01\",\"acquisitionDate\":\"2026-09-16\",\"checkedAt\":\"2026-09-16\",\"assets\":{\"csv\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_10,1.0/A..BES_10..T.2025\",\"requestHeaders\":{\"Accept\":\"text/csv\"},\"format\":\"SDMX-CSV 1.0.0\",\"bytes\":1438056,\"sha256\":\"c84d70c0b40b0a7be099cdbea3e857d7bbc4c6da6f185fad01a528abba8bacec\"},\"structure\":{\"url\":\"https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_10/1.0?references=all\",\"format\":\"SDMX-ML Structure 2.1\",\"bytes\":13319259,\"sha256\":\"049de92a0654495694f9ca2bf1c5b6841378258e3ca447877e8ec0a1d6c7b8bd\"}}},\"semantics\":{\"soldi\":{\"present\":false,\"note\":\"Non è spesa pubblica: sono indicatori ambientali (concentrazioni, percentuali, densità), non importi o efficienza amministrativa.\"},\"periodo\":{\"referencePeriod\":\"2004–2023, intervalli per indicatore\",\"note\":\"Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte.\"},\"provenance\":{\"holder\":\"ISTAT\",\"publicationEdition\":\"2025\",\"publicationDate\":\"2025-07-01\",\"dataflowLastUpdate\":\"2025-06-30T15:22:06.201Z\",\"acquisitionDate\":\"2026-09-16\",\"checkedAt\":\"2026-09-16\",\"license\":\"not-declared\"}},\"indicators\":[{\"code\":\"10AMB001P\",\"coverage\":{\"T/2013\":135,\"T/2014\":135,\"T/2015\":135,\"T/2016\":135,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135},\"description\":\"valore più elevato della concentrazione media annua di pm10 rilevato tra tutte le centraline fisse per il monitoraggio della qualita' dell'aria nei comuni capoluogo di provincia. per i valori regionali, ripartizionali e italia si indica il numero di comuni capoluogo con valore superiore al limite definito dall'organizzazione mondiale della sanità (oms) per la protezione della salute umana (20 µg/m³).\",\"label\":\"concentrazione media annua di pm10\",\"observations\":1485,\"period\":{\"from\":2013,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - indagine dati ambientali nelle città\",\"unit\":\"MICROGRAMS_PER_M3\",\"unitLabel\":\"Microgrammi per m3\"},{\"code\":\"10AMB002P\",\"coverage\":{\"T/2013\":135,\"T/2014\":135,\"T/2015\":135,\"T/2016\":135,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":82},\"description\":\"valore più elevato della concentrazione media annua di pm2.5 rilevato tra tutte le centraline fisse per il monitoraggio della qualita' dell'aria nei comuni capoluogo di provincia. per i valori regionali, ripartizionali e italia si indica il numero di comuni capoluogo con valore superiore al limite definito dall'organizzazione mondiale della sanità (oms) per la protezione della salute umana (10 µg/m³).\",\"label\":\"concentrazione media annua di pm2.5\",\"observations\":1432,\"period\":{\"from\":2013,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - indagine dati ambientali nelle città\",\"unit\":\"MICROGRAMS_PER_M3\",\"unitLabel\":\"Microgrammi per m3\"},{\"code\":\"10AMB003\",\"coverage\":{\"T/2005\":135,\"T/2008\":91,\"T/2012\":98,\"T/2015\":135,\"T/2018\":105,\"T/2020\":135,\"T/2022\":135},\"description\":\"percentuale del volume complessivo delle perdite idriche totali nelle reti comunali di distribuzione dell'acqua potabile (differenza fra volume immesso in rete e volume erogato autorizzato) sul totale dell'acqua immessa.\",\"label\":\"dispersione da rete idrica comunale\",\"observations\":834,\"period\":{\"from\":2005,\"to\":2022},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - censimento delle acque per uso civile\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"10AMB008\",\"coverage\":{\"T/2011\":126,\"T/2012\":135,\"T/2013\":128,\"T/2014\":135,\"T/2015\":135,\"T/2016\":135,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135},\"description\":\"metri quadrati di verde urbano per abitante nei comuni capoluogo di provincia/città metropolitana.\",\"label\":\"disponibilità di verde urbano\",\"observations\":1739,\"period\":{\"from\":2011,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - indagine dati ambientali nelle città\",\"unit\":\"M2_PER_INHA\",\"unitLabel\":\"M2 per abitante\"},{\"code\":\"10AMB011\",\"coverage\":{\"T/2017\":135,\"T/2020\":135},\"description\":\"percentuale di popolazione residente in aree con pericolosità da frana elevata e molto elevata, individuate sulla base della mosaicatura nazionale ispra dei piani di assetto idrogeologico (pai) e dei relativi aggiornamenti. la popolazione considerata è quella del censimento 2011.\",\"label\":\"popolazione esposta al rischio di frane\",\"observations\":270,\"period\":{\"from\":2017,\"to\":2020},\"sexes\":[\"T\"],\"sourceLabel\":\"ispra - dissesto idrogeologico in italia: pericolosità e indicatori di rischio\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"10AMB012\",\"coverage\":{\"T/2017\":135,\"T/2020\":135},\"description\":\"percentuale di popolazione residente in aree a pericolosità idraulica media (tempo di ritorno 100-200 anni ex d. lgs. 49/2010), individuate sulla base della mosaicatura nazionale ispra dei piani di assetto idrogeologico (pai) e dei relativi aggiornamenti, con riferimento allo scenario di rischio p2. la popolazione considerata è quella del censimento 2011.\",\"label\":\"popolazione esposta al rischio di alluvioni\",\"observations\":270,\"period\":{\"from\":2017,\"to\":2020},\"sexes\":[\"T\"],\"sourceLabel\":\"ispra - dissesto idrogeologico in italia: pericolosità e indicatori di rischio\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"10AMB014\",\"coverage\":{\"T/2021\":135,\"T/2022\":135},\"description\":\"percentuale di superficie territoriale coperta da aree naturali protette terrestri incluse nell'elenco ufficiale delle aree protette (euap) o appartenenti alla rete natura 2000.\",\"label\":\"aree protette\",\"observations\":270,\"period\":{\"from\":2021,\"to\":2022},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ministero dell'ambiente e della sicurezza energetica\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"10AMB016\",\"coverage\":{\"T/2013\":135,\"T/2014\":135,\"T/2015\":135,\"T/2016\":135,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":59,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135},\"description\":\"percentuale di consumi di energia elettrica coperti da fonti rinnovabili sul totale dei consumi interni lordi. l'indicatore è ottenuto come rapporto tra la produzione lorda elettrica da fer effettiva (non normalizzata) e il consumo interno lordo di energia elettrica (pari alla produzione lorda di energia elettrica al lordo della produzione da apporti di pompaggio più il saldo scambi con l'estero o tra le regioni).\",\"label\":\"energia elettrica da fonti rinnovabili\",\"observations\":1409,\"period\":{\"from\":2013,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"terna s.p.a. - statistica annuale della produzione e del consumo di energia elettrica in italia\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"10AMB017\",\"coverage\":{\"T/2004\":139,\"T/2005\":139,\"T/2006\":139,\"T/2007\":119,\"T/2008\":139,\"T/2009\":75,\"T/2010\":139,\"T/2011\":139,\"T/2012\":139,\"T/2013\":115,\"T/2014\":139,\"T/2015\":139,\"T/2016\":139,\"T/2017\":139,\"T/2018\":86,\"T/2019\":90,\"T/2020\":139,\"T/2021\":63,\"T/2022\":139,\"T/2023\":139},\"description\":\"percentuale di rifiuti urbani oggetto di raccolta differenziata sul totale dei rifiuti urbani raccolti.\",\"label\":\"raccolta differenziata dei rifiuti urbani\",\"observations\":2494,\"period\":{\"from\":2004,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ispra\",\"unit\":\"VAL_PERC\",\"unitLabel\":\"Valori percentuali\"},{\"code\":\"10AMB018P\",\"coverage\":{\"T/2012\":135,\"T/2015\":135,\"T/2016\":135,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":115,\"T/2023\":135},\"description\":\"percentuale di suolo impermeabilizzato sul totale della superficie territoriale.\",\"label\":\"impermeabilizzazione del suolo da copertura artificiale\",\"observations\":1330,\"period\":{\"from\":2012,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"ispra - consumo di suolo, dinamiche territoriali e servizi ecosistemici\",\"unit\":\"\",\"unitLabel\":\"Valori percentuali (unità assente nel payload CSV; da definizione indicatore)\"},{\"code\":\"10AMB024P\",\"coverage\":{\"T/2010\":135,\"T/2011\":135,\"T/2012\":135,\"T/2013\":135,\"T/2014\":135,\"T/2015\":135,\"T/2016\":135,\"T/2017\":135,\"T/2018\":135,\"T/2019\":135,\"T/2020\":135,\"T/2021\":135,\"T/2022\":135,\"T/2023\":135},\"description\":\"rifiuti urbani prodotti per abitante (in kg)\",\"label\":\"rifiuti urbani prodotti\",\"observations\":1890,\"period\":{\"from\":2010,\"to\":2023},\"sexes\":[\"T\"],\"sourceLabel\":\"istat - elaborazione su dati ispra\",\"unit\":\"KG_PER_INHA\",\"unitLabel\":\"Kg per abitante\"}],\"territories\":[{\"code\":\"IT\",\"depth\":0,\"kind\":\"italia\",\"label\":\"Italia\",\"parent\":null}],\"observations\":[{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2013,\"valueHundredths\":7800,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2014,\"valueHundredths\":7800,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2015,\"valueHundredths\":8900,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2016,\"valueHundredths\":8500,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2017,\"valueHundredths\":8400,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2018,\"valueHundredths\":8200,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2019,\"valueHundredths\":7900,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2020,\"valueHundredths\":7100,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2021,\"valueHundredths\":8100,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2022,\"valueHundredths\":8400,\"status\":null},{\"indicator\":\"10AMB001P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2023,\"valueHundredths\":7000,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2013,\"valueHundredths\":6700,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2014,\"valueHundredths\":7200,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2015,\"valueHundredths\":7700,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2016,\"valueHundredths\":7600,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2017,\"valueHundredths\":7700,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2018,\"valueHundredths\":7800,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2019,\"valueHundredths\":7800,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2020,\"valueHundredths\":7800,\"status\":null},{\"indicator\":\"10AMB002P\",\"territory\":\"IT\",\"sex\":\"T\",\"year\":2021,\"valueHundredths\":8400,\"status\":null}],\"pagination\":{\"total\":103,\"returned\":20,\"limit\":20,\"offset\":0,\"hasMore\":true,\"nextOffset\":20}}}"
+    }
+  ],
+  "structuredContent": {
+    "ok": true,
+    "dataset": "istat_bes_ambiente",
+    "query": {
+      "dataset": "istat_bes_ambiente",
+      "territory": "IT",
+      "limit": 20
+    },
+    "data": {
+      "dataset": "istat_bes_ambiente",
+      "datasetId": "istat-bes-ambiente",
+      "domain": {
+        "code": "BES_10",
+        "edition": "2025",
+        "label": "Ambiente"
+      },
+      "period": {
+        "from": 2004,
+        "to": 2023
+      },
+      "periodNote": "Il periodo complessivo non vale per tutti: 10AMB001P copre 2013–2023; 10AMB002P copre 2013–2023; 10AMB003 copre 2005–2022; 10AMB008 copre 2011–2023; 10AMB011 copre 2017–2020; 10AMB012 copre 2017–2020; 10AMB014 copre 2021–2022; 10AMB016 copre 2013–2023; 10AMB018P copre 2012–2023; 10AMB024P copre 2010–2023; la copertura territoriale è dichiarata per ogni anno.",
+      "scale": {
+        "factor": 100,
+        "note": "Valori esatti in centesimi dell'unità dichiarata per ogni indicatore."
+      },
+      "flags": [
+        {
+          "code": "g",
+          "meaning": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione"
+        }
+      ],
+      "caveats": [
+        "Non è spesa pubblica: sono indicatori ambientali, non importi, qualità amministrativa o efficienza.",
+        "Nell'edizione 2025 il dataflow DF_BES_TERRIT_10 pubblica undici indicatori nel payload acquisito; altri codici 10AMB* restano fuori da questa fetta.",
+        "Il payload espone solo il sesso T: non si inventano serie F/M.",
+        "Concentrazioni, percentuali, m²/abitante e kg/abitante hanno unità e periodi distinti: non si sommano né formano un indice composito.",
+        "Per 10AMB018P il CSV lascia UNIT_MEAS vuoto: l’unità resta dichiarata nel lock dalla definizione (percentuale), senza inventare un codice SDMX assente nel payload.",
+        "Per 10AMB018P il CSV lascia vuoti anche NOTE_DATA_TYPE_DESCR e NOTE_DATA_TYPE_SOURCE: non si inventano riferimenti assenti nel payload.",
+        "Il flag g rende la cella null, distinto da zero osservato e da una riga assente; nessuna imputazione.",
+        "Nord e Mezzogiorno sono compositi sovrapposti alle parti; Bolzano e Trento hanno padri esterni dichiarati. Dati provinciali, non comunali, con geografia non costante."
+      ],
+      "reconciliation": {
+        "note": "Nessuna riconciliazione economica o F+M=T: gli indicatori non sono sommabili fra territori né fra sessi.",
+        "territorialSum": false,
+        "totalBetweenSexes": false
+      },
+      "source": {
+        "owner": "ISTAT — Istituto nazionale di statistica",
+        "landingUrl": "https://www.istat.it/notizia/bes-dei-territori-edizione-2025/",
+        "dataflowId": "DF_BES_TERRIT_10",
+        "dataflowVersion": "1.0",
+        "dataStructure": "BES_TERRIT v1.1",
+        "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+        "licenseId": "not-declared",
+        "licenseNote": "La risposta SDMX non dichiara una licenza; le condizioni generali ISTAT CC BY 4.0 sono documentate separatamente e non vengono promosse a licenza incorporata nel payload.",
+        "reuseTermsEvidence": [
+          "https://www.istat.it/dati/open-data/",
+          "https://www.istat.it/note-legali/"
+        ],
+        "publicationDate": "2025-07-01",
+        "acquisitionDate": "2026-09-16",
+        "checkedAt": "2026-09-16",
+        "assets": {
+          "csv": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,DF_BES_TERRIT_10,1.0/A..BES_10..T.2025",
+            "requestHeaders": {
+              "Accept": "text/csv"
+            },
+            "format": "SDMX-CSV 1.0.0",
+            "bytes": 1438056,
+            "sha256": "c84d70c0b40b0a7be099cdbea3e857d7bbc4c6da6f185fad01a528abba8bacec"
+          },
+          "structure": {
+            "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BES_TERRIT_10/1.0?references=all",
+            "format": "SDMX-ML Structure 2.1",
+            "bytes": 13319259,
+            "sha256": "049de92a0654495694f9ca2bf1c5b6841378258e3ca447877e8ec0a1d6c7b8bd"
+          }
+        }
+      },
+      "semantics": {
+        "soldi": {
+          "present": false,
+          "note": "Non è spesa pubblica: sono indicatori ambientali (concentrazioni, percentuali, densità), non importi o efficienza amministrativa."
+        },
+        "periodo": {
+          "referencePeriod": "2004–2023, intervalli per indicatore",
+          "note": "Edizione, aggiornamento del dataflow, pubblicazione, acquisizione e anni delle osservazioni restano date distinte."
+        },
+        "provenance": {
+          "holder": "ISTAT",
+          "publicationEdition": "2025",
+          "publicationDate": "2025-07-01",
+          "dataflowLastUpdate": "2025-06-30T15:22:06.201Z",
+          "acquisitionDate": "2026-09-16",
+          "checkedAt": "2026-09-16",
+          "license": "not-declared"
+        }
+      },
+      "indicators": [
+        {
+          "code": "10AMB001P",
+          "coverage": {
+            "T/2013": 135,
+            "T/2014": 135,
+            "T/2015": 135,
+            "T/2016": 135,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135
+          },
+          "description": "valore più elevato della concentrazione media annua di pm10 rilevato tra tutte le centraline fisse per il monitoraggio della qualita' dell'aria nei comuni capoluogo di provincia. per i valori regionali, ripartizionali e italia si indica il numero di comuni capoluogo con valore superiore al limite definito dall'organizzazione mondiale della sanità (oms) per la protezione della salute umana (20 µg/m³).",
+          "label": "concentrazione media annua di pm10",
+          "observations": 1485,
+          "period": {
+            "from": 2013,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - indagine dati ambientali nelle città",
+          "unit": "MICROGRAMS_PER_M3",
+          "unitLabel": "Microgrammi per m3"
+        },
+        {
+          "code": "10AMB002P",
+          "coverage": {
+            "T/2013": 135,
+            "T/2014": 135,
+            "T/2015": 135,
+            "T/2016": 135,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 82
+          },
+          "description": "valore più elevato della concentrazione media annua di pm2.5 rilevato tra tutte le centraline fisse per il monitoraggio della qualita' dell'aria nei comuni capoluogo di provincia. per i valori regionali, ripartizionali e italia si indica il numero di comuni capoluogo con valore superiore al limite definito dall'organizzazione mondiale della sanità (oms) per la protezione della salute umana (10 µg/m³).",
+          "label": "concentrazione media annua di pm2.5",
+          "observations": 1432,
+          "period": {
+            "from": 2013,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - indagine dati ambientali nelle città",
+          "unit": "MICROGRAMS_PER_M3",
+          "unitLabel": "Microgrammi per m3"
+        },
+        {
+          "code": "10AMB003",
+          "coverage": {
+            "T/2005": 135,
+            "T/2008": 91,
+            "T/2012": 98,
+            "T/2015": 135,
+            "T/2018": 105,
+            "T/2020": 135,
+            "T/2022": 135
+          },
+          "description": "percentuale del volume complessivo delle perdite idriche totali nelle reti comunali di distribuzione dell'acqua potabile (differenza fra volume immesso in rete e volume erogato autorizzato) sul totale dell'acqua immessa.",
+          "label": "dispersione da rete idrica comunale",
+          "observations": 834,
+          "period": {
+            "from": 2005,
+            "to": 2022
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - censimento delle acque per uso civile",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "10AMB008",
+          "coverage": {
+            "T/2011": 126,
+            "T/2012": 135,
+            "T/2013": 128,
+            "T/2014": 135,
+            "T/2015": 135,
+            "T/2016": 135,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135
+          },
+          "description": "metri quadrati di verde urbano per abitante nei comuni capoluogo di provincia/città metropolitana.",
+          "label": "disponibilità di verde urbano",
+          "observations": 1739,
+          "period": {
+            "from": 2011,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - indagine dati ambientali nelle città",
+          "unit": "M2_PER_INHA",
+          "unitLabel": "M2 per abitante"
+        },
+        {
+          "code": "10AMB011",
+          "coverage": {
+            "T/2017": 135,
+            "T/2020": 135
+          },
+          "description": "percentuale di popolazione residente in aree con pericolosità da frana elevata e molto elevata, individuate sulla base della mosaicatura nazionale ispra dei piani di assetto idrogeologico (pai) e dei relativi aggiornamenti. la popolazione considerata è quella del censimento 2011.",
+          "label": "popolazione esposta al rischio di frane",
+          "observations": 270,
+          "period": {
+            "from": 2017,
+            "to": 2020
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "ispra - dissesto idrogeologico in italia: pericolosità e indicatori di rischio",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "10AMB012",
+          "coverage": {
+            "T/2017": 135,
+            "T/2020": 135
+          },
+          "description": "percentuale di popolazione residente in aree a pericolosità idraulica media (tempo di ritorno 100-200 anni ex d. lgs. 49/2010), individuate sulla base della mosaicatura nazionale ispra dei piani di assetto idrogeologico (pai) e dei relativi aggiornamenti, con riferimento allo scenario di rischio p2. la popolazione considerata è quella del censimento 2011.",
+          "label": "popolazione esposta al rischio di alluvioni",
+          "observations": 270,
+          "period": {
+            "from": 2017,
+            "to": 2020
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "ispra - dissesto idrogeologico in italia: pericolosità e indicatori di rischio",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "10AMB014",
+          "coverage": {
+            "T/2021": 135,
+            "T/2022": 135
+          },
+          "description": "percentuale di superficie territoriale coperta da aree naturali protette terrestri incluse nell'elenco ufficiale delle aree protette (euap) o appartenenti alla rete natura 2000.",
+          "label": "aree protette",
+          "observations": 270,
+          "period": {
+            "from": 2021,
+            "to": 2022
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ministero dell'ambiente e della sicurezza energetica",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "10AMB016",
+          "coverage": {
+            "T/2013": 135,
+            "T/2014": 135,
+            "T/2015": 135,
+            "T/2016": 135,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 59,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135
+          },
+          "description": "percentuale di consumi di energia elettrica coperti da fonti rinnovabili sul totale dei consumi interni lordi. l'indicatore è ottenuto come rapporto tra la produzione lorda elettrica da fer effettiva (non normalizzata) e il consumo interno lordo di energia elettrica (pari alla produzione lorda di energia elettrica al lordo della produzione da apporti di pompaggio più il saldo scambi con l'estero o tra le regioni).",
+          "label": "energia elettrica da fonti rinnovabili",
+          "observations": 1409,
+          "period": {
+            "from": 2013,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "terna s.p.a. - statistica annuale della produzione e del consumo di energia elettrica in italia",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "10AMB017",
+          "coverage": {
+            "T/2004": 139,
+            "T/2005": 139,
+            "T/2006": 139,
+            "T/2007": 119,
+            "T/2008": 139,
+            "T/2009": 75,
+            "T/2010": 139,
+            "T/2011": 139,
+            "T/2012": 139,
+            "T/2013": 115,
+            "T/2014": 139,
+            "T/2015": 139,
+            "T/2016": 139,
+            "T/2017": 139,
+            "T/2018": 86,
+            "T/2019": 90,
+            "T/2020": 139,
+            "T/2021": 63,
+            "T/2022": 139,
+            "T/2023": 139
+          },
+          "description": "percentuale di rifiuti urbani oggetto di raccolta differenziata sul totale dei rifiuti urbani raccolti.",
+          "label": "raccolta differenziata dei rifiuti urbani",
+          "observations": 2494,
+          "period": {
+            "from": 2004,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ispra",
+          "unit": "VAL_PERC",
+          "unitLabel": "Valori percentuali"
+        },
+        {
+          "code": "10AMB018P",
+          "coverage": {
+            "T/2012": 135,
+            "T/2015": 135,
+            "T/2016": 135,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 115,
+            "T/2023": 135
+          },
+          "description": "percentuale di suolo impermeabilizzato sul totale della superficie territoriale.",
+          "label": "impermeabilizzazione del suolo da copertura artificiale",
+          "observations": 1330,
+          "period": {
+            "from": 2012,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "ispra - consumo di suolo, dinamiche territoriali e servizi ecosistemici",
+          "unit": "",
+          "unitLabel": "Valori percentuali (unità assente nel payload CSV; da definizione indicatore)"
+        },
+        {
+          "code": "10AMB024P",
+          "coverage": {
+            "T/2010": 135,
+            "T/2011": 135,
+            "T/2012": 135,
+            "T/2013": 135,
+            "T/2014": 135,
+            "T/2015": 135,
+            "T/2016": 135,
+            "T/2017": 135,
+            "T/2018": 135,
+            "T/2019": 135,
+            "T/2020": 135,
+            "T/2021": 135,
+            "T/2022": 135,
+            "T/2023": 135
+          },
+          "description": "rifiuti urbani prodotti per abitante (in kg)",
+          "label": "rifiuti urbani prodotti",
+          "observations": 1890,
+          "period": {
+            "from": 2010,
+            "to": 2023
+          },
+          "sexes": [
+            "T"
+          ],
+          "sourceLabel": "istat - elaborazione su dati ispra",
+          "unit": "KG_PER_INHA",
+          "unitLabel": "Kg per abitante"
+        }
+      ],
+      "territories": [
+        {
+          "code": "IT",
+          "depth": 0,
+          "kind": "italia",
+          "label": "Italia",
+          "parent": null
+        }
+      ],
+      "observations": [
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2013,
+          "valueHundredths": 7800,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2014,
+          "valueHundredths": 7800,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2015,
+          "valueHundredths": 8900,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2016,
+          "valueHundredths": 8500,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2017,
+          "valueHundredths": 8400,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2018,
+          "valueHundredths": 8200,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2019,
+          "valueHundredths": 7900,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2020,
+          "valueHundredths": 7100,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2021,
+          "valueHundredths": 8100,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2022,
+          "valueHundredths": 8400,
+          "status": null
+        },
+        {
+          "indicator": "10AMB001P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2023,
+          "valueHundredths": 7000,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2013,
+          "valueHundredths": 6700,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2014,
+          "valueHundredths": 7200,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2015,
+          "valueHundredths": 7700,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2016,
+          "valueHundredths": 7600,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2017,
+          "valueHundredths": 7700,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2018,
+          "valueHundredths": 7800,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2019,
+          "valueHundredths": 7800,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2020,
+          "valueHundredths": 7800,
+          "status": null
+        },
+        {
+          "indicator": "10AMB002P",
+          "territory": "IT",
+          "sex": "T",
+          "year": 2021,
+          "valueHundredths": 8400,
+          "status": null
+        }
+      ],
+      "pagination": {
+        "total": 103,
+        "returned": 20,
+        "limit": 20,
+        "offset": 0,
+        "hasMore": true,
+        "nextOffset": 20
+      }
+    }
+  }
+}
