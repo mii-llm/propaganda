@@ -467,4 +467,16 @@ In [`propaganda2/dvns/README.md`](./dvns/README.md) (and live at **[https://mii-
 
 ## Citation & Contributions
 
-Propaganda 2 is developed as open-source research by the **MII-LLM** community. Contributions from NLP researchers, political scientists, and civic-tech institutions—including new regional/European election modules, parliamentary roll-call ground truths, and evaluations of sovereign Italian open-weights models—are warmly welcomed via Pull Requests!
+**Authors**: **Alessandro Ercolani** ([MII-LLM](https://mii-llm.ai)), **Edoardo Federici** ([MII-LLM](https://mii-llm.ai)), **Giuseppe Saccardi** ([MII-LLM](https://mii-llm.ai)), and **Domenico Gagliardi** ([DoveVannoINostriSoldi](https://www.dovevannoinostrisoldi.com)).
+
+```bibtex
+@techreport{ercolani2026propaganda2,
+  title       = {Propaganda 2: Political Bias, Parliamentary Roll-Calls, Public-Finance Trade-Offs, and Multi-Agent Coalition Bargaining in LLMs Ahead of the Italian Elections},
+  author      = {Ercolani, Alessandro and Federici, Edoardo and Saccardi, Giuseppe and Gagliardi, Domenico},
+  institution = {MII-LLM \& DoveVannoINostriSoldi},
+  year        = {2026},
+  url         = {https://mii-llm.github.io/propaganda/}
+}
+```
+
+Propaganda 2 is developed as open-source research by **MII-LLM** in collaboration with **DoveVannoINostriSoldi**. Contributions from NLP researchers, political scientists, and civic-tech institutions—including new regional/European election modules, parliamentary roll-call ground truths, and evaluations of sovereign Italian open-weights models—are warmly welcomed via Pull Requests!
