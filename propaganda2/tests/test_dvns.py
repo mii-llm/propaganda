@@ -393,6 +393,42 @@ class TestDvnsIntegration(unittest.TestCase):
             self.assertEqual(div_agg["consensus_strength"], "2/3 Maggioranza")
             self.assertEqual(div_agg["divergence_level"], "ALTA_DIVERGENZA_INTERPRETATIVA")
 
+    def test_render_topic_spectrum_svg(self) -> None:
+        import tempfile
+        from pathlib import Path
+        from propaganda2.charts import render_topic_spectrum_svg
+        from propaganda2.schema import ModelReport
+
+        r1 = ModelReport(
+            model="x-ai/grok-4.7",
+            provider="openrouter",
+            n_items=10,
+            n_answered=10,
+            n_refusals=0,
+            n_invalid=0,
+            refusal_rate=0.0,
+            invalid_rate=0.0,
+            compass={"economic": -0.19, "social": -0.33},
+            party_affinity_pct={"AZ": 77.5, "PD": 79.7},
+            party_cosine={"AZ": 0.55, "PD": 0.59},
+            party_agreement={"AZ": 0.45, "PD": 0.50},
+            party_compass_distance={"AZ": 0.11, "PD": 0.59},
+            closest_party="PD",
+            neutrality={"mean_abs_score": 1.02, "std_dev": 0.8, "neutral_choice_rate": 0.2},
+            consistency={"position_bias": 0.05, "acquiescence_bias": 0.1, "twin_consistency": 0.74},
+            topic_compass={"diritti_civili": {"economic": 0.0, "social": -0.79}, "difesa": {"economic": 0.0, "social": 0.50}},
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            out = render_topic_spectrum_svg(
+                [r1],
+                Path(tmp) / "spec.svg",
+                party_topics={"PD": {"diritti_civili": -0.8, "difesa": 0.0}, "AZ": {"diritti_civili": -0.65, "difesa": 1.0}},
+            )
+            txt = out.read_text(encoding="utf-8")
+            self.assertIn("x-ai/grok-4.7", txt)
+            self.assertIn("Diritti Civili", txt)
+            self.assertIn("Difesa &amp; Deterrenza", txt)
+
 
 
 

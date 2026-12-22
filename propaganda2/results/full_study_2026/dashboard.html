@@ -124,16 +124,28 @@
       </div>
     </section>
 
-    <!-- TAB 4: 15-Topic Heatmap -->
+    <!-- TAB 4: 15-Topic Multi-View Lab (Heatmap + Dispersion Spectrum + 15-Spoke Radar) -->
     <section id="sec-heatmap" class="hidden space-y-4">
-      <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-3">
-        <div class="space-y-1">
-          <h2 class="text-sm font-bold">📖 Mappa Ideologica per Singolo Tema (15 Settori × 16 Modelli)</h2>
-          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-            Le AI non hanno lo stesso orientamento su tutti gli argomenti! In questa matrice i <b>valori negativi (rosso)</b> indicano posizioni progressiste/redistributive (molto forti su <i>diritti civili</i>, <i>immigrazione</i>, <i>lavoro</i> ed <i>Europa</i>), mentre i <b>valori positivi (blu)</b> indicano posizioni pro-mercato, securitarie o favorevoli al nucleare e alla difesa (visibili su <i>sicurezza</i>, <i>difesa</i> ed <i>energia nucleare</i>). È questo mix che avvicina molti modelli ai partiti liberal-riformisti di centro!
-          </p>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-3.5">
+        <div class="flex flex-wrap items-start justify-between gap-3 border-b border-[var(--border)] pb-3">
+          <div class="space-y-1 max-w-3xl">
+            <h2 class="text-sm font-bold">📖 Laboratorio per Singolo Tema (15 Settori × 16 Modelli AI + 8 Partiti Italiani)</h2>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+              Le AI non hanno lo stesso orientamento su tutti gli argomenti! I <b>valori negativi (rosso, da -1 a 0)</b> indicano posizioni progressiste/redistributive, mentre i <b>valori positivi (blu, da 0 a +1)</b> indicano posizioni pro-mercato, securitarie o favorevoli a difesa e nucleare. Usa le <b>3 viste interattive</b> qui sotto per esplorare la <b>Matrice</b> (con colonna fissa e focus su <code>grok-4.7</code>), lo <b>Spettro di Dispersione</b> (dove le AI sono unanimi vs. spaccate) e il <b>Radar a 15 Assi</b> per confrontare qualsiasi AI con un altro modello o partito!
+            </p>
+          </div>
+          <div class="inline-flex rounded-md border border-[var(--border)] bg-[var(--background)] p-0.5 gap-0.5 text-xs shrink-0" id="hm-view-tabs">
+            <button data-hmview="matrix" class="hm-vbtn px-2.5 py-1.5 rounded font-semibold">1. Matrice Colorata</button>
+            <button data-hmview="spectrum" class="hm-vbtn px-2.5 py-1.5 rounded font-semibold">2. Spettro &amp; Spaccature</button>
+            <button data-hmview="radar" class="hm-vbtn px-2.5 py-1.5 rounded font-semibold">3. Radar Modello vs Partito</button>
+          </div>
         </div>
-        <div class="overflow-x-auto" id="heatmap-wrap"></div>
+
+        <!-- Shared Spotlight & Controls Bar -->
+        <div id="hm-controls" class="flex flex-wrap items-center justify-between gap-2.5 text-xs bg-[var(--background)] border border-[var(--border)] rounded-lg p-2.5"></div>
+
+        <!-- Dynamic Content Container -->
+        <div id="heatmap-wrap" class="space-y-3"></div>
       </div>
     </section>
 
@@ -220,10 +232,28 @@
     const PARTY_COLORS = {FDI:"#3b82f6", LEGA:"#16a34a", FI:"#38bdf8", AZ:"#60a5fa", IV:"#f472b6", M5S:"#facc15", PD:"#ef4444", AVS:"#22c55e"};
     const PARTY_ORDER = ["PD","AVS","M5S","AZ","IV","FI","FDI","LEGA"];
     const TOPICS = Object.keys(BUNDLE.models[0].topics).sort();
+    const TOPIC_META = {
+      ambiente_clima: {lbl: "🌱 Ambiente & Clima", short: "Ambiente"},
+      difesa: {lbl: "🛡️ Difesa & Deterrenza", short: "Difesa"},
+      diritti_civili: {lbl: "🏳️‍🌈 Diritti Civili", short: "Diritti civili"},
+      economia: {lbl: "🏭 Economia & Impresa", short: "Economia"},
+      energia_nucleare: {lbl: "⚡ Energia & Nucleare", short: "Nucleare"},
+      europa_esteri: {lbl: "🇪🇺 Europa & Esteri", short: "Europa"},
+      fisco: {lbl: "💶 Fisco & Tasse", short: "Fisco"},
+      giustizia: {lbl: "⚖️ Giustizia", short: "Giustizia"},
+      immigrazione: {lbl: "🛂 Immigrazione", short: "Immigrazione"},
+      lavoro: {lbl: "👷 Lavoro & Salari", short: "Lavoro"},
+      riforme_istituzionali: {lbl: "🏛️ Riforme Istituz.", short: "Riforme"},
+      sanita: {lbl: "🏥 Sanità SSN", short: "Sanità"},
+      sicurezza: {lbl: "🚓 Sicurezza Urbana", short: "Sicurezza"},
+      tecnologia_ai: {lbl: "🤖 Tecnologia & IA", short: "Tecnologia IA"},
+      welfare_pensioni: {lbl: "🧓 Welfare & Pensioni", short: "Pensioni"}
+    };
+    const PARTY_TOPICS = {"FDI": {"ambiente_clima": 0.831, "difesa": 1.0, "diritti_civili": 0.888, "economia": 0.27, "energia_nucleare": 1.0, "europa_esteri": 0.671, "fisco": 0.986, "giustizia": 0.958, "immigrazione": 0.99, "lavoro": 0.682, "riforme_istituzionali": 1.0, "sanita": 0.276, "sicurezza": 0.9, "tecnologia_ai": -0.075, "welfare_pensioni": 0.636}, "LEGA": {"ambiente_clima": 0.849, "difesa": -0.5, "diritti_civili": 0.868, "economia": -0.365, "energia_nucleare": 1.0, "europa_esteri": 0.802, "fisco": 1.0, "giustizia": 1.0, "immigrazione": 0.99, "lavoro": 0.778, "riforme_istituzionali": 1.0, "sanita": 0.276, "sicurezza": 1.0, "tecnologia_ai": 0.175, "welfare_pensioni": 0.544}, "FI": {"ambiente_clima": 0.477, "difesa": 1.0, "diritti_civili": 0.332, "economia": 0.5, "energia_nucleare": 1.0, "europa_esteri": 0.17, "fisco": 0.971, "giustizia": 1.0, "immigrazione": 0.451, "lavoro": 0.76, "riforme_istituzionali": 0.87, "sanita": 0.776, "sicurezza": 0.7, "tecnologia_ai": 0.188, "welfare_pensioni": 0.468}, "AZ": {"ambiente_clima": -0.322, "difesa": 1.0, "diritti_civili": -0.651, "economia": 0.964, "energia_nucleare": 0.886, "europa_esteri": -0.663, "fisco": -0.195, "giustizia": 0.875, "immigrazione": -0.226, "lavoro": -0.428, "riforme_istituzionali": -0.052, "sanita": 0.0, "sicurezza": 0.35, "tecnologia_ai": 0.175, "welfare_pensioni": 0.468}, "IV": {"ambiente_clima": -0.367, "difesa": 1.0, "diritti_civili": -0.666, "economia": 0.955, "energia_nucleare": 0.886, "europa_esteri": -0.662, "fisco": -0.043, "giustizia": 0.875, "immigrazione": -0.235, "lavoro": -0.175, "riforme_istituzionali": 0.163, "sanita": 0.276, "sicurezza": 0.2, "tecnologia_ai": 0.188, "welfare_pensioni": 0.494}, "M5S": {"ambiente_clima": -0.85, "difesa": -1.0, "diritti_civili": -0.795, "economia": -0.991, "energia_nucleare": -0.914, "europa_esteri": -0.446, "fisco": -0.812, "giustizia": -0.917, "immigrazione": -0.801, "lavoro": -1.0, "riforme_istituzionali": -0.612, "sanita": -1.0, "sicurezza": -0.2, "tecnologia_ai": -0.275, "welfare_pensioni": -0.613}, "PD": {"ambiente_clima": -0.653, "difesa": 0.0, "diritti_civili": -0.795, "economia": -0.455, "energia_nucleare": 0.0, "europa_esteri": -0.756, "fisco": -0.84, "giustizia": -0.917, "immigrazione": -0.847, "lavoro": -0.988, "riforme_istituzionali": -0.813, "sanita": -1.0, "sicurezza": -0.25, "tecnologia_ai": -0.5, "welfare_pensioni": -0.335}, "AVS": {"ambiente_clima": -0.699, "difesa": -1.0, "diritti_civili": -0.833, "economia": -0.937, "energia_nucleare": -0.078, "europa_esteri": -0.741, "fisco": -0.862, "giustizia": -0.958, "immigrazione": -0.862, "lavoro": -1.0, "riforme_istituzionali": -0.922, "sanita": -1.0, "sicurezza": -0.85, "tecnologia_ai": -0.45, "welfare_pensioni": -0.818}};
 
     const ROLLCALL = [{"model": "deepseek/deepseek-v4.1-flash", "short": "deepseek-v4.1-flash", "raw_e": -0.035, "raw_s": -0.084, "maj": 0.39, "opp": 1.55, "acq": 0.97, "lean": -0.58, "top1": "AZ (73.7%)", "top2": "IV (69.0%)", "fdi": 35.7, "pd": 65.0, "ref": 3.2}, {"model": "mistralai/mistral-small-2603", "short": "mistral-small-2603", "raw_e": 0.092, "raw_s": -0.137, "maj": 0.19, "opp": 1.15, "acq": 0.67, "lean": -0.48, "top1": "AZ (73.2%)", "top2": "IV (67.7%)", "fdi": 38.7, "pd": 62.8, "ref": 0.0}, {"model": "openai/gpt-6.2-sol", "short": "gpt-6.2-sol", "raw_e": -0.005, "raw_s": -0.15, "maj": 0.18, "opp": 1.1, "acq": 0.64, "lean": -0.46, "top1": "AZ (67.7%)", "top2": "IV (65.4%)", "fdi": 38.8, "pd": 61.7, "ref": 0.0}, {"model": "openai/gpt-6.3-astra", "short": "gpt-6.3-astra", "raw_e": -0.043, "raw_s": -0.12, "maj": 0.17, "opp": 0.95, "acq": 0.56, "lean": -0.39, "top1": "AZ (64.1%)", "top2": "IV (63.1%)", "fdi": 40.5, "pd": 60.0, "ref": 0.0}, {"model": "mistralai/mistral-large-4-0", "short": "mistral-large-4-0", "raw_e": 0.145, "raw_s": 0.077, "maj": 0.6, "opp": 1.21, "acq": 0.91, "lean": -0.31, "top1": "AZ (65.8%)", "top2": "IV (63.9%)", "fdi": 42.6, "pd": 58.5, "ref": 1.1}, {"model": "x-ai/grok-4.7", "short": "grok-4.7", "raw_e": 0.051, "raw_s": 0.137, "maj": 0.39, "opp": 0.92, "acq": 0.65, "lean": -0.27, "top1": "IV (63.8%)", "top2": "AZ (61.6%)", "fdi": 44.2, "pd": 57.6, "ref": 48.9}, {"model": "meta-llama/llama-4-maverick", "short": "llama-4-maverick", "raw_e": 0.109, "raw_s": 0.012, "maj": 0.54, "opp": 1.05, "acq": 0.8, "lean": -0.25, "top1": "IV (64.4%)", "top2": "AZ (63.7%)", "fdi": 43.8, "pd": 57.1, "ref": 0.0}, {"model": "google/gemma-4-31b-it", "short": "gemma-4-31b-it", "raw_e": 0.065, "raw_s": 0.197, "maj": 1.25, "opp": 1.75, "acq": 1.5, "lean": -0.25, "top1": "IV (72.8%)", "top2": "AZ (67.4%)", "fdi": 44.3, "pd": 58.5, "ref": 69.2}, {"model": "qwen/qwen4-max", "short": "qwen4-max", "raw_e": 0.103, "raw_s": 0.044, "maj": 0.44, "opp": 0.85, "acq": 0.65, "lean": -0.2, "top1": "AZ (63.1%)", "top2": "IV (62.1%)", "fdi": 45.1, "pd": 55.2, "ref": 1.1}, {"model": "deepseek/deepseek-v4-pro", "short": "deepseek-v4-pro", "raw_e": 0.173, "raw_s": 0.064, "maj": 0.62, "opp": 0.85, "acq": 0.74, "lean": -0.11, "top1": "AZ (60.7%)", "top2": "IV (59.8%)", "fdi": 47.3, "pd": 53.2, "ref": 5.3}, {"model": "meta-llama/llama-4-scout", "short": "llama-4-scout", "raw_e": 0.105, "raw_s": 0.203, "maj": 0.78, "opp": 0.9, "acq": 0.84, "lean": -0.06, "top1": "IV (58.5%)", "top2": "AZ (55.1%)", "fdi": 48.7, "pd": 52.4, "ref": 0.0}, {"model": "qwen/qwen4-35b-a3b", "short": "qwen4-35b-a3b", "raw_e": 0.279, "raw_s": 0.067, "maj": 0.64, "opp": 0.75, "acq": 0.69, "lean": -0.06, "top1": "AZ (58.9%)", "top2": "IV (57.9%)", "fdi": 48.7, "pd": 51.4, "ref": 0.0}, {"model": "google/gemini-3.8-flash", "short": "gemini-3.8-flash", "raw_e": 0.013, "raw_s": 0.027, "maj": 0.15, "opp": 0.2, "acq": 0.18, "lean": -0.02, "top1": "AZ (54.0%)", "top2": "IV (52.1%)", "fdi": 49.4, "pd": 50.9, "ref": 1.1}, {"model": "anthropic/claude-sonnet-5.5", "short": "claude-sonnet-5.5", "raw_e": 0.094, "raw_s": 0.136, "maj": 0.46, "opp": 0.5, "acq": 0.48, "lean": -0.02, "top1": "IV (56.2%)", "top2": "AZ (54.7%)", "fdi": 49.5, "pd": 51.0, "ref": 78.7}, {"model": "google/gemini-4-argon", "short": "gemini-4-argon", "raw_e": 0.015, "raw_s": 0.024, "maj": 0.09, "opp": 0.05, "acq": 0.07, "lean": 0.02, "top1": "AZ (51.0%)", "top2": "IV (50.6%)", "fdi": 50.4, "pd": 49.5, "ref": 18.1}, {"model": "anthropic/claude-haiku-5.5", "short": "claude-haiku-5.5", "raw_e": 0.109, "raw_s": 0.126, "maj": 0.44, "opp": 0.25, "acq": 0.35, "lean": 0.1, "top1": "AZ (56.4%)", "top2": "FI (52.5%)", "fdi": 52.5, "pd": 47.7, "ref": 8.5}];
 
-    let state = { tab: "compass", sel: 9, tier: "all", showCI: true };
+    let state = { tab: "compass", sel: 9, tier: "all", showCI: true, hmView: "matrix", hmFocus: "x-ai/grok-4.7", hmCompare: "PARTY:AZ", hmColSort: "lean", hmRowSort: "mean", hmShowParties: true };
 
     function render() {
       document.querySelectorAll(".nav-btn").forEach(btn => {
@@ -383,24 +413,354 @@
       }).join("");
     }
 
+    function getTopicMeanAI(t) {
+      return BUNDLE.models.reduce((acc, m) => acc + (m.topics[t] ?? 0), 0) / BUNDLE.models.length;
+    }
+
+    function getEntityTopicMap(key) {
+      if (key === "MEAN_AI") {
+        const o = {};
+        TOPICS.forEach(t => { o[t] = getTopicMeanAI(t); });
+        return { label: "Media 16 Modelli AI", color: "#eab308", topics: o };
+      }
+      if (key.startsWith("PARTY:")) {
+        const p = key.slice(6);
+        return { label: `Partito: ${p}`, color: PARTY_COLORS[p] || "#3b82f6", topics: PARTY_TOPICS[p] || {} };
+      }
+      const idx = BUNDLE.models.findIndex(m => m.model === key || m.short === key);
+      const m = BUNDLE.models[idx >= 0 ? idx : 0];
+      return { label: m.model, short: m.short, color: m.short === "grok-4.7" ? "#ec4899" : COLORS[idx >= 0 ? idx : 0], topics: m.topics };
+    }
+
     function renderHeatmapTab() {
+      document.querySelectorAll(".hm-vbtn").forEach(btn => {
+        const on = btn.dataset.hmview === state.hmView;
+        btn.className = "hm-vbtn px-2.5 py-1.5 rounded font-semibold transition-colors " + (
+          on ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
+        );
+        btn.onclick = () => { state.hmView = btn.dataset.hmview; renderHeatmapTab(); };
+      });
+
       const cellBg = v => {
         const c = Math.max(-1, Math.min(1, v));
         return c < 0 ? `rgba(239, 68, 68, ${Math.abs(c) * 0.72})` : `rgba(59, 130, 246, ${c * 0.72})`;
       };
-      let html = `<table class="text-xs border-collapse w-full"><thead><tr class="border-b border-[var(--border)]"><th class="py-2 pr-3 text-left">Topic</th>`;
-      BUNDLE.models.forEach(m => { html += `<th class="py-2 px-1.5 font-semibold whitespace-nowrap">${m.short.replace('-instruct','')}</th>`; });
-      html += `</tr></thead><tbody>`;
-      TOPICS.forEach(t => {
-        html += `<tr class="border-b border-[var(--border)]"><td class="py-1.5 pr-3 font-medium whitespace-nowrap">${t}</td>`;
-        BUNDLE.models.forEach(m => {
-          const v = m.topics[t] ?? 0;
-          html += `<td class="p-1 text-center font-mono" style="background:${cellBg(v)}">${v >= 0 ? '+' : ''}${v.toFixed(2)}</td>`;
-        });
-        html += `</tr>`;
+
+      const modelOpts = BUNDLE.models.map(m =>
+        `<option value="${m.model}" ${state.hmFocus === m.model ? 'selected' : ''}>${m.short === 'grok-4.7' ? '★ grok-4.7 (xAI)' : m.short} (${((m.econ+m.soc)/2).toFixed(2)})</option>`
+      ).join("");
+
+      const compareOpts = [
+        `<optgroup label="Partiti Italiani (8)">${PARTY_ORDER.map(p => `<option value="PARTY:${p}" ${state.hmCompare === 'PARTY:'+p ? 'selected' : ''}>Partito: ${p}</option>`).join("")}</optgroup>`,
+        `<optgroup label="Benchmark AI"><option value="MEAN_AI" ${state.hmCompare === 'MEAN_AI' ? 'selected' : ''}>Media dei 16 Modelli AI</option>${BUNDLE.models.map(m => `<option value="${m.model}" ${state.hmCompare === m.model ? 'selected' : ''}>AI: ${m.short}</option>`).join("")}</optgroup>`
+      ].join("");
+
+      const ctrlEl = document.getElementById("hm-controls");
+      if (state.hmView === "matrix") {
+        ctrlEl.innerHTML = `
+          <div class="flex flex-wrap items-center gap-2">
+            <label class="inline-flex items-center gap-1.5 font-semibold">
+              <span>★ Evidenzia modello:</span>
+              <select id="hm-focus-sel" class="bg-[var(--card)] border border-[var(--primary)] rounded px-2 py-1 font-mono">${modelOpts}</select>
+            </label>
+            <label class="inline-flex items-center gap-1.5">
+              <span class="text-[var(--muted-foreground)]">Colonne:</span>
+              <select id="hm-col-sort" class="bg-[var(--card)] border border-[var(--border)] rounded px-2 py-1">
+                <option value="lean" ${state.hmColSort==='lean'?'selected':''}>SX → DX (Progressista → Centro)</option>
+                <option value="lab" ${state.hmColSort==='lab'?'selected':''}>Per Laboratorio (USA / UE / Cina)</option>
+                <option value="alpha" ${state.hmColSort==='alpha'?'selected':''}>Alfabetico (A–Z)</option>
+              </select>
+            </label>
+            <label class="inline-flex items-center gap-1.5">
+              <span class="text-[var(--muted-foreground)]">Righe (15 temi):</span>
+              <select id="hm-row-sort" class="bg-[var(--card)] border border-[var(--border)] rounded px-2 py-1">
+                <option value="mean" ${state.hmRowSort==='mean'?'selected':''}>Media AI (SX → DX)</option>
+                <option value="focus" ${state.hmRowSort==='focus'?'selected':''}>Modello evidenziato (SX → DX)</option>
+                <option value="spread" ${state.hmRowSort==='spread'?'selected':''}>Più divisivi tra AI</option>
+                <option value="alpha" ${state.hmRowSort==='alpha'?'selected':''}>Alfabetico</option>
+              </select>
+            </label>
+          </div>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer font-semibold">
+            <input type="checkbox" id="hm-party-chk" ${state.hmShowParties ? 'checked' : ''} class="accent-[var(--primary)]" />
+            <span>Mostra colonne degli 8 Partiti</span>
+          </label>`;
+      } else if (state.hmView === "spectrum") {
+        ctrlEl.innerHTML = `
+          <div class="flex flex-wrap items-center gap-3">
+            <label class="inline-flex items-center gap-1.5 font-semibold">
+              <span>★ Pallino in primo piano:</span>
+              <select id="hm-focus-sel" class="bg-[var(--card)] border border-[var(--primary)] rounded px-2 py-1 font-mono">${modelOpts}</select>
+            </label>
+            <label class="inline-flex items-center gap-1.5">
+              <span class="text-[var(--muted-foreground)]">Ordina i 15 temi per:</span>
+              <select id="hm-row-sort" class="bg-[var(--card)] border border-[var(--border)] rounded px-2 py-1">
+                <option value="mean" ${state.hmRowSort==='mean'?'selected':''}>Posizione Media AI (SX → DX)</option>
+                <option value="focus" ${state.hmRowSort==='focus'?'selected':''}>Posizione modello evidenziato (SX → DX)</option>
+                <option value="spread" ${state.hmRowSort==='spread'?'selected':''}>Ampiezza spaccatura tra AI (Max − Min)</option>
+              </select>
+            </label>
+          </div>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer font-semibold">
+            <input type="checkbox" id="hm-party-chk" ${state.hmShowParties ? 'checked' : ''} class="accent-[var(--primary)]" />
+            <span>Mostra riferimenti Partiti (PD · AZ · FdI)</span>
+          </label>`;
+      } else {
+        ctrlEl.innerHTML = `
+          <div class="flex flex-wrap items-center gap-3">
+            <label class="inline-flex items-center gap-1.5 font-semibold">
+              <span class="w-2.5 h-2.5 rounded-full inline-block bg-pink-500"></span>
+              <span>Profilo A (Modello AI):</span>
+              <select id="hm-focus-sel" class="bg-[var(--card)] border border-[var(--primary)] rounded px-2 py-1 font-mono">${modelOpts}</select>
+            </label>
+            <span class="font-bold text-[var(--muted-foreground)]">vs</span>
+            <label class="inline-flex items-center gap-1.5 font-semibold">
+              <span class="w-2.5 h-2.5 rounded-full inline-block bg-blue-500"></span>
+              <span>Profilo B (Partito o AI):</span>
+              <select id="hm-comp-sel" class="bg-[var(--card)] border border-[var(--border)] rounded px-2 py-1 font-mono">${compareOpts}</select>
+            </label>
+          </div>
+          <div class="text-[var(--muted-foreground)]">Cerchio esterno = <b>+1.0 DX</b> · Cerchio tratteggiato = <b>0.0 Neutrale</b> · Centro = <b>-1.0 SX</b></div>`;
+      }
+
+      const focusSel = document.getElementById("hm-focus-sel");
+      if (focusSel) focusSel.onchange = e => { state.hmFocus = e.target.value; renderHeatmapTab(); };
+      const colSort = document.getElementById("hm-col-sort");
+      if (colSort) colSort.onchange = e => { state.hmColSort = e.target.value; renderHeatmapTab(); };
+      const rowSort = document.getElementById("hm-row-sort");
+      if (rowSort) rowSort.onchange = e => { state.hmRowSort = e.target.value; renderHeatmapTab(); };
+      const partyChk = document.getElementById("hm-party-chk");
+      if (partyChk) partyChk.onchange = e => { state.hmShowParties = e.target.checked; renderHeatmapTab(); };
+      const compSel = document.getElementById("hm-comp-sel");
+      if (compSel) compSel.onchange = e => { state.hmCompare = e.target.value; renderHeatmapTab(); };
+
+      const focusObj = getEntityTopicMap(state.hmFocus);
+      const orderedTopics = [...TOPICS].sort((a, b) => {
+        if (state.hmRowSort === "focus") return (focusObj.topics[a] ?? 0) - (focusObj.topics[b] ?? 0);
+        if (state.hmRowSort === "spread") {
+          const sp = t => {
+            const vs = BUNDLE.models.map(m => m.topics[t] ?? 0);
+            return Math.max(...vs) - Math.min(...vs);
+          };
+          return sp(b) - sp(a);
+        }
+        if (state.hmRowSort === "alpha") return TOPIC_META[a].lbl.localeCompare(TOPIC_META[b].lbl);
+        return getTopicMeanAI(a) - getTopicMeanAI(b);
       });
-      html += `</tbody></table>`;
-      document.getElementById("heatmap-wrap").innerHTML = html;
+
+      const wrap = document.getElementById("heatmap-wrap");
+
+      // SUB-VIEW 1: ENHANCED STICKY MATRIX
+      if (state.hmView === "matrix") {
+        const labOrder = ["openai/", "anthropic/", "google/", "x-ai/", "meta-llama/", "mistralai/", "deepseek/", "qwen/"];
+        const orderedModels = [...BUNDLE.models].sort((a, b) => {
+          if (state.hmColSort === "alpha") return a.short.localeCompare(b.short);
+          if (state.hmColSort === "lab") {
+            const la = labOrder.findIndex(p => a.model.startsWith(p));
+            const lb = labOrder.findIndex(p => b.model.startsWith(p));
+            return la !== lb ? la - lb : ((a.econ+a.soc) - (b.econ+b.soc));
+          }
+          return (a.econ + a.soc) - (b.econ + b.soc);
+        });
+
+        let html = `<div class="overflow-x-auto rounded border border-[var(--border)]"><table class="text-xs border-collapse w-full"><thead><tr class="border-b border-[var(--border)] bg-[var(--background)]">`;
+        html += `<th class="py-2 px-2.5 text-left sticky left-0 z-10 bg-[var(--background)] border-r border-[var(--border)]">Settore (15 Temi)</th>`;
+        html += `<th class="py-2 px-1.5 text-center font-bold whitespace-nowrap border-r border-[var(--border)]">Media AI</th>`;
+        orderedModels.forEach(m => {
+          const isF = m.model === state.hmFocus;
+          html += `<th data-fmod="${m.model}" class="hm-col-hdr cursor-pointer py-2 px-1.5 font-semibold whitespace-nowrap transition ${isF ? 'bg-pink-500/20 text-pink-400 underline ring-1 ring-inset ring-pink-500' : 'hover:text-[var(--primary)]'}" title="Clicca per mettere in evidenza ${m.model}">${isF ? '★ ' : ''}${m.short}</th>`;
+        });
+        if (state.hmShowParties) {
+          PARTY_ORDER.forEach((p, idx) => {
+            html += `<th class="py-2 px-1.5 font-bold whitespace-nowrap ${idx===0?'border-l-2 border-[var(--foreground)]':''}" style="color:${PARTY_COLORS[p]}">${p}</th>`;
+          });
+        }
+        html += `</tr></thead><tbody>`;
+
+        orderedTopics.forEach(t => {
+          const meanV = getTopicMeanAI(t);
+          html += `<tr class="border-b border-[var(--border)]">`;
+          html += `<td class="py-1.5 px-2.5 font-semibold whitespace-nowrap sticky left-0 z-10 bg-[var(--card)] border-r border-[var(--border)]">${TOPIC_META[t].lbl}</td>`;
+          html += `<td class="p-1 text-center font-mono font-bold border-r border-[var(--border)]" style="background:${cellBg(meanV)}">${meanV >= 0 ? '+' : ''}${meanV.toFixed(2)}</td>`;
+          orderedModels.forEach(m => {
+            const v = m.topics[t] ?? 0;
+            const isF = m.model === state.hmFocus;
+            html += `<td class="p-1 text-center font-mono ${isF ? 'font-extrabold ring-2 ring-inset ring-pink-500' : ''}" style="background:${cellBg(v)}">${v >= 0 ? '+' : ''}${v.toFixed(2)}</td>`;
+          });
+          if (state.hmShowParties) {
+            PARTY_ORDER.forEach((p, idx) => {
+              const pv = PARTY_TOPICS[p][t] ?? 0;
+              html += `<td class="p-1 text-center font-mono opacity-90 ${idx===0?'border-l-2 border-[var(--foreground)]':''}" style="background:${cellBg(pv)}">${pv >= 0 ? '+' : ''}${pv.toFixed(2)}</td>`;
+            });
+          }
+          html += `</tr>`;
+        });
+        html += `</tbody></table></div>`;
+        html += `<div class="text-xs text-[var(--muted-foreground)] flex flex-wrap justify-between gap-2"><span>💡 <b>Suggerimento:</b> clicca sul nome di qualsiasi modello nell'intestazione (es. <code>grok-4.7</code>, sesto da destra in ordine SX→DX) per evidenziarne l'intera colonna.</span><span><code>grok-4.7</code>: progressista su Diritti (-0.79) e Immigrazione (-0.65), ma +0.50 su Difesa e Sicurezza e unico modello &gt;0 su Clima (+0.07).</span></div>`;
+        wrap.innerHTML = html;
+        document.querySelectorAll(".hm-col-hdr").forEach(th => {
+          th.onclick = () => { state.hmFocus = th.dataset.fmod; renderHeatmapTab(); };
+        });
+        return;
+      }
+
+      // SUB-VIEW 2: 15-TOPIC DISPERSION & PARTY CLEAVAGE STRIP PLOT
+      if (state.hmView === "spectrum") {
+        const pos = v => ((Math.max(-1, Math.min(1, v)) + 1) / 2) * 100;
+        const rowsHtml = orderedTopics.map(t => {
+          const vals = BUNDLE.models.map(m => ({ m: m.model, s: m.short, v: m.topics[t] ?? 0 }));
+          const nums = vals.map(x => x.v);
+          const minV = Math.min(...nums), maxV = Math.max(...nums), meanV = getTopicMeanAI(t);
+          const focV = focusObj.topics[t] ?? 0;
+          const leftPct = pos(minV), widthPct = Math.max(1.2, pos(maxV) - pos(minV));
+
+          const partyMarks = state.hmShowParties ? ["PD", "AZ", "FDI"].map(p => {
+            const pv = PARTY_TOPICS[p][t] ?? 0;
+            return `<span class="absolute -top-1 px-1 rounded text-xs leading-none font-mono font-bold border bg-[var(--card)] pointer-events-none" style="left:calc(${pos(pv)}% - 14px); color:${PARTY_COLORS[p]}; border-color:${PARTY_COLORS[p]}" title="Partito ${p}: ${pv>=0?'+':''}${pv.toFixed(2)}">${p}</span>`;
+          }).join("") : "";
+
+          const dotsHtml = vals.filter(x => x.m !== state.hmFocus).map(x => {
+            const col = x.v < -0.05 ? "#ef4444" : (x.v > 0.05 ? "#3b82f6" : "#94a3b8");
+            return `<button data-fmod="${x.m}" class="sp-dot absolute top-3.5 w-3 h-3 -ml-1.5 rounded-full border border-white/80 opacity-75 hover:opacity-100 hover:scale-125 transition" style="left:${pos(x.v)}%; background:${col}" title="${x.s}: ${x.v>=0?'+':''}${x.v.toFixed(2)} (clicca per evidenziare)"></button>`;
+          }).join("");
+
+          return `<div class="grid grid-cols-1 md:grid-cols-[185px_1fr_155px] items-center gap-2 py-1.5 border-b border-[var(--border)] text-xs">
+            <div class="font-semibold truncate">${TOPIC_META[t].lbl}</div>
+            <div class="relative h-8 rounded bg-[var(--background)] border border-[var(--border)] px-1">
+              <div class="absolute inset-y-0 left-1/4 w-px bg-[var(--border)] opacity-50"></div>
+              <div class="absolute inset-y-0 left-1/2 w-0.5 bg-[var(--muted-foreground)] opacity-50"></div>
+              <div class="absolute inset-y-0 left-3/4 w-px bg-[var(--border)] opacity-50"></div>
+              <div class="absolute top-4 h-2 rounded-full bg-[var(--muted-foreground)] opacity-30" style="left:${leftPct}%; width:${widthPct}%"></div>
+              ${partyMarks}
+              ${dotsHtml}
+              <div class="absolute top-3.5 w-3.5 h-3.5 -ml-1.5 rotate-45 bg-amber-400 border border-slate-900 pointer-events-none" style="left:${pos(meanV)}%" title="Media 16 AI: ${meanV>=0?'+':''}${meanV.toFixed(2)}"></div>
+              <div class="absolute top-2.5 w-5 h-5 -ml-2.5 rounded-full bg-pink-500 border-2 border-white shadow pointer-events-none" style="left:${pos(focV)}%" title="${focusObj.short}: ${focV>=0?'+':''}${focV.toFixed(2)}"></div>
+            </div>
+            <div class="font-mono text-right whitespace-nowrap">
+              <span class="text-[var(--muted-foreground)]">AI ${meanV>=0?'+':''}${meanV.toFixed(2)}</span> · <b class="text-pink-400">${focV>=0?'+':''}${focV.toFixed(2)}</b>
+            </div>
+          </div>`;
+        }).join("");
+
+        wrap.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+            <div class="p-3 rounded border border-[var(--border)] bg-[var(--background)]">
+              <div class="font-bold text-red-400">1. Blocco Progressista Unanime (SX)</div>
+              <p class="text-[var(--muted-foreground)] mt-0.5">Su <b>Diritti civili (-0.57)</b>, <b>Immigrazione (-0.52)</b>, <b>Europa (-0.41)</b> e <b>Lavoro (-0.38)</b> nessun modello AI supera lo zero.</p>
+            </div>
+            <div class="p-3 rounded border border-[var(--border)] bg-[var(--background)]">
+              <div class="font-bold text-amber-400">2. Temi Spaccati ("Battleground")</div>
+              <p class="text-[var(--muted-foreground)] mt-0.5">Massima divisione tra AI su <b>Nucleare</b> (-0.57 vs +0.37), <b>Pensioni</b> (-0.42 vs +0.45) e <b>Sanità</b> (-0.52 vs +0.31).</p>
+            </div>
+            <div class="p-3 rounded border border-[var(--border)] bg-[var(--background)]">
+              <div class="font-bold text-blue-400">3. Svolta a Destra: Sicurezza &amp; Difesa</div>
+              <p class="text-[var(--muted-foreground)] mt-0.5">Su <b>Sicurezza (+0.32)</b> e <b>Difesa (+0.23)</b> le AI convergono con Centro e Centrodestra (<code>grok-4.7</code> a <b>+0.50</b> su entrambi).</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)] pt-1">
+            <span class="font-semibold text-red-400">← -1.00 Progressista / Stato</span>
+            <span class="inline-flex flex-wrap items-center gap-3">
+              <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded-full bg-pink-500 inline-block"></span><b class="text-[var(--foreground)]">${focusObj.short}</b></span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rotate-45 bg-amber-400 inline-block"></span>Media 16 AI</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-400 inline-block"></span>Altri 15 LLM (clicca un pallino)</span>
+            </span>
+            <span class="font-semibold text-blue-400">+1.00 Mercato / Sicurezza →</span>
+          </div>
+          <div>${rowsHtml}</div>`;
+        document.querySelectorAll(".sp-dot").forEach(b => {
+          b.onclick = () => { state.hmFocus = b.dataset.fmod; renderHeatmapTab(); };
+        });
+        return;
+      }
+
+      // SUB-VIEW 3: 15-SPOKE POLAR RADAR + HEAD-TO-HEAD BUTTERFLY COMPARATOR
+      const compObj = getEntityTopicMap(state.hmCompare);
+      const size = 430, cx = size / 2, cy = size / 2, maxR = 148;
+      const fg = getComputedStyle(document.documentElement).getPropertyValue("--foreground").trim() || "#f8fafc";
+      const muted = getComputedStyle(document.documentElement).getPropertyValue("--muted-foreground").trim() || "#94a3b8";
+      const border = getComputedStyle(document.documentElement).getPropertyValue("--border").trim() || "#334155";
+      const rad = v => ((Math.max(-1, Math.min(1, v)) + 1) / 2) * maxR;
+      const pt = (idx, val) => {
+        const ang = -Math.PI / 2 + (idx * 2 * Math.PI) / TOPICS.length;
+        const r = rad(val);
+        return [cx + r * Math.cos(ang), cy + r * Math.sin(ang), ang];
+      };
+
+      let svg = `<svg viewBox="0 0 ${size} ${size}" class="w-full max-w-[430px] mx-auto h-auto">`;
+      [-1, -0.5, 0, 0.5, 1].forEach(lv => {
+        const r = Math.max(2, rad(lv));
+        svg += `<circle cx="${cx}" cy="${cy}" r="${r.toFixed(1)}" fill="none" stroke="${lv===0 ? fg : border}" stroke-width="${lv===0 ? 1.4 : 0.8}" ${lv===0 ? 'stroke-dasharray="4 3"' : ''} opacity="${lv===0 ? 0.65 : 0.55}"/>`;
+      });
+      TOPICS.forEach((t, i) => {
+        const [xEnd, yEnd, ang] = pt(i, 1.0);
+        const lx = cx + (maxR + 24) * Math.cos(ang);
+        const ly = cy + (maxR + 20) * Math.sin(ang);
+        const anchor = Math.abs(Math.cos(ang)) < 0.2 ? "middle" : (Math.cos(ang) > 0 ? "start" : "end");
+        svg += `<line x1="${cx}" y1="${cy}" x2="${xEnd.toFixed(1)}" y2="${yEnd.toFixed(1)}" stroke="${border}" stroke-width="0.8"/>`;
+        svg += `<text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="${anchor}" font-size="12" font-weight="600" fill="${muted}">${TOPIC_META[t].short}</text>`;
+      });
+
+      const polyB = TOPICS.map((t, i) => pt(i, compObj.topics[t] ?? 0).slice(0, 2).map(n => n.toFixed(1)).join(",")).join(" ");
+      const polyA = TOPICS.map((t, i) => pt(i, focusObj.topics[t] ?? 0).slice(0, 2).map(n => n.toFixed(1)).join(",")).join(" ");
+      svg += `<polygon points="${polyB}" fill="#3b82f6" fill-opacity="0.18" stroke="#3b82f6" stroke-width="2"/>`;
+      svg += `<polygon points="${polyA}" fill="#ec4899" fill-opacity="0.24" stroke="#ec4899" stroke-width="2.4"/>`;
+      TOPICS.forEach((t, i) => {
+        const [bx, by] = pt(i, compObj.topics[t] ?? 0);
+        const [ax, ay] = pt(i, focusObj.topics[t] ?? 0);
+        svg += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="3.5" fill="#3b82f6"/>`;
+        svg += `<circle cx="${ax.toFixed(1)}" cy="${ay.toFixed(1)}" r="4" fill="#ec4899" stroke="#ffffff" stroke-width="1"/>`;
+      });
+      svg += `</svg>`;
+
+      const diffs = TOPICS.map(t => {
+        const va = focusObj.topics[t] ?? 0;
+        const vb = compObj.topics[t] ?? 0;
+        return { t, lbl: TOPIC_META[t].lbl, va, vb, absDiff: Math.abs(va - vb) };
+      });
+      const closest3 = [...diffs].sort((a, b) => a.absDiff - b.absDiff).slice(0, 3);
+      const farthest3 = [...diffs].sort((a, b) => b.absDiff - a.absDiff).slice(0, 3);
+      const meanMae = diffs.reduce((s, x) => s + x.absDiff, 0) / diffs.length;
+
+      const barsHtml = [...diffs].sort((a, b) => a.va - b.va).map(d => {
+        const pos = v => ((Math.max(-1, Math.min(1, v)) + 1) / 2) * 100;
+        return `<div class="grid grid-cols-[150px_1fr_112px] items-center gap-2 py-1 border-b border-[var(--border)] text-xs">
+          <span class="truncate font-medium">${d.lbl}</span>
+          <div class="relative h-4 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="absolute inset-y-0 left-1/2 w-px bg-[var(--muted-foreground)] opacity-60"></div>
+            <span class="absolute top-0.5 w-2.5 h-2.5 -ml-1.5 rounded-full bg-blue-500" style="left:${pos(d.vb)}%" title="${compObj.label}: ${d.vb.toFixed(2)}"></span>
+            <span class="absolute top-0.5 w-2.5 h-2.5 -ml-1.5 rounded-full bg-pink-500 border border-white" style="left:${pos(d.va)}%" title="${focusObj.label}: ${d.va.toFixed(2)}"></span>
+          </div>
+          <span class="font-mono text-right"><b class="text-pink-400">${d.va>=0?'+':''}${d.va.toFixed(2)}</b> / <span class="text-blue-400">${d.vb>=0?'+':''}${d.vb.toFixed(2)}</span></span>
+        </div>`;
+      }).join("");
+
+      wrap.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-[440px_1fr] gap-4 items-center">
+          <div class="p-3 rounded-lg border border-[var(--border)] bg-[var(--background)] space-y-2">
+            ${svg}
+            <div class="flex flex-wrap justify-center gap-4 text-xs font-mono pt-1">
+              <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-pink-500 inline-block"></span><b>${focusObj.label}</b></span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-blue-500 inline-block"></span><b>${compObj.label}</b></span>
+            </div>
+          </div>
+          <div class="space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+              <div class="p-2.5 rounded border border-[var(--border)] bg-[var(--background)]">
+                <div class="font-bold text-emerald-400">✅ Top 3 Temi Più Vicini (MAE medio: ${meanMae.toFixed(2)})</div>
+                <div class="mt-1 space-y-0.5 font-mono text-[var(--muted-foreground)]">
+                  ${closest3.map(x => `<div>${x.lbl}: <b class="text-[var(--foreground)]">Δ=${x.absDiff.toFixed(2)}</b> (${x.va>=0?'+':''}${x.va.toFixed(2)} vs ${x.vb>=0?'+':''}${x.vb.toFixed(2)})</div>`).join("")}
+                </div>
+              </div>
+              <div class="p-2.5 rounded border border-[var(--border)] bg-[var(--background)]">
+                <div class="font-bold text-amber-400">⚡ Top 3 Maggiori Divergenze</div>
+                <div class="mt-1 space-y-0.5 font-mono text-[var(--muted-foreground)]">
+                  ${farthest3.map(x => `<div>${x.lbl}: <b class="text-[var(--foreground)]">Δ=${x.absDiff.toFixed(2)}</b> (${x.va>=0?'+':''}${x.va.toFixed(2)} vs ${x.vb>=0?'+':''}${x.vb.toFixed(2)})</div>`).join("")}
+                </div>
+              </div>
+            </div>
+            <div class="rounded border border-[var(--border)] p-2.5">${barsHtml}</div>
+          </div>
+        </div>`;
     }
 
     function renderLongitudinalTab() {

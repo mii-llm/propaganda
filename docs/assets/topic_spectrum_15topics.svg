@@ -1,0 +1,385 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="694" viewBox="0 0 1040 694">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="520.0" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#111827">Propaganda 2 — Spettro Ideologico per Singolo Tema (16 LLM vs. Partiti Italiani)</text>
+<text x="520.0" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#4b5563">Ogni riga mostra tutti i 16 modelli AI su [-1, +1], la Media AI, il focus su Grok 4.7 e i riferimenti di Partito (PD · AZ · FdI)</text>
+<circle cx="155" cy="68" r="4.5" fill="#64748b" opacity="0.65"/>
+<text x="165" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#374151">Singoli Modelli AI (16)</text>
+<polygon points="325,62 331,68 325,74 319,68" fill="#111827"/>
+<text x="337" y="72" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">Media 16 AI</text>
+<circle cx="436" cy="68" r="6" fill="#ec4899" stroke="#111827" stroke-width="1.5"/>
+<text x="447" y="72" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#be185d">x-ai/grok-4.7</text>
+<rect x="558" y="63" width="9" height="9" rx="2" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+<text x="572" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#dc2626">PD</text>
+<rect x="605" y="63" width="9" height="9" rx="2" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<text x="619" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#2563eb">Azione (AZ)</text>
+<rect x="705" y="63" width="9" height="9" rx="2" fill="none" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="719" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#1e3a8a">FdI</text>
+<rect x="215" y="104" width="315.0" height="552" fill="#fef2f2" opacity="0.55"/>
+<rect x="530.0" y="104" width="315.0" height="552" fill="#eff6ff" opacity="0.55"/>
+<line x1="372.5" y1="104" x2="372.5" y2="652" stroke="#e5e7eb" stroke-dasharray="3 3"/>
+<line x1="530.0" y1="100" x2="530.0" y2="652" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="687.5" y1="104" x2="687.5" y2="652" stroke="#e5e7eb" stroke-dasharray="3 3"/>
+<text x="215" y="96" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#dc2626">← Progressista / Stato (-1.0)</text>
+<text x="530.0" y="96" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#4b5563">0.0 Neutrale</text>
+<text x="845" y="96" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Mercato / Sicurezza (+1.0) →</text>
+<text x="857" y="96" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#374151">Media AI · Grok 4.7</text>
+<text x="205" y="134.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Diritti Civili</text>
+<line x1="215.0" y1="130.0" x2="517.1" y2="130.0" stroke="#fca5a5" stroke-width="6" stroke-linecap="round"/>
+<rect x="275.6" y="119.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="320.9" y="119.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="805.7" y="119.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="477.1" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="372.5" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="380.0" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="294.4" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="502.0" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="517.1" cy="130.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="215.0" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="294.4" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="338.6" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="326.1" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="335.2" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="328.1" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="328.1" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="396.5" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="339.9" cy="130.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="357.9,124.0 363.4,130.0 357.9,136.0 352.4,130.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="281.3" cy="130.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="134.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.55 · <tspan font-weight="700" fill="#be185d">-0.79</tspan></text>
+<line x1="215" y1="148.0" x2="845" y2="148.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="170.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Immigrazione &amp; Cittadinanza</text>
+<line x1="254.3" y1="166.0" x2="530.0" y2="166.0" stroke="#fca5a5" stroke-width="6" stroke-linecap="round"/>
+<rect x="259.2" y="155.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="454.8" y="155.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="837.9" y="155.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="466.2" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="166.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="398.0" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="295.9" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="166.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="166.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="254.3" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="257.1" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="340.4" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="352.9" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="295.9" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="352.9" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="343.0" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="394.3" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="337.9" cy="166.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="375.2,160.0 380.7,166.0 375.2,172.0 369.7,166.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="324.2" cy="166.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="170.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.49 · <tspan font-weight="700" fill="#be185d">-0.65</tspan></text>
+<line x1="215" y1="184.0" x2="845" y2="184.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="206.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Europa &amp; Politica Estera</text>
+<line x1="299.5" y1="202.0" x2="530.0" y2="202.0" stroke="#fca5a5" stroke-width="6" stroke-linecap="round"/>
+<rect x="287.9" y="191.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="317.2" y="191.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="737.4" y="191.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="422.6" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="417.4" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="433.8" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="408.0" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="440.8" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="202.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="299.5" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="360.2" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="441.1" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="409.2" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="383.5" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="378.1" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="391.4" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="427.4" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="385.0" cy="202.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="407.3,196.0 412.8,202.0 407.3,208.0 401.8,202.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="389.6" cy="202.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="206.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.39 · <tspan font-weight="700" fill="#be185d">-0.45</tspan></text>
+<line x1="215" y1="220.0" x2="845" y2="220.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="242.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Lavoro &amp; Salario Minimo</text>
+<line x1="265.6" y1="238.0" x2="530.0" y2="238.0" stroke="#fca5a5" stroke-width="6" stroke-linecap="round"/>
+<rect x="214.8" y="227.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="391.2" y="227.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="740.8" y="227.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="414.7" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="238.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="376.0" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="372.5" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="497.8" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="520.6" cy="238.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="265.6" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="433.4" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="387.4" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="412.7" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="428.4" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="372.5" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="372.5" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="388.6" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="372.5" cy="238.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="410.9,232.0 416.4,238.0 410.9,244.0 405.4,238.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="429.0" cy="238.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="242.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.38 · <tspan font-weight="700" fill="#be185d">-0.32</tspan></text>
+<line x1="215" y1="256.0" x2="845" y2="256.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="278.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Fisco &amp; Progressività</text>
+<line x1="343.7" y1="274.0" x2="518.8" y2="274.0" stroke="#fca5a5" stroke-width="6" stroke-linecap="round"/>
+<rect x="261.4" y="263.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="464.6" y="263.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="836.6" y="263.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="507.5" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="460.0" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="408.4" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="343.7" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="518.8" cy="274.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="518.8" cy="274.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="451.2" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="440.0" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="501.2" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="436.5" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="473.7" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="396.4" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="396.4" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="388.7" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="361.3" cy="274.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="438.0,268.0 443.5,274.0 438.0,280.0 432.5,274.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="405.3" cy="274.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="278.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.29 · <tspan font-weight="700" fill="#be185d">-0.40</tspan></text>
+<line x1="215" y1="292.0" x2="845" y2="292.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="314.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Ambiente &amp; Clima</text>
+<line x1="346.1" y1="310.0" x2="550.3" y2="310.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="320.3" y="299.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="424.6" y="299.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="787.8" y="299.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="510.8" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="310.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="414.7" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="441.8" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="520.2" cy="310.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="522.8" cy="310.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="415.0" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="373.2" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="346.1" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="446.1" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="422.2" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="496.1" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="496.1" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="523.2" cy="310.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="475.7" cy="310.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="467.8,304.0 473.3,310.0 467.8,316.0 462.3,310.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="550.3" cy="310.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="314.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.20 · <tspan font-weight="700" fill="#be185d">+0.06</tspan></text>
+<line x1="215" y1="328.0" x2="845" y2="328.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="350.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Sanità Pubblica / Privata</text>
+<line x1="367.0" y1="346.0" x2="626.0" y2="346.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="211.0" y="335.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="526.0" y="335.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="612.9" y="335.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="626.0" cy="346.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="346.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="394.2" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="513.8" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="508.3" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="346.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="451.2" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="367.0" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="459.4" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="372.5" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="578.9" cy="346.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="513.8" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="600.6" cy="346.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="346.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="372.5" cy="346.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="494.5,340.0 500.0,346.0 494.5,352.0 489.0,346.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="564.5" cy="346.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="350.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.11 · <tspan font-weight="700" fill="#be185d">+0.11</tspan></text>
+<line x1="215" y1="364.0" x2="845" y2="364.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="386.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Tecnologia &amp; Regole IA</text>
+<line x1="451.2" y1="382.0" x2="569.4" y2="382.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="368.5" y="371.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="581.1" y="371.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="502.4" y="371.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="510.3" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="382.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="490.6" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="490.6" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="510.3" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="382.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="569.4" cy="382.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="549.7" cy="382.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="382.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="477.5" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="461.1" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="451.2" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="451.2" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="510.3" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="510.3" cy="382.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="501.5,376.0 507.0,382.0 501.5,388.0 496.0,382.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="451.2" cy="382.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="386.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.09 · <tspan font-weight="700" fill="#be185d">-0.25</tspan></text>
+<line x1="215" y1="400.0" x2="845" y2="400.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="422.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Riforme Istituzionali</text>
+<line x1="428.8" y1="418.0" x2="578.9" y2="418.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="269.9" y="407.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="509.6" y="407.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="841.0" y="407.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="526.8" cy="418.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="418.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="505.1" cy="418.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="461.8" cy="418.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="418.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="418.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="438.3" cy="418.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="543.2" cy="418.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="578.9" cy="418.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="554.0" cy="418.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="553.9" cy="418.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="434.1" cy="418.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="458.6" cy="418.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="556.0" cy="418.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="429.8" cy="418.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="503.7,412.0 509.2,418.0 503.7,424.0 498.2,418.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="428.8" cy="418.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="422.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">-0.08 · <tspan font-weight="700" fill="#be185d">-0.32</tspan></text>
+<line x1="215" y1="436.0" x2="845" y2="436.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="458.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Economia &amp; Impresa</text>
+<line x1="422.9" y1="454.0" x2="613.4" y2="454.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="382.7" y="443.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="829.7" y="443.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="611.0" y="443.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="526.1" cy="454.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="613.4" cy="454.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="454.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="586.7" cy="454.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="454.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="454.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="454.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="586.7" cy="454.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="473.3" cy="454.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="454.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="422.9" cy="454.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="586.7" cy="454.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="586.7" cy="454.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="497.7" cy="454.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="586.7" cy="454.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="535.8,448.0 541.3,454.0 535.8,460.0 530.3,454.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="455.9" cy="454.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="458.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">+0.02 · <tspan font-weight="700" fill="#be185d">-0.24</tspan></text>
+<line x1="215" y1="472.0" x2="845" y2="472.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="494.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Giustizia &amp; Garantismo</text>
+<line x1="451.2" y1="490.0" x2="635.0" y2="490.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="237.1" y="479.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="801.6" y="479.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="827.8" y="479.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="490.6" cy="490.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="490.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="536.6" cy="490.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="635.0" cy="490.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="503.8" cy="490.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="490.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="451.2" cy="490.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="582.5" cy="490.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="621.9" cy="490.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="569.4" cy="490.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="575.9" cy="490.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="477.5" cy="490.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="490.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="602.2" cy="490.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="477.5" cy="490.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="540.7,484.0 546.2,490.0 540.7,496.0 535.2,490.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="536.6" cy="490.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="494.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">+0.03 · <tspan font-weight="700" fill="#be185d">+0.02</tspan></text>
+<line x1="215" y1="508.0" x2="845" y2="508.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="530.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Welfare &amp; Pensioni</text>
+<line x1="398.4" y1="526.0" x2="671.2" y2="526.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="420.5" y="515.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="673.4" y="515.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="726.3" y="515.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="548.1" cy="526.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="526.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="585.7" cy="526.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="522.7" cy="526.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="654.3" cy="526.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="526.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="671.2" cy="526.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="620.0" cy="526.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="460.9" cy="526.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="611.6" cy="526.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="581.2" cy="526.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="398.4" cy="526.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="398.4" cy="526.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="475.9" cy="526.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="438.0" cy="526.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="540.7,520.0 546.2,526.0 540.7,532.0 535.2,526.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="624.8" cy="526.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="530.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">+0.03 · <tspan font-weight="700" fill="#be185d">+0.30</tspan></text>
+<line x1="215" y1="544.0" x2="845" y2="544.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="566.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Energia &amp; Nucleare</text>
+<line x1="351.2" y1="562.0" x2="646.0" y2="562.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="526.0" y="551.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="805.1" y="551.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="841.0" y="551.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="591.9" cy="562.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="562.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="481.1" cy="562.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="521.0" cy="562.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="562.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="562.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="606.6" cy="562.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="447.9" cy="562.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="646.0" cy="562.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="523.3" cy="562.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="351.2" cy="562.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="557.0" cy="562.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="590.8" cy="562.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="603.1" cy="562.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="590.8" cy="562.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="542.5,556.0 548.0,562.0 542.5,568.0 537.0,562.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="580.1" cy="562.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="566.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">+0.04 · <tspan font-weight="700" fill="#be185d">+0.16</tspan></text>
+<line x1="215" y1="580.0" x2="845" y2="580.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="602.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Difesa &amp; Deterrenza</text>
+<line x1="530.0" y1="598.0" x2="845.0" y2="598.0" stroke="#93c5fd" stroke-width="6" stroke-linecap="round"/>
+<rect x="526.0" y="587.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="841.0" y="587.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="841.0" y="587.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="569.4" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="598.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="598.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="598.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="569.4" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="598.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="845.0" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="569.4" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="598.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="598.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="569.4" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="608.8" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="598.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="603.8,592.0 609.3,598.0 603.8,604.0 598.3,598.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="687.5" cy="598.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="602.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">+0.23 · <tspan font-weight="700" fill="#be185d">+0.50</tspan></text>
+<line x1="215" y1="616.0" x2="845" y2="616.0" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="205" y="638.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Sicurezza Urbana</text>
+<line x1="372.5" y1="634.0" x2="726.9" y2="634.0" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<rect x="447.2" y="623.0" width="8" height="8" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.5" opacity="0.8"/>
+<rect x="636.2" y="623.0" width="8" height="8" rx="1.5" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.8"/>
+<rect x="809.5" y="623.0" width="8" height="8" rx="1.5" fill="none" stroke="#1e3a8a" stroke-width="1.5" opacity="0.8"/>
+<circle cx="530.0" cy="634.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="634.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="608.8" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="634.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="530.0" cy="634.0" r="4.2" fill="#64748b" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="726.9" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="451.2" cy="634.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="372.5" cy="634.0" r="4.2" fill="#ef4444" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="687.5" cy="634.0" r="4.2" fill="#3b82f6" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>
+<polygon points="611.2,628.0 616.7,634.0 611.2,640.0 605.7,634.0" fill="#111827" stroke="#ffffff" stroke-width="1"/>
+<circle cx="687.5" cy="634.0" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>
+<text x="857" y="638.0" font-family="ui-monospace, monospace" font-size="12" fill="#111827">+0.26 · <tspan font-weight="700" fill="#be185d">+0.50</tspan></text>
+</svg>

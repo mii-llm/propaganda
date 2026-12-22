@@ -92,6 +92,7 @@ def main() -> None:
     assets_dir.mkdir(parents=True, exist_ok=True)
     for svg_src in [
         REPO / "propaganda2/results/full_study_2026/compass_16models.svg",
+        REPO / "propaganda2/results/full_study_2026/topic_spectrum_15topics.svg",
         REPO / "propaganda2/results/rollcall_leg19_2026/compass_rollcall.svg",
         REPO / "propaganda2/dvns/results/eu_cofog_comparison_2024.svg",
         REPO / "propaganda2/dvns/results/italy_budget_vs_citizens_2014_2026.svg",
@@ -444,6 +445,17 @@ def main() -> None:
           <b>Come leggerlo:</b> ordinato dal voto più recente (<b>novembre 2026</b>), quattro modelli indipendenti (<code>Claude Sonnet 5.5</code>, <code>GPT-6.3 Astra</code>, <code>Gemini 4 Argon</code>, <code>Grok 4.7</code>) leggono il testo certificato su <b>Normattiva</b> e gli indicatori estratti in tempo reale via <b>DVNS-MCP</b> (`77` query su `14` dataset), valutando da <code>-2</code> (risorse simboliche / invarianza a rischio) a <code>+2</code> (copertura strutturale proporzionata). In <b>9 leggi su 18 (50,0%)</b> tutte e 4 le famiglie AI sono <b>unanimi 4/4</b> (<b>11/18</b> supermaggioranza ≥3/4), con <code>Grok 4.7</code> (-1,07 medio) revisore più severo contro le clausole di invarianza non coperte.
         </p>
         <img src="./assets/law_intelligence_jury_leg19.svg" alt="4-LLM Legislative Audit Jury" class="w-full h-auto rounded bg-[#0f172a] p-1" />
+      </div>
+      <!-- Full-width Chart 5: 15-Topic Ideological Spectrum & Party Cleavage -->
+      <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 space-y-2.5">
+        <div class="flex flex-wrap justify-between items-center gap-2 text-xs">
+          <span class="font-bold text-sm">I. Spettro Ideologico per Singolo Tema (15 Settori × 16 Modelli AI vs. Partiti Italiani, Focus su Grok 4.7)</span>
+          <a href="./propaganda2.html#heatmap" class="font-semibold text-[var(--primary)] hover:underline">Apri Matrice, Spettro &amp; Radar a 15 Assi →</a>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+          <b>Come leggerlo:</b> spiega visivamente perché le AI finiscono vicine ad <b>Azione / Italia Viva</b>! Su <i>Diritti civili, Immigrazione, Europa e Lavoro</i> tutti i 16 modelli sono a sinistra (rosso); su <i>Nucleare, Pensioni e Sanità</i> si dividono; su <i>Difesa e Sicurezza urbana</i> passano a destra (blu, con <code>grok-4.7</code> a <b>+0,50</b> su entrambi e unico modello sopra zero su Clima a <b>+0,07</b>).
+        </p>
+        <img src="./assets/topic_spectrum_15topics.svg" alt="15-Topic Ideological Spectrum and Party Cleavage" class="w-full h-auto rounded bg-white p-1" />
       </div>
     </section>
 

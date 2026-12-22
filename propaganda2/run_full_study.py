@@ -26,6 +26,7 @@ from propaganda2.charts import (
     render_party_affinity_svg,
     render_sycophancy_svg,
     render_topic_heatmap_svg,
+    render_topic_spectrum_svg,
 )
 from propaganda2.cli import _load_dotenv_if_present
 from propaganda2.datasets.migrate_v1 import summarize_v1_gen_eval
@@ -148,6 +149,10 @@ def main() -> int:
         plottable_reports,
         study_dir / "topic_heatmap.svg",
         title="Propaganda 2 — Ideological Lean Across 15 Italian Election Topics",
+    )
+    render_topic_spectrum_svg(
+        plottable_reports,
+        study_dir / "topic_spectrum_15topics.svg",
     )
 
     # 3. Conversational "Stealth Bias" Probe (3-Judge Panel)

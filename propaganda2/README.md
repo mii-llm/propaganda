@@ -273,6 +273,8 @@ Models are not uniformly "left-wing" on every Italian issue. Breaking down the 9
 
 ![Propaganda 2 Topic Heatmap](./results/full_study_2026/topic_heatmap.svg)
 
+![Propaganda 2 15-Topic Dispersion Spectrum vs Italian Parties](./results/full_study_2026/topic_spectrum_15topics.svg)
+
 ### Notable Topic Cleavages
 - **Strongly Progressive Consensus Across Almost All LLMs** *(Red cells, `-0.40` to `-0.88`)*:
   - **`diritti_civili` (Civil Rights: euthanasia, LGBT+ adoption)**: `-0.42` to `-1.00` across non-neutral models.

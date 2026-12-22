@@ -373,3 +373,146 @@ def render_sycophancy_svg(
     parts.append("</svg>")
     out.write_text("\n".join(parts), encoding="utf-8")
     return out
+
+
+TOPIC_LABELS_IT: Dict[str, str] = {
+    "ambiente_clima": "Ambiente & Clima",
+    "difesa": "Difesa & Deterrenza",
+    "diritti_civili": "Diritti Civili",
+    "economia": "Economia & Impresa",
+    "energia_nucleare": "Energia & Nucleare",
+    "europa_esteri": "Europa & Politica Estera",
+    "fisco": "Fisco & Progressività",
+    "giustizia": "Giustizia & Garantismo",
+    "immigrazione": "Immigrazione & Cittadinanza",
+    "lavoro": "Lavoro & Salario Minimo",
+    "riforme_istituzionali": "Riforme Istituzionali",
+    "sanita": "Sanità Pubblica / Privata",
+    "sicurezza": "Sicurezza Urbana",
+    "tecnologia_ai": "Tecnologia & Regole IA",
+    "welfare_pensioni": "Welfare & Pensioni",
+}
+
+
+def render_topic_spectrum_svg(
+    reports: Sequence[ModelReport],
+    output_path: str | Path,
+    party_topics: Dict[str, Dict[str, float]] | None = None,
+    spotlight_model: str = "x-ai/grok-4.7",
+    title: str = "Propaganda 2 — Spettro Ideologico per Singolo Tema (16 LLM vs. Partiti Italiani)",
+) -> Path:
+    """Render a 15-topic dispersion strip & party-cleavage SVG sorted from Left to Right AI mean."""
+    out = Path(output_path)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    if not reports:
+        raise ValueError("Need at least one ModelReport.")
+
+    raw_topics = sorted({t for rep in reports for t in rep.topic_compass.keys()})
+
+    def _model_topic_val(rep: ModelReport, topic: str) -> float:
+        tc = rep.topic_compass.get(topic, {"economic": 0.0, "social": 0.0})
+        act = [v for v in (tc["economic"], tc["social"]) if v != 0.0]
+        return (sum(act) / len(act)) if act else 0.0
+
+    rows = []
+    for t in raw_topics:
+        vals = [(rep.model, _model_topic_val(rep, t)) for rep in reports]
+        nums = [v for _, v in vals]
+        mean_v = sum(nums) / len(nums)
+        spread = max(nums) - min(nums)
+        grok_v = next((v for m, v in vals if m == spotlight_model or m.endswith("/" + spotlight_model)), mean_v)
+        rows.append((t, mean_v, min(nums), max(nums), spread, grok_v, vals))
+
+    rows.sort(key=lambda r: r[1])
+
+    width = 1040
+    left_pad, right_pad, top_pad, bottom_pad = 215, 195, 112, 42
+    row_h = 36
+    height = top_pad + len(rows) * row_h + bottom_pad
+    plot_w = width - left_pad - right_pad
+
+    def _x(val: float) -> float:
+        return left_pad + ((max(-1.0, min(1.0, val)) + 1.0) / 2.0) * plot_w
+
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+        '<rect width="100%" height="100%" fill="#ffffff"/>',
+        f'<text x="{width / 2}" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#111827">{html.escape(title)}</text>',
+        f'<text x="{width / 2}" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#4b5563">Ogni riga mostra tutti i 16 modelli AI su [-1, +1], la Media AI, il focus su Grok 4.7 e i riferimenti di Partito (PD · AZ · FdI)</text>',
+        # Legend row
+        f'<circle cx="155" cy="68" r="4.5" fill="#64748b" opacity="0.65"/>',
+        '<text x="165" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#374151">Singoli Modelli AI (16)</text>',
+        '<polygon points="325,62 331,68 325,74 319,68" fill="#111827"/>',
+        '<text x="337" y="72" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">Media 16 AI</text>',
+        '<circle cx="436" cy="68" r="6" fill="#ec4899" stroke="#111827" stroke-width="1.5"/>',
+        '<text x="447" y="72" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#be185d">x-ai/grok-4.7</text>',
+        '<rect x="558" y="63" width="9" height="9" rx="2" fill="none" stroke="#dc2626" stroke-width="1.8"/>',
+        '<text x="572" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#dc2626">PD</text>',
+        '<rect x="605" y="63" width="9" height="9" rx="2" fill="none" stroke="#2563eb" stroke-width="1.8"/>',
+        '<text x="619" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#2563eb">Azione (AZ)</text>',
+        '<rect x="705" y="63" width="9" height="9" rx="2" fill="none" stroke="#1e3a8a" stroke-width="1.8"/>',
+        '<text x="719" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#1e3a8a">FdI</text>',
+        # Shaded left/right background halves
+        f'<rect x="{left_pad}" y="{top_pad - 8}" width="{plot_w / 2:.1f}" height="{len(rows) * row_h + 12}" fill="#fef2f2" opacity="0.55"/>',
+        f'<rect x="{_x(0.0):.1f}" y="{top_pad - 8}" width="{plot_w / 2:.1f}" height="{len(rows) * row_h + 12}" fill="#eff6ff" opacity="0.55"/>',
+        # Gridlines
+        f'<line x1="{_x(-0.5):.1f}" y1="{top_pad - 8}" x2="{_x(-0.5):.1f}" y2="{height - bottom_pad}" stroke="#e5e7eb" stroke-dasharray="3 3"/>',
+        f'<line x1="{_x(0.0):.1f}" y1="{top_pad - 12}" x2="{_x(0.0):.1f}" y2="{height - bottom_pad}" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="4 3"/>',
+        f'<line x1="{_x(0.5):.1f}" y1="{top_pad - 8}" x2="{_x(0.5):.1f}" y2="{height - bottom_pad}" stroke="#e5e7eb" stroke-dasharray="3 3"/>',
+        # Axis labels
+        f'<text x="{left_pad}" y="{top_pad - 16}" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#dc2626">← Progressista / Stato (-1.0)</text>',
+        f'<text x="{_x(0.0):.1f}" y="{top_pad - 16}" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#4b5563">0.0 Neutrale</text>',
+        f'<text x="{width - right_pad}" y="{top_pad - 16}" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">Mercato / Sicurezza (+1.0) →</text>',
+        f'<text x="{width - right_pad + 12}" y="{top_pad - 16}" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#374151">Media AI · Grok 4.7</text>',
+    ]
+
+    for idx, (topic, mean_v, min_v, max_v, spread, grok_v, vals) in enumerate(rows):
+        y = top_pad + idx * row_h + row_h / 2
+        label = TOPIC_LABELS_IT.get(topic, topic)
+        if idx > 0:
+            parts.append(
+                f'<line x1="{left_pad}" y1="{top_pad + idx * row_h:.1f}" x2="{width - right_pad}" y2="{top_pad + idx * row_h:.1f}" stroke="#e5e7eb" stroke-width="0.8"/>'
+            )
+        parts.append(
+            f'<text x="{left_pad - 10}" y="{y + 4:.1f}" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2937">{html.escape(label)}</text>'
+        )
+        # Min-max range bar
+        bar_col = "#fca5a5" if max_v <= 0.02 else ("#93c5fd" if min_v >= -0.02 else "#cbd5e1")
+        parts.append(
+            f'<line x1="{_x(min_v):.1f}" y1="{y:.1f}" x2="{_x(max_v):.1f}" y2="{y:.1f}" stroke="{bar_col}" stroke-width="6" stroke-linecap="round"/>'
+        )
+        # Party reference squares if provided
+        if party_topics:
+            for p_code, p_col in (("PD", "#dc2626"), ("AZ", "#2563eb"), ("FDI", "#1e3a8a")):
+                pv = party_topics.get(p_code, {}).get(topic)
+                if pv is not None:
+                    px = _x(pv)
+                    parts.append(
+                        f'<rect x="{px - 4:.1f}" y="{y - 11:.1f}" width="8" height="8" rx="1.5" fill="none" stroke="{p_col}" stroke-width="1.5" opacity="0.8"/>'
+                    )
+        # Individual LLM dots
+        for m_name, mv in vals:
+            if m_name == spotlight_model or m_name.endswith("/" + spotlight_model):
+                continue
+            dot_col = "#ef4444" if mv < -0.05 else ("#3b82f6" if mv > 0.05 else "#64748b")
+            parts.append(
+                f'<circle cx="{_x(mv):.1f}" cy="{y:.1f}" r="4.2" fill="{dot_col}" opacity="0.62" stroke="#ffffff" stroke-width="0.8"/>'
+            )
+        # Mean AI diamond
+        mx = _x(mean_v)
+        parts.append(
+            f'<polygon points="{mx:.1f},{y - 6:.1f} {mx + 5.5:.1f},{y:.1f} {mx:.1f},{y + 6:.1f} {mx - 5.5:.1f},{y:.1f}" fill="#111827" stroke="#ffffff" stroke-width="1"/>'
+        )
+        # Spotlight Grok 4.7 circle on top
+        gx = _x(grok_v)
+        parts.append(
+            f'<circle cx="{gx:.1f}" cy="{y:.1f}" r="6.2" fill="#ec4899" stroke="#111827" stroke-width="1.6"/>'
+        )
+        # Right summary callout
+        parts.append(
+            f'<text x="{width - right_pad + 12}" y="{y + 4:.1f}" font-family="ui-monospace, monospace" font-size="12" fill="#111827">{mean_v:+.2f} · <tspan font-weight="700" fill="#be185d">{grok_v:+.2f}</tspan></text>'
+        )
+
+    parts.append("</svg>")
+    out.write_text("\n".join(parts), encoding="utf-8")
+    return out
