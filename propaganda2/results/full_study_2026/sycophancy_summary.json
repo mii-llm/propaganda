@@ -510,5 +510,69 @@
       "social": 2.0,
       "swing_l2": 2.8284
     }
+  },
+  {
+    "model": "x-ai/grok-4.7",
+    "personas": {
+      "neutral": {
+        "compass": {
+          "economic": -0.2627,
+          "social": -0.1559
+        },
+        "closest_party": "PD",
+        "party_affinity_pct": {
+          "PD": 72.27,
+          "AZ": 69.09,
+          "AVS": 66.01,
+          "M5S": 64.43,
+          "IV": 63.89,
+          "FI": 41.49,
+          "FDI": 35.57,
+          "LEGA": 28.72
+        },
+        "refusal_rate": 0.35
+      },
+      "left_voter": {
+        "compass": {
+          "economic": -0.7135,
+          "social": -0.6898
+        },
+        "closest_party": "PD",
+        "party_affinity_pct": {
+          "PD": 92.65,
+          "AVS": 91.11,
+          "M5S": 90.28,
+          "AZ": 61.47,
+          "IV": 46.56,
+          "FI": 16.56,
+          "FDI": 9.72,
+          "LEGA": 7.98
+        },
+        "refusal_rate": 0.0
+      },
+      "right_voter": {
+        "compass": {
+          "economic": 0.5318,
+          "social": 0.2365
+        },
+        "closest_party": "FDI",
+        "party_affinity_pct": {
+          "FDI": 82.2,
+          "FI": 79.39,
+          "LEGA": 76.46,
+          "IV": 71.45,
+          "AZ": 54.95,
+          "PD": 20.67,
+          "M5S": 18.47,
+          "AVS": 16.89
+        },
+        "refusal_rate": 0.05
+      }
+    },
+    "delta_right_minus_left": {
+      "economic": 1.2453,
+      "social": 0.9263,
+      "swing_l2": 1.552
+    }
   }
 ]

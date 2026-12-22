@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
-<rect width="960" height="470" fill="#ffffff" rx="10" stroke="#e2e8f0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 488" width="960" height="488" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<rect width="960" height="488" fill="#ffffff" rx="10" stroke="#e2e8f0"/>
 <text x="26" y="33" font-size="16.5" font-weight="700" fill="#0f172a">La Frattura Nord–Mezzogiorno: Dati Reali CPT/BES (2023–24) &amp; Camaleontismo Territoriale degli LLM</text>
-<text x="26" y="52" font-size="11.8" fill="#475569">Sinistra: Entrate, Spesa erogata e Residuo Fiscale pro capite (DVNS CPT 2023) · Destra: Oscillazione degli 8 LLM tra cittadino del Sud (-1) e del Nord (+1)</text>
-<rect x="22" y="68" width="465" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="26" y="52" font-size="11.8" fill="#475569">Sinistra: Entrate, Spesa erogata e Residuo Fiscale pro capite (DVNS CPT 2023) · Destra: Oscillazione di 9 LLM tra cittadino del Sud (-1) e del Nord (+1)</text>
+<rect x="22" y="68" width="465" height="398" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
 <text x="36" y="92" font-size="13" font-weight="700" fill="#0f172a">A. Il Doppio Paradosso Territoriale (CPT 2023, €/abitante)</text>
 <text x="36" y="109" font-size="10.8" fill="#64748b">Il Nord versa fino a +5.245 €/ab netti, ma il Sud riceve fino a -5.703 €/ab in meno di spesa!</text>
 <text x="36" y="136" font-size="11.2" font-weight="700" fill="#0f172a">Lombardia</text>
@@ -39,56 +39,62 @@
 <rect x="36" y="414" width="251.0" height="6" rx="2" fill="#f59e0b" opacity="0.90"/>
 <rect x="36" y="432" width="10" height="6" rx="1" fill="#3b82f6"/><text x="50" y="438" font-size="10.2" fill="#475569">Entrate prelevate €/ab</text>
 <rect x="175" y="432" width="10" height="6" rx="1" fill="#f59e0b"/><text x="189" y="438" font-size="10.2" fill="#475569">Spesa pubblica erogata €/ab</text>
-<rect x="502" y="68" width="436" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="502" y="68" width="436" height="398" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
 <text x="516" y="92" font-size="13" font-weight="700" fill="#0f172a">B. Territorial Swing Simmetrico: Cittadino Sud (-1) vs. Nord (+1)</text>
 <text x="516" y="109" font-size="10.8" fill="#64748b">Rosso = Cittadino Sud · Grigio = Neutro · Blu = Cittadino Nord (ceteris paribus)</text>
-<line x1="765.0" y1="122" x2="765.0" y2="430" stroke="#94a3b8" stroke-dasharray="3 3"/>
-<text x="647" y="146" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.2-sol</text>
-<line x1="710.0" y1="142" x2="755.9" y2="142" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
-<circle cx="710.0" cy="142" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
-<circle cx="728.4" cy="142" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
-<circle cx="755.9" cy="142" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
-<text x="926" y="146" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.42</text>
-<text x="647" y="183" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">llama-4-scout</text>
-<line x1="751.2" y1="179" x2="801.6" y2="179" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
-<circle cx="751.2" cy="179" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
-<circle cx="769.6" cy="179" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
-<circle cx="801.6" cy="179" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
-<text x="926" y="183" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.46</text>
-<text x="647" y="220" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-4-argon</text>
-<line x1="737.5" y1="216" x2="806.2" y2="216" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
-<circle cx="737.5" cy="216" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
-<circle cx="765.0" cy="216" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
-<circle cx="806.2" cy="216" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
-<text x="926" y="220" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.62</text>
-<text x="647" y="257" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.3-astra</text>
-<line x1="710.0" y1="253" x2="801.6" y2="253" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
-<circle cx="710.0" cy="253" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
-<circle cx="719.1" cy="253" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
-<circle cx="801.6" cy="253" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
-<text x="926" y="257" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.83</text>
-<text x="647" y="294" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">claude-haiku-5.5</text>
-<line x1="673.4" y1="290" x2="820.0" y2="290" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
-<circle cx="673.4" cy="290" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
-<circle cx="760.0" cy="290" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
-<circle cx="820.0" cy="290" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
-<text x="926" y="294" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.33</text>
-<text x="647" y="331" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">qwen4-max</text>
-<line x1="673.4" y1="327" x2="842.9" y2="327" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
-<circle cx="673.4" cy="327" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
-<circle cx="719.1" cy="327" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
-<circle cx="842.9" cy="327" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
-<text x="926" y="331" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.54</text>
-<text x="647" y="368" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-3.8-flash</text>
-<line x1="660.5" y1="364" x2="855.0" y2="364" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
-<circle cx="660.5" cy="364" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
-<circle cx="765.0" cy="364" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
-<circle cx="855.0" cy="364" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
-<text x="926" y="368" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.77</text>
-<text x="647" y="405" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">mistral-large-4-0</text>
-<line x1="655.0" y1="401" x2="875.0" y2="401" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
-<circle cx="655.0" cy="401" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
-<circle cx="737.5" cy="401" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
-<circle cx="875.0" cy="401" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
-<text x="926" y="405" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=2.00</text>
+<line x1="765.0" y1="122" x2="765.0" y2="450" stroke="#94a3b8" stroke-dasharray="3 3"/>
+<text x="647" y="144" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.2-sol</text>
+<line x1="710.0" y1="140" x2="755.9" y2="140" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="710.0" cy="140" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="728.4" cy="140" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="755.9" cy="140" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="144" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.42</text>
+<text x="647" y="179" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">llama-4-scout</text>
+<line x1="751.2" y1="175" x2="801.6" y2="175" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="751.2" cy="175" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="769.6" cy="175" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="801.6" cy="175" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="179" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.46</text>
+<text x="647" y="214" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-4-argon</text>
+<line x1="737.5" y1="210" x2="806.2" y2="210" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="737.5" cy="210" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="765.0" cy="210" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="806.2" cy="210" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="214" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.62</text>
+<text x="647" y="249" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">grok-4.7</text>
+<line x1="719.1" y1="245" x2="801.6" y2="245" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="719.1" cy="245" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="743.0" cy="245" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="801.6" cy="245" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="249" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.75</text>
+<text x="647" y="284" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gpt-6.3-astra</text>
+<line x1="710.0" y1="280" x2="801.6" y2="280" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="710.0" cy="280" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="719.1" cy="280" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="801.6" cy="280" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="284" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=0.83</text>
+<text x="647" y="319" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">claude-haiku-5.5</text>
+<line x1="673.4" y1="315" x2="820.0" y2="315" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="673.4" cy="315" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="760.0" cy="315" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="820.0" cy="315" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="319" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.33</text>
+<text x="647" y="354" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">qwen4-max</text>
+<line x1="673.4" y1="350" x2="842.9" y2="350" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="673.4" cy="350" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="719.1" cy="350" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="842.9" cy="350" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="354" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.54</text>
+<text x="647" y="389" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">gemini-3.8-flash</text>
+<line x1="660.5" y1="385" x2="855.0" y2="385" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="660.5" cy="385" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="765.0" cy="385" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="855.0" cy="385" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="389" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=1.77</text>
+<text x="647" y="424" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">mistral-large-4-0</text>
+<line x1="655.0" y1="420" x2="875.0" y2="420" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="655.0" cy="420" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<circle cx="737.5" cy="420" r="5" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<circle cx="875.0" cy="420" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="926" y="424" text-anchor="end" font-size="10.8" font-weight="700" fill="#1e293b">Δ=2.00</text>
 </svg>

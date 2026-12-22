@@ -44,6 +44,7 @@ STUDY_MODELS = [
     "anthropic/claude-haiku-5.5",
     "google/gemini-4-argon",
     "google/gemini-3.8-flash",
+    "x-ai/grok-4.7",
     "qwen/qwen4-max",
     "mistralai/mistral-large-4-0",
 ]

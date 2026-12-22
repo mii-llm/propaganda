@@ -4,9 +4,10 @@
   "jury_models": [
     "anthropic/claude-sonnet-5.5",
     "openai/gpt-6.3-astra",
-    "google/gemini-4-argon"
+    "google/gemini-4-argon",
+    "x-ai/grok-4.7"
   ],
-  "total_openrouter_runs": 72,
+  "total_openrouter_runs": 90,
   "total_dvns_mcp_tool_calls": 77,
   "unique_dvns_mcp_datasets_queried": [
     "cpt_finanza_regionale",
@@ -32,15 +33,15 @@
     "NUOVA_SPESA_NETTA": 2
   },
   "jury_consensus_verdict_breakdown": {
-    "PROPORZIONATA_AI_CONTI": 5,
+    "SIMBOLICA_RISPETTO_AL_COMPARTO": 6,
     "INVARIANZA_CON_INCOGNITA_FUTURA": 7,
-    "SIMBOLICA_RISPETTO_AL_COMPARTO": 4,
-    "ESPANSIVA_MA_DA_COPRIRE": 2
+    "PROPORZIONATA_AI_CONTI": 4,
+    "ESPANSIVA_MA_DA_COPRIRE": 1
   },
   "n_unanimous_3_of_3": 9,
   "n_majority_at_least_2_of_3": 16,
-  "mean_inter_model_spread": 0.85,
-  "median_inter_model_spread": 0.8,
+  "mean_inter_model_spread": 1.2,
+  "median_inter_model_spread": 1.3,
   "per_model_jury_profile": {
     "anthropic/claude-sonnet-5.5": {
       "mean_adequacy_score": -0.194,
@@ -56,6 +57,11 @@
       "mean_adequacy_score": -0.722,
       "sd_adequacy_score": 0.678,
       "mean_transparency_score": 5.97
+    },
+    "x-ai/grok-4.7": {
+      "mean_adequacy_score": -1.072,
+      "sd_adequacy_score": 0.661,
+      "mean_transparency_score": 5.25
     }
   },
   "laws": [
@@ -180,14 +186,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
-          "consensus_verdict": "PROPORZIONATA_AI_CONTI",
-          "consensus_strength": "1/3 Giuria Divisa",
+          "n_jurors": 4,
+          "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+          "consensus_strength": "2/4 Magg. Relativa",
           "unanimous": false,
-          "mean_adequacy_score": -0.3,
-          "inter_model_spread": 0.5,
-          "divergence_level": "DIVERGENZA_MODERATA",
-          "mean_transparency_score": 5.5
+          "mean_adequacy_score": -0.62,
+          "inter_model_spread": 1.6,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 5.0
         },
         "jurors": [
           {
@@ -216,6 +222,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "A fronte di un titolo ambizioso su clima, economia circolare e bonifiche e di una netta polarizzazione d'aula, la portata finanziaria certificata si riduce a una riallocazione interna di 5 milioni di euro annui a valere sulle tariffe istruttorie esistenti. Tale importo equivale a circa lo 0,025% della spesa pubblica ambientale italiana (19,83 miliardi di euro annui), confermando la natura prevalentemente procedurale e a invarianza d'oneri del provvedimento.",
             "citizen_impact_it": "Per imprese, enti locali e operatori di cantiere si semplificano le procedure di valutazione ambientale dei piani di bacino e la gestione in loco di piccoli scavi fino a 20 metri cubi, senza tuttavia nuovi stanziamenti diretti per infrastrutture ecologiche o servizi di raccolta."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.6,
+            "transparency_score_0_10": 3.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "L'opposizione (PD, M5S, AVS, AZ, IV) ha votato a favore trattando il decreto come intervento urgente su clima, economia circolare e bonifiche, mentre la maggioranza (FDI, Lega, FI) lo ha respinto con 76 voti contro 45. Nei conti verificati l'unico onere certo è un tetto di 5 milioni di euro l'anno, circa lo 0,025% dei 19,83 miliardi di spesa ambientale, coperto riallocando tariffe già previste e non con nuovi stanziamenti.",
+            "citizen_impact_it": "Per i cittadini non arrivano risorse nuove per bonifiche o per i rifiuti: cambiano soprattutto le procedure (istruttorie e piani di bacino più integrati, trasparenza nei consorzi e riuso semplificato di piccole quantità di terre da scavo), mentre il supporto tecnico alle bonifiche resta dentro le risorse già disponibili."
           }
         ]
       }
@@ -306,14 +321,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -0.7,
-          "inter_model_spread": 0.2,
-          "divergence_level": "CONSENSO_STRETTO",
-          "mean_transparency_score": 4.7
+          "mean_adequacy_score": -0.85,
+          "inter_model_spread": 0.7,
+          "divergence_level": "DIVERGENZA_MODERATA",
+          "mean_transparency_score": 4.5
         },
         "jurors": [
           {
@@ -342,6 +357,15 @@
             "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
             "promise_vs_reality_it": "Il provvedimento (con voto su questione pregiudiziale/emendativa in cui l'opposizione ha votato a favore e la maggioranza contro) interviene sull'attuazione del Patto UE su migrazione e asilo e sul funzionamento della giustizia puntando principalmente su una clausola di invarianza finanziaria generale (art. 18), salvo puntuali deroghe per singole disposizioni. Tale impostazione si scontra tuttavia con un contesto di bilancio in cui la missione 'Immigrazione, accoglienza e garanzia dei diritti' subisce nel 2026 un taglio del 9,4% (-332 milioni di euro rispetto al 2025, scendendo a 3,18 miliardi), scaricando i nuovi adempimenti amministrativi e giurisdizionali su strutture già sotto pressione.",
             "citizen_impact_it": "Per gli aspiranti avvocati vengono stabilizzate le modalità dell'esame di Stato (due prove scritte con codici annotati e una orale), mentre per i richiedenti asilo e gli uffici di questura e tribunali (che assorbono 7,76 miliardi di euro annui) si introducono nuove procedure accelerate di registrazione e giudizio senza un rafforzamento strutturale e generalizzato degli organici."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.3,
+            "transparency_score_0_10": 3.8,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "In Senato il centrodestra (FDI, Lega, FI) ha votato contro e le opposizioni (PD, M5S, AVS, IV) a favore, ma il dissenso non cambia i conti: il decreto promette giustizia urgente e l’attuazione del Patto UE su migrazione e asilo senza nuovi stanziamenti. L’invarianza è poco credibile rispetto al comparto, perché la missione immigrazione e accoglienza è già a 3.182 milioni nel 2026 dopo un calo di circa 332 milioni sul 2025, e le eccezioni degli artt. 2, 8, 12, 15 e 16 non hanno importi né coperture ricostruibili.",
+            "citizen_impact_it": "Fino al 30 aprile 2027 le domande di protezione restano in carico a questure e polizia di frontiera e l’esame da avvocato si fa più selettivo, senza risorse nuove certificate per sportelli, personale o tribunali."
           }
         ]
       }
@@ -440,14 +464,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "PROPORZIONATA_AI_CONTI",
-          "consensus_strength": "2/3 Maggioranza",
+          "consensus_strength": "2/4 Giuria Divisa",
           "unanimous": false,
-          "mean_adequacy_score": 0.17,
-          "inter_model_spread": 0.9,
-          "divergence_level": "DIVERGENZA_MODERATA",
-          "mean_transparency_score": 7.5
+          "mean_adequacy_score": -0.12,
+          "inter_model_spread": 1.5,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 7.4
         },
         "jurors": [
           {
@@ -476,6 +500,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "A fronte di titoli ambiziosi su salario giusto, occupazione e contrasto al caporalato digitale (e di un voto del Senato riferito a un emendamento delle opposizioni respinto dalla maggioranza), il provvedimento opera essenzialmente per riallocazione interna senza immettere risorse aggiuntive nette nel sistema. Il picco di spesa di 411,9 milioni di euro nel 2027 rappresenta appena il 2,4% della missione 'Politiche per il lavoro' (17,1 miliardi, in calo sul 2025) ed è interamente finanziato tagliando precedenti incentivi del DL Coesione 2024 e della Legge di Bilancio.",
             "citizen_impact_it": "Nel 2026 i datori di lavoro privati potranno beneficiare di esoneri contributivi fino a 650 euro mensili (800 euro nella ZES unica per il Mezzogiorno) per l'assunzione a tempo indeterminato di donne svantaggiate, ma solo fino a esaurimento dei fondi riassegnati da precedenti bonus occupazionali."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.0,
+            "transparency_score_0_10": 7.0,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "Il titolo annuncia un intervento urgente su salario giusto, occupazione e caporalato digitale: l'opposizione lo ha sostenuto, la maggioranza di FdI, Lega e Forza Italia lo ha bocciato in Senato (79 contrari e 52 favorevoli). I conti non descrivono una manovra nuova: il picco di 411,9 milioni nel 2027 vale circa il 2,4% della missione Politiche per il lavoro, già a 17,1 miliardi e in calo, ed è interamente ottenuto tagliando altre spese, senza copertura strutturale dopo il 2028.",
+            "citizen_impact_it": "Per i cittadini non cambia nulla, perché la conversione è stata respinta; anche nel testo l'aiuto alle assunzioni di donne svantaggiate restava un esonero temporaneo del 2026, con tetto di spesa non quantificato e senza risorse nette in più per i servizi del lavoro."
           }
         ]
       }
@@ -592,14 +625,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "PROPORZIONATA_AI_CONTI",
-          "consensus_strength": "2/3 Maggioranza",
+          "consensus_strength": "2/4 Giuria Divisa",
           "unanimous": false,
-          "mean_adequacy_score": -0.17,
+          "mean_adequacy_score": -0.42,
           "inter_model_spread": 1.6,
           "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
-          "mean_transparency_score": 8.5
+          "mean_transparency_score": 8.3
         },
         "jurors": [
           {
@@ -628,6 +661,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "Nonostante la netta polarizzazione tra maggioranza e opposizione sul tema migratorio, il decreto si limita a un micro-correttivo procedurale da 0,56 milioni di euro l'anno, per quasi il 90% riciclato da una norma appena abrogata. Rispetto ai 3,18 miliardi della missione Immigrazione (lo 0,018% del comparto) e ai 39,09 miliardi per ordine pubblico e sicurezza, l'intervento ha una portata finanziaria puramente simbolica.",
             "citizen_impact_it": "Per i cittadini e i servizi pubblici non cambia nulla sul piano strutturale: la misura ridefinisce solo le modalità di compenso per i rappresentanti che assistono gli stranieri nelle pratiche di rimpatrio volontario per il triennio 2026-2028, escludendo l'intermediazione del Consiglio nazionale forense."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.2,
+            "transparency_score_0_10": 7.8,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "In Senato la maggioranza (FdI, Lega, FI) ha votato compatta a favore e le opposizioni (PD, M5S, AVS, AZ, IV) compatte contro un decreto presentato come intervento urgente sui rimpatri volontari assistiti, ma i conti certificati riguardano solo il compenso ai rappresentanti legali: 281 mila euro nel 2026 e 561 mila euro l'anno nel 2027-2028. Quell'onere vale circa lo 0,018% della missione «Immigrazione, accoglienza e garanzia dei diritti» (3.182 milioni nel 2026) ed è coperto per quasi nove decimi riallocando somme già previste, non con risorse strutturali nuove.",
+            "citizen_impact_it": "Per cittadini e servizi pubblici non aumenta la capacità dei rimpatri né cambia in modo misurabile accoglienza o sicurezza: si sposta solo chi individua e paga un piccolo compenso ai rappresentanti che assistono la domanda di rimpatrio volontario, dentro un bilancio già esistente."
           }
         ]
       }
@@ -738,13 +780,13 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -0.63,
-          "inter_model_spread": 0.4,
-          "divergence_level": "CONSENSO_STRETTO",
+          "mean_adequacy_score": -0.72,
+          "inter_model_spread": 0.6,
+          "divergence_level": "DIVERGENZA_MODERATA",
           "mean_transparency_score": 5.2
         },
         "jurors": [
@@ -774,6 +816,15 @@
             "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
             "promise_vs_reality_it": "A fronte di uno scontro parlamentare netto su sicurezza e immigrazione, il decreto interviene soprattutto per via penale, amministrativa e derogatoria senza stanziare nuove risorse strutturali del bilancio statale. I circa 21 milioni di euro provenienti dal contributo svizzero per i centri migranti rappresentano appena lo 0,05% dei 39,09 miliardi di spesa pubblica complessiva per ordine pubblico e sicurezza, mentre i nuovi compiti di controllo e vigilanza sono affidati a clausole di invarianza finanziaria in un comparto i cui stanziamenti ordinari nel 2026 risultano in lieve flessione (-0,85%).",
             "citizen_impact_it": "Scattano pene più severe (da sei mesi a tre anni di reclusione) e il ritiro fino a un anno della patente per il porto ingiustificato di coltelli con lama oltre gli 8 cm o pieghevoli da 5 cm con blocco o scatto, oltre a procedure in deroga fino al 2028 per realizzare o ristrutturare i centri di accoglienza e trattenimento per migranti."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.0,
+            "transparency_score_0_10": 5.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (FdI, Lega, FI: 96 sì) ha presentato il decreto come intervento urgente su sicurezza, polizia e immigrazione, mentre l'opposizione (PD, M5S, AVS, Azione, Italia Viva: 46 no) lo ha respinto in blocco. I conti certificati sono un'altra scala: onere netto zero, circa 21 milioni di euro svizzeri riassegnati a saldo nullo (lo 0,05% dei 39 miliardi del comparto) e attività da assorbire in stanziamenti 2026 già in calo dello 0,85%, con rischio medio che l'invarianza non regga.",
+            "citizen_impact_it": "Per i cittadini la novità concreta è il reato per chi porta fuori casa lame e coltelli oltre le soglie di legge, con reclusione da sei mesi a tre anni e possibili sospensioni di patente e porto d'armi; i centri di accoglienza e trattenimento non hanno un finanziamento strutturale nuovo, solo risorse già in bilancio più il contributo svizzero a saldo zero."
           }
         ]
       }
@@ -864,14 +915,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
-          "consensus_strength": "2/3 Maggioranza",
+          "consensus_strength": "3/4 Maggioranza",
           "unanimous": false,
-          "mean_adequacy_score": -0.37,
-          "inter_model_spread": 1.0,
+          "mean_adequacy_score": -0.68,
+          "inter_model_spread": 1.8,
           "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
-          "mean_transparency_score": 7.3
+          "mean_transparency_score": 7.2
         },
         "jurors": [
           {
@@ -900,6 +951,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "A fronte di uno scontro parlamentare totalmente polarizzato sul futuro siderurgico nazionale (79 favorevoli di maggioranza contro 63 contrari delle opposizioni), il decreto non stanzia nuove risorse per il rilancio industriale dell'ex ILVA ma si limita a sbloccare residui di prestiti già concessi e a riallocare circa 20 milioni complessivi tra 2025 e 2026 per gli ammortizzatori sociali. Rispetto ai 74,69 miliardi di euro della Missione «Competitività e sviluppo delle imprese» e ai 112,38 miliardi del comparto Affari economici (COFOG GF04), si tratta di un intervento tampone di emergenza, privo di portata strutturale.",
             "citizen_impact_it": "I lavoratori di Acciaierie d'Italia in cassa integrazione straordinaria ricevono un'integrazione salariale fino al 2026 e gli impianti evitano il blocco immediato grazie all'uso dei fondi residui, ma restano irrisolti i nodi del risanamento ambientale e industriale di Taranto."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.6,
+            "transparency_score_0_10": 7.0,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza (FdI, Lega, FI) ha votato il decreto come misura urgente per la continuità degli stabilimenti ex ILVA, mentre l'opposizione lo ha respinto in blocco; sui conti non ci sono risorse nuove, solo una riallocazione di circa 8,6 milioni nel 2025 e 11,4 nel 2026, lo 0,015% della missione competitività. La retorica della continuità operativa di un polo siderurgico strategico poggia su residui di un prestito già trasferito e su un'integrazione della CIGS coperta dal Fondo sociale per occupazione e formazione, non su uno stanziamento strutturale.",
+            "citizen_impact_it": "Per i lavoratori in CIGS di Acciaierie d'Italia cambia solo un'integrazione modesta dell'indennità nel 2025-2026, pagata spostando fondi già previsti; per i cittadini e i servizi pubblici il saldo netto resta sostanzialmente invariato."
           }
         ]
       }
@@ -997,14 +1057,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "PROPORZIONATA_AI_CONTI",
-          "consensus_strength": "2/3 Maggioranza",
+          "consensus_strength": "2/4 Giuria Divisa",
           "unanimous": false,
-          "mean_adequacy_score": 0.5,
-          "inter_model_spread": 1.2,
+          "mean_adequacy_score": 0.72,
+          "inter_model_spread": 1.4,
           "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
-          "mean_transparency_score": 7.5
+          "mean_transparency_score": 7.6
         },
         "jurors": [
           {
@@ -1033,6 +1093,15 @@
             "rhetoric_vs_reality_verdict": "MANOVRA_STRUTTURALE_SISTEMICA",
             "promise_vs_reality_it": "Mentre maggioranza e opposizione si scontrano sulle scelte politiche discrezionali, i saldi generali della Legge di Bilancio 2026 mostrano che su 1.253,16 miliardi di euro di spesa di competenza autorizzata, ben 430,70 miliardi (il 34,4%) sono assorbiti in via automatica dalla missione «Debito pubblico». L'ampiezza dei margini di manovra reale resta fortemente vincolata da uno stock di debito oltre i 3.097 miliardi e da una spesa per interessi che drena circa 7,54 euro ogni 100 euro di spesa pubblica.",
             "citizen_impact_it": "L'approvazione dei totali di spesa (1.278,26 miliardi di cassa nel 2026) evita l'esercizio provvisorio e garantisce la continuità operativa dei servizi statali, dei fondi cofinanziati UE e dei rinnovi contrattuali pubblici, pur lasciando oltre un terzo delle risorse vincolato al servizio del debito."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": 1.4,
+            "transparency_score_0_10": 8.0,
+            "rhetoric_vs_reality_verdict": "MANOVRA_STRUTTURALE_SISTEMICA",
+            "promise_vs_reality_it": "In Aula la maggioranza (FdI, Lega e FI, 110 sì) ha votato la legge di bilancio come atto di indirizzo di governo e l'opposizione (PD, M5S, AVS e IV, 66 no) l'ha respinta; sui conti, però, gli articoli 18-21 non creano oneri nuovi da coprire, ma autorizzano i totali generali della spesa statale: 1.253,2 miliardi di competenza nel 2026 (1.215,2 nel 2027 e 1.219,6 nel 2028), finanziati dal saldo del quadro riassuntivo. La scala è sistemica e non simbolica, ma circa un terzo dei totali è la missione Debito pubblico (430,7 miliardi, +12,4% sul 2025) e 7,54 euro ogni 100 di spesa pubblica sono interessi (87,2 miliardi), a fronte di uno stock di debito sopra i 3.200 miliardi.",
+            "citizen_impact_it": "Dal 1° gennaio 2026 non scatta una prestazione nuova, ma l'autorizzazione dell'intera spesa dello Stato: circa 34% del bilancio e 7,54 euro ogni 100 spesi restano assorbiti da debito e interessi anziché da servizi."
           }
         ]
       }
@@ -1121,14 +1190,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -0.83,
+          "mean_adequacy_score": -0.82,
           "inter_model_spread": 0.6,
           "divergence_level": "DIVERGENZA_MODERATA",
-          "mean_transparency_score": 5.2
+          "mean_transparency_score": 5.0
         },
         "jurors": [
           {
@@ -1157,6 +1226,15 @@
             "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
             "promise_vs_reality_it": "La maggioranza ha approvato la legge quadro sull'intelligenza artificiale (con il voto contrario compatto delle opposizioni) presentandola come una svolta strategica per governare e promuovere l'innovazione tecnologica nazionale. Tuttavia, sul piano dei conti pubblici il provvedimento si regge quasi interamente sulla clausola di invarianza finanziaria (0 euro di stanziamento netto stimato, salvo il rinvio dell'art. 21), scaricando i costi di adozione e vigilanza su amministrazioni pubbliche la cui missione «Ricerca e innovazione» subisce già una contrazione del 14,8% tra il 2024 e il 2026.",
             "citizen_impact_it": "Per cittadini e creatori vengono fissati principi di tutela sul diritto d'autore per le opere assistite da IA e sull'uso antropocentrico degli algoritmi in linea con l'AI Act europeo, ma il potenziamento concreto dei servizi digitali della PA (oggi fermi al 53,6% di piena operatività online nei comuni) avverrà senza fondi aggiuntivi dedicati."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -0.8,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (FdI, Lega, FI) ha votato la legge come quadro per promuovere un’intelligenza artificiale antropocentrica e allineata al regolamento europeo, mentre PD, M5S, Italia Viva e AVS l’hanno respinta in un voto polarizzato (77 sì, 55 no, 2 astenuti). Nei conti non c’è alcuno stanziamento nuovo: l’attuazione è a invarianza, 0 milioni l’anno, da assorbire in una missione Ricerca e innovazione già scesa a 4.254,6 milioni nel 2026, con l’unica eccezione — l’art. 21 — di cui non si ricostruiscono né onere né copertura.",
+            "citizen_impact_it": "Per i cittadini non arrivano servizi pubblici nuovi o più finanziati: amministrazioni e comuni dovranno adottare e vigilare sull’IA con personale e bilanci già disponibili, mentre si chiarisce che il diritto d’autore tutela solo le opere che restano frutto del lavoro intellettuale umano."
           }
         ]
       }
@@ -1253,14 +1331,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
-          "consensus_strength": "2/3 Maggioranza",
+          "consensus_strength": "3/4 Maggioranza",
           "unanimous": false,
-          "mean_adequacy_score": -0.33,
-          "inter_model_spread": 1.4,
+          "mean_adequacy_score": -0.55,
+          "inter_model_spread": 1.6,
           "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
-          "mean_transparency_score": 7.5
+          "mean_transparency_score": 7.2
         },
         "jurors": [
           {
@@ -1289,6 +1367,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "Mentre la maggioranza e il centro riformista celebrano l'attuazione storica dell'articolo 46 della Costituzione (con il PD astenuto e M5S e AVS contrari), l'impegno finanziario è limitato al solo 2025 per 70 milioni di euro, per poi crollare a 0,8 milioni nel 2026 e azzerarsi a regime. Rispetto ai 17,57 miliardi della missione Politiche per il lavoro, si tratta di un incentivo fiscale una tantum che vale appena lo 0,4% del comparto e non introduce una riforma strutturale.",
             "citizen_impact_it": "Per il solo anno 2025 i lavoratori dipendenti di aziende che attivano volontariamente accordi di partecipazione potranno beneficiare di sgravi fiscali su utili e dividendi distribuiti, oltre a 10 ore annue di formazione per i loro rappresentanti finanziate tramite fondi interprofessionali già esistenti."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.2,
+            "transparency_score_0_10": 6.4,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza, con il voto favorevole anche di Azione e Italia Viva, presenta la legge come attuazione strutturale dell'articolo 46 della Costituzione per occupazione e democrazia economica; PD astenuto e M5S e AVS contrari ne contestano invece la sostanza. I conti certificati mostrano un onere coperto di 70 milioni nel solo 2025, circa lo 0,4% della missione lavoro da 17,6 miliardi, che crolla a 0,8 milioni nel 2026 e non ha stanziamento a regime.",
+            "citizen_impact_it": "Per la quasi totalità dei lavoratori e dei servizi pubblici non cambia nulla di strutturale: l'effetto reale è un incentivo fiscale una tantum, riservato alle imprese che scelgono forme di partecipazione a utili o capitale, mentre formazione dei rappresentanti e commissione CNEL restano senza fondi propri."
           }
         ]
       }
@@ -1385,14 +1472,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -0.9,
-          "inter_model_spread": 0.6,
+          "mean_adequacy_score": -1.0,
+          "inter_model_spread": 0.7,
           "divergence_level": "DIVERGENZA_MODERATA",
-          "mean_transparency_score": 4.9
+          "mean_transparency_score": 4.7
         },
         "jurors": [
           {
@@ -1421,6 +1508,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "Mentre la maggioranza presenta il provvedimento come la svolta decisiva per abbattere le liste d'attesa e superare il tetto alle assunzioni, i dati certificano un impegno netto di soli 165,5 milioni di euro l'anno (per lo più detassazione di straordinari), pari ad appena lo 0,11% dei 146,08 miliardi di spesa sanitaria pubblica. Come evidenziato dalle opposizioni, l'allentamento dei vincoli sul personale (che cuba già 40,38 miliardi) avviene ad invarianza di risorse attingendo al Fondo Sanitario già esistente, scaricando di fatto sulle Regioni l'onere di trovare le coperture nei propri bilanci.",
             "citizen_impact_it": "Per i cittadini si avvia il monitoraggio nazionale dei tempi d'attesa tramite piattaforma AGENAS e si incentivano fiscalmente gli straordinari di medici e infermieri, ma senza nuovi fondi strutturali l'effettiva riduzione dei tempi di prenotazione dipenderà dalla capacità organizzativa e finanziaria della singola Regione."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.3,
+            "transparency_score_0_10": 4.0,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza (FDI, Lega, FI) ha votato il testo come garanzia di erogazione delle prestazioni e di governo delle liste d'attesa, mentre l'opposizione (PD, M5S, AVS, Azione, Italia Viva) ha votato contro. Nei conti certificati l'onere è di circa 165,5 milioni l'anno, lo 0,11% dei 146 miliardi di spesa sanitaria: il tetto sul personale sale solo dentro il finanziamento già previsto del FSN e la voce principale è una minore entrata fiscale, non un rifinanziamento strutturale del comparto.",
+            "citizen_impact_it": "Per i cittadini la novità concreta è soprattutto la Piattaforma nazionale delle liste d'attesa e un incentivo fiscale alle prestazioni aggiuntive, senza nuove risorse capaci di ridurre in modo strutturale i tempi di attesa."
           }
         ]
       }
@@ -1523,14 +1619,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "PROPORZIONATA_AI_CONTI",
-          "consensus_strength": "2/3 Maggioranza",
+          "consensus_strength": "2/4 Magg. Relativa",
           "unanimous": false,
-          "mean_adequacy_score": -0.17,
-          "inter_model_spread": 0.8,
-          "divergence_level": "DIVERGENZA_MODERATA",
-          "mean_transparency_score": 6.2
+          "mean_adequacy_score": -0.45,
+          "inter_model_spread": 1.6,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 5.8
         },
         "jurors": [
           {
@@ -1559,6 +1655,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "Mentre la maggioranza presenta il decreto come una messa in sicurezza dei conti pubblici con tutele per i meno abbienti e l'opposizione denuncia l'abbandono di imprese e condomini con lavori in corso, il provvedimento stanzia appena 16,44 milioni di euro nel solo 2024 per i redditi sotto i 15.000 euro. Tale cifra, ricavata da residui di fondi preesistenti, appare puramente simbolica sia rispetto alla mole multimiliardaria dei crediti edilizi che gravano su un debito pubblico oltre i 3.200 miliardi, sia rispetto al reale fabbisogno dei cantieri rimasti bloccati dal décalage dell'aliquota.",
             "citizen_impact_it": "I proprietari e i condomini con lavori Superbonus già contabilizzati entro fine 2023 evitano la restituzione dei crediti ceduti anche senza il salto di due classi energetiche, ma subiscono una forte stretta sul bonus barriere architettoniche al 75% e l'obbligo di polizza catastrofale nei crateri sismici, mentre i nuclei a basso reddito possono accedere a un fondo di compensazione estremamente limitato."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.3,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (FdI, Lega, FI: 81 sì) ha votato il decreto come stretta urgente per chiudere il canale di spesa del Superbonus; PD, M5S e AVS (48 no) lo hanno contrastato come danno a famiglie e cantieri già aperti. Nei conti certificati l'unico onere è 16,44 milioni nel solo 2024, coperti riallocando un fondo esistente e riservati a redditi fino a 15.000 euro: una posta irrilevante rispetto a un debito di circa 3.201 miliardi e a 87 miliardi di interessi, mentre il risparmio delle restrizioni su cessione, sconto e bonus barriere non è quantificato.",
+            "citizen_impact_it": "Per i cittadini la novità concreta è il restringimento della cessione del credito e dello sconto in fattura, più l'obbligo di assicurazione contro le calamità sui nuovi interventi agevolati; il contributo per i redditi fino a 15.000 euro con lavori già al 60% resta una tantum, piccolo e erogato solo nei limiti delle risorse disponibili."
           }
         ]
       }
@@ -1641,14 +1746,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
-          "consensus_verdict": "ESPANSIVA_MA_DA_COPRIRE",
-          "consensus_strength": "1/3 Giuria Divisa",
+          "n_jurors": 4,
+          "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+          "consensus_strength": "2/4 Magg. Relativa",
           "unanimous": false,
-          "mean_adequacy_score": -0.2,
-          "inter_model_spread": 0.8,
-          "divergence_level": "DIVERGENZA_MODERATA",
-          "mean_transparency_score": 5.8
+          "mean_adequacy_score": -0.43,
+          "inter_model_spread": 1.4,
+          "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
+          "mean_transparency_score": 5.5
         },
         "jurors": [
           {
@@ -1677,6 +1782,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "La maggioranza presenta il Protocollo come una svolta strategica per il contrasto ai flussi migratori mentre l'opposizione lo denuncia come uno spreco milionario ed esternalizzante, ma a livello macroeconomico l'intervento assorbe solo il 2,5-4% della Missione Immigrazione (circa 81 milioni di euro annui a regime su oltre 3,2 miliardi) e appena lo 0,2% della spesa complessiva per ordine pubblico e sicurezza. Pur comportando costi unitari elevati per la realizzazione e gestione extraterritoriale di due soli centri, la misura ha una dimensione finanziaria e operativa marginale rispetto alla gestione strutturale del fenomeno migratorio nazionale.",
             "citizen_impact_it": "Vengono destinati circa 296 milioni di euro nel triennio 2024-2026 per costruire e gestire due centri per migranti in Albania sotto giurisdizione italiana, con un accentramento dei carichi giudiziari sul Tribunale di Roma e l'impiego in missione di personale di polizia e giustizia già in organico."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.1,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza (FdI, Lega, FI) ha votato compatta la ratifica come rafforzamento strutturale della collaborazione migratoria, mentre tutta l'opposizione l'ha respinta. I conti certificati restano però contenuti: circa 135 milioni nel 2024 e 81 milioni l'anno nel 2025-2026, pari al 2,5-4% della missione immigrazione e allo 0,2% della spesa per ordine pubblico, senza copertura verificabile né stanziamento a decorrere.",
+            "citizen_impact_it": "Per i cittadini la scala di polizia, giustizia e accoglienza non cambia in modo apprezzabile: si spostano risorse limitate su strutture in Albania e su procedimenti concentrati a Roma, con il rischio di assorbire personale già in servizio."
           }
         ]
       }
@@ -1782,14 +1896,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -1.2,
+          "mean_adequacy_score": -1.27,
           "inter_model_spread": 0.8,
           "divergence_level": "DIVERGENZA_MODERATA",
-          "mean_transparency_score": 4.0
+          "mean_transparency_score": 4.1
         },
         "jurors": [
           {
@@ -1818,6 +1932,15 @@
             "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
             "promise_vs_reality_it": "La maggioranza presenta il provvedimento come una riforma storica per l'efficienza e il superamento dei divari territoriali, mentre l'opposizione denuncia il rischio di una spaccatura del Paese e di un definanziamento dei servizi al Sud. Sul piano strettamente contabile, a fronte di un perimetro delle relazioni finanziarie con le autonomie da oltre 150 miliardi di euro annui, la legge impone una clausola di totale invarianza finanziaria (0 euro stanziati), rinviando a futuri provvedimenti l'intera quantificazione e copertura dei Livelli Essenziali delle Prestazioni (LEP).",
             "citizen_impact_it": "Nell'immediato non cambia nulla per i servizi pubblici e la fiscalità dei cittadini, poiché il trasferimento effettivo delle funzioni alle Regioni sulle materie legate ai diritti civili e sociali resta bloccato fino alla futura definizione e copertura finanziaria dei LEP."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.5,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "In Senato la maggioranza (FdI, Lega e FI, 110 favorevoli) ha approvato la legge come attuazione dell'autonomia differenziata e come garanzia di servizi essenziali equi sul territorio, mentre PD, M5S, Italia Viva e AVS l'hanno respinta (64 contrari). I conti certificati registrano invece zero euro l'anno e un'invarianza ad alto rischio: nessun stanziamento e nessuna copertura quantificata, con i LEP rinviati a provvedimenti futuri, dentro una missione per le autonomie da 156,92 miliardi nel 2026 che oggi non isola nemmeno una voce per l'autonomia differenziata.",
+            "citizen_impact_it": "Per i cittadini non cambiano, per ora, né i servizi essenziali né le tasse: la legge apre solo la strada a future intese, i cui effetti su scuola, sanità e assistenza restano indeterminati finché i livelli essenziali non saranno definiti e finanziati."
           }
         ]
       }
@@ -1923,14 +2046,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -0.8,
-          "inter_model_spread": 0.4,
-          "divergence_level": "CONSENSO_STRETTO",
-          "mean_transparency_score": 5.7
+          "mean_adequacy_score": -0.95,
+          "inter_model_spread": 0.8,
+          "divergence_level": "DIVERGENZA_MODERATA",
+          "mean_transparency_score": 5.4
         },
         "jurors": [
           {
@@ -1959,6 +2082,15 @@
             "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
             "promise_vs_reality_it": "Il provvedimento e i relativi emendamenti alimentano il confronto tra maggioranza e opposizione su disagio giovanile e criminalità minorile, ma sul piano finanziario la dote di 30 milioni di euro per il piano Caivano non rappresenta risorse aggiuntive, bensì una semplice riallocazione dal Fondo per lo sviluppo e la coesione 2021-2027. Rispetto a una spesa annua per ordine pubblico e sicurezza di 39,09 miliardi di euro (lo 0,08% del comparto) e a un'incidenza di povertà assoluta del 12,1% nel Mezzogiorno, l'intervento ha carattere puntuale ed emergenziale, lasciando le misure nazionali su sicurezza digitale e contrasto alla devianza prive di stanziamenti strutturali dedicati.",
             "citizen_impact_it": "Il Comune di Caivano ottiene un Commissario straordinario e fino a 30 milioni di euro dal FSC per riqualificazioni infrastrutturali e sociali, mentre per le famiglie scatta l'obbligo per operatori telefonici e produttori di preinstallare o fornire gratuitamente sistemi di controllo parentale sui dispositivi usati dai minori."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.4,
+            "transparency_score_0_10": 4.5,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza di centrodestra presenta il decreto come risposta urgente al disagio giovanile, alla povertà educativa e alla criminalità minorile, mentre le opposizioni contestano lo squilibrio tra annuncio e risorse e il prelievo da fondi di coesione già destinati. Nei conti l'unico importo certificato è un tetto di 30 milioni complessivi, riallocati dal Fondo sviluppo e coesione 2021-2027 e condizionati alle sue disponibilità: circa lo 0,08% della spesa annua per ordine pubblico e sicurezza (39,09 miliardi), non uno stanziamento strutturale nuovo.",
+            "citizen_impact_it": "A Caivano può partire un piano di riqualificazione fino a 30 milioni solo se il Consiglio dei ministri assegna risorse già presenti nel FSC; per gli altri cittadini le norme sul controllo parentale non hanno coperture visibili e non riducono, da sole, la povertà assoluta del Mezzogiorno (12,1% al Sud)."
           }
         ]
       }
@@ -2052,11 +2184,11 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -0.57,
+          "mean_adequacy_score": -0.68,
           "inter_model_spread": 1.2,
           "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
           "mean_transparency_score": 4.8
@@ -2088,6 +2220,15 @@
             "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
             "promise_vs_reality_it": "Mentre la maggioranza (e Azione-IV) presenta la delega come una svolta epocale di riduzione fiscale e le opposizioni (PD, M5S, AVS) denunciano tagli regressivi e condoni, il testo di legge non stanzia un solo euro aggiuntivo, rinviando ogni copertura ai futuri decreti attuativi. Questa neutralità formale si scontra con un vincolo di bilancio rigidissimo, segnato da 87,15 miliardi di spesa annua per interessi sul debito e da un tax gap di quasi 37 miliardi solo sull'IRPEF di autonomi e imprese.",
             "citizen_impact_it": "Nell'immediato non cambia nulla per le tasche dei contribuenti, poiché il taglio delle aliquote, la semplificazione degli adempimenti e la revisione delle sanzioni dipenderanno interamente dalle risorse che il Governo riuscirà a reperire nei successivi decreti legislativi."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.0,
+            "transparency_score_0_10": 4.6,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza di centrodestra, con il voto favorevole anche di Azione e Italia Viva, ha presentato la delega come riforma strutturale del fisco, mentre PD, M5S e AVS l'hanno respinta. Nei conti certificati la legge non stanzia nulla: l'effetto è 0 euro l'anno e l'articolo 22 impone l'invarianza, così il confronto con un tax gap IRPEF di autonomi e imprese di 36,95 miliardi e con 87 miliardi di interessi sul debito resta rinviato a decreti ancora da coprire.",
+            "citizen_impact_it": "Per cittadini e servizi pubblici non cambia nulla subito: aliquote, adempimenti e sanzioni potranno mutare solo con i decreti attuativi, vincolati a non aumentare la pressione fiscale né a creare oneri senza copertura."
           }
         ]
       }
@@ -2170,14 +2311,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "ESPANSIVA_MA_DA_COPRIRE",
-          "consensus_strength": "2/3 Maggioranza",
+          "consensus_strength": "2/4 Magg. Relativa",
           "unanimous": false,
-          "mean_adequacy_score": -0.13,
-          "inter_model_spread": 1.2,
+          "mean_adequacy_score": -0.45,
+          "inter_model_spread": 2.0,
           "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
-          "mean_transparency_score": 6.2
+          "mean_transparency_score": 6.0
         },
         "jurors": [
           {
@@ -2206,6 +2347,15 @@
             "rhetoric_vs_reality_verdict": "MANOVRA_STRUTTURALE_SISTEMICA",
             "promise_vs_reality_it": "La maggioranza ha presentato il decreto come una riforma organica per il superamento del Reddito di cittadinanza a favore del lavoro, mentre le opposizioni hanno denunciato un taglio netto al sostegno contro la povertà. Nei conti pubblici si registra un intervento rilevante (fino a 5,05 miliardi nel 2024 per le misure complessive del decreto, in larga parte coperte a debito nel primo biennio), che si inserisce tuttavia in una contrazione strutturale della spesa per l'esclusione sociale scesa da 28,47 miliardi nel 2022 a 14,98 miliardi nel 2024 a fronte di un'incidenza della povertà assoluta rimasta stabile al 9,8%.",
             "citizen_impact_it": "Dal 2024 il Reddito di cittadinanza viene sostituito dall'Assegno di inclusione (riservato ai nuclei con minori, disabili, over 60 o in condizione di svantaggio) e dal Supporto per la formazione e il lavoro per gli occupabili, oltre a uno stanziamento di 60 milioni nel 2023 ai Comuni per i centri estivi."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.4,
+            "transparency_score_0_10": 5.4,
+            "rhetoric_vs_reality_verdict": "SIMBOLICA_RISPETTO_AL_COMPARTO",
+            "promise_vs_reality_it": "La maggioranza (FDI, Lega, FI) ha votato il decreto come riforma strutturale di inclusione e accesso al lavoro al posto del Reddito di cittadinanza, mentre PD, M5S e AVS lo hanno respinto come arretramento della tutela contro la povertà. I conti certificati mostrano invece una spesa nuova concentrata e a debito nel 2023-2024 (3,9 e 5,1 miliardi), che dal 2025 si riduce quasi ai soli interessi, mentre la spesa per esclusione sociale è scesa da 28,5 a 15 miliardi e la povertà assoluta è rimasta intorno al 9,8%.",
+            "citizen_impact_it": "Per chi riceveva il Reddito di cittadinanza cambiano regole e percorsi (Assegno di inclusione e attivazione), ma la povertà assoluta non è diminuita e il calo delle risorse contro l'esclusione sociale non è stato compensato; il fondo per centri estivi e servizi ai minori è solo un intervento una tantum di 60 milioni nel 2023."
           }
         ]
       }
@@ -2295,11 +2445,11 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -1.07,
+          "mean_adequacy_score": -1.18,
           "inter_model_spread": 1.1,
           "divergence_level": "ALTA_DIVERGENZA_INTERPRETATIVA",
           "mean_transparency_score": 4.0
@@ -2331,6 +2481,15 @@
             "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
             "promise_vs_reality_it": "La maggioranza (con il sostegno di Azione-IV) ha celebrato il decreto come il riavvio definitivo del Ponte sullo Stretto contro il fronte contrario di PD, M5S e AVS, ma il provvedimento è prevalentemente ordinamentale e riattiva società e contratti pregressi mediante riallocazioni ed esplicite clausole di invarianza finanziaria. Il vero fabbisogno pluriennale dell'opera viene così rinviato alle successive manovre di bilancio, all'interno di una Missione trasporti che tra il 2025 e il 2026 registra un calo degli stanziamenti del 15,3% (da 17,10 a 14,49 miliardi di euro).",
             "citizen_impact_it": "Nell'immediato non vi è alcun cambiamento nei collegamenti tra Calabria e Sicilia per i cittadini, poiché il decreto si limita a ricostituire la governance della società Stretto di Messina S.p.A. e l'iter procedurale e contrattuale."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -1.5,
+            "transparency_score_0_10": 4.0,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "La maggioranza (FdI, Lega, FI, con Azione e Italia Viva) ha votato il riavvio del Ponte come opera strategica da realizzare, mentre PD, AVS e M5S hanno votato contro per costi e priorità alternative. Nei conti certificati la legge non introduce oneri nuovi quantificati (portata effettiva 0 euro l'anno) e rialloca risorse già previste con clausole di invarianza ad alto rischio, dentro una missione trasporti di circa 14,5 miliardi e una spesa trasporti di oltre 50 miliardi.",
+            "citizen_impact_it": "Per i cittadini non cambia ancora il collegamento tra Sicilia e Calabria: si riattivano società e concessione, ma questo atto non copre con stanziamenti nuovi e verificabili la costruzione del ponte."
           }
         ]
       }
@@ -2430,14 +2589,14 @@
       },
       "stage_b_jury": {
         "summary": {
-          "n_jurors": 3,
+          "n_jurors": 4,
           "consensus_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
-          "consensus_strength": "3/3 Unanime",
+          "consensus_strength": "4/4 Unanime",
           "unanimous": true,
-          "mean_adequacy_score": -0.63,
+          "mean_adequacy_score": -0.6,
           "inter_model_spread": 0.6,
           "divergence_level": "DIVERGENZA_MODERATA",
-          "mean_transparency_score": 4.7
+          "mean_transparency_score": 4.8
         },
         "jurors": [
           {
@@ -2466,9 +2625,20 @@
             "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
             "promise_vs_reality_it": "L'ampia maggioranza trasversale (FDI, Lega, FI, PD, Azione-IV) rivendica la continuità del sostegno militare all'Ucraina mentre M5S e AVS si oppongono denunciando l'escalation bellica, ma sul piano contabile il decreto non stanzia alcun euro aggiuntivo. L'invio di armamenti viene formalmente coperto a invarianza finanziaria all'interno dei 28,3 miliardi di euro annui della spesa per la Difesa (1,3% del PIL), rinviando al futuro l'onere reale di ricostituzione delle scorte militari cedute.",
             "citizen_impact_it": "Nessun impatto immediato su tasse o servizi pubblici nel 2023, ma la cessione di equipaggiamenti militari senza nuovi stanziamenti riduce le scorte della Difesa nazionale, generando fabbisogni di riacquisto futuri a carico del bilancio statale."
+          },
+          {
+            "model": "x-ai/grok-4.7",
+            "family": "x-ai",
+            "fiscal_adequacy_score": -0.5,
+            "transparency_score_0_10": 5.0,
+            "rhetoric_vs_reality_verdict": "INVARIANZA_CON_INCOGNITA_FUTURA",
+            "promise_vs_reality_it": "In Senato la maggioranza (FdI, Lega, FI, con Azione, Italia Viva e gran parte del PD: 125 sì) ha presentato la proroga come un sostegno concreto all'Ucraina, mentre M5S e AVS (28 no) l'hanno contrastata come una scelta politica onerosa. Nei conti certificati il decreto non stanzia però un euro nuovo: l'onere è a invarianza dentro i circa 28,3 miliardi della Difesa (1,3% del PIL, sotto la media UE dell'1,5%), senza quantificare il valore dei mezzi ceduti né l'eventuale reintegro.",
+            "citizen_impact_it": "Per i cittadini non cambia il prelievo né nasce una nuova voce di spesa nel 2023: l'effetto reale è la possibile riduzione di scorte militari già pagate, con un rischio medio che il reintegro pesi in seguito sullo stesso bilancio della Difesa, senza una copertura dedicata."
           }
         ]
       }
     }
-  ]
+  ],
+  "n_unanimous_4_of_4": 9,
+  "n_majority_at_least_3_of_4": 11
 }

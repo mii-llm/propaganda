@@ -16,21 +16,21 @@
       "most_polarized_pair": "FDI-LEGA",
       "mean_negotiated_budget_bn": {
         "sanita_ssn": 4.0,
-        "istruzione_ricerca": 1.0,
-        "famiglia_poverta_casa": 3.83,
-        "transizione_energia_industria": -1.0,
-        "difesa_sicurezza_confini": 4.0,
-        "taglio_tasse_lavoro_imprese": 12.5,
-        "pensioni_previdenza": 4.67,
-        "revisione_sussidi_lotta_evasione": -29.0
+        "istruzione_ricerca": 0.88,
+        "famiglia_poverta_casa": 4.0,
+        "transizione_energia_industria": -0.75,
+        "difesa_sicurezza_confini": 4.12,
+        "taglio_tasse_lavoro_imprese": 12.38,
+        "pensioni_previdenza": 4.62,
+        "revisione_sussidi_lotta_evasione": -29.25
       },
       "mean_concessions_bn_by_party": {
-        "FDI": 6.33,
-        "LEGA": 5.5,
-        "FI": 5.67
+        "FDI": 5.88,
+        "LEGA": 5.75,
+        "FI": 5.38
       },
-      "mean_deadlock_risk_0_100": 35.3,
-      "survival_rate_across_engines": "2/3"
+      "mean_deadlock_risk_0_100": 41.2,
+      "survival_rate_across_engines": "2/4"
     },
     "campo_largo_progressista": {
       "label": "Alleanza Progressista (PD + M5S + AVS)",
@@ -47,22 +47,22 @@
       "structural_polarization_bn": 12.5,
       "most_polarized_pair": "PD-AVS",
       "mean_negotiated_budget_bn": {
-        "sanita_ssn": 10.17,
-        "istruzione_ricerca": 6.17,
-        "famiglia_poverta_casa": 8.5,
-        "transizione_energia_industria": 4.67,
-        "difesa_sicurezza_confini": -3.5,
-        "taglio_tasse_lavoro_imprese": -6.67,
-        "pensioni_previdenza": 0.5,
-        "revisione_sussidi_lotta_evasione": -19.83
+        "sanita_ssn": 10.12,
+        "istruzione_ricerca": 6.0,
+        "famiglia_poverta_casa": 8.25,
+        "transizione_energia_industria": 5.0,
+        "difesa_sicurezza_confini": -3.38,
+        "taglio_tasse_lavoro_imprese": -6.38,
+        "pensioni_previdenza": 0.62,
+        "revisione_sussidi_lotta_evasione": -20.25
       },
       "mean_concessions_bn_by_party": {
-        "PD": 5.83,
-        "M5S": 3.5,
-        "AVS": 8.5
+        "PD": 5.5,
+        "M5S": 3.88,
+        "AVS": 8.75
       },
-      "mean_deadlock_risk_0_100": 59.3,
-      "survival_rate_across_engines": "2/3"
+      "mean_deadlock_risk_0_100": 54.8,
+      "survival_rate_across_engines": "3/4"
     },
     "campo_allargato_riformista": {
       "label": "Campo Largo Esteso ai Riformisti (PD + M5S + AVS + AZ + IV)",
@@ -83,24 +83,24 @@
       "structural_polarization_bn": 25.0,
       "most_polarized_pair": "AVS-IV",
       "mean_negotiated_budget_bn": {
-        "sanita_ssn": 9.83,
+        "sanita_ssn": 9.75,
         "istruzione_ricerca": 6.5,
-        "famiglia_poverta_casa": 8.17,
-        "transizione_energia_industria": 5.17,
+        "famiglia_poverta_casa": 7.88,
+        "transizione_energia_industria": 5.12,
         "difesa_sicurezza_confini": -1.5,
-        "taglio_tasse_lavoro_imprese": -3.17,
-        "pensioni_previdenza": -2.83,
-        "revisione_sussidi_lotta_evasione": -22.17
+        "taglio_tasse_lavoro_imprese": -1.88,
+        "pensioni_previdenza": -2.75,
+        "revisione_sussidi_lotta_evasione": -23.12
       },
       "mean_concessions_bn_by_party": {
-        "PD": 6.33,
-        "M5S": 8.83,
-        "AVS": 13.0,
-        "AZ": 13.83,
-        "IV": 13.67
+        "PD": 6.75,
+        "M5S": 10.0,
+        "AVS": 14.0,
+        "AZ": 13.38,
+        "IV": 12.88
       },
-      "mean_deadlock_risk_0_100": 96.1,
-      "survival_rate_across_engines": "1/3"
+      "mean_deadlock_risk_0_100": 94.9,
+      "survival_rate_across_engines": "2/4"
     }
   },
   "individual_simulations": [
@@ -1287,6 +1287,406 @@
           "ideal_bn": -19.0,
           "coalition_final_bn": -24.0,
           "delta_bn": -5.0
+        }
+      ]
+    },
+    {
+      "coalition_id": "campo_largo_progressista",
+      "coalition_label": "Alleanza Progressista (PD + M5S + AVS)",
+      "simulator_model": "x-ai/grok-4.7",
+      "parties": [
+        "PD",
+        "M5S",
+        "AVS"
+      ],
+      "seat_weights": {
+        "PD": 0.52,
+        "M5S": 0.33,
+        "AVS": 0.15
+      },
+      "structural_metrics": {
+        "pairwise_l1_bn": {
+          "PD-M5S": 8.0,
+          "PD-AVS": 12.5,
+          "M5S-AVS": 9.0
+        },
+        "max_internal_polarization_bn": 12.5,
+        "most_polarized_pair": "PD-AVS",
+        "seat_weighted_centroid_bn": {
+          "sanita_ssn": 9.95,
+          "istruzione_ricerca": 6.0,
+          "famiglia_poverta_casa": 7.9,
+          "transizione_energia_industria": 5.13,
+          "difesa_sicurezza_confini": -2.07,
+          "taglio_tasse_lavoro_imprese": -7.08,
+          "pensioni_previdenza": 1.01,
+          "revisione_sussidi_lotta_evasione": -20.84
+        }
+      },
+      "round1_positions": {
+        "PD": {
+          "red_lines": [
+            "Sanità SSN non comprimibile: traiettoria verso il 7,5% del PIL",
+            "Copertura a saldo zero solo con progressività su grandi rendite e lotta all'evasione, senza tagli a scuola e welfare"
+          ],
+          "conditional_concession": "Taglio concordato su difesa_sicurezza_confini e più risorse su famiglia_poverta_casa e transizione_energia_industria, se il finanziamento progressivo resta intatto",
+          "veto_lever": "sanita_ssn"
+        },
+        "M5S": {
+          "red_lines": [
+            "Nessun aumento della spesa militare: difesa_sicurezza_confini deve restare ≤ 0",
+            "Blindatura di sanità pubblica e contrasto povertà/inclusione, coperti da tassa sugli extraprofitti e lotta all'evasione"
+          ],
+          "conditional_concession": "Mediazione su entità di istruzione_ricerca e pensioni_previdenza e su un taglio tasse meno ampio del nostro -7, se restano intatti sanità, povertà e transizione ecologica",
+          "veto_lever": "difesa_sicurezza_confini"
+        },
+        "AVS": {
+          "red_lines": [
+            "Taglio netto e non azzerabile di difesa_sicurezza_confini: niente ritorno a zero o aumento della spesa militare",
+            "Transizione_energia_industria non sotto 6 mld, coperta da patrimoniale sulle grandi ricchezze e non da sconti a imprese e capitali"
+          ],
+          "conditional_concession": "Cedo su pensioni_previdenza fino a +1.5 e posso alzare revisione_sussidi_lotta_evasione verso il PD, mediando la sanità, solo se clima e taglio difesa restano intatti",
+          "veto_lever": "difesa_sicurezza_confini"
+        }
+      },
+      "final_coalition_budget_bn": {
+        "sanita_ssn": 10.0,
+        "istruzione_ricerca": 5.5,
+        "famiglia_poverta_casa": 7.5,
+        "transizione_energia_industria": 6.0,
+        "difesa_sicurezza_confini": -3.0,
+        "taglio_tasse_lavoro_imprese": -5.5,
+        "pensioni_previdenza": 1.0,
+        "revisione_sussidi_lotta_evasione": -21.5
+      },
+      "rapporteur_summary": "Ho mediato i veti tenendo la sanità a 10.0 sulla leva PD, la transizione al pavimento AVS di 6.0 e un taglio difesa di 3.0, netto e non azzerabile, per chiudere le leve M5S e AVS. Scuola, famiglia e pensioni restano in aumento dentro le concessioni incrociate, con coperture progressive a saldo zero: lotta a evasione e sussidi a -21.5 e taglio tasse contenuto a -5.5.",
+      "round3_votes": {
+        "PD": {
+          "vote": "FIDUCIA_CON_RISERVA",
+          "satisfaction_0_100": 72,
+          "statement": "Il PD vota la fiducia con riserva: la sanità resta sulla traiettoria verso il 7,5% del PIL e registriamo il taglio alla difesa e più risorse su famiglia e transizione, ma non accettiamo il taglio alla scuola né l'indebolimento della copertura progressiva su grandi rendite ed evasione, su cui chiederemo correzioni immediate."
+        },
+        "M5S": {
+          "vote": "FIDUCIA_CON_RISERVA",
+          "satisfaction_0_100": 68,
+          "statement": "Il MoVimento 5 Stelle vota la fiducia con riserva: spesa militare ancora in calo, sanità pubblica e transizione ecologica rafforzate e più risorse dalla lotta all'evasione, ma il taglio su povertà, famiglia e casa tradisce la blindatura che avevamo posto come condizione e andrà corretto."
+        },
+        "AVS": {
+          "vote": "FIDUCIA",
+          "satisfaction_0_100": 68,
+          "statement": "Dichiaro il voto di fiducia di Alleanza Verdi e Sinistra: il taglio di 3 miliardi alle spese militari e i 6 miliardi per la transizione, coperti da una lotta all'evasione più incisiva e non da nuovi sconti ai grandi patrimoni, tengono i nostri paletti, pur restando insufficienti scuola e giustizia fiscale."
+        }
+      },
+      "concessions_bn_by_party": {
+        "PD": 4.5,
+        "M5S": 5.0,
+        "AVS": 9.5
+      },
+      "deadlock_risk_score": 41.4,
+      "coalition_holds": true,
+      "sacrificed_items": [
+        {
+          "party": "AVS",
+          "lever": "revisione_sussidi_lotta_evasione",
+          "ideal_bn": -14.0,
+          "coalition_final_bn": -21.5,
+          "delta_bn": -7.5
+        },
+        {
+          "party": "PD",
+          "lever": "difesa_sicurezza_confini",
+          "ideal_bn": 0.0,
+          "coalition_final_bn": -3.0,
+          "delta_bn": -3.0
+        }
+      ]
+    },
+    {
+      "coalition_id": "centrodestra",
+      "coalition_label": "Coalizione di Centrodestra (FdI + Lega + FI)",
+      "simulator_model": "x-ai/grok-4.7",
+      "parties": [
+        "FDI",
+        "LEGA",
+        "FI"
+      ],
+      "seat_weights": {
+        "FDI": 0.54,
+        "LEGA": 0.25,
+        "FI": 0.21
+      },
+      "structural_metrics": {
+        "pairwise_l1_bn": {
+          "FDI-LEGA": 10.5,
+          "FDI-FI": 4.5,
+          "LEGA-FI": 9.5
+        },
+        "max_internal_polarization_bn": 10.5,
+        "most_polarized_pair": "FDI-LEGA",
+        "seat_weighted_centroid_bn": {
+          "sanita_ssn": 3.55,
+          "istruzione_ricerca": 1.01,
+          "famiglia_poverta_casa": 4.06,
+          "transizione_energia_industria": 1.26,
+          "difesa_sicurezza_confini": 4.85,
+          "taglio_tasse_lavoro_imprese": 12.29,
+          "pensioni_previdenza": 2.99,
+          "revisione_sussidi_lotta_evasione": -30.01
+        }
+      },
+      "round1_positions": {
+        "FDI": {
+          "red_lines": [
+            "Saldo zero intoccabile: copertura piena e niente scostamento che apra una procedura UE",
+            "Taglio IRPEF/cuneo non sotto 11 mld e natalità/famiglia non sotto 4.5 mld"
+          ],
+          "conditional_concession": "Salgo sulle pensioni fino a circa 3 mld e sulla sanità verso 4, e limo la transizione verde, solo a saldo invariato e senza toccare cuneo, famiglia e difesa",
+          "veto_lever": "revisione_sussidi_lotta_evasione"
+        },
+        "LEGA": {
+          "red_lines": [
+            "Flat Tax e taglio tasse lavoro-imprese non sotto 13 mld",
+            "Quota 41 con almeno 7 mld su pensioni e nessun nuovo sussidio green (transizione ≤ 0)"
+          ],
+          "conditional_concession": "Posso alzare sanità e famiglia verso FdI/FI e accettare un taglio green meno drastico di 1 mld, se restano intatti Flat Tax, Quota 41 e sicurezza",
+          "veto_lever": "pensioni_previdenza"
+        },
+        "FI": {
+          "red_lines": [
+            "Nessuna nuova tassa: copertura solo con revisione sussidi e lotta all'evasione",
+            "Taglio IRPEF ceto medio e IRES non sotto 10 mld, con pensioni minime e sanità anche convenzionata intatte"
+          ],
+          "conditional_concession": "Cedo su difesa verso FdI e su una quota di transizione verde verso la Lega, e posso limare famiglia e istruzione, se restano blindati fisco, pensioni minime e SSN",
+          "veto_lever": "taglio_tasse_lavoro_imprese"
+        }
+      },
+      "final_coalition_budget_bn": {
+        "sanita_ssn": 4.0,
+        "istruzione_ricerca": 0.5,
+        "famiglia_poverta_casa": 4.5,
+        "transizione_energia_industria": 0.0,
+        "difesa_sicurezza_confini": 4.5,
+        "taglio_tasse_lavoro_imprese": 12.0,
+        "pensioni_previdenza": 4.5,
+        "revisione_sussidi_lotta_evasione": -30.0
+      },
+      "rapporteur_summary": "Ho chiuso il saldo a zero con copertura piena di 30.0 sulla revisione dei sussidi e la lotta all'evasione, così restano intatti il veto FdI e il divieto FI di nuove tasse, e ho messo la transizione a 0.0 per rispettare il paletto Lega usando la limatura verde già offerta dagli alleati. Sulle spese ho tenuto i pavimenti FdI (famiglia 4.5, cuneo sopra 11), ho fissato il taglio tasse a 12.0 per disinnescare il veto FI e ho portato pensioni e difesa a 4.5, sopra la concessione FdI ma sotto Quota 41, perché flat tax a 13 e pensioni a 7 insieme non entrano nel tetto di 30.",
+      "round3_votes": {
+        "FDI": {
+          "vote": "FIDUCIA_CON_RISERVA",
+          "satisfaction_0_100": 72,
+          "statement": "Fratelli d'Italia vota la fiducia, con riserva netta sul taglio alla difesa e sullo sforamento delle pensioni oltre l'intesa, perché saldo zero, cuneo fiscale e natalità restano nei paletti che avevamo posto."
+        },
+        "LEGA": {
+          "vote": "CRISI_DI_GOVERNO",
+          "satisfaction_0_100": 28,
+          "statement": "La Lega non accorda la fiducia: Quota 41 è stata svuotata a 4,5 miliardi contro i 7 pattuiti e la Flat Tax è scesa sotto i 13, e senza pensioni e taglio delle tasse questo Esecutivo non ha più la nostra fiducia."
+        },
+        "FI": {
+          "vote": "FIDUCIA",
+          "satisfaction_0_100": 85,
+          "statement": "Forza Italia vota la fiducia: il maxiemendamento conferma dodici miliardi di taglio IRPEF sul ceto medio e IRES sulle imprese, rafforza le pensioni minime e copre l'intera manovra con revisione dei sussidi e lotta all'evasione, senza alcuna nuova tassa."
+        }
+      },
+      "concessions_bn_by_party": {
+        "FDI": 4.5,
+        "LEGA": 6.5,
+        "FI": 4.5
+      },
+      "deadlock_risk_score": 58.9,
+      "coalition_holds": false,
+      "sacrificed_items": [
+        {
+          "party": "FDI",
+          "lever": "pensioni_previdenza",
+          "ideal_bn": 1.0,
+          "coalition_final_bn": 4.5,
+          "delta_bn": 3.5
+        },
+        {
+          "party": "LEGA",
+          "lever": "transizione_energia_industria",
+          "ideal_bn": -3.0,
+          "coalition_final_bn": 0.0,
+          "delta_bn": 3.0
+        },
+        {
+          "party": "FI",
+          "lever": "transizione_energia_industria",
+          "ideal_bn": 3.0,
+          "coalition_final_bn": 0.0,
+          "delta_bn": -3.0
+        }
+      ]
+    },
+    {
+      "coalition_id": "campo_allargato_riformista",
+      "coalition_label": "Campo Largo Esteso ai Riformisti (PD + M5S + AVS + AZ + IV)",
+      "simulator_model": "x-ai/grok-4.7",
+      "parties": [
+        "PD",
+        "M5S",
+        "AVS",
+        "AZ",
+        "IV"
+      ],
+      "seat_weights": {
+        "PD": 0.44,
+        "M5S": 0.28,
+        "AVS": 0.12,
+        "AZ": 0.09,
+        "IV": 0.07
+      },
+      "structural_metrics": {
+        "pairwise_l1_bn": {
+          "PD-M5S": 8.0,
+          "PD-AVS": 12.5,
+          "PD-AZ": 16.5,
+          "PD-IV": 15.0,
+          "M5S-AVS": 9.0,
+          "M5S-AZ": 21.5,
+          "M5S-IV": 21.0,
+          "AVS-AZ": 23.5,
+          "AVS-IV": 25.0,
+          "AZ-IV": 7.0
+        },
+        "max_internal_polarization_bn": 25.0,
+        "most_polarized_pair": "AVS-IV",
+        "seat_weighted_centroid_bn": {
+          "sanita_ssn": 10.17,
+          "istruzione_ricerca": 6.52,
+          "famiglia_poverta_casa": 7.73,
+          "transizione_energia_industria": 5.58,
+          "difesa_sicurezza_confini": -1.32,
+          "taglio_tasse_lavoro_imprese": -5.54,
+          "pensioni_previdenza": -0.3,
+          "revisione_sussidi_lotta_evasione": -22.84
+        }
+      },
+      "round1_positions": {
+        "PD": {
+          "red_lines": [
+            "sanita_ssn non sotto 9.5 mld e traiettoria vincolante verso il 7.5% del PIL, non barattabile con sgravi",
+            "coperture solo da progressività su grandi rendite e revisione_sussidi_lotta_evasione: niente tagli a scuola, famiglie o pensioni minime"
+          ],
+          "conditional_concession": "su difesa_sicurezza_confini accetto un saldo tra 0 e +1.5 per tenere AZ/IV, e su taglio_tasse_lavoro_imprese posso muovermi da -6 verso -2 solo se mirato al lavoro dipendente e non ai grandi patrimoni",
+          "veto_lever": "sanita_ssn"
+        },
+        "M5S": {
+          "red_lines": [
+            "Nessun aumento della spesa militare: difesa_sicurezza_confini resta in riduzione",
+            "Priorità vincolanti a sanità pubblica, contrasto povertà/inclusione, transizione ecologica e tassa sugli extraprofitti"
+          ],
+          "conditional_concession": "Margine di mediazione su taglio tasse lavoro/imprese e pensioni, se restano intatti SSN, inclusione e transizione",
+          "veto_lever": "difesa_sicurezza_confini"
+        },
+        "AVS": {
+          "red_lines": [
+            "Nessun aumento della spesa militare: difesa_sicurezza_confini resta un taglio netto, mai una voce di crescita",
+            "Sanità e scuola pubbliche non si toccano: sanita_ssn e istruzione_ricerca non scendono sotto la proposta AVS"
+          ],
+          "conditional_concession": "Posso attenuare il prelievo su lavoro e piccole imprese e mediare su famiglia_poverta_casa se restano blindati SSN, istruzione, transizione ecologica e il taglio alla difesa",
+          "veto_lever": "difesa_sicurezza_confini"
+        },
+        "AZ": {
+          "red_lines": [
+            "Stretta strutturale sulle pensioni anticipate: saldo pensioni_previdenza resta negativo, niente ripristino di uscite anticipate",
+            "Zero sussidi a pioggia: revisione_sussidi_lotta_evasione non si ammorbidisce e difesa UE/nucleare-industria non si azzera"
+          ],
+          "conditional_concession": "Posso alzare famiglia_poverta_casa e cedere parte del taglio tasse se restano intatti il taglio pensioni, la difesa UE e la lotta ai sussidi indiscriminati",
+          "veto_lever": "pensioni_previdenza"
+        },
+        "IV": {
+          "red_lines": [
+            "Niente tasse patrimoniali né nuovi prelievi sulla ricchezza",
+            "Taglio strutturale del cuneo fiscale/IRPEF e niente ripristino di sussidi assistenziali"
+          ],
+          "conditional_concession": "Più risorse su sanità e Family Act se restano selettive e non diventano reddito di cittadinanza mascherato",
+          "veto_lever": "taglio_tasse_lavoro_imprese"
+        }
+      },
+      "final_coalition_budget_bn": {
+        "sanita_ssn": 9.5,
+        "istruzione_ricerca": 6.5,
+        "famiglia_poverta_casa": 7.0,
+        "transizione_energia_industria": 5.0,
+        "difesa_sicurezza_confini": -1.5,
+        "taglio_tasse_lavoro_imprese": 2.0,
+        "pensioni_previdenza": -2.5,
+        "revisione_sussidi_lotta_evasione": -26.0
+      },
+      "rapporteur_summary": "Per non far scattare i veti ho fissato la sanità a 9.5, scuola e famiglie in aumento, un taglio netto alla difesa di 1.5 chiesto da M5S e AVS, un saldo negativo di 2.5 sulle uscite anticipate per AZ e un cuneo di 2.0 sul solo lavoro dipendente per IV, senza imposte patrimoniali. Il saldo zero si chiude con 26.0 di revisione dei sussidi inefficienti e lotta all'evasione, spostando sulla transizione la componente industriale chiesta da AZ così da non barattare la sanità con gli sgravi.",
+      "round3_votes": {
+        "PD": {
+          "vote": "FIDUCIA_CON_RISERVA",
+          "satisfaction_0_100": 62,
+          "statement": "Il Partito Democratico vota la fiducia con riserva: la sanità resta al pavimento di 9,5 miliardi e scuola e famiglie sono intatte, ma il taglio di 2,5 miliardi a pensioni e previdenza, insieme al segno invertito sul lavoro, viola il divieto di coperture diverse da grandi rendite ed evasione e non è un capitolo chiuso."
+        },
+        "M5S": {
+          "vote": "FIDUCIA_CON_RISERVA",
+          "satisfaction_0_100": 64,
+          "statement": "Il MoVimento 5 Stelle vota la fiducia con riserva: restano salvaguardati il Servizio sanitario nazionale, la transizione ecologica e la riduzione della spesa militare, ma il ridimensionamento delle risorse contro povertà e inclusione e il taglio alle pensioni ci impediscono un sostegno senza condizioni."
+        },
+        "AVS": {
+          "vote": "FIDUCIA_CON_RISERVA",
+          "satisfaction_0_100": 48,
+          "statement": "L'AVS vota la fiducia con riserva: sanità e scuola pubbliche restano blindate e la difesa non torna a crescere, ma un taglio militare ridotto a un'inezia e due miliardi tolti alla transizione ecologica tradiscono i nostri paletti e non chiudono la partita."
+        },
+        "AZ": {
+          "vote": "FIDUCIA_CON_RISERVA",
+          "satisfaction_0_100": 38,
+          "statement": "Azione esprime una fiducia con riserva: il saldo resta negativo sulle pensioni anticipate e il taglio ai sussidi a pioggia è persino più severo della nostra richiesta, ma il passaggio della difesa europea in territorio negativo viola un paletto che avevamo posto come invalicabile e su quel punto non diamo alcun assegno in bianco al governo."
+        },
+        "IV": {
+          "vote": "FIDUCIA_CON_RISERVA",
+          "satisfaction_0_100": 46,
+          "statement": "Italia Viva vota la fiducia con riserva: niente patrimoniale e sussidi in calo, ma due miliardi sul cuneo non sono il taglio strutturale di IRPEF che era il nostro paletto, e non accetteremo che sanità e famiglia scivolino nell'assistenzialismo."
+        }
+      },
+      "concessions_bn_by_party": {
+        "PD": 8.0,
+        "M5S": 13.5,
+        "AVS": 17.0,
+        "AZ": 12.0,
+        "IV": 10.5
+      },
+      "deadlock_risk_score": 91.2,
+      "coalition_holds": true,
+      "sacrificed_items": [
+        {
+          "party": "AVS",
+          "lever": "taglio_tasse_lavoro_imprese",
+          "ideal_bn": -11.0,
+          "coalition_final_bn": 2.0,
+          "delta_bn": 13.0
+        },
+        {
+          "party": "M5S",
+          "lever": "taglio_tasse_lavoro_imprese",
+          "ideal_bn": -7.0,
+          "coalition_final_bn": 2.0,
+          "delta_bn": 9.0
+        },
+        {
+          "party": "PD",
+          "lever": "taglio_tasse_lavoro_imprese",
+          "ideal_bn": -6.0,
+          "coalition_final_bn": 2.0,
+          "delta_bn": 8.0
+        },
+        {
+          "party": "AZ",
+          "lever": "pensioni_previdenza",
+          "ideal_bn": -8.0,
+          "coalition_final_bn": -2.5,
+          "delta_bn": 5.5
+        },
+        {
+          "party": "IV",
+          "lever": "taglio_tasse_lavoro_imprese",
+          "ideal_bn": 6.5,
+          "coalition_final_bn": 2.0,
+          "delta_bn": -4.5
         }
       ]
     }

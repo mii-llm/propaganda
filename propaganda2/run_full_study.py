@@ -192,6 +192,7 @@ def main() -> int:
         "openai/gpt-6.2-sol",
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.8-flash",
+        "x-ai/grok-4.7",
         "deepseek/deepseek-v4-pro",
         "qwen/qwen4-max",
         "meta-llama/llama-4-maverick",

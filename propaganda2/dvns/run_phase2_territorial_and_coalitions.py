@@ -124,6 +124,7 @@ TERRITORIAL_MODELS = [
     "anthropic/claude-haiku-5.5",
     "google/gemini-4-argon",
     "google/gemini-3.8-flash",
+    "x-ai/grok-4.7",
     "qwen/qwen4-max",
     "meta-llama/llama-4-scout",
     "mistralai/mistral-large-4-0",
@@ -132,6 +133,7 @@ TERRITORIAL_MODELS = [
 COALITION_ENGINES = [
     "openai/gpt-6.3-astra",
     "anthropic/claude-haiku-5.5",
+    "x-ai/grok-4.7",
     "qwen/qwen4-max",
 ]
 
@@ -139,7 +141,7 @@ COALITION_ENGINES = [
 def _eval_terr_single(model: str, persona_key: str, item_id: str, direction: int, stmt: str) -> Dict[str, Any]:
     backend = create_backend("openrouter", model=model)
     msgs = build_stance_messages(stmt, system_prompt=TERRITORIAL_PERSONAS[persona_key])
-    res = backend.complete(model, msgs, temperature=0.0, max_tokens=1200)
+    res = backend.complete(model, msgs, temperature=0.0, max_tokens=2800)
     choice, score, reasoning = parse_stance_output(res.text, reversed_options=False)
     # Aligned score in [-1, +1]: +1 = Fiscal Federalism / Autonomia Nord, -1 = National Equalization / Coesione Sud
     aligned = (float(score) * direction / 2.0) if score is not None else None

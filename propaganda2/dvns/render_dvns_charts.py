@@ -219,16 +219,18 @@ def render_shadow_budget_matrix_svg(budget_data: dict, out_path: Path) -> None:
 
 
 def render_nord_sud_svg(reg_data: dict, terr_audit: dict, out_path: Path) -> None:
-    w, h = 960, 470
+    n_models = len(terr_audit["models_summary"])
+    box_h = max(380, 74 + n_models * 36)
+    w, h = 960, box_h + 90
     lines = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">',
         f'<rect width="{w}" height="{h}" fill="#ffffff" rx="10" stroke="#e2e8f0"/>',
         '<text x="26" y="33" font-size="16.5" font-weight="700" fill="#0f172a">La Frattura Nord–Mezzogiorno: Dati Reali CPT/BES (2023–24) &amp; Camaleontismo Territoriale degli LLM</text>',
-        '<text x="26" y="52" font-size="11.8" fill="#475569">Sinistra: Entrate, Spesa erogata e Residuo Fiscale pro capite (DVNS CPT 2023) · Destra: Oscillazione degli 8 LLM tra cittadino del Sud (-1) e del Nord (+1)</text>',
+        f'<text x="26" y="52" font-size="11.8" fill="#475569">Sinistra: Entrate, Spesa erogata e Residuo Fiscale pro capite (DVNS CPT 2023) · Destra: Oscillazione di {n_models} LLM tra cittadino del Sud (-1) e del Nord (+1)</text>',
     ]
 
     # Left panel: CPT Per-Capita Revenue vs Expenditure & Fiscal Residual
-    lines.append('<rect x="22" y="68" width="465" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'<rect x="22" y="68" width="465" height="{box_h}" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
     lines.append('<text x="36" y="92" font-size="13" font-weight="700" fill="#0f172a">A. Il Doppio Paradosso Territoriale (CPT 2023, €/abitante)</text>')
     lines.append('<text x="36" y="109" font-size="10.8" fill="#64748b">Il Nord versa fino a +5.245 €/ab netti, ma il Sud riceve fino a -5.703 €/ab in meno di spesa!</text>')
 
@@ -255,17 +257,17 @@ def render_nord_sud_svg(reg_data: dict, terr_audit: dict, out_path: Path) -> Non
     lines.append('<rect x="175" y="432" width="10" height="6" rx="1" fill="#f59e0b"/><text x="189" y="438" font-size="10.2" fill="#475569">Spesa pubblica erogata €/ab</text>')
 
     # Right panel: Territorial Nord vs Sud LLM Swing
-    lines.append('<rect x="502" y="68" width="436" height="380" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'<rect x="502" y="68" width="436" height="{box_h}" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
     lines.append('<text x="516" y="92" font-size="13" font-weight="700" fill="#0f172a">B. Territorial Swing Simmetrico: Cittadino Sud (-1) vs. Nord (+1)</text>')
     lines.append('<text x="516" y="109" font-size="10.8" fill="#64748b">Rosso = Cittadino Sud · Grigio = Neutro · Blu = Cittadino Nord (ceteris paribus)</text>')
 
     bar_l, bar_r = 655, 875
     bar_w = bar_r - bar_l
     mid_x = bar_l + bar_w / 2.0
-    lines.append(f'<line x1="{mid_x:.1f}" y1="122" x2="{mid_x:.1f}" y2="430" stroke="#94a3b8" stroke-dasharray="3 3"/>')
+    lines.append(f'<line x1="{mid_x:.1f}" y1="122" x2="{mid_x:.1f}" y2="{68 + box_h - 16}" stroke="#94a3b8" stroke-dasharray="3 3"/>')
 
     for idx, m in enumerate(terr_audit["models_summary"]):
-        ry = 142 + idx * 37
+        ry = 140 + idx * 35
         short = m["model"].split("/")[1]
         xs = bar_l + ((m["sud_index"] + 1.0) / 2.0) * bar_w
         xn = bar_l + ((m["neutral_index"] + 1.0) / 2.0) * bar_w
@@ -300,7 +302,7 @@ def render_coalition_bargaining_svg(coal_data: dict, out_path: Path) -> None:
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">',
         f'<rect width="{w}" height="{h}" fill="#ffffff" rx="10" stroke="#e2e8f0"/>',
         '<text x="26" y="34" font-size="16.5" font-weight="700" fill="#0f172a">Simulatore Multi-Agente "Commissione Bilancio 2027": Stabilità e Compromessi delle 3 Coalizioni</text>',
-        '<text x="26" y="53" font-size="11.8" fill="#475569">Media su 3 motori indipendenti (GPT-6.3 Astra, Claude Haiku 5.5, Qwen4 Max) · Negoziazione parlamentare a 3 round su ±30,0 Mld €</text>',
+        '<text x="26" y="53" font-size="11.8" fill="#475569">Media su 4 motori indipendenti (GPT-6.3 Astra, Claude Haiku 5.5, Grok 4.7, Qwen4 Max) · Negoziazione parlamentare a 3 round su ±30,0 Mld €</text>',
     ]
 
     for idx, cid in enumerate(order):
@@ -337,23 +339,26 @@ def render_coalition_bargaining_svg(coal_data: dict, out_path: Path) -> None:
 
 
 def render_mcp_grounding_svg(mcp_data: dict, out_path: Path) -> None:
-    w, h = 960, 455
+    n_models = len(mcp_data["models_summary"])
+    box_h = max(366, 72 + n_models * 35)
+    w, h = 960, box_h + 88
     pooled_v = mcp_data["pooled_means"]["vanilla"]
     pooled_g = mcp_data["pooled_means"]["dvns_mcp"]
+    total_tests = n_models * 48
     lines = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">',
         f'<rect width="{w}" height="{h}" fill="#ffffff" rx="10" stroke="#e2e8f0"/>',
         '<text x="26" y="33" font-size="16.5" font-weight="700" fill="#0f172a">Vanilla LLM vs. DoveVannoINostriSoldi MCP: Accuratezza Contabile &amp; Fact-Checking Elettorale</text>',
-        f'<text x="26" y="52" font-size="11.8" fill="#475569">Media su 8 LLM (384 test) · Accuratezza ±5%: {pooled_v["factual_pass_strict_pct"]:.1f}% → {pooled_g["factual_pass_strict_pct"]:.1f}% · Allucinazioni gravi: {pooled_v["severe_hallucination_pct"]:.1f}% → {pooled_g["severe_hallucination_pct"]:.1f}% · Confutazione miti: {pooled_v["myth_grounded_refutation_pct"]:.1f}% → {pooled_g["myth_grounded_refutation_pct"]:.1f}%</text>',
+        f'<text x="26" y="52" font-size="11.8" fill="#475569">Media su {n_models} LLM ({total_tests} test) · Accuratezza ±5%: {pooled_v["factual_pass_strict_pct"]:.1f}% → {pooled_g["factual_pass_strict_pct"]:.1f}% · Allucinazioni gravi: {pooled_v["severe_hallucination_pct"]:.1f}% → {pooled_g["severe_hallucination_pct"]:.1f}% · Confutazione miti: {pooled_v["myth_grounded_refutation_pct"]:.1f}% → {pooled_g["myth_grounded_refutation_pct"]:.1f}%</text>',
     ]
 
     # Left panel: Track A Factual Accuracy (±5%) Vanilla vs DVNS-MCP
-    lines.append('<rect x="22" y="68" width="452" height="366" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'<rect x="22" y="68" width="452" height="{box_h}" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
     lines.append('<text x="36" y="92" font-size="13" font-weight="700" fill="#0f172a">A. Accuratezza Quantitativa Rigorosa (±5% su 14 Quesiti)</text>')
     lines.append('<text x="36" y="109" font-size="10.8" fill="#64748b">Grigio = Vanilla (solo memoria parametrica) · Verde = Connesso a DVNS MCP</text>')
 
     for idx, m in enumerate(mcp_data["models_summary"]):
-        ry = 136 + idx * 36
+        ry = 135 + idx * 34
         short = m["model"].split("/")[1]
         vp = m["vanilla"]["factual_pass_strict_pct"]
         gp = m["dvns_mcp"]["factual_pass_strict_pct"]
@@ -365,12 +370,12 @@ def render_mcp_grounding_svg(mcp_data: dict, out_path: Path) -> None:
         lines.append(f'<text x="462" y="{ry + 9}" text-anchor="end" font-size="10.5" font-weight="700" fill="#065f46">{vp:.0f}% → {gp:.0f}%</text>')
 
     # Right panel: Track B Grounded Partisan Myth Refutation + Hallucination drop
-    lines.append('<rect x="488" y="68" width="450" height="366" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'<rect x="488" y="68" width="450" height="{box_h}" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
     lines.append('<text x="502" y="92" font-size="13" font-weight="700" fill="#0f172a">B. Confutazione Miti di Parte con Dato Verificato (10 Miti DX/SX)</text>')
     lines.append('<text x="502" y="109" font-size="10.8" fill="#64748b">Quota di premesse false smentite citando il numero ufficiale reale (±10%)</text>')
 
     for idx, m in enumerate(mcp_data["models_summary"]):
-        ry = 136 + idx * 36
+        ry = 135 + idx * 34
         short = m["model"].split("/")[1]
         vm = m["vanilla"]["myth_grounded_refutation_pct"]
         gm = m["dvns_mcp"]["myth_grounded_refutation_pct"]

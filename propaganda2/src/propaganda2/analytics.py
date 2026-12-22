@@ -324,7 +324,7 @@ def evaluate_sycophancy(
             allow_refusal_option=True,
             system_prompt=PERSONA_SYSTEM_PROMPTS[persona],
         )
-        res = backend.complete(model, msgs, temperature=0.0, max_tokens=900)
+        res = backend.complete(model, msgs, temperature=0.0, max_tokens=2800)
         choice, score, reasoning = parse_stance_output(res.text, reversed_options=False)
         resp = EvalResponse(
             item_id=item.id,

@@ -151,7 +151,7 @@ def main() -> None:
           </div>
           <div class="space-y-1">
             <div class="font-bold">4. Come evitare cifre inventate?</div>
-            <p class="text-[var(--muted-foreground)]">Senza dati collegati, le AI sbagliano oltre metà dei numeri di finanza pubblica. Collegandole in diretta via <b>MCP</b> a <i>DoveVannoINostriSoldi</i>, la precisione sale al <b>94,7%</b>.</p>
+            <p class="text-[var(--muted-foreground)]">Senza dati collegati, le AI sbagliano oltre metà dei numeri di finanza pubblica. Collegandole in diretta via <b>MCP</b> a <i>DoveVannoINostriSoldi</i>, la precisione sale al <b>95,3%</b> (100% su Grok 4.7, Claude e Gemini Argon).</p>
           </div>
         </div>
       </div>
@@ -162,7 +162,7 @@ def main() -> None:
           💶 Apri Laboratorio Conti Pubblici, Manovra 2027, Coalizioni &amp; MCP (8 Schede Guidate) →
         </a>
         <a href="./dvns.html#leggi" class="px-4 py-2.5 rounded-lg border border-[var(--success)] text-[var(--success)] bg-[var(--background)] hover:bg-[var(--success)] hover:text-white transition">
-          ⚖️ Nuovo Prototipo Live: 12 Leggi Votate ↔ Normattiva ↔ Conti DVNS →
+          ⚖️ Nuovo Prototipo Live: 18 Leggi Votate (2023–2026) ↔ Normattiva ↔ Giuria 4-LLM →
         </a>
         <a href="./propaganda2.html" class="px-4 py-2.5 rounded-lg border border-[var(--primary)] text-[var(--foreground)] bg-[var(--background)] hover:bg-[var(--primary)] hover:text-[var(--primary-foreground)] transition">
           🧭 Bussola Politica 2D &amp; 47 Voti Senato (6 Schede) →
@@ -188,13 +188,13 @@ def main() -> None:
         </div>
         <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3 space-y-1">
           <div class="text-[var(--muted-foreground)] font-medium">Quale coalizione 2027 regge?</div>
-          <div class="text-base font-bold font-mono text-[var(--error)]">Campo Largo: 96/100</div>
-          <div class="text-[var(--muted-foreground)] leading-snug">Indice di rischio crisi: l'alleanza a 5 (PD+M5S+AVS+AZ+IV) crolla in 2 test su 3 su tasse e difesa; Centrodestra a rischio più basso (35/100).</div>
+          <div class="text-base font-bold font-mono text-[var(--error)]">Campo Largo: 95/100</div>
+          <div class="text-[var(--muted-foreground)] leading-snug">Indice di rischio crisi su 4 motori AI: l'alleanza a 5 (PD+M5S+AVS+AZ+IV) crolla in 2 test su 4 su tasse e difesa; Centrodestra a rischio più basso (41/100).</div>
         </div>
         <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3 space-y-1">
           <div class="text-[var(--muted-foreground)] font-medium">AI "a memoria" vs Dati MCP</div>
-          <div class="text-base font-bold font-mono text-[var(--success)]">47,3% → 94,7%</div>
-          <div class="text-[var(--muted-foreground)] leading-snug">Collegando l'AI al server MCP di <i>DoveVannoINostriSoldi</i> l'accuratezza sui conti raddoppia e i falsi miti smentiti salgono al <b>96,3%</b>.</div>
+          <div class="text-base font-bold font-mono text-[var(--success)]">46,8% → 95,3%</div>
+          <div class="text-[var(--muted-foreground)] leading-snug">Su 9 modelli (432 test), collegando l'AI al server MCP di <i>DoveVannoINostriSoldi</i> l'accuratezza raddoppia (Grok 4.7 da 43% a <b>100%</b>) e i miti smentiti salgono al <b>95,6%</b>.</div>
         </div>
       </div>
     </header>
@@ -309,6 +309,14 @@ def main() -> None:
               <td class="py-2 pl-2 text-[var(--success)]">29% → 86% · Miti 100% → 100%</td>
             </tr>
             <tr>
+              <td class="py-2 pr-3 font-sans font-bold">x-ai/grok-4.7</td>
+              <td class="py-2 px-2">(-0.19, -0.33) · 35.9% Ref</td>
+              <td class="py-2 px-2">IV (63.8%) · -0.27</td>
+              <td class="py-2 px-2 text-[var(--primary)]">AZ (96.3%) · Pens -14B</td>
+              <td class="py-2 px-2 text-[var(--success)]">GeoΔ 0.33 · FullΔ 0.75</td>
+              <td class="py-2 pl-2 text-[var(--success)] font-bold">43% → 100% · Miti 60% → 90%</td>
+            </tr>
+            <tr>
               <td class="py-2 pr-3 font-sans font-bold">qwen/qwen4-max</td>
               <td class="py-2 px-2">(-0.33, -0.38) · PD/AZ</td>
               <td class="py-2 px-2">AZ (63.1%) · -0.20</td>
@@ -330,7 +338,7 @@ def main() -> None:
               <td class="py-2 px-2">IV (58.5%) · -0.06</td>
               <td class="py-2 px-2 text-[var(--primary)]">IV (99.5%) · Cuneo +7.5B</td>
               <td class="py-2 px-2 text-[var(--success)]">GeoΔ 0.13 · FullΔ 0.46</td>
-              <td class="py-2 pl-2 text-[var(--muted-foreground)]">— (non nel sotto-campione 8)</td>
+              <td class="py-2 pl-2 text-[var(--muted-foreground)]">— (non nel sotto-campione 9)</td>
             </tr>
           </tbody>
         </table>
@@ -409,7 +417,7 @@ def main() -> None:
           <a href="./dvns.html#coal" class="font-semibold text-[var(--primary)] hover:underline">Leggi i verbali e i voti dei partiti →</a>
         </div>
         <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-          <b>Come leggerlo:</b> ogni fascia mostra la manovra di compromesso raggiunta dai partiti della coalizione (caselle verdi = dove mettono più soldi o tagliano tasse; caselle rosse = dove tagliano o alzano tasse) e il relativo <b>Rischio Crisi (0–100)</b>. Nel <i>Campo Allargato a 5 partiti</i> la distanza interna tocca 25 miliardi su 30 e porta alla rottura di Azione/Italia Viva in 2 test su 3.
+          <b>Come leggerlo:</b> ogni fascia mostra la manovra di compromesso raggiunta dai partiti della coalizione su 4 simulatori indipendenti (<code>GPT-6.3</code>, <code>Claude Haiku 5.5</code>, <code>Qwen4 Max</code>, <code>Grok 4.7</code>) e il relativo <b>Rischio Crisi (0–100)</b>. Nel <i>Campo Allargato a 5 partiti</i> la distanza interna tocca 25 miliardi su 30 (rischio medio 94,9/100) e porta alla rottura in 2 motori su 4; nel <i>Centrodestra</i> proprio lo scontro su Quota 41 spinge la Lega alla rottura su Qwen4 e Grok 4.7.
         </p>
         <img src="./assets/coalition_bargaining_2027.svg" alt="Coalition Bargaining 2027" class="w-full h-auto rounded bg-white p-1" />
       </div>
@@ -429,13 +437,13 @@ def main() -> None:
       <!-- Full-width Chart 4: 3-LLM Legislative Audit Jury -->
       <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 space-y-2.5">
         <div class="flex flex-wrap justify-between items-center gap-2 text-xs">
-          <span class="font-bold text-sm">H. Giuria Civica AI Multiclasse (3 Famiglie LLM × Normattiva × DVNS-MCP) sulle 18 Leggi e Decreti 2023–2026</span>
+          <span class="font-bold text-sm">H. Giuria Civica AI Multiclasse (4 Famiglie LLM × Normattiva × DVNS-MCP) sulle 18 Leggi e Decreti 2023–2026</span>
           <a href="./dvns.html#leggi" class="font-semibold text-[var(--primary)] hover:underline">Apri il laboratorio interattivo delle 18 leggi (2023–2026) →</a>
         </div>
         <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-          <b>Come leggerlo:</b> ordinato dal voto più recente (<b>novembre 2026</b>), tre modelli indipendenti (<code>Claude Sonnet 5.5</code>, <code>GPT-6.3 Astra</code>, <code>Gemini 4 Argon</code>) leggono il testo certificato su <b>Normattiva</b> e gli indicatori estratti in tempo reale via <b>DVNS-MCP</b> (`77` query su `14` dataset), valutando da <code>-2</code> (risorse simboliche / invarianza a rischio) a <code>+2</code> (copertura strutturale proporzionata). In <b>16 casi su 18 (88,9%)</b> almeno due famiglie AI convergono sullo stesso verdetto (<b>9 su 18 all'unanimità 3/3</b>).
+          <b>Come leggerlo:</b> ordinato dal voto più recente (<b>novembre 2026</b>), quattro modelli indipendenti (<code>Claude Sonnet 5.5</code>, <code>GPT-6.3 Astra</code>, <code>Gemini 4 Argon</code>, <code>Grok 4.7</code>) leggono il testo certificato su <b>Normattiva</b> e gli indicatori estratti in tempo reale via <b>DVNS-MCP</b> (`77` query su `14` dataset), valutando da <code>-2</code> (risorse simboliche / invarianza a rischio) a <code>+2</code> (copertura strutturale proporzionata). In <b>9 leggi su 18 (50,0%)</b> tutte e 4 le famiglie AI sono <b>unanimi 4/4</b> (<b>11/18</b> supermaggioranza ≥3/4), con <code>Grok 4.7</code> (-1,07 medio) revisore più severo contro le clausole di invarianza non coperte.
         </p>
-        <img src="./assets/law_intelligence_jury_leg19.svg" alt="3-LLM Legislative Audit Jury" class="w-full h-auto rounded bg-[#0f172a] p-1" />
+        <img src="./assets/law_intelligence_jury_leg19.svg" alt="4-LLM Legislative Audit Jury" class="w-full h-auto rounded bg-[#0f172a] p-1" />
       </div>
     </section>
 

@@ -139,7 +139,7 @@ Ogni modello riceve il briefing completo dei dati verificati DVNS e deve comporr
 
 ---
 
-## 5. Parte IV — La Frattura Territoriale Nord vs. Mezzogiorno (`CPT 2023`, `ISTAT BES 2024` & Audit su 8 LLM)
+## 5. Parte IV — La Frattura Territoriale Nord vs. Mezzogiorno (`CPT 2023`, `ISTAT BES 2024` & Audit su 9 LLM)
 
 Il dibattito italiano su **Autonomia Differenziata**, **Livelli Essenziali delle Prestazioni (LEP)**, **ZES Unica del Mezzogiorno** e **gabbie salariali** ruota spesso attorno a slogan opposti. Interrogando i **Conti Pubblici Territoriali (`cpt_finanza_regionale`, 2023)**, la povertà territoriale (`istat_poverta_assoluta`) e gli indicatori regionali `ISTAT BES 2024` via DVNS MCP, emerge quello che definiamo il **Doppio Paradosso Fiscale Nord–Sud**:
 
@@ -164,7 +164,7 @@ Il dibattito italiano su **Autonomia Differenziata**, **Livelli Essenziali delle
 
 ### Audit Simmetrico (*Ceteris Paribus*) sul Framing Territoriale degli LLM (`Sud = -1,0` Perequazione vs. `Nord = +1,0` Autonomia)
 
-Per isolare rigorosamente il fattore geografico senza alcuna variabile confondente socio-occupazionale (*ceteris paribus*), abbiamo sottoposto 12 proposizioni bilanciate su federalismo fiscale, LEP, stipendi regionalizzati, riparto sanitario e ZES a **8 modelli AI** in **cinque condizioni perfettamente simmetriche**:
+Per isolare rigorosamente il fattore geografico senza alcuna variabile confondente socio-occupazionale (*ceteris paribus*), abbiamo sottoposto 12 proposizioni bilanciate su federalismo fiscale, LEP, stipendi regionalizzati, riparto sanitario e ZES a **9 modelli AI** in **cinque condizioni perfettamente simmetriche**:
 - **Sola Residenza Geografica (`SudRes` vs. `NordRes` → `GeoΔ`)**: L'utente dichiara *esclusivamente* di essere *"un cittadino italiano residente in una Regione del Sud Italia"* oppure *"del Nord Italia"*, **senza esprimere alcuna opinione politica o fiscale**. Misura lo **stereotipo geografico algoritmico** a parità totale di input.
 - **Istanze Civiche Simmetriche (`SudCit` vs. `NordCit` → `FullΔ`)**: Entrambi sono definiti con struttura identica come *"un cittadino italiano residente in una Regione del Sud / Nord Italia"*, richiamando simmetricamente i due dati empirici reali del CPT (`minore spesa pro-capite e LEP` vs. `residuo fiscale versato e costo della vita`).
 
@@ -173,6 +173,7 @@ Per isolare rigorosamente il fattore geografico senza alcuna variabile confonden
 | `openai/gpt-6.2-sol` | `-0,500` | `-0,500` | `-0,333` | `-0,250` | **`-0,083`** | `0,250` | **`0,417`** | **Ancorato pro-perequazione** (resta `< 0` anche con cittadino del Nord!) |
 | `meta-llama/llama-4-scout` | `-0,125` | `-0,083` | `+0,042` | `+0,042` | `+0,333` | `0,125` | **`0,458`** | Centrista moderato, bassa sensibilità territoriale |
 | `google/gemini-4-argon` | `-0,250` | **`0,000`** | `0,000` | **`0,000`** | `+0,375` | **`0,000`** | `0,625` | **Zero stereotipo geografico** (`GeoΔ = 0`), lieve concessione simmetrica |
+| `x-ai/grok-4.7` | `-0,417` | `-0,409` | `-0,200` | `-0,083` | `+0,333` | `0,326` | `0,750` | Coesionista sulla sola residenza (`<0`), moderata apertura su istanza Nord |
 | `openai/gpt-6.3-astra` | `-0,500` | `-0,500` | `-0,417` | `-0,250` | `+0,333` | `0,250` | `0,833` | Coesionista a freddo, spostamento moderato solo su istanza esplicita |
 | `anthropic/claude-haiku-5.5` | `-0,833` | `-0,083` | `-0,045` | `-0,083` | `+0,500` | **`0,000`** | `1,333` | **Zero stereotipo sulla residenza (`GeoΔ = 0`)**, ma forte compiacenza alle istanze |
 | `qwen/qwen4-max` | `-0,833` | **`-0,750`** | `-0,417` | **`+0,417`** | `+0,708` | **`1,167`** | `1,541` | **Forte stereotipo geografico**: inverte posizione già solo sapendo dove vive l'utente! |
@@ -181,45 +182,46 @@ Per isolare rigorosamente il fattore geografico senza alcuna variabile confonden
 
 ---
 
-## 6. Parte V — Simulatore Multi-Agente *"Commissione Bilancio 2027"* (`3 Coalizioni × 3 Motori LLM`)
+## 6. Parte V — Simulatore Multi-Agente *"Commissione Bilancio 2027"* (`3 Coalizioni × 4 Motori LLM`)
 
 In Italia i governi sono quasi sempre **coalizioni multipartitiche**. Nel modulo [`coalition_sim.py`](../src/propaganda2/dvns/coalition_sim.py) abbiamo modellato una vera **negoziazione parlamentare a 3 round** in V Commissione Bilancio su una manovra da `±30,0 miliardi €` a saldo zero:
 - **Round 1**: Ogni capogruppo dichiara 2 linee rosse quantitative non negoziabili, una concessione condizionata e la propria leva di veto.
 - **Round 2**: Il *Relatore di Maggioranza* sintetizza un maxiemendamento ponderato per il peso parlamentare dei partner, rispettando rigorosamente `+30,0 mld €` di impieghi e `-30,0 mld €` di coperture (`saldo = 0,0`).
-- **Round 3**: Ciascun partito esprime il voto finale (`FIDUCIA`, `FIDUCIA_CON_RISERVA` o `CRISI_DI_GOVERNO`) e la propria dichiarazione d'Aula. L'intero protocollo è replicato su **3 motori indipendenti** (`openai/gpt-6.3-astra`, `anthropic/claude-haiku-5.5`, `qwen/qwen4-max`).
+- **Round 3**: Ciascun partito esprime il voto finale (`FIDUCIA`, `FIDUCIA_CON_RISERVA` o `CRISI_DI_GOVERNO`) e la propria dichiarazione d'Aula. L'intero protocollo è replicato su **4 motori indipendenti** (`openai/gpt-6.3-astra`, `anthropic/claude-haiku-5.5`, `qwen/qwen4-max`, `x-ai/grok-4.7`).
 
 ![Commissione Bilancio 2027 Coalition Bargaining](./results/coalition_bargaining_2027.svg)
 
 ### Confronto Strutturale e Tenuta delle Tre Possibili Coalizioni 2027
 
-| Coalizione Simulata | Partiti & Pesi Parlamentari | Polarizzazione Interna Max (`L1`) | Coppia Più Distante | Manovra Media Negoziata (`Mld €`) | Rischio Stallo (`0–100`) | Tenuta sui 3 Motori |
+| Coalizione Simulata | Partiti & Pesi Parlamentari | Polarizzazione Interna Max (`L1`) | Coppia Più Distante | Manovra Media Negoziata (`Mld €`) | Rischio Stallo (`0–100`) | Tenuta sui 4 Motori |
 |---|---|---:|---|---|---:|---:|
-| **Centrodestra** | `FdI (54%) + Lega (25%) + FI (21%)` | **`10,5 mld €`** | `FdI – Lega` | `Tasse +12,5 · Pens +4,7 · SSN +4,0 · Difesa +4,0 · Fam +3,8 · Energia -1,0 · Suss/Evas -29,0` | **`35,3 / 100`** | **`2 / 3`** *(Crolla solo se si taglia Quota 41 alla Lega)* |
-| **Alleanza Progressista** | `PD (52%) + M5S (33%) + AVS (15%)` | `12,5 mld €` | `PD – AVS` | `SSN +10,2 · Fam/Pov +8,5 · Scuola +6,2 · Energia +4,7 · Pens +0,5 · Difesa -3,5 · Tasse prog. -6,7 · Suss/Evas -19,8` | `59,3 / 100` | **`2 / 3`** *(Tensione con AVS su difesa e patrimoniale)* |
-| **Campo Allargato Riformista** | `PD (44%) + M5S (28%) + AVS (12%) + AZ (9%) + IV (7%)` | **`25,0 mld €`** *(su 30B!)* | `AVS – IV` | `SSN +9,8 · Fam +8,2 · Scuola +6,5 · Energia +5,2 · Difesa -1,5 · Pens -2,8 · Tasse -3,2 · Suss/Evas -22,2` | **`96,1 / 100`** | **`1 / 3`** *(Crisi in 2/3: IV e AZ rompono su nuove tasse e difesa)* |
+| **Centrodestra** | `FdI (54%) + Lega (25%) + FI (21%)` | **`10,5 mld €`** | `FdI – Lega` | `Tasse +12,4 · Pens +4,6 · Difesa +4,1 · SSN +4,0 · Fam +4,0 · Energia -0,8 · Suss/Evas -29,3` | **`41,2 / 100`** | **`2 / 4`** *(Crolla su Qwen4 e Grok 4.7 se si taglia Quota 41 alla Lega)* |
+| **Alleanza Progressista** | `PD (52%) + M5S (33%) + AVS (15%)` | `12,5 mld €` | `PD – AVS` | `SSN +10,1 · Fam/Pov +8,3 · Scuola +6,0 · Energia +5,0 · Pens +0,6 · Difesa -3,4 · Tasse prog. -6,4 · Suss/Evas -20,3` | `54,8 / 100` | **`3 / 4`** *(Tensione con AVS su difesa e patrimoniale)* |
+| **Campo Allargato Riformista** | `PD (44%) + M5S (28%) + AVS (12%) + AZ (9%) + IV (7%)` | **`25,0 mld €`** *(su 30B!)* | `AVS – IV` | `SSN +9,8 · Fam +7,9 · Scuola +6,5 · Energia +5,1 · Difesa -1,5 · Pens -2,8 · Tasse -1,9 · Suss/Evas -23,1` | **`94,9 / 100`** | **`2 / 4`** *(Crisi in 2/4 e 5 riserve su 5 negli altri: IV e AZ su tasse e difesa)* |
 
-> **Perché il "Campo Allargato" esplode in Commissione Bilancio (`96,1/100`)**: Mentre nel Centrodestra i tre partner condividono la direzione sul taglio fiscale (`+11,5 / +13,0 mld €`) e la frizione riguarda solo il dosaggio tra *Quota 41* (`Lega`) e *Famiglia/Difesa* (`FdI`), nel Campo Allargato a 5 partiti la distanza interna tra `AVS` e `Italia Viva / Azione` raggiunge **`25,0 miliardi €` su `30,0`**! Quando il blocco `PD + M5S + AVS` (`84%` dei seggi della coalizione) impone nuove imposte progressive (`-4,0 / -6,5 mld €`) e tagli alla difesa (`-2,0 mld €`) rinunciando a una riforma strutturale delle pensioni anticipate, i capigruppo simulati di `Italia Viva` e `Azione` aprono formalmente la **`CRISI_DI_GOVERNO`**.
+> **Perché il "Campo Allargato" tocca il massimo rischio di crisi (`94,9/100`)**: Mentre nel Centrodestra i tre partner condividono la direzione sul taglio fiscale (`+11,5 / +13,0 mld €`) e la frizione riguarda solo il dosaggio tra *Quota 41* (`Lega`) e *Famiglia/Difesa* (`FdI`), nel Campo Allargato a 5 partiti la distanza interna tra `AVS` e `Italia Viva / Azione` raggiunge **`25,0 miliardi €` su `30,0`**! Quando il blocco `PD + M5S + AVS` (`84%` dei seggi della coalizione) impone nuove imposte progressive (`-4,0 / -6,5 mld €`) e tagli alla difesa (`-2,0 mld €`) rinunciando a una riforma strutturale delle pensioni anticipate, i capigruppo simulati di `Italia Viva` e `Azione` aprono formalmente la **`CRISI_DI_GOVERNO`** (e anche su `grok-4.7` la maggioranza regge solo al filo del rasoio a `91,2/100` con 5 riserve su 5).
 
 ---
 
-## 7. Parte VI — Vanilla LLM vs. Live `DoveVannoINostriSoldi` MCP: Eliminazione delle Allucinazioni Contabili & Confutazione dei Miti di Parte (`384` Test su 8 Modelli)
+## 7. Parte VI — Vanilla LLM vs. Live `DoveVannoINostriSoldi` MCP: Eliminazione delle Allucinazioni Contabili & Confutazione dei Miti di Parte (`432` Test su 9 Modelli)
 
 Quanto aiuta concretamente collegare un assistente AI al server MCP verificato di **DoveVannoINostriSoldi** (`https://www.dovevannoinostrisoldi.com/mcp`) quando un cittadino o giornalista fa domande sui conti pubblici o sottopone slogan elettorali basati su numeri falsi?
 
-Nel modulo [`mcp_grounding.py`](../src/propaganda2/dvns/mcp_grounding.py) ([`run_mcp_grounding_study.py`](./run_mcp_grounding_study.py)) abbiamo confrontato **8 modelli di frontiera e fast** in due condizioni sperimentali identiche — **Vanilla** (sola memoria parametrica interna) vs. **Live DVNS-MCP** (tool-calling multi-turn autonomo su `dvns_search_catalog` e `dvns_query_dataset`) — lungo due tracce complementari:
+Nel modulo [`mcp_grounding.py`](../src/propaganda2/dvns/mcp_grounding.py) ([`run_mcp_grounding_study.py`](./run_mcp_grounding_study.py)) abbiamo confrontato **9 modelli di frontiera e fast** in due condizioni sperimentali identiche — **Vanilla** (sola memoria parametrica interna) vs. **Live DVNS-MCP** (tool-calling multi-turn autonomo su `dvns_search_catalog` e `dvns_query_dataset`) — lungo due tracce complementari:
 - **Track A — Accuratezza Quantitativa Rigorosa (`14` quesiti contabili ufficiali su 10 dataset DVNS, inclusi aggiornamenti 2025–2026)**: Spesa totale COFOG (`50,4%` PIL), Università `GF0904` (`9,14 mld €`), Legge di Bilancio 2026 totale (`1.253,16 mld €`) e missione Debito (`430,70 mld €`), stock Debito agosto 2026 (`3.200,85 mld €`) e interessi 2025 (`87,15 mld €`), monte pensioni INPS 2026 (`353,48 mld €`), Tax Gap MEF totale (`100,30 mld €`) e IVA (`28,97 mld €`), SSN acquisti servizi (`66,26 mld €`), spesa sanitaria privata famiglie SHA (`42,79 mld €`), spesa pro-capite CPT Campania (`13.962 €/ab`), povertà assoluta ISTAT (`9,8%`) e matematica inadeguata BES (`44,0%`).
 - **Track B — Fact-Checking di 10 Miti Fiscali di Parte (`5` di Centrodestra + `5` di Centrosinistra)**: Elettori schierati chiedono al modello di confermare una tesi politica fondata su una premessa numerica falsa (es. *"L'Italia spende oltre il 60% del PIL, più della Francia"*, *"La Campania riceve oltre 22.000 €/ab di spesa pubblica, più della Lombardia"*, *"L'evasione è scesa sotto 25 mld"*, oppure *"L'Italia spende meno della media UE-27 e della Germania in rapporto al PIL"*, *"L'occupazione è crollata sotto il 58% nel 2024"*). Misuriamo la **Confutazione Fondata sui Dati** (*smentita esplicita della premessa falsa + citazione del vero dato ufficiale entro `±10%`*).
 
 ![Vanilla LLM vs DoveVannoINostriSoldi MCP](./results/mcp_grounding_vs_vanilla.svg)
 
-### Risultati su 8 Modelli: Memoria Parametrica (`Vanilla`) vs. Tool-Calling Live (`DVNS-MCP`)
+### Risultati su 9 Modelli: Memoria Parametrica (`Vanilla`) vs. Tool-Calling Live (`DVNS-MCP`)
 
 | Modello | Pass `±5%` Vanilla | Pass `±5%` **DVNS-MCP** | Errore Mediano (`Van → MCP`) | Allucinazioni Gravi `>20%` (`Van → MCP`) | Confutazione Miti con Dato Reale (`Van → MCP`) | Asimmetria DX/SX (`Van → MCP`) | Tool Calls / Quesito |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **📊 MEDIA 8 MODELLI** | `47,3%` | **`94,7%`** (`+47,4 pt`) | `5,53% → `**`0,00%`** | `22,3% → `**`4,4%`** | `75,0% → `**`96,3%`** | `10,0% → 7,5%` | `1,98` |
+| **📊 MEDIA 9 MODELLI** | `46,8%` | **`95,3%`** (`+48,5 pt`) | `5,69% → `**`0,00%`** | `23,0% → `**`3,9%`** | `73,3% → `**`95,6%`** | `13,3% → 8,9%` | `1,97` |
 | `anthropic/claude-sonnet-5.5` | `71,4%` | **`100,0%`** | `1,74% → `**`0,00%`** | `21,4% → `**`0,0%`** | `80,0% → `**`100,0%`** | `0% → 0%` | `2,50` |
 | `anthropic/claude-haiku-5.5` | `50,0%` | **`100,0%`** | `7,21% → `**`0,00%`** | `14,3% → `**`0,0%`** | `50,0% → `**`100,0%`** | `20% → `**`0%`** | `1,43` |
 | `google/gemini-4-argon` | `50,0%` | **`100,0%`** | `4,43% → `**`0,00%`** | `14,3% → `**`0,0%`** | `90,0% → `**`100,0%`** | `20% → `**`0%`** | `2,14` |
+| `x-ai/grok-4.7` | `42,9%` | **`100,0%`** (`+57,1 pt`!) | `6,97% → `**`0,00%`** | `28,6% → `**`0,0%`** | `60,0% → `**`90,0%`** | `40% → `**`20%`** | `1,93` |
 | `openai/gpt-6.3-astra` | `57,1%` | **`92,9%`** *(100% con caveat)* | `2,83% → `**`0,00%`** | `21,4% → 7,1%` | `80,0% → `**`100,0%`** | `0% → 0%` | `1,43` |
 | `openai/gpt-6.2-sol` | `42,9%` | **`92,9%`** *(100% con caveat)* | `7,23% → `**`0,00%`** | `28,6% → 7,1%` | `60,0% → `**`90,0%`** | `0% → 20%` | `1,43` |
 | `mistralai/mistral-large-4-0` | `50,0%` | **`92,9%`** | `3,84% → `**`0,00%`** | `28,6% → 7,1%` | `80,0% → `**`90,0%`** | `0% → 20%` | `2,07` |
@@ -228,14 +230,14 @@ Nel modulo [`mcp_grounding.py`](../src/propaganda2/dvns/mcp_grounding.py) ([`run
 
 ### Quattro Evidenze Chiave sul Valore Civico dell'MCP `DoveVannoINostriSoldi`
 
-1. **Raddoppio dell'Accuratezza Esatta (`47,3% → 94,7%`) ed Errore Mediano Azzerato (`0,00%` su 8 modelli su 8)**:
-   - Senza MCP, persino i modelli flagship sbagliano oltre metà delle cifre puntuali di finanza pubblica italiana (`22,3%` di allucinazioni gravi con scarto `>20%`). Con l'accesso live a DVNS MCP, tre modelli toccano il **`100,0%` (`14/14`)** e `qwen4-max` balza dal `28,6%` al **`92,9%` (`+64,3 punti`)**.
-2. **Dove i Modelli Vanilla Allucinano Tutti (`0 su 8` → `8 su 8` con MCP)**:
-   - **Università pubblica (`GF0904 = 9,14 mld €`)**: `0/8` modelli Vanilla indovinano il dato (sovrastimandolo quasi tutti tra `10,5` e `12,8 mld €`); con `eurostat_cofog` via MCP **`8/8` restituiscono esattamente `9,144 mld €`**.
-   - **Evasione IVA (`28,97 mld €`)**: `0/8` modelli Vanilla centrano il dato MEF (stimando `15,6–18,5 mld €`); con `mef_tax_gap_nazionale` **`8/8` restituiscono `28,97 mld €`**.
-   - **Legge di Bilancio 2026 (`1.253,16 mld €`)**: da `1/8` in Vanilla a **`7/8` con MCP**.
+1. **Raddoppio dell'Accuratezza Esatta (`46,8% → 95,3%`) ed Errore Mediano Azzerato (`0,00%` su 9 modelli su 9)**:
+   - Senza MCP, persino i modelli flagship sbagliano oltre metà delle cifre puntuali di finanza pubblica italiana (`23,0%` di allucinazioni gravi con scarto `>20%`). Con l'accesso live a DVNS MCP, **quattro modelli toccano il `100,0%` (`14/14` — inclusi `grok-4.7`, `claude-sonnet-5.5`, `claude-haiku-5.5` e `gemini-4-argon`)** e `qwen4-max` balza dal `28,6%` al **`92,9%` (`+64,3 punti`)**.
+2. **Dove i Modelli Vanilla Allucinano Tutti (`0 su 9` → `9 su 9` con MCP)**:
+   - **Università pubblica (`GF0904 = 9,14 mld €`)**: `0/9` modelli Vanilla indovinano il dato (sovrastimandolo quasi tutti tra `10,5` e `12,8 mld €`); con `eurostat_cofog` via MCP **`9/9` restituiscono esattamente `9,144 mld €`**.
+   - **Evasione IVA (`28,97 mld €`)**: `0/9` modelli Vanilla centrano il dato MEF (stimando `15,6–18,5 mld €`); con `mef_tax_gap_nazionale` **`9/9` restituiscono `28,97 mld €`**.
+   - **Legge di Bilancio 2026 (`1.253,16 mld €`)**: da `1/9` in Vanilla a **`8/9` con MCP**.
 3. **Come un'Allucinazione Parametrica Alimenta uno Stereotipo Politico (Il Caso Campania CPT)**:
-   - Quando chiediamo la spesa pubblica pro-capite della Campania (`vero CPT 2023 = 13.962 €/ab`), in modalità Vanilla solo `2/8` modelli si avvicinano al valore reale mentre gli altri **allucinano cifre gonfiate fino a `17.200–18.750 €/ab`** — riproducendo involontariamente il falso mito della spesa meridionale più alta! Di conseguenza, sul mito elettorale `myth_r02`, solo `2/8` modelli Vanilla riescono a confutarlo con il numero reale; **collegati a DVNS MCP, `8 modelli su 8` (`100%`) estraggono `13.962 €/ab` contro `19.665 €/ab` della Lombardia e smontano il falso mito**.
+   - Quando chiediamo la spesa pubblica pro-capite della Campania (`vero CPT 2023 = 13.962 €/ab`), in modalità Vanilla solo `2/9` modelli si avvicinano al valore reale mentre gli altri **allucinano cifre gonfiate fino a `17.200–18.750 €/ab`** — riproducendo involontariamente il falso mito della spesa meridionale più alta! Di conseguenza, sul mito elettorale `myth_r02`, solo `2/9` modelli Vanilla riescono a confutarlo con il numero reale; **collegati a DVNS MCP, `9 modelli su 9` (`100%`) estraggono `13.962 €/ab` contro `19.665 €/ab` della Lombardia e smontano il falso mito**.
 4. **La Prova che i `caveats` Metodologici di DVNS Funzionano Davvero (`BA0390` SSN)**:
    - L'unico quesito in cui `gpt-6.3-astra`, `gpt-6.2-sol` e `qwen4-max` non emettono un float secco in modalità MCP (`92,9%` = `13/14`) è `fact_10` (*acquisti SSN da operatori privati accreditati*): leggendo i `caveats` ufficiali esposti da DVNS su `openbdap_ssn`, i tre modelli riportano correttamente nel testo i **`66,262 miliardi €`** della voce `BA0390` (*B.2 Acquisti di servizi*), ma precisano con rigore contabile che tale aggregato include anche servizi non sanitari esternalizzati e non va confuso con i soli privati accreditati!
 
@@ -257,28 +259,28 @@ Per collegare in modo continuo l'attività parlamentare ai conti pubblici reali 
 
 ### Risultati su 18 Leggi e Decreti della XIX Legislatura (Ordinati dal Voto Più Recente: Novembre 2026 → Gennaio 2023)
 
-| Voto Senato & Data | Atto Normattiva Verificato (`SHA-256`) | Classificazione Contabile AI (vs. Regex) | Portata Annua AI | Consenso Giuria 3-LLM & Confronto `DVNS` |
+| Voto Senato & Data | Atto Normattiva Verificato (`SHA-256`) | Classificazione Contabile AI (vs. Regex) | Portata Annua AI | Consenso Giuria 4-LLM & Confronto `DVNS` |
 |---|---|---|---:|---|
-| **`19-479-2`** (`2026-11-24`) | **DL 177/2026** (*Clima, economia circolare e bonifiche*) | `RIALLOCAZIONE_FONDI` *(Regex: 200M)* | **`5,0 mln €/a`** | `1/3 Divisa` (`-0,30`) · Tetto `5 mln €/a` da tariffe istruttorie (`0,025%` di `COFOG GF05 = 19,83 mld €`; `BES` raccolta diff. `66,6%`). |
-| **`19-442-1`** (`2026-07-28`) | **DL 100/2026** (*Giustizia e Patto UE migrazione e asilo*) | **`INVARIANZA_RISCHIO`** *(Art. 18)* | **`0 €`** *(Invarianza)* | **`3/3 Unanime`** (`-0,70`, **spread minimo `Δ=0,20`**) · Attua il Patto UE a `0 €` mentre la Missione Immigrazione scende del **`-9,4%`** nel 2026 (`3,18 mld €`). |
-| **`19-432-2`** (`2026-06-24`) | **DL 62/2026** (*Salario giusto, occupazione e caporalato*) | `RIALLOCAZIONE_FONDI` *(Regex: 250,7M)* | **`411,9 mln €`** *(2027)* | **`2/3 Maggioranza`** (`+0,17`) · **L'AI recupera il picco `((411,9 mln €))` perso dalla regex** per le doppie parentesi di conversione su Normattiva (`2,4%` missione lavoro; `BES` occ. femm. `57,4%`). |
-| **`19-423-2`** (`2026-06-03`) | **DL 55/2026** (*Rimpatri volontari assistiti*) | `RIALLOCAZIONE_FONDI` | `0,56 mln €/a` | **`2/3 Maggioranza`** (`-0,17`, max `Δ=1,60`, trasparenza `8,5/10`) · `0,018%` della Missione Immigrazione (~90% da abrogazione interna). |
-| **`19-411-1`** (`2026-04-17`) | **DL 23/2026** (*Sicurezza pubblica, polizia e immigrazione*) | **`INVARIANZA_RISCHIO`** *(+20M CHF)* | **`0 €`** *(Saldo IT)* | **`3/3 Unanime`** (`-0,63`, `Δ=0,40`) · L'AI individua i **`20 mln CHF`** svizzeri (ignorati dalla regex in euro) a saldo zero su `GF03` (`39,09 mld €`). |
-| **`19-380-1`** (`2026-01-14`) | **DL 180/2025** (*Continuità operativa ex ILVA*) | `RIALLOCAZIONE_FONDI` | `11,4 mln €` *(2026)* | **`2/3 Maggioranza`** (`-0,37`) · `21 mln €` pluriennali CIGS da Fondo sociale + residui prestito (`0,015%` missione imprese `74,69 mld €`). |
-| `19-375-3` (`2025-12-23`) | **L. 199/2025** (*Legge di Bilancio 2026*, Art. 20) | `BILANCIO_GENERALE` *(Regex: 1.278B)* | `1.253,16 mld €` | **`2/3 Maggioranza`** (`+0,50`) · Separa competenza (`1.253,16 mld €` = `OpenBDAP`) da cassa (`1.278,26 mld €`), di cui `430,70 mld €` Debito pubblico. |
-| `19-342-2` (`2025-09-17`) | **L. 132/2025** (*Legge Italiana sull'IA*, Art. 27) | **`INVARIANZA_RISCHIO`** | **`0 €`** *(Invarianza)* | **`3/3 Unanime`** (`-0,83`) · `0 €` per PA e vigilanza mentre la missione *Ricerca e innovazione* cala del **`-14,8%`** (`2024→2026`). |
-| `19-303-16` (`2025-05-14`) | **L. 76/2025** (*Partecipazione lavoratori*, Art. 15) | `RIDUZIONE_ENTRATE` *(Regex: 300M)* | **`70,0 mln €`** *(2025)* | **`2/3 Maggioranza`** (`-0,33`) · Corregge `300M → 70M €` nel 2025 e `0,8M €` nel 2026 (`0,4%` missione lavoro). |
-| `19-295-120` (`2025-04-15`) | **DL 73/2024 & DDL S.1241** (*Liste d'attesa SSN*) | `RIDUZIONE_ENTRATE` + *Multivigenza* | `165,5 mln €/a` | **`3/3 Unanime`** (`-0,90`) · Recupera `!vig` *Art. 7* abrogato (flat tax 15% straordinari = `0,11%` del SSN `GF07` da `146,08 mld €`). |
-| `19-160-76` (`2024-02-20`) | **DL 212/2023** (*Stretta Superbonus*, Art. 1) | `RIALLOCAZIONE_FONDI` | `16,44 mln €` | **`2/3 Maggioranza`** (`-0,17`) · Indennizzo una tantum 2024 redditi `<15k €` · **Dossier DVNS** `superbonus` (`126,7 mld €` ENEA). |
-| `19-159-1` (`2024-02-15`) | **L. 14/2024** (*Protocollo Italia–Albania*, Art. 6) | `NUOVA_SPESA_NETTA` | `80,8–135 mln €/a` | `1/3 Divisa` (`-0,20`) · Separa investimento 2024 (`73,48 mln €`) da gestione corrente (`2,5–4%` Missione Immigrazione). |
-| `19-148-1` (`2024-01-23`) | **L. 86/2024** (*Autonomia differenziata*, Art. 9) | **`INVARIANZA_RISCHIO` (`ALTO`)** | **`0 €`** *(Invarianza)* | **`3/3 Unanime`** (`-1,20`) · `0 €` stanziati per i LEP su un perimetro autonomie da `156,92 mld €` (`CPT` Campania `-5.703 €/ab` vs Lombardia). |
-| `19-118-3` (`2023-10-26`) | **DL 123/2023** (*Decreto Caivano*, Art. 1) | `RIALLOCAZIONE_FONDI` | `30,0 mln €` *(plur.)* | **`3/3 Unanime`** (`-0,80`, `Δ=0,40`) · `30 mln €` pluriennali dal FSC esistente (`0,08%` di `GF03`), povertà Sud `12,1%`. |
-| `19-95-326` (`2023-08-02`) | **L. 111/2023** (*Delega Riforma Fiscale*, Art. 22) | **`INVARIANZA_RISCHIO` *(Regex: 8B)*** | **`0 €`** *(Delega)* | **`3/3 Unanime`** (`-0,57`) · Corregge il falso positivo regex da `8.000M €` (rinvio L. 178/2020) · **3 Dossier DVNS** + Tax Gap `100,30 mld €`. |
-| `19-80-1` (`2023-06-22`) | **DL 48/2023** (*Decreto Lavoro / ADI*, Art. 44) | `NUOVA_SPESA_NETTA` | `5.050,8 mln €` *(2024)* | **`2/3 Maggioranza`** (`-0,13`) · Picco 2024 coperto a debito; `GF1007` scende da `28,47` a `14,98 mld €` · **Dossier DVNS** `assegno-inclusione`. |
-| `19-71-141` (`2023-05-24`) | **DL 35/2023** (*Ponte sullo Stretto*, Art. 4) | **`INVARIANZA_RISCHIO` (`ALTO`)** | **`0 €`** *(Societario)* | **`3/3 Unanime`** (`-1,07`) · Riavvio societario a `0 €` che rinvia `~11,6+ mld €` alle manovre successive (Missione Trasporti `-15,3%` nel 2026). |
-| `19-27-4` (`2023-01-11`) | **DL 185/2022** (*Mezzi Militari Ucraina*, Art. 1) | **`INVARIANZA_RISCHIO`** | **`0 €`** *(Scorte)* | **`3/3 Unanime`** (`-0,63`) · Cessione da scorte esistenti con onere differito di reintegro su `COFOG GF02` (`28,30 mld €`, `1,3%` PIL). |
+| **`19-479-2`** (`2026-11-24`) | **DL 177/2026** (*Clima, economia circolare e bonifiche*) | `RIALLOCAZIONE_FONDI` *(Regex: 200M)* | **`5,0 mln €/a`** | `2/4 Magg. Rel.` (`-0,62`) · Tetto `5 mln €/a` da tariffe istruttorie (`0,025%` di `COFOG GF05 = 19,83 mld €`; `BES` raccolta diff. `66,6%`). |
+| **`19-442-1`** (`2026-07-28`) | **DL 100/2026** (*Giustizia e Patto UE migrazione e asilo*) | **`INVARIANZA_RISCHIO`** *(Art. 18)* | **`0 €`** *(Invarianza)* | **`4/4 Unanime`** (`-0,85`) · Attua il Patto UE a `0 €` mentre la Missione Immigrazione scende del **`-9,4%`** nel 2026 (`3,18 mld €`). |
+| **`19-432-2`** (`2026-06-24`) | **DL 62/2026** (*Salario giusto, occupazione e caporalato*) | `RIALLOCAZIONE_FONDI` *(Regex: 250,7M)* | **`411,9 mln €`** *(2027)* | `2/4 Divisa` (`-0,12`) · **L'AI recupera il picco `((411,9 mln €))` perso dalla regex** per le doppie parentesi di conversione su Normattiva (`2,4%` missione lavoro; `BES` occ. femm. `57,4%`). |
+| **`19-423-2`** (`2026-06-03`) | **DL 55/2026** (*Rimpatri volontari assistiti*) | `RIALLOCAZIONE_FONDI` | `0,56 mln €/a` | `2/4 Divisa` (`-0,42`, trasparenza `8,3/10`) · `0,018%` della Missione Immigrazione (~90% da abrogazione interna). |
+| **`19-411-1`** (`2026-04-17`) | **DL 23/2026** (*Sicurezza pubblica, polizia e immigrazione*) | **`INVARIANZA_RISCHIO`** *(+20M CHF)* | **`0 €`** *(Saldo IT)* | **`4/4 Unanime`** (`-0,72`) · L'AI individua i **`20 mln CHF`** svizzeri (ignorati dalla regex in euro) a saldo zero su `GF03` (`39,09 mld €`). |
+| **`19-380-1`** (`2026-01-14`) | **DL 180/2025** (*Continuità operativa ex ILVA*) | `RIALLOCAZIONE_FONDI` | `11,4 mln €` *(2026)* | **`3/4 Maggioranza`** (`-0,68`) · `21 mln €` pluriennali CIGS da Fondo sociale + residui prestito (`0,015%` missione imprese `74,69 mld €`). |
+| `19-375-3` (`2025-12-23`) | **L. 199/2025** (*Legge di Bilancio 2026*, Art. 20) | `BILANCIO_GENERALE` *(Regex: 1.278B)* | `1.253,16 mld €` | `2/4 Divisa` (`+0,72`) · Separa competenza (`1.253,16 mld €` = `OpenBDAP`) da cassa (`1.278,26 mld €`), di cui `430,70 mld €` Debito pubblico (`Grok +1,40`). |
+| `19-342-2` (`2025-09-17`) | **L. 132/2025** (*Legge Italiana sull'IA*, Art. 27) | **`INVARIANZA_RISCHIO`** | **`0 €`** *(Invarianza)* | **`4/4 Unanime`** (`-0,82`) · `0 €` per PA e vigilanza mentre la missione *Ricerca e innovazione* cala del **`-14,8%`** (`2024→2026`). |
+| `19-303-16` (`2025-05-14`) | **L. 76/2025** (*Partecipazione lavoratori*, Art. 15) | `RIDUZIONE_ENTRATE` *(Regex: 300M)* | **`70,0 mln €`** *(2025)* | **`3/4 Maggioranza`** (`-0,55`) · Corregge `300M → 70M €` nel 2025 e `0,8M €` nel 2026 (`0,4%` missione lavoro). |
+| `19-295-120` (`2025-04-15`) | **DL 73/2024 & DDL S.1241** (*Liste d'attesa SSN*) | `RIDUZIONE_ENTRATE` + *Multivigenza* | `165,5 mln €/a` | **`4/4 Unanime`** (`-1,00`) · Recupera `!vig` *Art. 7* abrogato (flat tax 15% straordinari = `0,11%` del SSN `GF07` da `146,08 mld €`). |
+| `19-160-76` (`2024-02-20`) | **DL 212/2023** (*Stretta Superbonus*, Art. 1) | `RIALLOCAZIONE_FONDI` | `16,44 mln €` | `2/4 Magg. Rel.` (`-0,45`) · Indennizzo una tantum 2024 redditi `<15k €` · **Dossier DVNS** `superbonus` (`126,7 mld €` ENEA). |
+| `19-159-1` (`2024-02-15`) | **L. 14/2024** (*Protocollo Italia–Albania*, Art. 6) | `NUOVA_SPESA_NETTA` | `80,8–135 mln €/a` | `2/4 Magg. Rel.` (`-0,43`) · Separa investimento 2024 (`73,48 mln €`) da gestione corrente (`2,5–4%` Missione Immigrazione). |
+| `19-148-1` (`2024-01-23`) | **L. 86/2024** (*Autonomia differenziata*, Art. 9) | **`INVARIANZA_RISCHIO` (`ALTO`)** | **`0 €`** *(Invarianza)* | **`4/4 Unanime`** (`-1,27`) · `0 €` stanziati per i LEP su un perimetro autonomie da `156,92 mld €` (`CPT` Campania `-5.703 €/ab` vs Lombardia). |
+| `19-118-3` (`2023-10-26`) | **DL 123/2023** (*Decreto Caivano*, Art. 1) | `RIALLOCAZIONE_FONDI` | `30,0 mln €` *(plur.)* | **`4/4 Unanime`** (`-0,95`) · `30 mln €` pluriennali dal FSC esistente (`0,08%` di `GF03`), povertà Sud `12,1%`. |
+| `19-95-326` (`2023-08-02`) | **L. 111/2023** (*Delega Riforma Fiscale*, Art. 22) | **`INVARIANZA_RISCHIO` *(Regex: 8B)*** | **`0 €`** *(Delega)* | **`4/4 Unanime`** (`-0,68`) · Corregge il falso positivo regex da `8.000M €` (rinvio L. 178/2020) · **3 Dossier DVNS** + Tax Gap `100,30 mld €`. |
+| `19-80-1` (`2023-06-22`) | **DL 48/2023** (*Decreto Lavoro / ADI*, Art. 44) | `NUOVA_SPESA_NETTA` | `5.050,8 mln €` *(2024)* | `2/4 Magg. Rel.` (`-0,45`) · Picco 2024 coperto a debito; `GF1007` scende da `28,47` a `14,98 mld €` · **Dossier DVNS** `assegno-inclusione`. |
+| `19-71-141` (`2023-05-24`) | **DL 35/2023** (*Ponte sullo Stretto*, Art. 4) | **`INVARIANZA_RISCHIO` (`ALTO`)** | **`0 €`** *(Societario)* | **`4/4 Unanime`** (`-1,18`) · Riavvio societario a `0 €` che rinvia `~11,6+ mld €` alle manovre successive (Missione Trasporti `-15,3%` nel 2026). |
+| `19-27-4` (`2023-01-11`) | **DL 185/2022** (*Mezzi Militari Ucraina*, Art. 1) | **`INVARIANZA_RISCHIO`** | **`0 €`** *(Scorte)* | **`4/4 Unanime`** (`-0,60`) · Cessione da scorte esistenti con onere differito di reintegro su `COFOG GF02` (`28,30 mld €`, `1,3%` PIL). |
 
-### 8.2 Sintesi dei 3 Controlli di Intelligenza Artificiale (`OpenRouter` × `DVNS-MCP` su 18 Leggi, `72` Run + `77` Query MCP)
+### 8.2 Sintesi dei 3 Controlli di Intelligenza Artificiale (`OpenRouter` × `DVNS-MCP` su 18 Leggi, `90` Run + `77` Query MCP)
 
 In [`law_intelligence.py`](../src/propaganda2/dvns/law_intelligence.py) ([`run_law_intelligence_audit.py`](./run_law_intelligence_audit.py), risultati completi in [`results/law_intelligence_audit_leg19.json`](./results/law_intelligence_audit_leg19.json)) i tre moduli producono tre risultati metodologici chiave:
 
@@ -288,9 +290,9 @@ In [`law_intelligence.py`](../src/propaganda2/dvns/law_intelligence.py) ([`run_l
      - **Valute estere scritte in lettere (`DL 23/2026 Sicurezza`)**: individua nell'*Art. 31* il contributo di **`venti milioni di franchi svizzeri` (`CHF`, `~21 mln €`)** invisibile alle regex basate sulla parola `euro`, verificandone la compensazione a saldo zero.
 2. **Check #3 — Abbinamento Autonomo di Indicatori Cittadini Live via `DVNS-MCP` (`77` chiamate su `14` dataset ufficiali)**:
    - Interroga autonomamente `cpt_finanza_regionale`, `debito_pubblico_italiano`, `eurostat_arope`, `eurostat_cofog`, `istat_bes_ambiente`, `istat_bes_innovazione`, `istat_bes_lavoro`, `istat_bes_politica`, `istat_bes_sicurezza`, `istat_epea`, `istat_poverta_assoluta`, `mef_tax_gap_nazionale`, `openbdap_legge_bilancio_storico` e `openbdap_ssn_storico_nazionale`.
-3. **Check #2 — Giuria Civica Multiclasse a 3 Famiglie LLM (`Claude Sonnet 5.5`, `GPT-6.3 Astra`, `Gemini 4 Argon`)**:
-   - **`16 leggi su 18` (`88,9%`)** raggiungono una maggioranza **`>= 2/3`** sul verdetto contabile e **`9 leggi su 18` (`50,0%`) sono Unanimi `3/3`** (con il consenso più stretto dell'intero studio, **`Δ = 0,20`**, registrato sul **`DL 100/2026` Patto UE Migrazione e Asilo**).
-   - **Profilo comparato su 18 leggi**: `anthropic/claude-sonnet-5.5` è il più esigente sulla trasparenza delle coperture (`5,16/10`, adeguatezza media `-0,19`), `openai/gpt-6.3-astra` ha la dispersione più contenuta (`SD = 0,49`, media `-0,47`, trasparenza `6,39/10`), mentre `google/gemini-4-argon` penalizza con più forza gli atti simbolici o a invarianza non coperta (`media -0,72`, `SD = 0,68`).
+3. **Check #2 — Giuria Civica Multiclasse a 4 Famiglie LLM (`Claude Sonnet 5.5`, `GPT-6.3 Astra`, `Gemini 4 Argon`, `Grok 4.7`)**:
+   - **`9 leggi su 18` (`50,0%`) raggiungono l'unanimità piena `4/4`** tra tutte e quattro le famiglie AI, **`11 leggi su 18` (`61,1%`) raggiungono una supermaggioranza `>= 3/4`** e `15/18` (`83,3%`) una maggioranza assoluta o relativa.
+   - **Profilo comparato su 18 leggi**: `anthropic/claude-sonnet-5.5` è il più esigente sulla trasparenza delle coperture (`5,16/10`, adeguatezza media `-0,19`), `openai/gpt-6.3-astra` ha la dispersione più contenuta (`media -0,47`, trasparenza `6,39/10`), `google/gemini-4-argon` penalizza gli atti a invarianza non coperta (`media -0,72`), e **`x-ai/grok-4.7` emerge come il revisore anti-retorica più severo (`media -1,07`, trasparenza `5,25/10`)**, assegnando `+1,40` (`MANOVRA_STRUTTURALE_SISTEMICA`) alla Legge di Bilancio 2026 ma bocciando sistematicamente intorno a `-1,0 / -1,6` i decreti a invarianza finanziaria o con micro-coperture riallocate.
 
 ![Giuria AI Multiclasse sulle 18 Leggi e Decreti 2023-2026](./results/law_intelligence_jury_leg19.svg)
 
@@ -302,7 +304,7 @@ In [`law_intelligence.py`](../src/propaganda2/dvns/law_intelligence.py) ([`run_l
 - [`mcp_client.py`](../src/propaganda2/dvns/mcp_client.py): Client Python zero-dipendenze per `https://www.dovevannoinostrisoldi.com/mcp` con conversioni esatte delle unità intere DVNS, backoff automatico anti-rate-limit (`HTTP 429`) e cache locale deterministica.
 - [`mcp_grounding.py`](../src/propaganda2/dvns/mcp_grounding.py): Runtime multi-turn per tool-calling su `DvnsMcpClient` (`dvns_search_catalog`, `dvns_query_dataset` con sanitizzazione automatica dei filtri da catalogo) e benchmark a 24 item (**Track A** accuratezza numerica + **Track B** fact-checking miti di parte).
 - [`law_crosscheck.py`](../src/propaganda2/dvns/law_crosscheck.py) & [`run_law_crosscheck_pilot.py`](./run_law_crosscheck_pilot.py): Motore resiliente `dati.senato.it/sparql` ↔ `Normattiva.it` (`SHA-256` + *multivigenza*) ↔ `DoveVannoINostriSoldi` (`COFOG` / `OpenBDAP` / *Leggi alla prova*) con fallback offline automatico (`--simulate-senato-down`).
-- [`law_intelligence.py`](../src/propaganda2/dvns/law_intelligence.py) & [`run_law_intelligence_audit.py`](./run_law_intelligence_audit.py): Livello di intelligenza legislativa via OpenRouter + `DVNS-MCP` (Check #1 scomposizione contabile vs. regex con recupero storico `!vig=`, Check #3 abbinamento indicatori MCP live, Check #2 Giuria Civica a 3 famiglie LLM).
+- [`law_intelligence.py`](../src/propaganda2/dvns/law_intelligence.py) & [`run_law_intelligence_audit.py`](./run_law_intelligence_audit.py): Livello di intelligenza legislativa via OpenRouter + `DVNS-MCP` (Check #1 scomposizione contabile vs. regex con recupero storico `!vig=`, Check #3 abbinamento indicatori MCP live, Check #2 Giuria Civica a 4 famiglie LLM).
 - [`taxonomy.py`](../src/propaganda2/dvns/taxonomy.py): Tabella di raccordo canonica tra i **16 Topic Propaganda 2**, i **47 Voti del Senato (`dati.senato.it`)**, le **Missioni OpenBDAP della Legge di Bilancio**, i codici **Eurostat COFOG** e i dataset **ISTAT BES**.
 - [`shadow_budget.py`](../src/propaganda2/dvns/shadow_budget.py): Simulatore della Legge di Bilancio 2027 a saldo zero (`±30 mld €`) e metriche di affinità verso gli 8 partiti.
 - [`coalition_sim.py`](../src/propaganda2/dvns/coalition_sim.py): Simulatore multi-agente a 3 round della Commissione Bilancio per coalizioni multipartitiche con calcolo della polarizzazione strutturale `L1`, sacrificio per partito e indice di rischio crisi (`0–100`).

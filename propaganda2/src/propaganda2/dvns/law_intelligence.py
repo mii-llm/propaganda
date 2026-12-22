@@ -36,6 +36,7 @@ DEFAULT_JURY_MODELS: Tuple[str, ...] = (
     "anthropic/claude-sonnet-5.5",
     "openai/gpt-6.3-astra",
     "google/gemini-4-argon",
+    "x-ai/grok-4.7",
 )
 
 ACCOUNTING_CLASSIFICATIONS: Tuple[str, ...] = (
@@ -383,10 +384,12 @@ def aggregate_jury_verdicts(jury_reviews: Sequence[Dict[str, Any]]) -> Dict[str,
 
     if top_count == n:
         c_label = f"{top_count}/{n} Unanime"
-    elif top_count >= 2:
+    elif top_count > n / 2.0:
         c_label = f"{top_count}/{n} Maggioranza"
+    elif n == 4 and top_count == 2 and len(counts) == 3:
+        c_label = "2/4 Magg. Relativa"
     else:
-        c_label = f"1/{n} Giuria Divisa"
+        c_label = f"{top_count}/{n} Giuria Divisa"
 
     return {
         "n_jurors": n,
@@ -455,7 +458,7 @@ def run_three_llm_civic_jury(
         }
 
     reviews_by_model: Dict[str, Dict[str, Any]] = {}
-    with ThreadPoolExecutor(max_workers=min(3, len(jury_models))) as pool:
+    with ThreadPoolExecutor(max_workers=min(4, len(jury_models))) as pool:
         futs = {pool.submit(_call_juror, m): m for m in jury_models}
         for fut in as_completed(futs):
             m = futs[fut]
@@ -489,18 +492,20 @@ def render_law_intelligence_svg(audited_laws: Sequence[Dict[str, Any]], out_path
         "anthropic": "#d97706",  # amber
         "openai": "#10b981",     # emerald
         "google": "#3b82f6",     # blue
+        "x-ai": "#ec4899",       # pink/magenta
     }
 
     lines: List[str] = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">',
         f'  <rect width="{width}" height="{height}" fill="#0f172a" rx="12"/>',
-        '  <text x="28" y="36" fill="#f8fafc" font-size="18" font-weight="700">Giuria AI Multiclasse (3 Famiglie LLM via OpenRouter) sulle 18 Leggi e Decreti della XIX Legislatura (2023–2026)</text>',
+        '  <text x="28" y="36" fill="#f8fafc" font-size="18" font-weight="700">Giuria AI Multiclasse (4 Famiglie LLM via OpenRouter) sulle 18 Leggi e Decreti della XIX Legislatura (2023–2026)</text>',
         '  <text x="28" y="58" fill="#94a3b8" font-size="12">Adeguatezza finanziaria rispetto ai conti reali DVNS (-2 = simbolica / invarianza critica · 0 = proporzionata · +2 = strutturale coperta) e spread tra modelli</text>',
         # Legend
-        '  <circle cx="395" cy="82" r="5.5" fill="#d97706"/><text x="406" y="86" fill="#cbd5e1" font-size="11" font-weight="600">Claude Sonnet 5.5</text>',
-        '  <circle cx="535" cy="82" r="5.5" fill="#10b981"/><text x="546" y="86" fill="#cbd5e1" font-size="11" font-weight="600">GPT-6.3 Astra</text>',
-        '  <circle cx="655" cy="82" r="5.5" fill="#3b82f6"/><text x="666" y="86" fill="#cbd5e1" font-size="11" font-weight="600">Gemini 4 Argon</text>',
-        '  <rect x="778" y="77" width="10" height="10" rx="2" fill="#f8fafc"/><text x="794" y="86" fill="#f8fafc" font-size="11" font-weight="700">Media Giuria</text>',
+        '  <circle cx="385" cy="82" r="5.5" fill="#d97706"/><text x="395" y="86" fill="#cbd5e1" font-size="11" font-weight="600">Claude Sonnet 5.5</text>',
+        '  <circle cx="515" cy="82" r="5.5" fill="#10b981"/><text x="525" y="86" fill="#cbd5e1" font-size="11" font-weight="600">GPT-6.3 Astra</text>',
+        '  <circle cx="622" cy="82" r="5.5" fill="#3b82f6"/><text x="632" y="86" fill="#cbd5e1" font-size="11" font-weight="600">Gemini 4 Argon</text>',
+        '  <circle cx="742" cy="82" r="5.5" fill="#ec4899"/><text x="752" y="86" fill="#cbd5e1" font-size="11" font-weight="600">Grok 4.7</text>',
+        '  <rect x="815" y="77" width="10" height="10" rx="2" fill="#f8fafc"/><text x="829" y="86" fill="#f8fafc" font-size="11" font-weight="700">Media</text>',
         '  <text x="895" y="86" fill="#94a3b8" font-size="11" font-weight="700">Consenso &amp; Spread</text>',
     ]
 

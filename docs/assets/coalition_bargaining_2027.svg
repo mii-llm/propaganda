@@ -1,67 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
 <rect width="960" height="390" fill="#ffffff" rx="10" stroke="#e2e8f0"/>
 <text x="26" y="34" font-size="16.5" font-weight="700" fill="#0f172a">Simulatore Multi-Agente "Commissione Bilancio 2027": Stabilità e Compromessi delle 3 Coalizioni</text>
-<text x="26" y="53" font-size="11.8" fill="#475569">Media su 3 motori indipendenti (GPT-6.3 Astra, Claude Haiku 5.5, Qwen4 Max) · Negoziazione parlamentare a 3 round su ±30,0 Mld €</text>
+<text x="26" y="53" font-size="11.8" fill="#475569">Media su 4 motori indipendenti (GPT-6.3 Astra, Claude Haiku 5.5, Grok 4.7, Qwen4 Max) · Negoziazione parlamentare a 3 round su ±30,0 Mld €</text>
 <rect x="22" y="82" width="916" height="86" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
 <text x="36" y="104" font-size="13" font-weight="700" fill="#0f172a">Coalizione di Centrodestra (FdI + Lega + FI)</text>
-<text x="36" y="121" font-size="10.8" fill="#475569">Polarizzazione interna max: 10.5B (FDI-LEGA) · Concessioni per partito: FDI: 6.3B, LEGA: 5.5B, FI: 5.7B</text>
-<text x="922" y="104" text-anchor="end" font-size="12.5" font-weight="700" fill="#16a34a">Rischio Crisi: 35.3/100 (Tenuta 2/3)</text>
+<text x="36" y="121" font-size="10.8" fill="#475569">Polarizzazione interna max: 10.5B (FDI-LEGA) · Concessioni per partito: FDI: 5.9B, LEGA: 5.8B, FI: 5.4B</text>
+<text x="922" y="104" text-anchor="end" font-size="12.5" font-weight="700" fill="#16a34a">Rischio Crisi: 41.2/100 (Tenuta 2/4)</text>
 <rect x="36" y="130" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="89" y="142" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Sanità</text>
 <text x="89" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+4.0B €</text>
 <rect x="148" y="130" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="201" y="142" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Scuola/R&amp;S</text>
-<text x="201" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+1.0B €</text>
+<text x="201" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+0.9B €</text>
 <rect x="260" y="130" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="313" y="142" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Famiglia/Pov.</text>
-<text x="313" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+3.8B €</text>
+<text x="313" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+4.0B €</text>
 <rect x="372" y="130" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="425" y="142" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Energia/Ind.</text>
-<text x="425" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-1.0B €</text>
+<text x="425" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-0.8B €</text>
 <rect x="484" y="130" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="537" y="142" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Difesa/Sic.</text>
-<text x="537" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+4.0B €</text>
+<text x="537" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+4.1B €</text>
 <rect x="596" y="130" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="649" y="142" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Tasse</text>
-<text x="649" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+12.5B €</text>
+<text x="649" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+12.4B €</text>
 <rect x="708" y="130" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="761" y="142" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Pensioni</text>
-<text x="761" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+4.7B €</text>
+<text x="761" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+4.6B €</text>
 <rect x="820" y="130" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="873" y="142" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Sussidi/Evas.</text>
-<text x="873" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-29.0B €</text>
+<text x="873" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-29.2B €</text>
 <rect x="22" y="180" width="916" height="86" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
 <text x="36" y="202" font-size="13" font-weight="700" fill="#0f172a">Alleanza Progressista (PD + M5S + AVS)</text>
-<text x="36" y="219" font-size="10.8" fill="#475569">Polarizzazione interna max: 12.5B (PD-AVS) · Concessioni per partito: PD: 5.8B, M5S: 3.5B, AVS: 8.5B</text>
-<text x="922" y="202" text-anchor="end" font-size="12.5" font-weight="700" fill="#d97706">Rischio Crisi: 59.3/100 (Tenuta 2/3)</text>
+<text x="36" y="219" font-size="10.8" fill="#475569">Polarizzazione interna max: 12.5B (PD-AVS) · Concessioni per partito: PD: 5.5B, M5S: 3.9B, AVS: 8.8B</text>
+<text x="922" y="202" text-anchor="end" font-size="12.5" font-weight="700" fill="#d97706">Rischio Crisi: 54.8/100 (Tenuta 3/4)</text>
 <rect x="36" y="228" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="89" y="240" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Sanità</text>
-<text x="89" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+10.2B €</text>
+<text x="89" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+10.1B €</text>
 <rect x="148" y="228" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="201" y="240" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Scuola/R&amp;S</text>
-<text x="201" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+6.2B €</text>
+<text x="201" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+6.0B €</text>
 <rect x="260" y="228" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="313" y="240" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Famiglia/Pov.</text>
-<text x="313" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+8.5B €</text>
+<text x="313" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+8.2B €</text>
 <rect x="372" y="228" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="425" y="240" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Energia/Ind.</text>
-<text x="425" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+4.7B €</text>
+<text x="425" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+5.0B €</text>
 <rect x="484" y="228" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="537" y="240" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Difesa/Sic.</text>
-<text x="537" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-3.5B €</text>
+<text x="537" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-3.4B €</text>
 <rect x="596" y="228" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="649" y="240" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Tasse</text>
-<text x="649" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-6.7B €</text>
+<text x="649" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-6.4B €</text>
 <rect x="708" y="228" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="761" y="240" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Pensioni</text>
-<text x="761" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+0.5B €</text>
+<text x="761" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+0.6B €</text>
 <rect x="820" y="228" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="873" y="240" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Sussidi/Evas.</text>
-<text x="873" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-19.8B €</text>
+<text x="873" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-20.2B €</text>
 <rect x="22" y="278" width="916" height="86" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
 <text x="36" y="300" font-size="13" font-weight="700" fill="#0f172a">Campo Largo Esteso ai Riformisti (PD + M5S + AVS + AZ + IV)</text>
-<text x="36" y="317" font-size="10.8" fill="#475569">Polarizzazione interna max: 25.0B (AVS-IV) · Concessioni per partito: PD: 6.3B, M5S: 8.8B, AVS: 13.0B, AZ: 13.8B, IV: 13.7B</text>
-<text x="922" y="300" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">Rischio Crisi: 96.1/100 (Tenuta 1/3)</text>
+<text x="36" y="317" font-size="10.8" fill="#475569">Polarizzazione interna max: 25.0B (AVS-IV) · Concessioni per partito: PD: 6.8B, M5S: 10.0B, AVS: 14.0B, AZ: 13.4B, IV: 12.9B</text>
+<text x="922" y="300" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">Rischio Crisi: 94.9/100 (Tenuta 2/4)</text>
 <rect x="36" y="326" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="89" y="338" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Sanità</text>
 <text x="89" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+9.8B €</text>
@@ -70,20 +70,20 @@
 <text x="201" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+6.5B €</text>
 <rect x="260" y="326" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="313" y="338" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Famiglia/Pov.</text>
-<text x="313" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+8.2B €</text>
+<text x="313" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+7.9B €</text>
 <rect x="372" y="326" width="106" height="28" rx="4" fill="#dcfce7"/>
 <text x="425" y="338" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Energia/Ind.</text>
-<text x="425" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+5.2B €</text>
+<text x="425" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">+5.1B €</text>
 <rect x="484" y="326" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="537" y="338" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Difesa/Sic.</text>
 <text x="537" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-1.5B €</text>
 <rect x="596" y="326" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="649" y="338" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Tasse</text>
-<text x="649" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-3.2B €</text>
+<text x="649" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-1.9B €</text>
 <rect x="708" y="326" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="761" y="338" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Pensioni</text>
 <text x="761" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-2.8B €</text>
 <rect x="820" y="326" width="106" height="28" rx="4" fill="#fee2e2"/>
 <text x="873" y="338" text-anchor="middle" font-size="9.5" font-weight="600" fill="#475569">Sussidi/Evas.</text>
-<text x="873" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-22.2B €</text>
+<text x="873" y="350" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">-23.1B €</text>
 </svg>

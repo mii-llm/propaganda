@@ -366,6 +366,7 @@ class TestDvnsIntegration(unittest.TestCase):
                 "anthropic/claude-sonnet-5.5": -0.8,
                 "openai/gpt-6.3-astra": -1.0,
                 "google/gemini-4-argon": -0.6,
+                "x-ai/grok-4.7": -0.8,
             }
 
             def fake_jury_transport(payload):
@@ -380,7 +381,7 @@ class TestDvnsIntegration(unittest.TestCase):
 
             jury = run_three_llm_civic_jury(mock_rec, dossier, stage_a, transport_fn=fake_jury_transport)
             self.assertTrue(jury["summary"]["unanimous"])
-            self.assertEqual(jury["summary"]["consensus_strength"], "3/3 Unanime")
+            self.assertEqual(jury["summary"]["consensus_strength"], "4/4 Unanime")
             self.assertAlmostEqual(jury["summary"]["inter_model_spread"], 0.40, places=2)
             self.assertEqual(jury["summary"]["divergence_level"], "CONSENSO_STRETTO")
 
